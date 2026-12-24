@@ -1,0 +1,46 @@
+{
+  "slug": "hexagod",
+  "game": "Hexagod",
+  "runs": [
+    {
+      "at": "2026-12-23T20:31:26.517Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 238,
+      "dedup": 223,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 221,
+      "noiseRate": 0.991,
+      "anchorRate": 0.009,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "hexagod steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "hexagod steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T20:31:26.517Z"
+}

@@ -16,6 +16,21 @@
       "noiseRate": 0.4946,
       "anchorRate": 0.5054,
       "newKeywords": 47
+    },
+    {
+      "at": "2026-12-24T13:41:37.597Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 220,
+      "dedup": 136,
+      "valid": 73,
+      "independent": 72,
+      "variants": 1,
+      "noise": 63,
+      "noiseRate": 0.4632,
+      "anchorRate": 0.5368,
+      "newKeywords": 36
     }
   ],
   "keywords": {
@@ -33,27 +48,30 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:character",
         "google_suggest:二阶:color",
-        "google_suggest:二阶:diamond",
         "google_suggest:二阶:switch",
-        "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue acid waste pipe": {
@@ -80,11 +98,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:guide",
+        "google_suggest:二阶:books",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue book audio": {
@@ -92,10 +110,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:book",
-        "google_suggest:后缀:guide"
+        "google_suggest:二阶:books",
+        "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue book guitars": {
@@ -103,10 +122,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:book",
-        "google_suggest:后缀:guide"
+        "google_suggest:二阶:books"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue book of guitar values": {
@@ -124,20 +143,21 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:book",
-        "google_suggest:后缀:guide"
+        "google_suggest:二阶:books"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue color": {
@@ -147,61 +167,66 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue color code": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:二阶:color",
-        "google_suggest:二阶:diamond",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue cotton candy": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:candy",
         "google_suggest:二阶:cotton",
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue cotton candy flavor": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:candy",
         "google_suggest:二阶:cotton"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue cotton candy review": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cotton"
+        "google_suggest:二阶:candy",
+        "google_suggest:二阶:cotton",
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue cotton candy vape": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:candy",
         "google_suggest:二阶:cotton"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue diamond": {
@@ -211,7 +236,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue fabric": {
@@ -221,7 +246,7 @@
         "google_suggest:二阶:cotton"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game": {
@@ -231,7 +256,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game ai": {
@@ -242,59 +267,67 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game characters": {
       "category": "Boss/Characters",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:后缀:characters",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game romance": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:romance",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue game switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue group": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
         "google_suggest:后缀:co op",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue jordan 1": {
@@ -314,7 +347,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue line pipe": {
@@ -333,10 +366,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:color",
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue paintball gun": {
@@ -383,10 +418,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue romance options": {
@@ -397,7 +432,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue room": {
@@ -407,7 +442,7 @@
         "google_suggest:二阶:romance"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue slush": {
@@ -417,7 +452,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue slushie": {
@@ -427,31 +462,33 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue star": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:all",
         "google_suggest:二阶:switch",
-        "google_suggest:后缀:boss",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue stars": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:character",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue steam": {
@@ -461,7 +498,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue switch": {
@@ -471,7 +508,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue switch game": {
@@ -481,28 +518,29 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": "orion blue game switch"
     },
     "orion blue vs navy blue": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "orion blue water": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:diamond",
-        "google_suggest:后缀:boss"
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "what color is orion blue": {
@@ -510,15 +548,390 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cotton",
-        "google_suggest:二阶:pantone",
-        "google_suggest:二阶:romance"
+        "google_suggest:二阶:romance",
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue all characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:character",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue all fish": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue amp": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue berry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue book online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:book",
+        "google_suggest:二阶:books",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue book value": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue books": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue character customization": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game platforms": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game romance options": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue giant": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue light": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue love interests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:romance"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mint": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mint flavor": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mint"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mint flavor profile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mint"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mint review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:mint",
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mint vape": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mint"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue origin": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue romanceable characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:character",
+        "google_suggest:二阶:romance",
+        "google_suggest:后缀:characters"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "orion blue wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T13:41:02.773Z"
+  "updatedAt": "2026-12-24T13:41:37.597Z"
 }

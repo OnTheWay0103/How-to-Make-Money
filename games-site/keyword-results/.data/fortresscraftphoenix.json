@@ -1,0 +1,74 @@
+{
+  "slug": "fortresscraftphoenix",
+  "game": "FortressCraft : Phoenix",
+  "runs": [
+    {
+      "at": "2026-12-24T13:45:06.043Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 80,
+      "dedup": 25,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.88,
+      "anchorRate": 0.12,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "fortresscraft phoenix": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:patreon",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:boss",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:update",
+        "google_suggest:探针:ps5",
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "fortresscraft phoenix patreon": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:patreon",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "fortresscraft phoenix release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T13:45:06.043Z"
+}

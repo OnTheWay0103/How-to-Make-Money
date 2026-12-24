@@ -1,0 +1,93 @@
+{
+  "slug": "varthosheirtothethrone",
+  "game": "Varthos - Heir to the Throne",
+  "runs": [
+    {
+      "at": "2026-12-24T13:44:15.555Z",
+      "locale": "en",
+      "requests": 26,
+      "failures": 0,
+      "raw": 145,
+      "dedup": 90,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 84,
+      "noiseRate": 0.9333,
+      "anchorRate": 0.0667,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "varthos heir to the throne complete bundle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bundle",
+        "google_suggest:二阶:complete",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "varthos heir to the throne demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "varthos heir to the throne early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:access",
+        "google_suggest:二阶:early",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "varthos heir to the throne key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "varthos heir to the throne pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "varthos heir to the throne steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T13:44:15.555Z"
+}

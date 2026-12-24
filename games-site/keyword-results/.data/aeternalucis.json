@@ -31,6 +31,21 @@
       "noiseRate": 0.3729,
       "anchorRate": 0.6271,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-12-23T20:41:21.791Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 20,
+      "raw": 139,
+      "dedup": 79,
+      "valid": 66,
+      "independent": 64,
+      "variants": 2,
+      "noise": 13,
+      "noiseRate": 0.1646,
+      "anchorRate": 0.8354,
+      "newKeywords": 36
     }
   ],
   "keywords": {
@@ -39,16 +54,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:length",
-        "google_suggest:二阶:news",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:wiki",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis date de sortie": {
@@ -58,7 +69,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis demo": {
@@ -68,7 +79,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis demo ps5": {
@@ -85,10 +96,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis game": {
@@ -96,13 +107,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:gameplay",
-        "google_suggest:后缀:demo",
-        "google_suggest:后缀:wiki",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis gameplay": {
@@ -110,11 +118,7 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:physical",
-        "google_suggest:二阶:review",
-        "google_suggest:二阶:switch",
-        "google_suggest:二阶:video",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:demo",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
         "google_suggest:品牌+game",
@@ -122,7 +126,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis news": {
@@ -131,11 +135,10 @@
       "sources": [
         "google_suggest:二阶:release",
         "google_suggest:后缀:reddit",
-        "google_suggest:后缀:release date",
-        "google_suggest:后缀:update"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis nintendo switch": {
@@ -165,7 +168,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis physical copy": {
@@ -175,7 +178,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis playstation 5 store": {
@@ -195,7 +198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis ps store": {
@@ -213,11 +216,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:physical",
-        "google_suggest:后缀:price",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis ps5 release date": {
@@ -227,7 +229,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis reddit": {
@@ -235,19 +237,13 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:length",
-        "google_suggest:二阶:metacritic",
-        "google_suggest:二阶:news",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:review",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:demo",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:update",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis release": {
@@ -255,24 +251,15 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:length",
-        "google_suggest:二阶:news",
         "google_suggest:二阶:physical",
-        "google_suggest:二阶:review",
-        "google_suggest:二阶:switch",
-        "google_suggest:二阶:trailer",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:demo",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:update",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis release date": {
@@ -280,29 +267,18 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:length",
-        "google_suggest:二阶:news",
         "google_suggest:二阶:physical",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:review",
-        "google_suggest:二阶:switch",
-        "google_suggest:二阶:trailer",
-        "google_suggest:二阶:video",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:demo",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:tier list",
-        "google_suggest:后缀:update",
-        "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis release date ps5": {
@@ -311,11 +287,10 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
-        "google_suggest:裸词"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": "aeterna lucis ps5 release date"
     },
     "aeterna lucis release date reddit": {
@@ -328,7 +303,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis release date switch": {
@@ -340,7 +315,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis review": {
@@ -350,35 +325,30 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:switch",
-        "google_suggest:二阶:video",
-        "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
+        "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:后缀:update",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis switch 1": {
@@ -388,7 +358,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis switch 2": {
@@ -399,7 +369,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis switch physical": {
@@ -410,7 +380,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis switch release date": {
@@ -420,7 +390,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": "aeterna lucis release date switch"
     },
     "aeterna lucis trailer": {
@@ -428,11 +398,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:二阶:video",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis twitter": {
@@ -449,11 +418,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:video",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis videos": {
@@ -514,7 +482,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "aeterna lucis ps5 demo": {
@@ -524,22 +492,394 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": "aeterna lucis demo ps5"
     },
     "aeterna lucis release time": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis abilities": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis first game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis full game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis game.of thrones": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis physical release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis physical release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis prisoners fate": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 fisico": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 precio": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis release date xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis state secrets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 fisico": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch 2 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch comprar": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch fisico": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "aeterna lucis walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-03T20:31:03.209Z"
+  "updatedAt": "2026-12-23T20:41:21.791Z"
 }

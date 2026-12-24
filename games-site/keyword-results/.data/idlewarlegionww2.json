@@ -1,0 +1,36 @@
+{
+  "slug": "idlewarlegionww2",
+  "game": "Idle War Legion: WW2",
+  "runs": [
+    {
+      "at": "2026-12-23T20:33:20.134Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 76,
+      "dedup": 16,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 15,
+      "noiseRate": 0.9375,
+      "anchorRate": 0.0625,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "idle war legion ww2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T20:33:20.134Z"
+}

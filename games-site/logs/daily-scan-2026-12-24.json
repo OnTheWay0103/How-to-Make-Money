@@ -1,0 +1,451 @@
+{
+  "scannedAt": "2026-12-24T13:59:33.944Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-23",
+      "until": "2027-01-13"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-26"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-23"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9620,
+    "pools": {
+      "A": 1314,
+      "B": 38,
+      "C": 1224
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 26
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 10,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "dirtybusiness",
+        "handsover",
+        "nazizombies",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator",
+        "horseracingmanager",
+        "paintthetown",
+        "magickingdom"
+      ]
+    },
+    "skipped": {
+      "built": 41,
+      "noDate": 1291,
+      "tooFewReviews": 5276,
+      "outOfWindow": 199
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 18
+    },
+    "historical": 4,
+    "gate1Pass": 4,
+    "buildable": 4,
+    "serp": {
+      "applied": 1,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Hela: of Mice & Magic",
+      "appid": 3161310,
+      "slug": "helaofmicemagic",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-01",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 668,
+      "words": 75,
+      "guideWords": 25,
+      "guideShare": 32.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "helaofmicemagic.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "helaofmicemagic.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "helaofmicemagicwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "FreeStyle Football 2",
+      "appid": 4004820,
+      "slug": "freestylefootball2",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 20,
+      "daysToRelease": -20,
+      "reviews": 1021,
+      "words": 95,
+      "guideWords": 19,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "freestylefootball2.wiki",
+          "status": "200",
+          "urls": 39,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "freestylefootball2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "freestylefootball2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "GrimKeep",
+      "appid": 3509380,
+      "slug": "grimkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 23,
+      "daysToRelease": -23,
+      "reviews": 557,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 2,
+      "serp": {
+        "p": 2,
+        "checkedAt": "2026-12-23T13:51:18.721Z",
+        "note": "2026-12-23 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (sitemap 51 URLs, guides hub, thick=1) + grimkeep.net (sitemap 27 URLs items/bosses, thick=1) = 2 thick hubs; grindnstrat/prodigygamers single guides not counted; probe 1 -> P=max(1,2)=2<3 near threshold, buildable"
+      },
+      "probe": [
+        {
+          "domain": "grimkeep.wiki",
+          "status": "200",
+          "urls": 80,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "grimkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "grimkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Motocross The Game",
+      "appid": 3188660,
+      "slug": "motocrossthegame",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-16",
+      "ageDays": 37,
+      "daysToRelease": -37,
+      "reviews": 1021,
+      "words": 149,
+      "guideWords": 15,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "motocrossthegame.wiki",
+          "status": "200",
+          "urls": 53,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "motocrossthegame.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "motocrossthegamewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 3,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Racing",
+          "Simulation",
+          "Sports",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 11,
+        "developers": [
+          "Virtual MX Studios"
+        ],
+        "publishers": [
+          "Virtual MX Studios"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Orion Blue",
+      "slug": "orionblue",
+      "eaState": null,
+      "reviews": 236,
+      "words": 72,
+      "guideWords": 8,
+      "guideShare": 11,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Adaptors",
+      "slug": "adaptors",
+      "eaState": null,
+      "reviews": 0,
+      "words": 80,
+      "guideWords": 7,
+      "guideShare": 8.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 7<8"
+    },
+    {
+      "name": "Clear the Snow",
+      "slug": "clearthesnow",
+      "eaState": null,
+      "reviews": 239,
+      "words": 30,
+      "guideWords": 4,
+      "guideShare": 13.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Unfriendly Friend",
+      "slug": "unfriendlyfriend",
+      "eaState": null,
+      "reviews": 112,
+      "words": 12,
+      "guideWords": 4,
+      "guideShare": 30.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 12<20"
+    },
+    {
+      "name": "FortressCraft : Phoenix",
+      "slug": "fortresscraftphoenix",
+      "eaState": null,
+      "reviews": 99,
+      "words": 3,
+      "guideWords": 3,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 3<20"
+    },
+    {
+      "name": "Did You See That?",
+      "slug": "didyouseethat",
+      "eaState": null,
+      "reviews": 107,
+      "words": 79,
+      "guideWords": 2,
+      "guideShare": 2.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "9 Layers of Hell",
+      "slug": "9layersofhell",
+      "eaState": null,
+      "reviews": 28,
+      "words": 29,
+      "guideWords": 1,
+      "guideShare": 3.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 1<15"
+    },
+    {
+      "name": "Inn Over Your Head",
+      "slug": "innoveryourhead",
+      "eaState": null,
+      "reviews": 82,
+      "words": 13,
+      "guideWords": 1,
+      "guideShare": 7.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 13<20"
+    },
+    {
+      "name": "Studio Sim",
+      "slug": "studiosim",
+      "eaState": null,
+      "reviews": 113,
+      "words": 9,
+      "guideWords": 1,
+      "guideShare": 11.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 9<20"
+    },
+    {
+      "name": "AI Startup Simulator",
+      "slug": "aistartupsimulator",
+      "eaState": null,
+      "reviews": 42,
+      "words": 5,
+      "guideWords": 1,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    }
+  ]
+}

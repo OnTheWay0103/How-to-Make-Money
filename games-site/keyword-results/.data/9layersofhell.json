@@ -16,6 +16,21 @@
       "noiseRate": 0.6889,
       "anchorRate": 0.3111,
       "newKeywords": 28
+    },
+    {
+      "at": "2026-12-24T13:51:04.505Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 252,
+      "dedup": 91,
+      "valid": 29,
+      "independent": 29,
+      "variants": 0,
+      "noise": 62,
+      "noiseRate": 0.6813,
+      "anchorRate": 0.3187,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -26,19 +41,18 @@
         "google_suggest:二阶:dnd"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell bg3": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:forgotten",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell bible": {
@@ -56,7 +70,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell book": {
@@ -64,11 +78,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:price",
-        "google_suggest:后缀:secrets",
-        "google_suggest:裸词"
+        "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell dante": {
@@ -78,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell dante's inferno": {
@@ -90,7 +103,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell dnd": {
@@ -100,7 +113,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell dnd 5e": {
@@ -111,7 +124,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell explained": {
@@ -120,7 +133,6 @@
       "sources": [
         "google_suggest:二阶:bible",
         "google_suggest:二阶:book",
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:meaning",
         "google_suggest:二阶:movie",
         "google_suggest:二阶:over",
@@ -145,19 +157,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell forgotten realms": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bg3",
-        "google_suggest:二阶:forgotten",
-        "google_suggest:裸词"
+        "google_suggest:二阶:bg3"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell in order": {
@@ -165,7 +175,6 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:book",
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:movie",
         "google_suggest:二阶:over",
         "google_suggest:后缀:best build",
@@ -185,7 +194,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell inferno": {
@@ -195,7 +204,7 @@
         "google_suggest:二阶:explained"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell meaning": {
@@ -204,7 +213,6 @@
       "sources": [
         "google_suggest:二阶:bible",
         "google_suggest:二阶:explained",
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:meme",
         "google_suggest:二阶:movie",
         "google_suggest:二阶:over",
@@ -219,7 +227,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell meme": {
@@ -229,7 +237,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell movie": {
@@ -239,7 +247,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell names": {
@@ -250,11 +258,11 @@
         "google_suggest:二阶:bible",
         "google_suggest:二阶:book",
         "google_suggest:二阶:dnd",
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:meaning",
         "google_suggest:二阶:meme",
         "google_suggest:二阶:movie",
         "google_suggest:二阶:over",
+        "google_suggest:二阶:pathfinder",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
@@ -265,7 +273,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell over the garden wall": {
@@ -276,7 +284,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell painting": {
@@ -297,14 +305,13 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:meaning",
         "google_suggest:二阶:meme",
         "google_suggest:后缀:best build",
@@ -316,7 +323,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell rulers": {
@@ -326,7 +333,7 @@
         "google_suggest:二阶:dnd"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell summary": {
@@ -349,7 +356,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell tattoo": {
@@ -369,7 +376,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell ultrakill": {
@@ -382,7 +389,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "9 layers of hell wikipedia": {
@@ -392,7 +399,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "all 9 layers of hell dnd": {
@@ -402,7 +409,7 @@
         "google_suggest:二阶:dnd"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "what are the 9 layers of hell": {
@@ -413,12 +420,12 @@
         "google_suggest:二阶:bible",
         "google_suggest:二阶:book",
         "google_suggest:二阶:dnd",
-        "google_suggest:二阶:forgotten",
         "google_suggest:二阶:meaning",
         "google_suggest:二阶:meme",
         "google_suggest:二阶:movie",
         "google_suggest:二阶:names",
         "google_suggest:二阶:over",
+        "google_suggest:二阶:pathfinder",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
@@ -428,11 +435,41 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "9 layers of hell and their ruler dnd": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dnd"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "9 layers of hell game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "dante alighieri 9 layers of hell": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dante"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T13:31:50.436Z"
+  "updatedAt": "2026-12-24T13:51:04.505Z"
 }

@@ -1,0 +1,36 @@
+{
+  "slug": "caspiansquest",
+  "game": "Caspian's Quest",
+  "runs": [
+    {
+      "at": "2026-12-23T20:22:38.418Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 44,
+      "dedup": 31,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 30,
+      "noiseRate": 0.9677,
+      "anchorRate": 0.0323,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "caspian's quest kickstarter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-23T20:22:38.418Z"
+}

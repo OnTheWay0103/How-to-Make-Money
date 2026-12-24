@@ -16,6 +16,21 @@
       "noiseRate": 0.7403,
       "anchorRate": 0.2597,
       "newKeywords": 20
+    },
+    {
+      "at": "2026-12-24T13:46:15.927Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 164,
+      "dedup": 86,
+      "valid": 30,
+      "independent": 30,
+      "variants": 0,
+      "noise": 56,
+      "noiseRate": 0.6512,
+      "anchorRate": 0.3488,
+      "newKeywords": 13
     }
   ],
   "keywords": {
@@ -23,55 +38,62 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:consecrated",
-        "google_suggest:二阶:snowfield"
+        "google_suggest:二阶:snow"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date",
+        "google_suggest:二阶:black",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:incremental",
         "google_suggest:二阶:itch",
-        "google_suggest:二阶:release",
-        "google_suggest:二阶:snowfield",
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:screen",
+        "google_suggest:二阶:snow",
+        "google_suggest:二阶:steamunlocked",
         "google_suggest:二阶:video",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:how to",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
-        "google_suggest:品牌+game",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow car": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:black",
+        "google_suggest:二阶:gameplay",
         "google_suggest:二阶:itch",
-        "google_suggest:二阶:release",
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:screen",
+        "google_suggest:二阶:snow",
         "google_suggest:二阶:video",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow demo": {
@@ -81,7 +103,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow game": {
@@ -91,7 +113,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow game price": {
@@ -102,7 +124,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow game ps5": {
@@ -113,20 +135,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow game xbox": {
@@ -138,7 +158,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow itch io": {
@@ -166,11 +186,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:car",
-        "google_suggest:二阶:meaning"
+        "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow off your car": {
@@ -180,7 +199,7 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow release date": {
@@ -201,7 +220,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow video game": {
@@ -212,7 +231,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "clear the snow xbox": {
@@ -222,7 +241,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "how to clear the snow in consecrated snowfield": {
@@ -232,7 +251,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "how to clear the snow in minecraft": {
@@ -242,7 +261,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "should i clear the snow off my car": {
@@ -252,11 +271,152 @@
         "google_suggest:二阶:car"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow black screen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:black",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow game black screen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow game itch io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow incremental game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:incremental",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow itch.io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:itch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow snow coins": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:snow",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "clear the snow steamunlocked": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-06T13:40:34.276Z"
+  "updatedAt": "2026-12-24T13:46:15.927Z"
 }

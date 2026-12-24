@@ -1,0 +1,46 @@
+{
+  "slug": "iaftfeardiagnosis",
+  "game": "IAFT Fear Diagnosis",
+  "runs": [
+    {
+      "at": "2026-12-24T13:54:58.284Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 99,
+      "dedup": 56,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 54,
+      "noiseRate": 0.9643,
+      "anchorRate": 0.0357,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "iaft fear diagnosis demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "iaft fear diagnosis game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T13:54:58.284Z"
+}

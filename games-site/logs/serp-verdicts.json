@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-23T13:51:18.722Z",
+  "updatedAt": "2026-12-24T14:02:57.085Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -617,9 +617,11 @@
     },
     "grimkeep": {
       "name": "GrimKeep",
-      "note": "2026-12-23 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (sitemap 51 URLs, guides hub, thick=1) + grimkeep.net (sitemap 27 URLs items/bosses, thick=1) = 2 thick hubs; grindnstrat/prodigygamers single guides not counted; probe 1 -> P=max(1,2)=2<3 near threshold, buildable",
-      "checkedAt": "2026-12-23T13:51:18.721Z",
-      "p": 2
+      "note": "2026-12-24 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (51 urls, guides hub, thick) + grimkeep.net (27 urls, items/bosses, thick) = 2 new-cohort sites merged to 1; grindnstrat/prodigygamers single guides not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=1",
+      "checkedAt": "2026-12-24T14:02:57.085Z",
+      "old": 0,
+      "new": 2,
+      "p": 1
     },
     "agameaboutdiggingaholetogether": {
       "name": "A Game About Digging A Hole™ Together",
@@ -644,6 +646,30 @@
       "note": "2026-12-23 21:00 WebSearch 'Metalstorm game wiki': official metalstorm.wiki.gg (wiki.gg, aircraft pages: loadout/abilities/stats) + metalstorm.fandom.com community wiki + namu.wiki/w/Metalstorm (weapons/flight/ranked); probe P=0.5 -> P=max(0.5,3)=3 >=3 skip today",
       "checkedAt": "2026-12-23T13:50:26.914Z",
       "p": 3
+    },
+    "helaofmicemagic": {
+      "name": "Hela: of Mice & Magic",
+      "note": "2026-12-24 21:00 WebSearch 'Hela of Mice and Magic wiki': helaofmicemagics.wiki (guides hub, sitemap 32 urls, created 2026-11-22 → new) + helawalkthrough.com (88 urls, created 2026-10-15 → new) = 2 new-cohort sites merged to 1; KeenGamer/Neoseeker/whisperofthehouse/tposegaming single guides not counted; no official wiki; probe 0 → P_eff=1",
+      "checkedAt": "2026-12-24T14:02:54.961Z",
+      "old": 0,
+      "new": 2,
+      "p": 1
+    },
+    "freestylefootball2": {
+      "name": "FreeStyle Football 2",
+      "note": "2026-12-24 21:00 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (39 urls, already probed thick, age unknown → new) + freestylefootball2.org (57 urls, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki technical page only, IGN single explainer not counted; probe 1 → P_eff=1",
+      "checkedAt": "2026-12-24T14:02:54.993Z",
+      "old": 0,
+      "new": 2,
+      "p": 1
+    },
+    "motocrossthegame": {
+      "name": "Motocross The Game",
+      "note": "2026-12-24 21:00 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki (31 urls, created 2026-11-10 → new) + motocrossthegamewiki.wiki (41 urls, created 2026-11-16 → new) + motocrossthegame.fun (60 urls, dedicated hub appid 3188660, age unknown → new) + probe motocrossthegame.wiki (53 urls, age unknown → new) = 4 new-cohort sites merged to 1; no Fextralife/Game8/Fandom hub; probe 1 → P_eff=1",
+      "checkedAt": "2026-12-24T14:02:57.053Z",
+      "old": 0,
+      "new": 4,
+      "p": 1
     }
   }
 }

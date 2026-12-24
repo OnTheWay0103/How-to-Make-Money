@@ -46,6 +46,21 @@
       "noiseRate": 0.9487,
       "anchorRate": 0.0513,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-23T20:26:42.837Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 58,
+      "dedup": 49,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 45,
+      "noiseRate": 0.9184,
+      "anchorRate": 0.0816,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "cannon keep steam": {
@@ -66,11 +81,31 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "cannon keep demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "cannon keep steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-02T20:27:18.113Z"
+  "updatedAt": "2026-12-23T20:26:42.837Z"
 }

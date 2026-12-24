@@ -1,8 +1,8 @@
 # Shanhai Phantasm — Google Suggest 关键词
 
-> 采集日期: 2026-12-04 | 原始建议: 34 | 去重: 28 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-24 | 原始建议: 33 | 去重: 27 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Shanhai Phantasm`，--resolve suggestqueries.google.com:443:172.217.194.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Shanhai Phantasm`，--resolve suggestqueries.google.com:443:172.253.118.100）
 > 别名: — | 品类: rpg
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -12,7 +12,7 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Shanhai Phantasm` | 200 | 0 |
-| 品牌+game | `Shanhai Phantasm game` | 200 | 5 |
+| 品牌+game | `Shanhai Phantasm game` | 200 | 4 |
 | 后缀:release date | `Shanhai Phantasm release date` | 200 | 0 |
 | 后缀:codes | `Shanhai Phantasm codes` | 200 | 5 |
 | 后缀:tier list | `Shanhai Phantasm tier list` | 200 | 0 |
@@ -52,7 +52,6 @@
 | shanghai fantasy phoenix hairpin | 近音回退/无关 |
 | shanghai fragrance price | 近音回退/无关 |
 | shanghai game card | 近音回退/无关 |
-| shanghai game download | 近音回退/无关 |
 | shanghai game ps5 | 近音回退/无关 |
 | shanghai gameboy | 近音回退/无关 |
 | shanghai ii ost | 近音回退/无关 |

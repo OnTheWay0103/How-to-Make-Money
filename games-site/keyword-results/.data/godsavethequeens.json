@@ -16,6 +16,21 @@
       "noiseRate": 0.7288,
       "anchorRate": 0.2712,
       "newKeywords": 48
+    },
+    {
+      "at": "2026-12-23T20:27:50.230Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 216,
+      "dedup": 160,
+      "valid": 40,
+      "independent": 40,
+      "variants": 0,
+      "noise": 120,
+      "noiseRate": 0.75,
+      "anchorRate": 0.25,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -33,12 +48,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2022",
         "google_suggest:二阶:cast",
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "elenco de god save the queens 2022": {
@@ -55,12 +69,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2022",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens 2022 reparto": {
@@ -77,11 +90,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2022",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens 2022 videos": {
@@ -108,11 +120,10 @@
       "category": "How-to",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2022",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens 2022 актеры": {
@@ -134,7 +145,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens brand": {
@@ -144,7 +155,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens camden": {
@@ -155,7 +166,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens cast": {
@@ -167,7 +178,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens characters": {
@@ -177,7 +188,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens clothing": {
@@ -188,7 +199,7 @@
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens dress": {
@@ -198,7 +209,7 @@
         "google_suggest:二阶:clothing"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens exhibition": {
@@ -209,28 +220,28 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens exhibition camden": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:camden",
         "google_suggest:二阶:exhibition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens exhibition london": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:exhibition",
-        "google_suggest:二阶:london"
+        "google_suggest:二阶:exhibition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens exhibition review": {
@@ -240,7 +251,7 @@
         "google_suggest:二阶:exhibition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens festival": {
@@ -251,7 +262,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens festival london": {
@@ -279,34 +290,33 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:live"
+        "google_suggest:二阶:live",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens london": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:london",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens lyrics": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:london",
         "google_suggest:二阶:lyrics",
         "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens movie": {
@@ -316,7 +326,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens museum of youth culture": {
@@ -326,7 +336,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens new hope": {
@@ -336,7 +346,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens review": {
@@ -348,18 +358,17 @@
         "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens shirt": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:meta",
-        "google_suggest:裸词"
+        "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens show": {
@@ -369,7 +378,7 @@
         "google_suggest:二阶:exhibition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens song": {
@@ -379,7 +388,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens store": {
@@ -390,7 +399,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens streaming": {
@@ -404,7 +413,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens trailer": {
@@ -414,7 +423,7 @@
         "google_suggest:二阶:cast"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens tv show": {
@@ -424,7 +433,7 @@
         "google_suggest:二阶:exhibition"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens vienna vienna": {
@@ -434,7 +443,7 @@
         "google_suggest:二阶:vienna"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens vienna vienna chords": {
@@ -445,7 +454,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens vienna vienna genre": {
@@ -455,7 +464,7 @@
         "google_suggest:二阶:vienna"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens vienna vienna lyrics": {
@@ -466,7 +475,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens vienna vienna meaning": {
@@ -476,7 +485,7 @@
         "google_suggest:二阶:vienna"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "god save the queens where to watch": {
@@ -488,7 +497,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "letras de vienna vienna god save the queens": {
@@ -505,10 +514,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:london"
+        "google_suggest:二阶:festival"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": "god save the queens festival london"
     },
     "vienna vienna god save the queens live from lodge room 2024 lyrics": {
@@ -519,7 +528,7 @@
         "google_suggest:二阶:vienna"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-24",
       "variantOf": null
     },
     "vienna vienna god save the queens songtext": {
@@ -531,9 +540,30 @@
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "variantOf": null
+    },
+    "god save the queens electric brixton": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:electric",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
+    },
+    "god save the queens punk exhibition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:exhibition"
+      ],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-02T20:12:07.053Z"
+  "updatedAt": "2026-12-23T20:27:50.230Z"
 }
