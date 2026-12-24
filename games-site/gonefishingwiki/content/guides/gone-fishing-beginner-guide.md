@@ -3,8 +3,8 @@ title: "GONE Fishing Horror Game Beginner Guide: Week One"
 description: "A GONE Fishing horror game beginner guide for the first week: the daily altar loop, hook-set timing, bait score, early upgrades, and the mistakes that end runs."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-17"
-keywords: ["gone fishing beginner guide", "gone fishing horror game tips", "gone fishing how to play", "gone fishing first day", "gone fishing survival guide", "gone fishing difficulty levels", "gone fishing beer bonus", "how to gamble in gone fishing", "what does the heart do in gone fishing"]
+updated: "2026-12-25"
+keywords: ["gone fishing beginner guide", "gone fishing horror game tips", "gone fishing tips and tricks", "gone fishing how to play", "gone fishing first day", "gone fishing survival guide", "gone fishing difficulty levels", "gone fishing beer bonus", "how to gamble in gone fishing", "what does the heart do in gone fishing"]
 related:
   - gone-fishing-sacrifice-quota
   - gone-fishing-co-op-guide
@@ -205,6 +205,23 @@ That last row is the real week-one goal. Nine perks exist, and they unlock by su
 You are ready to fish for size when you hit the quota before the light turns red, Big Grill and Fish Value are at a useful level, and you can fish at 2,500+ depth without snapping.
 
 The official FAQ's own benchmark is day 40 for a fully stacked bait score: max sinker, beer score, and the Leviathan totem. Week one exists to make week six possible, not to produce a trophy fish.
+
+## GONE Fishing Tips and Tricks: The Short List
+
+If you are looking for the "tips and tricks" version of this guide — the handful of habits that change a run most — this is the condensed list. Everything here is explained in full in the section beside it.
+
+| # | Tip | Why it works | Where it is covered |
+|---|---|---|---|
+| 1 | Read the quota in the Esc menu before you leave camp | The quota is the only number that decides whether the day ends safely | [Day One](#day-one-follow-the-quota-not-the-map) |
+| 2 | Wait 2–5 seconds after the bite before holding the mouse | The tension bar does not start dropping immediately; holding too early snaps the line | [The Fishing Minigame](#the-fishing-minigame-step-by-step) |
+| 3 | Cook before you sacrifice — in a group, almost always | Cooking is a value multiplier, about 60 seconds per fish at the stove | [Why Cooking Is Not Optional](#why-cooking-is-not-optional) |
+| 4 | Keep every fish, including small ones | Small fish still count toward the daily quota | [Day One](#day-one-follow-the-quota-not-the-map) |
+| 5 | Treat the blue altar flame as "day complete" | Blue means the lake is satisfied; sleeping is safe | [Day One](#day-one-follow-the-quota-not-the-map) |
+| 6 | Deliver in two or three trips, not one long haul | The walk back after dark is the most common way a good day ends badly | [The Five Mistakes](#the-five-mistakes-that-end-runs-early) |
+| 7 | Buy upgrades before noon | The balloon trader appears at midday; miss the window and you wait a day | [The Five Mistakes](#the-five-mistakes-that-end-runs-early) |
+| 8 | Fish the dock before you fish deep water | The official FAQ points at docks around 500+ depth as the consistent option | [Day One](#day-one-follow-the-quota-not-the-map) |
+
+**What this list is not.** GONE Fishing has no "best bait" that works at every sinker level and depth — bait value is a ceiling, and your gear, depth and day count decide whether you reach it. The same rule applies to the cooking multiplier: sources disagree on the exact percentage, so the safe advice is "cook when you can", not a fixed number.
 
 ## Quick Answers
 
