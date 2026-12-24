@@ -11,6 +11,7 @@ related:
   - save-file-guide
   - multiplayer-connection-fix-guide
   - full-release-guide
+  - mac-controller-not-working-guide
 sources:
   - tier: "Official"
     text: "TEAM HORAY has patched Sephiria launch failures repeatedly: patch 0.12.3 (July 1, 2026, Steam announcement mirrored by gaminerd.com) fixed an 'instant crash from a black screen when launched in environments with limited DirectX 12 support' and a failure to run when corrupted language files could not load; the 1.0.30 update (August 20, 2026, Steam announcement / 17173 mirror) improved an issue where the game could close under certain circumstances on Steam Deck — steamcommunity.com/app/2436940"

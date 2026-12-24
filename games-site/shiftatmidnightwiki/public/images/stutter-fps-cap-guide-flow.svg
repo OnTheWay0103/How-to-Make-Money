@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight stutter triage: what to try first when the game stutters and a 60 FPS cap does not fix it</title>
+  <desc id="desc">Decision flow for Shift At Midnight stutter complaints reported to Steam Discussions in late December 2026. Start: is the stutter tied to hovering over interactable objects or to dropped items falling in slow motion? If yes, the community workaround is an in-game 60 FPS cap, with V-Sync reported to behave differently on different machines. If capping at 60 does not help, or the stutter is general on a strong PC, community reports point to lowering resolution from 4K or 1440p to 1080p, trying fullscreen instead of borderless, and testing with V-Sync both on and off. On 22 and 23 December 2026, players reported a 60 FPS limit and V-Sync off did not fix constant stuttering on high-end PCs, and a developer-badged reply on 23 July 2026 said a stutter report was logged for the developer to look into. No announcement mentions a stutter fix; the 15 December 2026 Update 1.2 lists only generic many bug fixes and optimizations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="700" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight stutter triage — when a 60 FPS cap does not fix it</text>
+  <text x="450" y="51" text-anchor="middle" class="t muted" font-size="12">Checked 24 December 2026 · Steam Discussions reports + Steam announcements · No official stutter fix listed</text>
+
+  <!-- Q1 -->
+  <rect x="150" y="68" width="600" height="62" rx="12" class="box"/>
+  <text x="450" y="92" text-anchor="middle" class="t h" font-size="14">Does the stutter happen only when you hover an interactable</text>
+  <text x="450" y="112" text-anchor="middle" class="t h" font-size="14">or when dropped items fall in slow motion?</text>
+
+  <line x1="450" y1="130" x2="450" y2="158" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="462" y="150" class="t accent" font-size="11">YES</text>
+
+  <!-- Step: cap 60 -->
+  <rect x="110" y="160" width="680" height="84" rx="12" class="box-step"/>
+  <text x="450" y="184" text-anchor="middle" class="t h" font-size="13.5">1. Cap the frame rate at 60 FPS in the in-game menu (V-Sync off while testing)</text>
+  <text x="450" y="204" text-anchor="middle" class="t muted" font-size="11.5">cautr, 21 Dec 2026: the stutter stops above-60-FPS stutter — "The issue disappears when FPS is capped to 60"</text>
+  <text x="450" y="222" text-anchor="middle" class="t muted" font-size="11.5">Older reports agree: "whenever the game runs over 60fps" (10 Dec 2026) · 26 Aug 2026 thread: only a 60 cap helped</text>
+  <text x="450" y="238" text-anchor="middle" class="t accent" font-size="10.5">[Community] — not an official fix; no announcement mentions it</text>
+
+  <line x1="450" y1="244" x2="450" y2="274" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="462" y="266" class="t accent" font-size="11">Still stuttering?</text>
+
+  <!-- Step: resolution -->
+  <rect x="110" y="276" width="680" height="70" rx="12" class="box-step"/>
+  <text x="450" y="300" text-anchor="middle" class="t h" font-size="13.5">2. Drop resolution: 4K or 1440p → 1080p</text>
+  <text x="450" y="320" text-anchor="middle" class="t muted" font-size="11.5">Two replies blame the item outline shader at higher resolutions: unplayable at 4K, issues at 1440p, fine at 1080p</text>
+  <text x="450" y="336" text-anchor="middle" class="t accent" font-size="10.5">[Community] one-player diagnosis, repeated by two accounts</text>
+
+  <line x1="450" y1="346" x2="450" y2="376" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="462" y="368" class="t accent" font-size="11">Still stuttering?</text>
+
+  <!-- Step: display + vsync -->
+  <rect x="110" y="378" width="680" height="70" rx="12" class="box-step"/>
+  <text x="450" y="402" text-anchor="middle" class="t h" font-size="13.5">3. Test V-Sync both on and off · try Fullscreen instead of Borderless</text>
+  <text x="450" y="422" text-anchor="middle" class="t muted" font-size="11.5">V-Sync fixed one player in August, did not fix two others (6 Sep), and did not help on 21–22 Dec</text>
+  <text x="450" y="438" text-anchor="middle" class="t accent" font-size="10.5">[Community] results vary by machine</text>
+
+  <line x1="450" y1="448" x2="450" y2="478" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="462" y="470" class="t accent" font-size="11">Still stuttering?</text>
+
+  <!-- Step: report -->
+  <rect x="110" y="480" width="680" height="96" rx="12" class="box-warn"/>
+  <text x="450" y="504" text-anchor="middle" class="t h" font-size="13.5">4. Report it: Steam Bugs thread or the official Discord</text>
+  <text x="450" y="524" text-anchor="middle" class="t muted" font-size="11.5">Developer-badged reply (23 Jul 2026): "We can log this to be looked in to!" — they asked for PC specs</text>
+  <text x="450" y="542" text-anchor="middle" class="t muted" font-size="11.5">Bun Muen, Update 1.2 (15 Dec 2026): "If you come across any bugs or crashes, please join the discord and let me know!"</text>
+  <text x="450" y="560" text-anchor="middle" class="t muted" font-size="11.5">1.2's only performance line: "Many bug fixes and optimizations" — no named stutter fix</text>
+
+  <!-- Branch: general stutter -->
+  <rect x="60" y="606" width="380" height="66" rx="12" class="box"/>
+  <text x="250" y="630" text-anchor="middle" class="t h" font-size="12.5">Stutter is general, not hover-tied (high-end PC)</text>
+  <text x="250" y="648" text-anchor="middle" class="t muted" font-size="11">17 Dec: "game stutters like crazy on high end pc"</text>
+  <text x="250" y="662" text-anchor="middle" class="t muted" font-size="11">22 Dec: 60 FPS cap + V-Sync off "nothing fixes it"</text>
+
+  <rect x="460" y="606" width="380" height="66" rx="12" class="box-ok"/>
+  <text x="650" y="630" text-anchor="middle" class="t h" font-size="12.5">If 60 FPS cap works, keep it</text>
+  <text x="650" y="648" text-anchor="middle" class="t muted" font-size="11">Players also cite hidden-outline FPS drops on</text>
+  <text x="650" y="662" text-anchor="middle" class="t muted" font-size="11">thrown items: "drop to 12–15 fps" (one reply)</text>
+</svg>

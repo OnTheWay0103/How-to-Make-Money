@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria Mac controller not working: step-by-step fix order</title>
+  <desc id="desc">Troubleshooting flow for a controller that does not work in Sephiria on macOS. Step 1: update to the newest build. TEAM HORAY's 1.1.0 beta notes list a fix for gamepads not working properly on macOS when using Steam Input, and the 1.1.4 notes from 16 November 2026 add controller bug fixes. Step 2: set the Steam Input override to the opposite of its current state. The developer's pinned Technical Support FAQ says Sephiria does not use Steam Input by default and asks players to try the opposite setting. Step 3: quit Sephiria and Steam completely, then reconnect the controller. Step 4: on macOS, open System Settings and then Game Controllers, check the pad is listed as Xbox Wireless Controller, rename it if it appears under a different name, and remove old controller profiles. Step 5: if it still fails, reply to the developer's Steam thread with the controller model and connection method, your macOS version, and whether Steam Input was on or off, and send the Player.log from Home/Library/Logs/TEAMHORAY/Sephiria/Player.log to team.horay.game@gmail.com. Dashed box: a 20 November 2026 player post links the Bluetooth Xbox Series controller layout matcher to a Unity Input System issue, but that is a community suggestion and is unconfirmed as the cause for Sephiria. A 1.1.4 developer reply (19 November 2026) says TEAM HORAY tested on a Mac with an Xbox Series controller over USB and Bluetooth, with Steam Input on and off, and could not reproduce the issue.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="700" fill="#0f1020"/>
+
+  <text x="450" y="32" text-anchor="middle" class="t h" font-size="18">Sephiria on macOS: controller not working — fix order</text>
+  <text x="450" y="54" text-anchor="middle" class="t muted" font-size="12.5">Checked 24 December 2026 · Newest build 1.1.5 (4 December 2026) · Official FAQ + developer reply + Steam threads</text>
+
+  <!-- Symptom -->
+  <rect x="150" y="72" width="600" height="56" rx="12" class="box"/>
+  <text x="450" y="95" text-anchor="middle" class="t h" font-size="14">Symptom: Mac + controller — stick moves, buttons do nothing (or pad not detected)</text>
+  <text x="450" y="116" text-anchor="middle" class="t muted" font-size="12">Reported pads: Xbox, DualSense, Switch Pro, 8BitDo, GameSir, Steam Controller (Steam threads, Aug–Nov 2026)</text>
+
+  <line x1="450" y1="128" x2="450" y2="158" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 1 -->
+  <rect x="40" y="160" width="260" height="116" rx="12" class="box-step"/>
+  <text x="170" y="184" text-anchor="middle" class="t h" font-size="13.5">1. Update to the newest build</text>
+  <text x="170" y="204" text-anchor="middle" class="t muted" font-size="11.5">1.1.0 notes: fixed gamepad not</text>
+  <text x="170" y="220" text-anchor="middle" class="t muted" font-size="11.5">working on macOS with Steam Input</text>
+  <text x="170" y="236" text-anchor="middle" class="t muted" font-size="11.5">1.1.4: controller bug fixes (16 Nov)</text>
+  <text x="170" y="252" text-anchor="middle" class="t muted" font-size="11.5">Newest build: 1.1.5 (4 Dec 2026)</text>
+  <text x="170" y="268" text-anchor="middle" class="t accent" font-size="11">[Official]</text>
+
+  <line x1="302" y1="218" x2="330" y2="218" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="332" y="160" width="250" height="116" rx="12" class="box-step"/>
+  <text x="457" y="184" text-anchor="middle" class="t h" font-size="13.5">2. Flip the Steam Input setting</text>
+  <text x="457" y="204" text-anchor="middle" class="t muted" font-size="11.5">Official FAQ: Sephiria does not use</text>
+  <text x="457" y="220" text-anchor="middle" class="t muted" font-size="11.5">Steam Input by default — try the</text>
+  <text x="457" y="236" text-anchor="middle" class="t muted" font-size="11.5">opposite of your current setting</text>
+  <text x="457" y="252" text-anchor="middle" class="t muted" font-size="11.5">Library → right-click → Properties</text>
+  <text x="457" y="268" text-anchor="middle" class="t accent" font-size="11">[Official] [Community]</text>
+
+  <line x1="584" y1="218" x2="612" y2="218" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="614" y="160" width="250" height="116" rx="12" class="box-step"/>
+  <text x="739" y="184" text-anchor="middle" class="t h" font-size="13.5">3. Restart game + Steam, reconnect</text>
+  <text x="739" y="204" text-anchor="middle" class="t muted" font-size="11.5">Quit Sephiria and Steam fully</text>
+  <text x="739" y="220" text-anchor="middle" class="t muted" font-size="11.5">Reconnect the pad (try USB and</text>
+  <text x="739" y="236" text-anchor="middle" class="t muted" font-size="11.5">Bluetooth), then relaunch the game</text>
+  <text x="739" y="252" text-anchor="middle" class="t muted" font-size="11.5">Check Options → Gamepad mapping</text>
+  <text x="739" y="268" text-anchor="middle" class="t accent" font-size="11">[Editorial]</text>
+
+  <line x1="450" y1="276" x2="450" y2="304" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="140" y="306" width="420" height="112" rx="12" class="box-warn"/>
+  <text x="350" y="330" text-anchor="middle" class="t h" font-size="13.5">4. macOS System Settings → Game Controllers</text>
+  <text x="350" y="350" text-anchor="middle" class="t muted" font-size="11.5">Confirm the pad is listed as "Xbox Wireless Controller" — rename it if not</text>
+  <text x="350" y="366" text-anchor="middle" class="t muted" font-size="11.5">Remove old controller profiles, disconnect all pads, reconnect one</text>
+  <text x="350" y="382" text-anchor="middle" class="t muted" font-size="11.5">Then relaunch and test in-game</text>
+  <text x="350" y="400" text-anchor="middle" class="t accent" font-size="11">[Community — gameplay.tips, updated 1 Aug 2026]</text>
+
+  <line x1="562" y1="362" x2="600" y2="362" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5 -->
+  <rect x="602" y="306" width="262" height="112" rx="12" class="box"/>
+  <text x="733" y="330" text-anchor="middle" class="t h" font-size="13.5">5. Still broken? Report to the devs</text>
+  <text x="733" y="350" text-anchor="middle" class="t muted" font-size="11.5">Developer reply (19 Nov 2026): list pad</text>
+  <text x="733" y="366" text-anchor="middle" class="t muted" font-size="11.5">model + connection + macOS version</text>
+  <text x="733" y="382" text-anchor="middle" class="t muted" font-size="11.5">+ Steam Input state</text>
+  <text x="733" y="398" text-anchor="middle" class="t muted" font-size="11.5">Send Player.log to team.horay.game@gmail.com</text>
+
+  <line x1="450" y1="418" x2="450" y2="448" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Log path -->
+  <rect x="200" y="450" width="500" height="58" rx="12" class="box-ok"/>
+  <text x="450" y="474" text-anchor="middle" class="t h" font-size="13">Log path: ~/Library/Logs/TEAMHORAY/Sephiria/Player.log</text>
+  <text x="450" y="494" text-anchor="middle" class="t muted" font-size="11.5">Finder → Go → Go to Folder · Player-prev.log holds the previous session</text>
+
+  <!-- Dashed note -->
+  <rect x="110" y="530" width="680" height="140" rx="12" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="130" y="554" class="t h" font-size="13">Commentary — not an official fix (unconfirmed)</text>
+  <text x="130" y="576" class="t muted" font-size="11.5">19 Nov 2026: TEAM HORAY tested 1.1.4 on a Mac with an Xbox Series controller (USB and Bluetooth, Steam Input on and off)</text>
+  <text x="130" y="594" class="t muted" font-size="11.5">and could not reproduce the issue. 20 Nov 2026: a player linked the symptom to a Unity Input System layout-matcher</text>
+  <text x="130" y="612" class="t muted" font-size="11.5">gap for Bluetooth Xbox Series pads on macOS (vendor 0x045E, product 0x0B13). This is a community suggestion —</text>
+  <text x="130" y="630" class="t muted" font-size="11.5">not confirmed as the cause in Sephiria. 19 Nov 2026: one player reports it working under CrossOver — not native macOS.</text>
+  <text x="130" y="654" class="t accent" font-size="11">[Community] [Unconfirmed]</text>
+</svg>

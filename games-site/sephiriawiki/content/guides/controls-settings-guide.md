@@ -11,6 +11,7 @@ related:
   - boss-guide
   - faq-content
   - multiplayer-connection-fix-guide
+  - mac-controller-not-working-guide
 ---
 
 # Controls & Settings Guide — Keybinds, Controller Setup & Performance
