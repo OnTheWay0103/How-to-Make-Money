@@ -3,7 +3,7 @@ title: "Big Walk Controls Guide — PC Key Bindings & Controller Layout"
 description: "Big Walk controls explained — PC keyboard and mouse key bindings, PS5 DualSense, Xbox and Switch Pro controller layouts, rebinding, tool switching, voice chat keys and accessibility options."
 category: "Reference"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-25"
 date: "2026-08-05"
 keywords: ["big walk controls", "big walk key bindings", "big walk controller", "big walk push to talk", "big walk settings"]
 related:
@@ -92,6 +92,30 @@ Big Walk is a walking game with a tiny action set — move, look, pick up, use, 
 | Gesture / Point | **A** |
 | Throw | **R** |
 | Pause | **+** |
+
+---
+
+## Keyboard or Controller: Which Should You Use?
+
+**Short answer: keyboard and mouse is the more precise default, and a controller is a perfectly fine alternative — Big Walk has no aim-based combat, so neither input is a competitive disadvantage.** [Editorial]
+
+The choice comes down to what you do most: the game is a walking-and-talking co-op game, so the two things that matter are the **camera** and the **push-to-talk button**.
+
+| What you do most | Mouse & keyboard | Controller | Why it matters |
+|---|---|---|---|
+| Look around and point at things | Mouse look + Right Click to point at objects | Right stick look + a face button to point | Pointing is a core way of telling friends "this one", and the mouse gives finer control |
+| Hold push-to-talk while walking | V key, a clean left-hand bind | L3 / left-stick click — awkward while moving | Most controller groups rebind PTT to a shoulder button before the first walk |
+| Switch tools quickly | 1 / 2 or mouse wheel | D-Pad left / right, X for the wheel | Mouse wheel and number keys are faster; neither is required |
+| Pick up and use items | E to pick up, Left Click to use | Face button to pick up, ZR to use | Identical in practice |
+| Throw an item | Q | R | One button each, no difference |
+
+**Pick keyboard and mouse if:** you want the most precise camera for spotting collectibles and puzzles, or you have limited desk space for a controller. It is also the layout the key names on this page use by default, so the bindings will match what you see.
+
+**Pick a controller if:** you play on a couch, on a TV, or with people who are used to console controls. A DualSense, Xbox pad, Steam Controller or Switch 2 Pro Controller all work. The one change worth making is moving push-to-talk off the left stick — see [Voice Chat Controls](#voice-chat-controls).
+
+**Can you switch mid-session?** On PC, keyboard and mouse is the default layout and controller layouts are supported — the bindings on this page cover both, so switching is a matter of plugging in or picking up whichever you want. On PS5, Xbox and Switch 2 the controller is the layout, so plan on a pad there.
+
+**What about Steam Deck?** Big Walk was **not officially Steam Deck Verified at launch** (see [System Requirements](/guides/system-requirements) for the current status). If it runs, treat the Deck's built-in controls as a controller, so the Xbox / Steam layout applies, and dock use returns PTT to **V**.
 
 ---
 

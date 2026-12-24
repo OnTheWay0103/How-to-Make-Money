@@ -3,7 +3,7 @@ title: "Tears of Metal: How to Unlock Aodh the Vigil"
 description: "Aodh the Vigil shipped in the August 13, 2026 patch with no official unlock guide. This is the community route that works, and why the event fails to appear."
 category: "Mechanics"
 version: "Early Access"
-updated: "2026-10-25"
+updated: "2026-12-25"
 keywords:
   - "tears of metal aodh"
   - "tears of metal aodh the vigil"
@@ -135,6 +135,22 @@ How many attempts this normally takes is not documented anywhere *[Unconfirmed]*
 | Tried once, gave up | The spawn is reported as RNG within the act *[Unconfirmed]* |
 
 One distinction worth repeating: "unlockable" in the August 13 notes was a statement that the content exists, not a promise that it appears on every Act 2 run. The volume of "still couldn't get him" threads is consistent with a random event that players were searching for with the wrong hero.
+
+---
+
+## "Third Character" Searches: Is Aodh the Third Character?
+
+If you searched for the **third character in Tears of Metal** and landed on this page, here is how the two questions differ:
+
+| What you mean | Who it is | Where the answer lives |
+|---|---|---|
+| The third **hero** you can pick on the hero screen | **Brienne** — the third launch hero, unlocked through her dedicated quest chain | [Character Unlock Guide](/guides/character-unlock-guide) |
+| The **third character** you unlocked in a run after Wallace and Ruadh | Most likely **Aodh, the Vigil** — the companion added August 13, 2026 | This page |
+| A fourth hero | Does not exist in the current build | — |
+
+So the two answers can both be right: Brienne is the third *hero* in the launch roster, and Aodh is the third *character* a campaign player often unlocks, because his event only appears while playing as Brienne. That is also why the two are linked — the community route to Aodh assumes you already have Brienne, so finish her quest chain first.
+
+Paper Cult has **not** confirmed how many companions there are in total; players who report a "fourth character" are usually describing another companion event, not a new hero. Until the studio publishes a roster, check your in-game Codex for what you actually have.
 
 ---
 

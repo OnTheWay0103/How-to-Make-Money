@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-25",
+  "round": "01:12 queue",
+  "queue": "logs/maintenance/2026-12-25/queue.json",
+  "total": 222,
+  "processedRows": 8,
+  "processed": [
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal how to unlock other characters",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "character-unlock-guide",
+      "note": "新增 H2「How to Unlock the Third Character (More Than Three Heroes?)」+ 5 行 roster 表：3 hero（Wallace/Ruadh/Brienne）+ 已确认 companion Aodh（2026-08-13 加入）；第三 hero=Brienne"
+    },
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal how to unlock more characters",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "character-unlock-guide",
+      "note": "新增 H2「How to Unlock the Third Character (More Than Three Heroes?)」+ 5 行 roster 表：3 hero（Wallace/Ruadh/Brienne）+ 已确认 companion Aodh（2026-08-13 加入）；第三 hero=Brienne"
+    },
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal how to unlock third character",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "character-unlock-guide",
+      "note": "新增 H2「How to Unlock the Third Character (More Than Three Heroes?)」+ 5 行 roster 表：3 hero（Wallace/Ruadh/Brienne）+ 已确认 companion Aodh（2026-08-13 加入）；第三 hero=Brienne"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "maisies magic potions secret",
+      "score": 40,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-minigames-list",
+      "note": "新增 H2「Maisie's Magic Potions: Secret, Potion List and the \"Drink\" Mistake」+ 6 行「问题/社区报告/状态」表；明确无确认 secret、无现实配方（game 是 input puzzle）"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "magic potion drink recipe",
+      "score": 40,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-minigames-list",
+      "note": "同上新增节里「Why you may see a \"drink recipe\" result」解释该词为何落到本页 + 无现实配方"
+    },
+    {
+      "site": "queensdomainwiki",
+      "query": "queens domain how to dodge",
+      "score": 35,
+      "impressions": 29,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "note": "新增 H3「How to Dodge in Queen's Domain: There Is No Dodge Roll」+ 4 行闪避手段表（Sprint away / Wind Dash / Step around），写明无 dodge roll、无格挡/弹反"
+    },
+    {
+      "site": "bigwalkwiki",
+      "query": "big walk controller or keyboard",
+      "score": 24,
+      "impressions": 20,
+      "action": "add-section",
+      "target": "controls-guide",
+      "note": "新增 H2「Keyboard or Controller: Which Should You Use?」+ 6 行键鼠/手柄对照表，引用本站控件表；Steam Deck 写「launch 时未获官方 Verified」"
+    },
+    {
+      "site": "laceysflashgameswiki",
+      "query": "masies magic potions",
+      "score": 20,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "all-minigames-list",
+      "note": "新增 H2「Maisie's Magic Potions: Secret, Potion List and the \"Drink\" Mistake」+ 6 行「问题/社区报告/状态」表；明确无确认 secret、无现实配方（game 是 input puzzle）"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal characters tier list",
+      "score": 45,
+      "impressions": null,
+      "action": "skip",
+      "target": "heroes-tier-list",
+      "reason": "已覆盖：heroes-tier-list 已有 S/A/B 分级表（Wallace / Ruadh / Brienne）与「Which Hero Should a New Player Pick?」"
+    },
+    {
+      "site": "tearsofmetalwiki",
+      "query": "tears of metal character list",
+      "score": 45,
+      "impressions": null,
+      "action": "skip",
+      "target": "achievements-guide",
+      "reason": "覆盖于 character-unlock-guide「Every Character in Tears of Metal」；achievements 页非该词意图的承接页"
+    }
+  ]
+}

@@ -3,7 +3,7 @@ title: "Lacey's Flash Games — All 11 Minigames in Order"
 description: "Every minigame in Lacey's Flash Games, in the order the game presents them: what each activity is, how to break it, and which ones hide confirmed endings."
 category: "Reference"
 version: "1.0 (Steam, 2026-10-31)"
-updated: "2026-12-22"
+updated: "2026-12-25"
 keywords: ["Lacey's Flash Games all games", "Lacey's Flash Games minigames", "Lacey's Flash Games list", "Lacey's Flash Games order", "Lacey's Flash Games series", "Lacey's Flash Games Wardrobe", "Lacey's Flash Games Petshop", "how to break maisie's magical potions", "maisie's magic potions break", "super nova lacey's flash games"]
 related:
   - beginner-guide
@@ -101,6 +101,25 @@ An input-based puzzle. **No break method has been confirmed.** A second communit
 | Other ingredient effects | The Horse gives blonde hair; the Snake or Robot seems to reflect how Rocio views Gracie | Community-reported |
 
 The "Super Nova" achievement is still the one most likely to waste time because no public command exists. Try the sequence for the dialogue, not for the achievement.
+
+## Maisie's Magic Potions: Secret, Potion List and the "Drink" Mistake
+
+**There is no confirmed "secret" in Maisie's Magic Potions, and there is no potion recipe to mix in real life — the game is an input puzzle, not a crafting game.** Those two searches land on this minigame for different reasons, so here is both. [Community]
+
+What players have actually checked:
+
+| Question | What the community reports | Status |
+|---|---|---|
+| Is there a secret / break method? | No break or distorted state triggered; a second progression guide also failed to trigger one | Unconfirmed / unsolved |
+| Known potion sequence | Sheep (Ovelha) → Ruler (Regra) → Person (Pessoa) → Saturn (Saturno) → Rain Cloud (Nuvem de chuva) | Community-reported; gives dialogue, does not unlock the achievement |
+| "Super Nova" achievement | Listed against Magic Potions | Listed but method unconfirmed |
+| Cross-game step | Heart necklace from room 303 in the broken segment of Masie's School Escape → keep that game open → drag the necklace into the cauldron in Magic Potions | Community-reported; dialogue implies it is the intended completion |
+| Other ingredients | The Horse gives blonde hair; the Snake or Robot seems to reflect how Rocio views Gracie | Community-reported, cosmetic/dialogue only |
+| Finishing normally | Gracie rants that Maisie is her favourite because she is "so smart, just like Gracie" | Community-reported |
+
+**Why you may see a "drink recipe" result.** Lacey's Flash Games is a game about mixing potions in a cauldron (in the Portuguese localisation, *poções*), so search suggestions drift towards real cocktail and drink-recipe pages. The game has no real-world recipe and no drink you make at home — every potion here is an input inside the puzzle. If a page gives you fluid ounces and mixing steps, it is not about this game.
+
+Practical advice: try the sequence for the dialogue and collect the cross-game necklace step, but do not spend hours on it expecting a confirmed ending. The achievement is the one most likely to waste your time, because no public command exists. The full minigame order is in the [walkthrough and endings guide](/guides/walkthrough-all-endings).
 
 ## Which minigames have confirmed hidden endings?
 

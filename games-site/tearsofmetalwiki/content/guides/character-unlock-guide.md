@@ -4,7 +4,7 @@ description: "How to unlock every Tears of Metal character: William Wallace (def
 keywords: ["Tears of Metal character unlock", "Tears of Metal how to unlock heroes", "Tears of Metal all characters", "Tears of Metal unlock Ruadh Stonecrusher", "Tears of Metal unlock Brienne", "Tears of Metal hero unlock"]
 category: "Heroes"
 version: "Early Access"
-updated: "2026-08-11"
+updated: "2026-12-25"
 related:
   - heroes-tier-list
   - boss-guide
@@ -65,6 +65,31 @@ As of a recent update, the requirement is this single condition: defeating the B
 **Unlock requirement: complete her dedicated quest chain.** Brienne — the game's fastest attacker, fighting unarmed with a machine-gun of hits — is not a boss-kill unlock like Ruadh. She comes from her own quest chain: start it early in your campaign, complete the objectives as they open up across acts, and she joins after the chain's final step.
 
 If her chain ever stalls, update the game first: a gate-stuck bug that could block progress on the chain was fixed in a recent update. Post-update, the chain plays through normally.
+
+---
+
+## How to Unlock the Third Character (More Than Three Heroes?)
+
+**The three campaign heroes are Wallace, Ruadh Stonecrusher and Brienne — "the third character" is Brienne, and she is not the last unlockable character in the game.** Tears of Metal launched with three playable heroes, but Paper Cult has added **companions** since launch, and players often count those as extra characters. [Official changelog; Community]
+
+Here is the roster as it stands in December 2026, split by what you actually unlock:
+
+| Type | Name | How you get them | Status |
+|---|---|---|---|
+| Campaign hero (1st) | William Wallace | Default — yours from the first run | Launch roster |
+| Campaign hero (2nd) | Ruadh Stonecrusher | Defeat the Banshee, the Act 2 boss | Launch roster |
+| Campaign hero (3rd) | Brienne | Complete her dedicated quest chain across acts | Launch roster |
+| Companion | Aodh, the Vigil | One-time Act 2 recruitment event while playing as Brienne | Added August 13, 2026 |
+| Companion | Others (names disputed) | Recruited from events during a campaign | Paper Cult has not published a full roster |
+
+Two things follow from that table:
+
+- **If you mean "the third hero", you mean Brienne.** The three heroes are the only *hero* slots; there is no fourth hero unlock in the current build. If someone told you there is a "hidden fourth character", they are almost certainly talking about a companion.
+- **If you mean "more characters than three", they are companions.** The Aodh event is the one confirmed companion route; its full conditions and the reasons it silently fails are on the [Aodh the Vigil unlock guide](/guides/aodh-the-vigil-unlock-guide).
+
+Companions are recruited during a run and fight alongside you — they are not selected at the hero screen, so they do not change the "which hero do I play" question. Paper Cult has not confirmed how many companions exist in total, and the in-game Codex is the only reliable count — see the [Battalion & Companion Guide](/guides/battalion-companion-guide).
+
+**Unlock order that works:** finish your first campaign to get Ruadh (the Banshee kill comes with village currencies), start Brienne's quest chain as early as it appears so it finishes alongside your acts, and only then chase the Aodh event in Act 2 as Brienne.
 
 ---
 

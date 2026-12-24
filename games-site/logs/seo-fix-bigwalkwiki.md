@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-19
+# SEO 修复清单 — 2026-12-24
 
 站点：bigwalkwiki　模式：本地 + 线上
-ERROR 0 / WARN 54
+ERROR 0 / WARN 53
 
 ## ERROR（必须修）
 
@@ -15,7 +15,6 @@ ERROR 0 / WARN 54
 | P-DESC-LEN | bigwalkwiki/content/guides/beginner-guide.md | description 177 字符（口径 140–160） |
 | P-TITLE-LEN | bigwalkwiki/content/guides/controls-guide.md | title 61 字符（口径 40–60） |
 | P-DESC-LEN | bigwalkwiki/content/guides/controls-guide.md | description 190 字符（口径 140–160） |
-| P-WORDS | bigwalkwiki/content/guides/controls-guide.md | 1148 词，低于项目口径 1200 |
 | P-DESC-LEN | bigwalkwiki/content/guides/endings-guide.md | description 170 字符（口径 140–160） |
 | P-WORDS | bigwalkwiki/content/guides/endings-guide.md | 1059 词，低于项目口径 1200 |
 | P-WORDS | bigwalkwiki/content/guides/faq.md | 683 词，低于项目口径 800 |

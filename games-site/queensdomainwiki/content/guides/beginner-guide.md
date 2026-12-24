@@ -3,7 +3,7 @@ title: "Queen's Domain Beginner Guide: First Hours Tips"
 description: "New to Queen's Domain? Learn how the Power Meter really works, when to charge, how Crystal Monument saves punish death, and the early route worth taking."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-23"
+updated: "2026-12-25"
 date: "2026-11-25"
 keywords:
   - "queen's domain beginner guide"
@@ -140,6 +140,27 @@ There is no double jump. A normal jump clears low steps and short gaps, and that
 - **Wind Gems** add air-dash charges. Community guides describe five Wind Gems, each adding one separate extra dash in the air rather than making a single dash longer. While a charged attack is winding up you cannot dash or throw, so charging is not a substitute for movement. [Community]
 - **Cestus uppercut** is the early pseudo-double-jump. Buy the Cestus from Umbada's shop for 20 Ancient Coins, equip it, jump, and use its secondary attack near the peak of the arc for extra height. Community reports are divided on whether the generous height is fully intended, but it reliably reaches ledges the base jump misses. [Community]
 - **Pandora Blade** adds forward fall dashes that can extend a jump, but it needs practice: mistimed inputs waste the altitude. [Community]
+
+### How to Dodge in Queen's Domain: There Is No Dodge Roll
+
+If you are searching for a dodge button, the honest answer is that Queen's Domain has no dedicated dodge roll or evade key. **Movement is the dodge.** [Community]
+
+The game gives you three ways to avoid an attack, and none of them is a single "press X to evade" input:
+
+| Evade tool | How it works | What it costs | When to use it |
+|---|---|---|---|
+| Sprint away | Walk or sprint out of the attack's reach | No Power, but you deal no damage while running | Slow wind-ups, area attacks with a visible tell |
+| Wind Dash | Air dash after a jump (Ctrl / R1 by default), hold to chain | An air-dash charge; does not work mid-charge | Repositioning, crossing gaps, getting behind a boss |
+| Step around | Circle strafe to the boss's flank or back | Time and positioning | Every committed attack — "one hit, one reposition" |
+
+What is **not** available: blocking, parrying, and a roll with invulnerability frames. The game's combat is built around reading the enemy, moving out of the hitbox, and punishing the recovery window. If an attack is already mid-swing when you react, the mistake happened on the second before, not on the input.
+
+Two practical rules from that:
+
+1. **Never charge when a fast enemy is mid-combo.** Charging locks out sprint, dash, and throwing, so an attack that starts during your charge is an attack you have to eat. Charge on recovery windows only.
+2. **Keep the Power Meter ready to spend.** After you dash or step out of an attack, the window to punish is short; an empty meter turns that window into a wet noodle. If the meter is empty, circle instead of swinging.
+
+The Wind Dash is the closest thing to a dodge, but it needs a jump first and uses a charge — do not treat it as a get-out-of-jail button for a hit that is about to land. If you are coming from Souls-likes and keep pressing for a roll, the [Weapons and Evolutions Guide](/guides/weapons-and-evolutions) explains which weapon types suit the circle-and-punish pattern.
 
 | Method | What it does | How to unlock | Notes |
 |---|---|---|---|
