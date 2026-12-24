@@ -13,8 +13,8 @@
 | nivalis nights liquid nitrogen | 18 | 0 | 0.00% | 40.4 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights hltb | 13 | 0 | 0.00% | 11.1 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights wikipedia | 13 | 0 | 0.00% | 22.5 | 核心机制 | apartment-customization-guide | 观察 |
-| hltb nivalis nights | 12 | 0 | 0.00% | 7.0 | 核心机制 | apartment-customization-guide | 观察 |
 | nivalis nights movers and shakers | 12 | 0 | 0.00% | 20.8 | 核心机制 | apartment-customization-guide | 观察 |
+| hltb nivalis nights | 11 | 0 | 0.00% | 6.8 | 核心机制 | apartment-customization-guide | 观察 |
 
 共 5 条候选，其中「该写」0 条。
 
@@ -24,15 +24,15 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| cyberpunk noodle shop game | 34 | 7.9 | cyberpunk-cafe-restaurant-games |
-| nivalis nights how to take photo | 22 | 4.6 | apartment-customization-guide |
-| nivalis nights take photo | 20 | 5.7 | apartment-customization-guide |
+| cyberpunk noodle shop game | 31 | 8.2 | cyberpunk-cafe-restaurant-games |
+| nivalis nights how to take photo | 27 | 4.5 | apartment-customization-guide |
+| nivalis nights take photo | 19 | 5.7 | apartment-customization-guide |
 | nivalis nights buffet | 17 | 22.2 | cooking-recipes-rotten-food-guide |
 | nivalis nights how to take a photo | 17 | 4.5 | apartment-customization-guide |
 | nivalis nights best tier 3 business | 14 | 7.7 | apartment-customization-guide |
 | nivalis nights composter | 14 | 6.4 | cooking-recipes-rotten-food-guide |
 | nivalis nights how to take snapshot | 14 | 3.9 | photo-mode-snapshot-quest-guide |
 | nivalis nights manager not restocking | 12 | 7.8 | best-business-guide |
-| nivalis nights venue supply target | 12 | 6.8 | best-business-guide |
 | nivalis nights vending machine | 11 | 13.3 | cooking-recipes-rotten-food-guide |
+| nivalis nights venue supply target | 11 | 6.4 | best-business-guide |
 

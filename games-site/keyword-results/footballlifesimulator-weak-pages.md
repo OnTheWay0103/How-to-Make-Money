@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 414 | 21 | 5.07% | 5.0 | 5.07% | 1.00 | how to play football life | — |
-| / | 265 | 24 | 9.06% | 4.5 | 5.07% | 1.79 | football life wiki | — |
-| /guides/city-guide | 133 | 11 | 8.27% | 4.5 | 5.07% | 1.63 | football life simulator guide | — |
-| /guides/match-guide | 107 | 1 | 0.93% | 5.5 | 5.07% | 0.18 | thats not how the game works | 改 title/description |
-| /guides/money-guide | 101 | 2 | 1.98% | 7.5 | 5.07% | 0.39 | a oplaca sie | 改 title/description |
+| /guides/beginner-guide | 425 | 23 | 5.41% | 5.0 | 5.41% | 1.00 | how to play football life | — |
+| / | 290 | 26 | 8.97% | 4.3 | 5.41% | 1.66 | football life wiki | — |
+| /guides/city-guide | 137 | 12 | 8.76% | 4.6 | 5.41% | 1.62 | football life simulator guide | — |
+| /guides/match-guide | 111 | 1 | 0.90% | 5.6 | 5.41% | 0.17 | thats not how the game works | 改 title/description |
+| /guides/money-guide | 105 | 2 | 1.90% | 7.4 | 5.41% | 0.35 | a oplaca sie | 改 title/description |
 

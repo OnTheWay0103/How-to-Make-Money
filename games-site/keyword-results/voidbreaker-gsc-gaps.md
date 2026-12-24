@@ -10,13 +10,12 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| void breaker greed test | 36 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test | 32 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
 | greed test in progress void breaker | 16 | 0 | 0.00% | 6.3 | 核心机制 | achievements-guide | 观察 |
 | void breaker greed test room | 16 | 0 | 0.00% | 8.1 | 核心机制 | achievements-guide | 观察 |
-| voidbreaker greed test | 14 | 0 | 0.00% | 6.4 | 核心机制 | — | 观察 |
-| void breaker greed test in progress | 10 | 0 | 0.00% | 7.6 | 核心机制 | achievements-guide | 观察 |
+| voidbreaker greed test | 13 | 0 | 0.00% | 6.5 | 核心机制 | — | 观察 |
 
-共 5 条候选，其中「该写」0 条。
+共 4 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -24,6 +23,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| void breaker repeater effects | 12 | 11.4 | weapons-and-unlocks |
+| void breaker repeater effects | 11 | 11.9 | weapons-and-unlocks |
 | void breaker secrets | 11 | 5.8 | achievements-guide |
 

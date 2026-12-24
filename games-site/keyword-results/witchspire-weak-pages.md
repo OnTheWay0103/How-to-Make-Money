@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hearth-upgrade-guide | 769 | 23 | 2.99% | 6.3 | 3.00% | 1.00 | witchspire best base location | — |
-| /guides/crafting-guide | 538 | 10 | 1.86% | 13.3 | 0.54% | 3.42 | witchspire metal scrap | — |
-| /guides/spell-gems-guide | 418 | 19 | 4.55% | 5.3 | 3.00% | 1.52 | witchspire spell gems | — |
-| /guides | 344 | 3 | 0.87% | 26.2 | — | — | witchspire wiki | 样本不足 |
-| / | 334 | 39 | 11.68% | 12.8 | 0.54% | 21.49 | witchspire wiki | — |
-| /guides/beginner-guide | 227 | 1 | 0.44% | 18.9 | 0.54% | 0.81 | witchspire fast travel | — |
-| /guides/elements-mechanics-guide | 219 | 12 | 5.48% | 7.3 | 3.00% | 1.83 | witchspire elements | — |
-| /guides/timberline-basin-guide | 200 | 6 | 3.00% | 6.8 | 3.00% | 1.00 | timberline basin witchspire | — |
-| /guides/best-coven-guide | 184 | 1 | 0.54% | 11.7 | 0.54% | 1.00 | witchspire best class | — |
-| /guides/main-quest-walkthrough | 184 | 1 | 0.54% | 15.7 | 0.54% | 1.00 | activate the bridge witchspire | — |
-| /guides/coop-troubleshooting-guide | 140 | 0 | 0.00% | 7.2 | 3.00% | 0.00 | witchspire servers | 改 title/description |
+| /guides/hearth-upgrade-guide | 790 | 22 | 2.78% | 6.3 | 2.78% | 1.00 | witchspire best base location | — |
+| /guides/crafting-guide | 552 | 10 | 1.81% | 13.1 | 0.52% | 3.51 | witchspire metal scrap | — |
+| /guides/spell-gems-guide | 444 | 19 | 4.28% | 5.2 | 2.78% | 1.54 | witchspire spell gems | — |
+| /guides | 336 | 3 | 0.89% | 26.7 | — | — | witchspire wiki | 样本不足 |
+| / | 330 | 37 | 11.21% | 12.8 | 0.52% | 21.75 | witchspire wiki | — |
+| /guides/beginner-guide | 228 | 1 | 0.44% | 18.9 | 0.52% | 0.85 | witchspire fast travel | — |
+| /guides/elements-mechanics-guide | 225 | 12 | 5.33% | 7.2 | 2.78% | 1.92 | witchspire elements | — |
+| /guides/main-quest-walkthrough | 202 | 1 | 0.50% | 15.6 | 0.52% | 0.96 | activate the bridge witchspire | — |
+| /guides/timberline-basin-guide | 199 | 5 | 2.51% | 6.8 | 2.78% | 0.90 | timberline basin witchspire | — |
+| /guides/best-coven-guide | 194 | 1 | 0.52% | 11.5 | 0.52% | 1.00 | witchspire best class | — |
+| /guides/coop-troubleshooting-guide | 147 | 0 | 0.00% | 7.1 | 2.78% | 0.00 | witchspire servers | 改 title/description |
 

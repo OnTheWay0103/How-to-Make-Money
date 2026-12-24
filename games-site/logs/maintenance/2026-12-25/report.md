@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-25
 
-- 本批站点：12 个（deadlydaysroadtripwiki, sephiriawiki, queensdomainwiki, monomoonwiki, tearsofmetalwiki, laceysflashgameswiki, restorywiki, mistfallhunterwiki, bigwalkwiki, casualtiesunknownwiki, carnivalhuntwiki, boneholdwiki）
-- 任务总数：222
+- 本批站点：12 个（lunariumwiki, shiftatmidnightwiki, waterparksimulatorwiki, dragonswordwiki, voidbreakerwiki, nivalisnightswiki, dirttownwiki, witchspirewiki, aincradwiki, blinddescentwiki, grainrotwiki, footballlifesimulatorwiki）
+- 任务总数：109
 - GSC 窗口：2026-11-26 → 2026-12-23
-- 生成时间：2026-12-24T17:12:32.225Z
+- 生成时间：2026-12-24T21:12:32.151Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 303 | 8.56 | heading | add-section | tower-of-knowledge-walkthrough | 260 |
-| 2 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 144 | 8.37 | heading | add-section | tower-of-knowledge-walkthrough | 124 |
-| 3 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 81 | 6.56 | body | add-section | silver-skulls-and-mementos | 101 |
-| 4 | queensdomainwiki | gsc-gap | queens domain final boss | 95 | 7.62 | heading | add-section | all-bosses | 83 |
-| 5 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 61 | 8.02 | body | add-section | silver-skulls-and-mementos | 74 |
-| 6 | queensdomainwiki | gsc-gap | queens domain hardest boss | 58 | 6.95 | body | add-section | all-bosses | 72 |
-| 7 | queensdomainwiki | gsc-gap | queens domain first boss | 82 | 8.17 | heading | add-section | deimpo-mausoleum-walkthrough | 71 |
-| 8 | queensdomainwiki | gsc-gap | queens domain platinum | 79 | 7.22 | heading | add-section | endings-and-achievements | 70 |
-| 9 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 79 | 6.51 | heading | add-section | all-bosses | 70 |
-| 10 | bigwalkwiki | gsc-gap | big walk wikipedia | 40 | 9.07 | none | new-page | - | 68 |
-| 11 | queensdomainwiki | gsc-gap | queens domain ending 4 explained | 52 | 6.92 | body | add-section | tower-of-knowledge-walkthrough | 64 |
-| 12 | queensdomainwiki | gsc-gap | silver etched skulls queens domain | 51 | 7.47 | body | add-section | silver-skulls-and-mementos | 63 |
-| 13 | queensdomainwiki | gsc-gap | queens domain true ending | 71 | 7.72 | heading | add-section | endings-and-achievements | 62 |
-| 14 | sephiriawiki | gsc-gap | sephiria planet build | 68 | 7.63 | heading | add-section | combo-system-guide | 59 |
-| 15 | bigwalkwiki | gsc-gap | big walk push to talk button | 66 | 7.36 | heading | add-section | controls-guide | 58 |
-| 16 | bigwalkwiki | gsc-gap | can you play big walk with 2 people | 50 | 10.16 | body | add-section | multiplayer-coop-guide | 58 |
-| 17 | queensdomainwiki | gsc-gap | queens domain temple of knowledge | 61 | 7.34 | heading | add-section | tower-of-knowledge-walkthrough | 54 |
-| 18 | queensdomainwiki | gsc-gap | top of tower of knowledge queens domain | 63 | 8.67 | heading | add-section | tower-of-knowledge-walkthrough | 54 |
-| 19 | casualtiesunknownwiki | gsc-gap | can you play casualties unknown multiplayer | 44 | 7.75 | body | add-section | multiplayer-and-coop-guide | 54 |
-| 20 | queensdomainwiki | gsc-gap | queens domain ancient coin farm | 61 | 8.95 | heading | add-section | shop-and-ancient-coins | 52 |
-| 21 | queensdomainwiki | gsc-gap | queens domain witch boss | 40 | 7.38 | body | add-section | all-bosses | 49 |
-| 22 | queensdomainwiki | gsc-gap | queens domain tower of knowledge top | 56 | 8.52 | heading | add-section | tower-of-knowledge-walkthrough | 48 |
-| 23 | queensdomainwiki | gsc-gap | stuck in tower of knowledge queens domain | 54 | 7.67 | heading | add-section | tower-of-knowledge-walkthrough | 47 |
-| 24 | queensdomainwiki | gsc-gap | queen's domain top of tower of knowledge | 53 | 7.98 | heading | add-section | tower-of-knowledge-walkthrough | 46 |
-| 25 | queensdomainwiki | gsc-gap | queens domain ending 2 requirements | 53 | 8.23 | heading | add-section | endings-and-achievements | 46 |
-| 26 | deadlydaysroadtripwiki | autocomplete | how long should a road trip be | - | - | body | add-section | beginner-guide | 45 |
-| 27 | deadlydaysroadtripwiki | autocomplete | how to survive a long road trip | - | - | heading | add-section | meta-progression-guide | 45 |
-| 28 | sephiriawiki | autocomplete | sephiria builds tier list | - | - | heading | add-section | crossbow-build-guide | 45 |
-| 29 | sephiriawiki | autocomplete | sephiria builds planet | - | - | heading | add-section | combo-system-guide | 45 |
-| 30 | sephiriawiki | autocomplete | sephiria builds korean | - | - | body | add-section | costume-stats-and-character-unlocks-guide | 45 |
+| 1 | aincradwiki | gsc-gap | echoes of aincrad max level | 139 | 7.73 | heading | add-section | beginner-guide | 121 |
+| 2 | dirttownwiki | gsc-gap | dirt town dedicated server | 120 | 9.48 | heading | add-section | faq | 101 |
+| 3 | aincradwiki | gsc-gap | echos of aincrad mods | 42 | 8 | none | new-page | - | 73 |
+| 4 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 54 | 7.52 | body | add-section | pvp-duel-guide | 66 |
+| 5 | dirttownwiki | gsc-gap | dirt town max players | 52 | 7.52 | body | add-section | multiplayer-guide | 64 |
+| 6 | voidbreakerwiki | gsc-gap | voidbreaker mods | 47 | 6.04 | body | add-section | beginner-guide | 59 |
+| 7 | voidbreakerwiki | gsc-gap | is voidbreaker multiplayer | 43 | 4.95 | body | add-section | faq | 55 |
+| 8 | voidbreakerwiki | gsc-gap | void breaker greed test | 32 | 8.13 | none | new-page | - | 55 |
+| 9 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 60 | 6.82 | heading | add-section | builds-guide | 53 |
+| 10 | aincradwiki | gsc-gap | will echoes of aincrad be multiplayer | 43 | 7.72 | body | add-section | multiplayer-coop-guide | 52 |
+| 11 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 12 | shiftatmidnightwiki | gsc-gap | frank park shift at midnight | 39 | 7.31 | body | add-section | new-customers-guide | 48 |
+| 13 | shiftatmidnightwiki | gsc-gap | shift at midnight deer man | 37 | 5.16 | body | add-section | antler-men-forest-folk-guide | 47 |
+| 14 | lunariumwiki | autocomplete | lunarium game map | - | - | body | add-section | exploration-guide | 45 |
+| 15 | lunariumwiki | autocomplete | lunarium interactive map | - | - | heading | add-section | exploration-guide | 45 |
+| 16 | shiftatmidnightwiki | gsc-gap | toby finch shift at midnight | 38 | 9.74 | body | add-section | new-customers-guide | 45 |
+| 17 | shiftatmidnightwiki | autocomplete | shift at midnight norbert ending | - | - | heading | add-section | norbert-the-gnome-guide | 45 |
+| 18 | voidbreakerwiki | autocomplete | how many rooms can be on one breaker | - | - | body | add-section | beginner-guide | 45 |
+| 19 | dirttownwiki | autocomplete | dirt town valley map | - | - | heading | add-section | beginner-guide | 45 |
+| 20 | dirttownwiki | autocomplete | how to play dirty town in mobile | - | - | none | new-page | - | 45 |
+| 21 | witchspirewiki | autocomplete | witchspire elements explained | - | - | body | add-section | all-familiars-guide | 45 |
+| 22 | witchspirewiki | autocomplete | witchspire elements list | - | - | heading | add-section | all-familiars-guide | 45 |
+| 23 | witchspirewiki | autocomplete | witchspire good base locations | - | - | body | add-section | all-familiars-guide | 45 |
+| 24 | aincradwiki | autocomplete | how many blood echoes to max level | - | - | none | new-page | - | 45 |
+| 25 | blinddescentwiki | autocomplete | blind descent infection fungi location | - | - | body | add-section | blind-descent-hazards-creatures-guide | 45 |
+| 26 | grainrotwiki | autocomplete | how to fix wood that is rotting | - | - | none | new-page | - | 45 |
+| 27 | grainrotwiki | autocomplete | how does grain affect putting | - | - | none | new-page | - | 45 |
+| 28 | footballlifesimulatorwiki | autocomplete | how to play football life 27 | - | - | body | add-section | match-guide | 45 |
+| 29 | footballlifesimulatorwiki | autocomplete | why are the games not working | - | - | body | add-section | match-guide | 45 |
+| 30 | dirttownwiki | gsc-gap | dirt town sand beach | 48 | 6.83 | heading | add-section | money-guide | 43 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| deadlydaysroadtripwiki | Deadly Days: Roadtrip | 117 | 维持 | ok | 1019 | 8 | 1 | 21 | 4 | - |
-| sephiriawiki | Sephiria | 1003 | 加码 | ok | 19884 | 49 | 6 | 53 | 16 | - |
-| queensdomainwiki | Queen | 804 | 加码 | ok | 51446 | 13 | 117 | 60 | 123 | - |
-| monomoonwiki | MONOMOON | 557 | 加码 | ok | 15747 | 8 | 6 | 51 | 9 | - |
-| tearsofmetalwiki | Tears of Metal | 393 | 加码 | ok | 5940 | 42 | 0 | 52 | 6 | - |
-| laceysflashgameswiki | Lacey | 273 | 加码 | ok | 8201 | 7 | 4 | 37 | 8 | - |
-| restorywiki | ReStory: Chill Electronics Repairs | 243 | 维持 | ok | 8251 | 19 | 0 | 55 | 20 | - |
-| mistfallhunterwiki | Mistfall Hunter | 239 | 加码 | ok | 2082 | 40 | 0 | 55 | 2 | - |
-| bigwalkwiki | Big Walk | 188 | 维持 | ok | 13816 | 18 | 16 | 56 | 27 | - |
-| casualtiesunknownwiki | Casualties: Unknown | 159 | 维持 | ok | 20198 | 9 | 2 | 58 | 2 | - |
-| carnivalhuntwiki | Carnival Hunt | 128 | 维持 | ok | 1277 | 9 | 0 | 27 | 4 | - |
-| boneholdwiki | Bonehold | 122 | 加码 | ok | 3725 | 25 | 0 | 32 | 1 | - |
+| lunariumwiki | Lunarium | 106 | 维持 | ok | 3028 | 21 | 0 | 25 | 2 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1325 | 加码 | ok | 44901 | 89 | 34 | 60 | 35 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 844 | 加码 | ok | 26754 | 32 | 2 | 43 | 3 | - |
+| dragonswordwiki | DragonSword: Awakening | 706 | 加码 | ok | 13018 | 24 | 0 | 60 | 1 | - |
+| voidbreakerwiki | VOID/BREAKER | 401 | 加码 | ok | 9335 | 7 | 16 | 29 | 17 | - |
+| nivalisnightswiki | Nivalis Nights | 384 | 加码 | ok | 19952 | 32 | 9 | 40 | 9 | - |
+| dirttownwiki | Dirt Town | 317 | 维持 | ok | 11484 | 9 | 10 | 45 | 13 | - |
+| witchspirewiki | Witchspire | 189 | 维持 | ok | 3791 | 37 | 0 | 37 | 6 | - |
+| aincradwiki | Echoes of Aincrad | 188 | 维持 | ok | 20073 | 41 | 12 | 60 | 13 | - |
+| blinddescentwiki | Blind Descent | 175 | 加码 | ok | 2015 | 9 | 0 | 36 | 5 | - |
+| grainrotwiki | Grain Rot | 174 | 维持 | ok | 4282 | 39 | 0 | 39 | 2 | - |
+| footballlifesimulatorwiki | Football Life Simulator | 144 | 加码 | ok | 1039 | 8 | 0 | 40 | 3 | - |
 
 ## 规则
 
