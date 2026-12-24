@@ -9,13 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 2842 | 48 | 1.69% | 7.6 | 1.53% | 1.10 | go go town wiki | — |
-| /guides/coop-multiplayer-guide | 2781 | 47 | 1.69% | 4.3 | 1.53% | 1.10 | go go town local co op | — |
-| /guides/automation-guide | 1846 | 42 | 2.28% | 5.4 | 1.53% | 1.48 | go go town courier | — |
-| /guides/best-layout-guide | 1630 | 129 | 7.91% | 5.9 | 1.53% | 5.16 | go go town layout ideas | — |
-| /guides/crafting-production-guide | 1201 | 11 | 0.92% | 6.4 | 1.53% | 0.60 | industry refiners go go town | — |
-| /guides/building-unlock-guide | 944 | 13 | 1.38% | 8.7 | 1.53% | 0.90 | go go town wiki | — |
-| /guides/one-point-zero-update-guide | 524 | 3 | 0.57% | 7.6 | 1.53% | 0.37 | go go town update | 改 title/description |
-| / | 513 | 10 | 1.95% | 12.9 | — | — | go go town wiki | 样本不足 |
-| /guides/faq-guide | 170 | 1 | 0.59% | 6.5 | 1.53% | 0.38 | is go go town cross platform | 改 title/description |
+| /guides/coop-multiplayer-guide | 2807 | 44 | 1.57% | 4.2 | 1.39% | 1.13 | go go town local co op | — |
+| /guides/beginner-guide | 2799 | 48 | 1.71% | 7.6 | 1.39% | 1.23 | go go town wiki | — |
+| /guides/automation-guide | 1861 | 42 | 2.26% | 5.4 | 1.39% | 1.62 | go go town courier | — |
+| /guides/best-layout-guide | 1645 | 130 | 7.90% | 5.9 | 1.39% | 5.69 | go go town layout ideas | — |
+| /guides/crafting-production-guide | 1202 | 11 | 0.92% | 6.4 | 1.39% | 0.66 | industry refiners go go town | — |
+| /guides/building-unlock-guide | 936 | 13 | 1.39% | 8.7 | 1.39% | 1.00 | go go town wiki | — |
+| /guides/one-point-zero-update-guide | 525 | 3 | 0.57% | 7.6 | 1.39% | 0.41 | go go town update | 改 title/description |
+| / | 519 | 10 | 1.93% | 12.8 | — | — | go go town wiki | 样本不足 |
+| /guides/faq-guide | 202 | 1 | 0.50% | 6.5 | 1.39% | 0.36 | is go go town cross platform | 改 title/description |
+| /guides/treasure-hunting-guide | 104 | 0 | 0.00% | 6.5 | 1.39% | 0.00 | — | 改 title/description |
 

@@ -24,7 +24,7 @@
 | big walk what happens if you lose a gourd | 34 | 3.8 | hidden-secrets-guide |
 | is big walk good with 2 people | 34 | 8.6 | beginner-guide |
 | can you play the big walk with 2 people | 23 | 9.0 | beginner-guide |
-| big walk couch coop | 22 | 11.9 | faq |
+| big walk couch coop | 22 | 11.9 | controls-guide |
 | big walk can you play with 2 people | 16 | 7.8 | beginner-guide |
 | can i play big walk with 2 people | 16 | 8.5 | beginner-guide |
 | big walk does everyone need a copy | 15 | 9.0 | multiplayer-coop-guide |

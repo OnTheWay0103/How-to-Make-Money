@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/warhammer-survivors-beginner-guide | 1667 | 25 | 1.50% | 7.0 | 1.50% | 1.00 | warhammer survivors walkthrough | — |
-| /guides/warhammer-survivors-unlock-guide | 1552 | 11 | 0.71% | 8.1 | 1.50% | 0.47 | warhammer survivors gold farm | 改 title/description |
-| /guides/warhammer-survivors-followers-squad | 767 | 15 | 1.96% | 7.1 | 1.50% | 1.30 | warhammer survivors 5 followers not working | — |
-| /tier-list | 603 | 16 | 2.65% | 8.0 | 1.50% | 1.77 | warhammer survivors tier list | — |
-| / | 437 | 6 | 1.37% | 9.9 | 1.50% | 0.92 | warhammer survivors wiki | — |
-| /guides/warhammer-survivors-stages-guide | 426 | 6 | 1.41% | 6.4 | 1.50% | 0.94 | warhammer survivors gnarlwood map | — |
-| /guides/warhammer-survivors-release-date-platforms | 208 | 0 | 0.00% | 11.1 | — | — | warhammer survivors release date | 样本不足 |
-| /guides/warhammer-survivors-demo | 145 | 5 | 3.45% | 6.4 | 1.50% | 2.30 | warhammer survivors demo | — |
+| /guides/warhammer-survivors-beginner-guide | 1512 | 21 | 1.39% | 6.9 | 1.56% | 0.89 | warhammer survivors walkthrough | — |
+| /guides/warhammer-survivors-unlock-guide | 1407 | 12 | 0.85% | 8.1 | 1.56% | 0.55 | warhammer survivors mephiston not unlocking | — |
+| /guides/warhammer-survivors-followers-squad | 706 | 14 | 1.98% | 7.0 | 1.56% | 1.27 | warhammer survivors 5 followers not working | — |
+| /tier-list | 538 | 13 | 2.42% | 8.0 | 1.56% | 1.55 | warhammer survivors tier list | — |
+| /guides/warhammer-survivors-stages-guide | 444 | 6 | 1.35% | 6.5 | 1.56% | 0.86 | warhammer survivors gnarlwood map | — |
+| / | 384 | 6 | 1.56% | 9.9 | 1.56% | 1.00 | warhammer survivors wiki | — |
+| /guides/warhammer-survivors-release-date-platforms | 186 | 0 | 0.00% | 11.2 | — | — | warhammer survivors release date | 样本不足 |
+| /guides/warhammer-survivors-demo | 144 | 5 | 3.47% | 6.4 | 1.56% | 2.22 | warhammer survivors demo | — |
 

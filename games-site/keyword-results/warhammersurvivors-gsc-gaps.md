@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| warhammer survivors companions | 16 | 5.6 | warhammer-survivors-weapon-evolutions |
+| warhammer survivors companions | 15 | 5.6 | warhammer-survivors-weapon-evolutions |
 | when did warhammer survivors come out | 11 | 6.6 | warhammer-survivors-bosses |
 

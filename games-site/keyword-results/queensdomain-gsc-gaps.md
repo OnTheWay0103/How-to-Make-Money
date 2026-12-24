@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 146 条、已有专门小节 89 条、只在正文提过 87 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 146 条、已有专门小节 91 条、只在正文提过 85 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -41,7 +41,6 @@
 | queens domain red chest | 31 | 6.2 | all-bosses |
 | queens domain chest at start | 31 | 7.5 | all-bosses |
 | queens domain every chest | 30 | 7.0 | all-bosses |
-| queens domain how to dodge | 29 | 8.6 | beginner-guide |
 | queens domain first ending | 25 | 9.1 | all-bosses |
 | queens domain shop priority | 25 | 5.1 | endings-and-achievements |
 | queens domain 3rd ending | 24 | 8.5 | endings-and-achievements |
@@ -67,7 +66,6 @@
 | queen's domain tower of knowledge secrets | 17 | 7.8 | all-bosses |
 | queens domain crystal skulls | 17 | 8.4 | all-bosses |
 | queens domain 2nd ending | 16 | 9.4 | endings-and-achievements |
-| queens domain dodge | 16 | 9.9 | beginner-guide |
 | queens domain last boss | 16 | 4.9 | all-bosses |
 | queens domain tower of knowledge open window | 16 | 5.8 | all-bosses |
 | hardest boss in queens domain | 15 | 5.7 | all-bosses |
