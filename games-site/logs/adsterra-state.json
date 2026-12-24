@@ -1228,5 +1228,15 @@
       "hash": "bc85c16d0301",
       "deployedAt": "2026-12-23T23:34:53.432Z"
     }
+  },
+  "helaofmicemagicwiki": {
+    "global": {
+      "hash": "e8b0161e43f1",
+      "deployedAt": "2026-12-24T14:46:36.510Z"
+    },
+    "guide": {
+      "hash": "0b94f6956412",
+      "deployedAt": "2026-12-24T14:46:36.510Z"
+    }
   }
 }
