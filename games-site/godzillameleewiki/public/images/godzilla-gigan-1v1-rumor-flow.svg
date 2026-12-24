@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered Gigan and Megalon 1v1 rumor flow</title>
+  <desc id="desc">A diagram showing the Orga unlock chain: open the Rumor that asks for 1v1 wins as Gigan and Megalon, play six wins as each kaiju in offline one-on-one matches, then complete the Doppleganger Research project for 20,000 points. A note splits what the community reports from what the developers confirmed.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22c55e"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="560" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="558" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="50" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="26" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — Gigan &amp; Megalon 1v1 Rumor</text>
+  <text x="600" y="78" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94a3b8">Community-reported Orga unlock chain · unofficial diagram</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="120" width="330" height="190" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="62" cy="152" r="17" fill="#f59e0b"/>
+  <text x="62" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">1</text>
+  <text x="90" y="158" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Read the Rumor in G-Force Lab</text>
+  <text x="48" y="196" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Orga's chain has a Rumor that asks for</text>
+  <text x="48" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">1v1 wins. One community guide reads it</text>
+  <text x="48" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">as "Win 12 1v1 fights as Megalon and</text>
+  <text x="48" y="262" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Gigan (6 with each)". Check your own</text>
+  <text x="48" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">list: the live text may differ.</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="362" y1="215" x2="412" y2="215" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 (highlight) -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="120" width="360" height="190" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="3"/>
+  </g>
+  <circle cx="452" cy="152" r="17" fill="#38bdf8"/>
+  <text x="452" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#082f49">2</text>
+  <text x="480" y="158" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Win 6 as Gigan + 6 as Megalon</text>
+  <text x="438" y="196" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">Any match where it is one monster vs</text>
+  <text x="438" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">another counts — online is not required.</text>
+  <text x="438" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">Custom 1v1 works: one win may need</text>
+  <text x="438" y="262" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">two rounds, and it counts once.</text>
+  <text x="438" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#7dd3fc">Play both kaiju — not one or the other.</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="782" y1="215" x2="832" y2="215" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="120" width="330" height="190" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="872" cy="152" r="17" fill="#22c55e"/>
+  <text x="872" y="158" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#052e16">3</text>
+  <text x="900" y="158" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Finish Doppleganger Research</text>
+  <text x="858" y="196" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">The Rumor opens the Research Project</text>
+  <text x="858" y="218" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">listed at 20,000 points. Only one</text>
+  <text x="858" y="240" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">project fills at a time, so set it active</text>
+  <text x="858" y="262" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">before grinding, then claim Orga.</text>
+  <text x="858" y="284" font-family="system-ui, sans-serif" font-size="14" fill="#86efac">Also needs the Alien Investigations project.</text>
+
+  <!-- Bottom split: confirmed vs reported -->
+  <rect x="30" y="345" width="555" height="160" rx="12" fill="#111c33" stroke="#22c55e" stroke-width="2"/>
+  <text x="52" y="378" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#86efac">Confirmed by official 12-21 notes</text>
+  <text x="52" y="408" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• "Completion requirements for several rumors reduced."</text>
+  <text x="52" y="432" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• "Unlock requirements for character rumors significantly reduced."</text>
+  <text x="52" y="456" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• "Survival rumors now complete even if you exit the game before finishing."</text>
+  <text x="52" y="480" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">The notes did not publish per-rumor numbers.</text>
+
+  <rect x="615" y="345" width="555" height="160" rx="12" fill="#111c33" stroke="#f59e0b" stroke-width="2"/>
+  <text x="637" y="378" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#fcd34d">Reported by players (not official)</text>
+  <text x="637" y="408" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• "Win 12 1v1 fights as Megalon and Gigan (6 with each)" — Steam guide</text>
+  <text x="637" y="432" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• Custom 1v1 counted, but only once per match — Dec 23 forum reply</text>
+  <text x="637" y="456" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• "any match counts as a 1v1 as long as it is one monster vs another"</text>
+  <text x="637" y="480" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">No developer reply in the December thread as of Dec 24.</text>
+
+  <text x="600" y="535" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Community-reported behavior, not an official tutorial. Sources: Steam discussions and Steam guides (Dec 2026); Steam announcement, Dec 21, 2026.</text>
+  <text x="600" y="553" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">Original diagram by godzillameleewiki — no game footage or screenshots used.</text>
+</svg>
