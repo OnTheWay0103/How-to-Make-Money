@@ -16,6 +16,21 @@
       "noiseRate": 0.8043,
       "anchorRate": 0.1957,
       "newKeywords": 18
+    },
+    {
+      "at": "2026-12-24T20:27:53.624Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 344,
+      "dedup": 239,
+      "valid": 180,
+      "independent": 176,
+      "variants": 4,
+      "noise": 59,
+      "noiseRate": 0.2469,
+      "anchorRate": 0.7531,
+      "newKeywords": 170
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots beacon": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots code": {
@@ -75,11 +90,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:hidden",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots how to catch mandrake": {
@@ -89,7 +103,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots how to open the great gate": {
@@ -99,7 +113,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots mandrake": {
@@ -140,7 +154,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots safe code": {
@@ -151,8 +165,8 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
-      "variantOf": null
+      "lastSeen": "2026-12-25",
+      "variantOf": "quadrillion carrots code safe"
     },
     "quadrillion carrots safe code reddit": {
       "category": "Codes",
@@ -180,37 +194,1774 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:safe",
-        "google_suggest:裸词"
+        "google_suggest:二阶:safe"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots target locations": {
       "category": "Other",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:target",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "quadrillion carrots targets": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:target",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "does quadrillion carrots have multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "games like quadrillion carrots ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "how to make a robot made in quadrillion carrots": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "one quadrillion carrots code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "one quadrillion carrots collectibles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "one quadrillion carrots release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "one quadrillion carrots targets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots 10 collectibles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots 100 guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots 25 targets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots air strike code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:air"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots air support": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:air"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all 25 targets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all bot locations": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all bots": {
+      "category": "Modes/Missions",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all carrots": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all chests": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all collectible locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all collectibles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:collectibles",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all collectibles locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all collectibles map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all mandrakes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all robot locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all robots": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all secrets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all target locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all targets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all",
+        "google_suggest:二阶:targets",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all targets locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all tools": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all upgrades": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots all weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:all"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots best upgrades": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots blue upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots bot locations": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots code chest": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots code in barn": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots code order": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots code safe": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots code tresor": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectible locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectibles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectibles and targets": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collectibles",
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectibles guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:collectibles",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectibles locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectibles map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots collectors": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots demo download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots download android": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots download apk": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots download mobile": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots download pc": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots es multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots figurines": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:collectibles"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots free download pc": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots full game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots full game free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots full release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots full release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots fully upgrade all tools": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game for android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": "quadrillion carrots game download free"
+    },
+    "quadrillion carrots game length": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game safe code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots game size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots games like": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots get out of cave": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots gog unlocked": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots hauler": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to find safe code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get across bridge": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get air strike": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:air",
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get blue currency": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get boomerang": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get carrot souls": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get more carrot souls": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get out of cave": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get safe code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get souls": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get to hidden pass": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get to new island": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get to the cave": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to get to the great gate": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:get"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to hit targets": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to install propeller": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to make robot angry": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to move robots": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to open safe": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots how to save": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots lock code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots locker code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots make a robot angry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:get",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots make robot angry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": "quadrillion carrots make a robot angry"
+    },
+    "quadrillion carrots money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots money glitch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots move robots": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots multiplayer mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots new update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots not enough money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots platinum guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 platinum": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 trophies": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots ps5 update": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot angry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:robot",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot locations map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot mad": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot not working": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robot types": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robots": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robots follow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots robots in cave": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:robot"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe code barn": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe code location": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe code not working": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe code order": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe contents": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe not working": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe order": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe password": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe puzzle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe symbols": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe unlock": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots safe won't open": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:safe"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots secret code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots symbol code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots symbols": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots target locations map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots targets guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots targets locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots targets map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots targets reward": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:targets"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots unlock air strike": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots update ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": "quadrillion carrots ps5 update"
+    },
+    "quadrillion carrots update today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots upgrade": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots upgrade all tools": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots upgrade guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:upgrade",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots upgrades": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upgrade"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots vault code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "quadrillion carrots xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:32:48.837Z"
+  "updatedAt": "2026-12-24T20:27:53.624Z"
 }

@@ -1,0 +1,36 @@
+{
+  "slug": "rogozfishing",
+  "game": "Rogoz Fishing",
+  "runs": [
+    {
+      "at": "2026-12-24T20:34:12.132Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 105,
+      "dedup": 84,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 83,
+      "noiseRate": 0.9881,
+      "anchorRate": 0.0119,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "rogoz fishing steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T20:34:12.132Z"
+}

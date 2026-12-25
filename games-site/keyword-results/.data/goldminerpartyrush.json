@@ -31,6 +31,21 @@
       "noiseRate": 0.875,
       "anchorRate": 0.125,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-24T20:25:08.652Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 21,
+      "dedup": 11,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 8,
+      "noiseRate": 0.7273,
+      "anchorRate": 0.2727,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -41,11 +56,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gold miner party rush download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gold miner party rush giá": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:giá",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-19T13:26:42.645Z"
+  "updatedAt": "2026-12-24T20:25:08.652Z"
 }

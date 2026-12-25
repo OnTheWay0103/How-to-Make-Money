@@ -16,6 +16,21 @@
       "noiseRate": 0.5758,
       "anchorRate": 0.4242,
       "newKeywords": 28
+    },
+    {
+      "at": "2026-12-24T20:38:57.332Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 248,
+      "dedup": 119,
+      "valid": 84,
+      "independent": 82,
+      "variants": 2,
+      "noise": 35,
+      "noiseRate": 0.2941,
+      "anchorRate": 0.7059,
+      "newKeywords": 59
     }
   ],
   "keywords": {
@@ -23,31 +38,31 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:copy",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:gog",
-        "google_suggest:二阶:metacritic",
-        "google_suggest:二阶:physical",
-        "google_suggest:二阶:pre",
         "google_suggest:二阶:release",
         "google_suggest:二阶:review",
-        "google_suggest:二阶:switch",
-        "google_suggest:二阶:trailer",
         "google_suggest:二阶:trapezoid",
+        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
-        "google_suggest:探针:ps5",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered date": {
@@ -57,7 +72,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered gameplay": {
@@ -65,10 +80,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gameplay",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered gog": {
@@ -101,17 +117,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered nintendo switch 2 edition": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:edition",
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered pc": {
@@ -121,7 +138,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered physical": {
@@ -132,28 +149,31 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered physical copy": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:copy",
         "google_suggest:二阶:physical",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered physical release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:physical"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered physical release date": {
@@ -166,18 +186,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered pre order": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:pre",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered price": {
@@ -187,7 +206,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered ps5": {
@@ -198,31 +217,27 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered ps5 release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
-        "google_suggest:裸词"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered release date": {
@@ -234,7 +249,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered review": {
@@ -245,7 +260,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered steam": {
@@ -255,17 +270,18 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered switch 2": {
@@ -276,17 +292,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered switch 2 physical": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:physical",
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered trailer": {
@@ -307,18 +324,19 @@
         "google_suggest:二阶:trapezoid"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered trapezoid edition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:edition",
         "google_suggest:二阶:trapezoid",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered wiki": {
@@ -328,7 +346,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "thief the dark project remastered xbox": {
@@ -338,11 +356,642 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered collector's edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered digital deluxe edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered editions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered full game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered gamestop": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered nintendo switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered pc gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered physical copy release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:physical",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered physical edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered physical ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered preorder bonus": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 amazon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 mods": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": "thief the dark project remastered physical ps5"
+    },
+    "thief the dark project remastered ps5 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:physical",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 pro": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered ps5 trophies": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered release date ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": "thief the dark project remastered ps5 release date"
+    },
+    "thief the dark project remastered release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered review metacritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered special edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steam badges": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steelbook edition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered steelbook edition ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 2 performance": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 2 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:switch",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 2 resolution": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 2 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch 2 vs ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered trapezoid box": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trapezoid"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered trapezoid edition pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:trapezoid"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered trapezoid edition playstation 5": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:trapezoid"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered trapezoid edition release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:edition",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:trapezoid",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered walkthrough no commentary": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered xbox physical": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "thief the dark project remastered xbox physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:copy",
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:42:50.298Z"
+  "updatedAt": "2026-12-24T20:38:57.332Z"
 }

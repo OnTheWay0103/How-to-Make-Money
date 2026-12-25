@@ -1,0 +1,158 @@
+{
+  "slug": "starshipcrafter",
+  "game": "Starship Crafter",
+  "runs": [
+    {
+      "at": "2026-12-24T20:32:41.331Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 147,
+      "dedup": 101,
+      "valid": 12,
+      "independent": 12,
+      "variants": 0,
+      "noise": 89,
+      "noiseRate": 0.8812,
+      "anchorRate": 0.1188,
+      "newKeywords": 12
+    }
+  ],
+  "keywords": {
+    "starship crafter cheat engine": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:engine",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter cheats": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:trainer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter download": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter free download": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter game": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter gameplay": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter prologue": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter review": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter trainer": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "starship crafter wald": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T20:32:41.331Z"
+}

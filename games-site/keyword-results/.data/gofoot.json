@@ -1,0 +1,79 @@
+{
+  "slug": "gofoot",
+  "game": "Gofoot ",
+  "runs": [
+    {
+      "at": "2026-12-24T20:35:53.523Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 143,
+      "dedup": 135,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 130,
+      "noiseRate": 0.963,
+      "anchorRate": 0.037,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "gofoot ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gofoot download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gofoot jogo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:jogo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gofoot live": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:live",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "gofoot steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T20:35:53.523Z"
+}

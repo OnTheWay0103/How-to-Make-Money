@@ -46,6 +46,21 @@
       "noiseRate": 0.876,
       "anchorRate": 0.124,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-24T20:37:05.697Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 210,
+      "dedup": 155,
+      "valid": 29,
+      "independent": 29,
+      "variants": 0,
+      "noise": 126,
+      "noiseRate": 0.8129,
+      "anchorRate": 0.1871,
+      "newKeywords": 15
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle console": {
@@ -66,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle coop": {
@@ -76,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle game": {
@@ -86,7 +101,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle game release date": {
@@ -96,11 +111,10 @@
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle gameplay": {
@@ -111,7 +125,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle multiplayer": {
@@ -141,7 +155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle reddit": {
@@ -151,7 +165,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle release date": {
@@ -163,7 +177,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle release date ps5": {
@@ -175,7 +189,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle review": {
@@ -185,7 +199,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle steam": {
@@ -195,7 +209,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle trailer": {
@@ -215,7 +229,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle early access": {
@@ -223,11 +237,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:access",
-        "google_suggest:二阶:early",
-        "google_suggest:裸词"
+        "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-25",
       "variantOf": null
     },
     "aethercycle price": {
@@ -239,9 +252,167 @@
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-05",
       "variantOf": null
+    },
+    "aethercycle classes": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle cost": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle early access price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:access",
+        "google_suggest:二阶:early",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle game engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle game price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle how many players": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle map size": {
+      "category": "Maps",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    },
+    "aethercycle video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:31:35.499Z"
+  "updatedAt": "2026-12-24T20:37:05.697Z"
 }

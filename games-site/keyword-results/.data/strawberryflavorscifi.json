@@ -1,0 +1,36 @@
+{
+  "slug": "strawberryflavorscifi",
+  "game": "Strawberry Flavor Sci-Fi",
+  "runs": [
+    {
+      "at": "2026-12-24T20:29:32.361Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 87,
+      "dedup": 59,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 58,
+      "noiseRate": 0.9831,
+      "anchorRate": 0.0169,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "strawberry flavor sci fi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-24T20:29:32.361Z"
+}

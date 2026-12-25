@@ -1,0 +1,548 @@
+{
+  "scannedAt": "2026-12-24T20:42:59.303Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-24",
+      "until": "2027-01-14"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-27"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-24"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9726,
+    "pools": {
+      "A": 1470,
+      "B": 38,
+      "C": 1182
+    },
+    "typeRejected": {
+      "A": 3,
+      "B": 0,
+      "C": 27
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 10,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator",
+        "horseracingmanager",
+        "paintthetown",
+        "magickingdom"
+      ]
+    },
+    "skipped": {
+      "built": 41,
+      "noDate": 1362,
+      "tooFewReviews": 5287,
+      "outOfWindow": 93
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 14,
+      "stale": 6,
+      "skipped": 17
+    },
+    "historical": 3,
+    "gate1Pass": 6,
+    "buildable": 6,
+    "serp": {
+      "applied": 3,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "kaetram",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 38,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Quadrillion Carrots",
+      "appid": 5152560,
+      "slug": "quadrillioncarrots",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 21,
+      "daysToRelease": -21,
+      "reviews": 1446,
+      "words": 176,
+      "guideWords": 69,
+      "guideShare": 38.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "quadrillioncarrots.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "quadrillioncarrots.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "quadrillioncarrotswiki.com",
+          "status": "200",
+          "urls": 56,
+          "verdict": "厚",
+          "ageDays": 67
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 6,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "TryMyGames"
+        ],
+        "publishers": [
+          "Own It Interactive"
+        ]
+      }
+    },
+    {
+      "name": "HavenCraft",
+      "appid": 2481240,
+      "slug": "havencraft",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-09",
+      "ageDays": 15,
+      "daysToRelease": -15,
+      "reviews": 84,
+      "words": 59,
+      "guideWords": 60,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "havencraft.wiki",
+          "status": "200",
+          "urls": 37,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "havencraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "havencraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 2,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "Dionic Software"
+        ],
+        "publishers": [
+          "Dionic Software"
+        ]
+      }
+    },
+    {
+      "name": "FreeStyle Football 2",
+      "appid": 4004820,
+      "slug": "freestylefootball2",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 21,
+      "daysToRelease": -21,
+      "reviews": 1027,
+      "words": 95,
+      "guideWords": 19,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:54.993Z",
+        "note": "2026-12-24 21:00 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (39 urls, already probed thick, age unknown → new) + freestylefootball2.org (57 urls, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki technical page only, IGN single explainer not counted; probe 1 → P_eff=1"
+      },
+      "probe": [
+        {
+          "domain": "freestylefootball2.wiki",
+          "status": "200",
+          "urls": 39,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "freestylefootball2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "freestylefootball2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "GrimKeep",
+      "appid": 3509380,
+      "slug": "grimkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 24,
+      "daysToRelease": -24,
+      "reviews": 558,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:57.085Z",
+        "note": "2026-12-24 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (51 urls, guides hub, thick) + grimkeep.net (27 urls, items/bosses, thick) = 2 new-cohort sites merged to 1; grindnstrat/prodigygamers single guides not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=1"
+      },
+      "probe": [
+        {
+          "domain": "grimkeep.wiki",
+          "status": "200",
+          "urls": 80,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "grimkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "grimkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未核",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "商店页取不到（appdetails 不可达）"
+        ]
+      },
+      "detail": null
+    },
+    {
+      "name": "Cartomancy",
+      "appid": 3079730,
+      "slug": "cartomancy",
+      "pool": "A",
+      "eaState": null,
+      "releaseDate": "2026-12-24",
+      "ageDays": 0,
+      "daysToRelease": 0,
+      "reviews": 0,
+      "words": 150,
+      "guideWords": 16,
+      "guideShare": 10.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cartomancy.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cartomancy.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cartomancywiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "A",
+      "lifecycle": {
+        "verdict": "未定（未发售）",
+        "green": [],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "多人/工坊（未发售，无法判定运营形态）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "RPG"
+        ],
+        "movies": 1,
+        "shots": 5,
+        "developers": [
+          "Nu-Phyte"
+        ],
+        "publishers": [
+          "Nu-Phyte"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Motocross The Game",
+      "slug": "motocrossthegame",
+      "eaState": "in-ea",
+      "reviews": 1021,
+      "words": 149,
+      "guideWords": 15,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:57.053Z",
+        "note": "2026-12-24 21:00 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki (31 urls, created 2026-11-10 → new) + motocrossthegamewiki.wiki (41 urls, created 2026-11-16 → new) + motocrossthegame.fun (60 urls, dedicated hub appid 3188660, age unknown → new) + probe motocrossthegame.wiki (53 urls, age unknown → new) = 4 new-cohort sites merged to 1; no Fextralife/Game8/Fandom hub; probe 1 → P_eff=1"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Starship Crafter",
+      "slug": "starshipcrafter",
+      "eaState": null,
+      "reviews": 84,
+      "words": 12,
+      "guideWords": 12,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 12<20"
+    },
+    {
+      "name": "Thief: The Dark Project Remastered",
+      "slug": "thiefthedarkprojectremastered",
+      "eaState": null,
+      "reviews": 708,
+      "words": 82,
+      "guideWords": 8,
+      "guideShare": 9.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Blood Axe",
+      "slug": "bloodaxe",
+      "eaState": null,
+      "reviews": 0,
+      "words": 69,
+      "guideWords": 4,
+      "guideShare": 5.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<8"
+    },
+    {
+      "name": "AetherCycle",
+      "slug": "aethercycle",
+      "eaState": null,
+      "reviews": 1012,
+      "words": 29,
+      "guideWords": 4,
+      "guideShare": 13.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Queen of treasure isle",
+      "slug": "queenoftreasureisle",
+      "eaState": null,
+      "reviews": 113,
+      "words": 8,
+      "guideWords": 2,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Jeffrey Eggstein",
+      "slug": "jeffreyeggstein",
+      "eaState": null,
+      "reviews": 685,
+      "words": 10,
+      "guideWords": 1,
+      "guideShare": 9.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "C.L.T.",
+      "slug": "clt",
+      "eaState": null,
+      "reviews": 105,
+      "words": 28,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "Crimson Banner: War of Liberation",
+      "slug": "crimsonbannerwarofliberation",
+      "eaState": null,
+      "reviews": 608,
+      "words": 5,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    },
+    {
+      "name": "Gofoot ",
+      "slug": "gofoot",
+      "eaState": null,
+      "reviews": 77,
+      "words": 5,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    }
+  ]
+}
