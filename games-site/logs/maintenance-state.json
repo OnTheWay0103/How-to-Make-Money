@@ -11,8 +11,8 @@
       "lastGscStatus": "ok"
     },
     "godzillameleewiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
-      "lastTasks": 47,
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
+      "lastTasks": 39,
       "lastGscStatus": "ok"
     },
     "gotownwiki": {
@@ -31,7 +31,7 @@
       "lastGscStatus": "ok"
     },
     "expeditionssamuraiwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 0,
       "lastGscStatus": "ok"
     },
@@ -186,7 +186,7 @@
       "lastGscStatus": "ok"
     },
     "fallentearwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 9,
       "lastGscStatus": "ok"
     },
@@ -226,7 +226,7 @@
       "lastGscStatus": "ok"
     },
     "ironnestwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 11,
       "lastGscStatus": "ok"
     },
@@ -266,7 +266,7 @@
       "lastGscStatus": "ok"
     },
     "boosterpackheroeswiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 6,
       "lastGscStatus": "ok"
     },
@@ -301,7 +301,7 @@
       "lastGscStatus": "ok"
     },
     "mystraliawiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 0,
       "lastGscStatus": "ok"
     },
@@ -371,8 +371,8 @@
       "lastGscStatus": "ok"
     },
     "tapetotapewiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
-      "lastTasks": 18,
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
+      "lastTasks": 19,
       "lastGscStatus": "ok"
     },
     "zedzonewiki": {
@@ -386,7 +386,7 @@
       "lastGscStatus": "ok"
     },
     "relicfirstguardianwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 3,
       "lastGscStatus": "ok"
     },
@@ -421,7 +421,7 @@
       "lastGscStatus": "ok"
     },
     "neonabyss2wiki": {
-      "lastProcessed": "2026-12-23T19:12:28.478Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 4,
       "lastGscStatus": "ok"
     },
@@ -436,18 +436,18 @@
       "lastGscStatus": "ok"
     },
     "psychosleuthwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
       "lastTasks": 0,
       "lastGscStatus": "ok"
     },
     "vahrinscallwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
-      "lastTasks": 0,
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
+      "lastTasks": 2,
       "lastGscStatus": "ok"
     },
     "sailwindwiki": {
-      "lastProcessed": "2026-12-23T21:12:30.984Z",
-      "lastTasks": 5,
+      "lastProcessed": "2026-12-25T17:12:32.430Z",
+      "lastTasks": 7,
       "lastGscStatus": "ok"
     },
     "skillsandraidswiki": {
@@ -461,5 +461,5 @@
       "lastGscStatus": "ok"
     }
   },
-  "lastRun": "2026-12-25"
+  "lastRun": "2026-12-26"
 }

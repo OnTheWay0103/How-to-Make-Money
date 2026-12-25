@@ -1,8 +1,8 @@
 # Sailwind Wiki（sailwindwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-27 → 2026-12-24（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 23 条、已有专门小节 4 条、只在正文提过 2 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 25 条、已有专门小节 4 条、只在正文提过 2 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sailwind smoker | 15 | 6.8 | fishing-cooking-guide |
-| sailwind pot | 13 | 7.5 | fishing-cooking-guide |
+| sailwind smoker | 17 | 6.8 | fishing-cooking-guide |
+| sailwind pot | 15 | 7.3 | fishing-cooking-guide |
 

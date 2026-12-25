@@ -1,6 +1,6 @@
 # Psycho-Sleuth Wiki（psychosleuthwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-26 → 2026-12-23（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-27 → 2026-12-24（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,7 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endings-and-deaths | 820 | 69 | 8.41% | 5.6 | 8.41% | 1.00 | psycho sleuth death order | — |
-| / | 678 | 56 | 8.26% | 6.8 | 8.41% | 0.98 | psycho sleuth wiki | — |
-| /guides/cognitive-disorders-guide | 168 | 16 | 9.52% | 5.6 | 8.41% | 1.13 | psycho sleuth all disorders | — |
+| /guides/endings-and-deaths | 978 | 79 | 8.08% | 5.5 | 8.12% | 0.99 | psycho sleuth ending | — |
+| / | 771 | 63 | 8.17% | 6.9 | 8.12% | 1.01 | psycho sleuth wiki | — |
+| /guides/cognitive-disorders-guide | 211 | 21 | 9.95% | 5.3 | 8.12% | 1.23 | psycho sleuth all disorders | — |
+| /guides/platforms-and-release | 116 | 0 | 0.00% | 6.2 | 8.12% | 0.00 | psycho sleuth ps5 | 改 title/description |
 
