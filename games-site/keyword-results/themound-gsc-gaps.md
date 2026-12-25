@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| how to navigate mound | 10 | 2.9 | beginner-guide |
+| how to navigate mound | 12 | 2.9 | beginner-guide |
 

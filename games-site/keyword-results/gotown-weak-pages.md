@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/coop-multiplayer-guide | 2807 | 44 | 1.57% | 4.2 | 1.39% | 1.13 | go go town local co op | — |
-| /guides/beginner-guide | 2799 | 48 | 1.71% | 7.6 | 1.39% | 1.23 | go go town wiki | — |
-| /guides/automation-guide | 1861 | 42 | 2.26% | 5.4 | 1.39% | 1.62 | go go town courier | — |
-| /guides/best-layout-guide | 1645 | 130 | 7.90% | 5.9 | 1.39% | 5.69 | go go town layout ideas | — |
-| /guides/crafting-production-guide | 1202 | 11 | 0.92% | 6.4 | 1.39% | 0.66 | industry refiners go go town | — |
-| /guides/building-unlock-guide | 936 | 13 | 1.39% | 8.7 | 1.39% | 1.00 | go go town wiki | — |
-| /guides/one-point-zero-update-guide | 525 | 3 | 0.57% | 7.6 | 1.39% | 0.41 | go go town update | 改 title/description |
-| / | 519 | 10 | 1.93% | 12.8 | — | — | go go town wiki | 样本不足 |
-| /guides/faq-guide | 202 | 1 | 0.50% | 6.5 | 1.39% | 0.36 | is go go town cross platform | 改 title/description |
-| /guides/treasure-hunting-guide | 104 | 0 | 0.00% | 6.5 | 1.39% | 0.00 | — | 改 title/description |
+| /guides/coop-multiplayer-guide | 2829 | 45 | 1.59% | 4.2 | 1.37% | 1.16 | go go town local co op | — |
+| /guides/beginner-guide | 2755 | 46 | 1.67% | 7.6 | 1.37% | 1.22 | go go town wiki | — |
+| /guides/automation-guide | 1897 | 42 | 2.21% | 5.4 | 1.37% | 1.61 | go go town courier | — |
+| /guides/best-layout-guide | 1678 | 132 | 7.87% | 5.8 | 1.37% | 5.74 | go go town layout ideas | — |
+| /guides/crafting-production-guide | 1223 | 11 | 0.90% | 6.4 | 1.37% | 0.66 | go go town paper ream | — |
+| /guides/building-unlock-guide | 948 | 13 | 1.37% | 8.6 | 1.37% | 1.00 | go go town wiki | — |
+| / | 524 | 10 | 1.91% | 12.7 | — | — | go go town wiki | 样本不足 |
+| /guides/one-point-zero-update-guide | 522 | 3 | 0.57% | 7.6 | 1.37% | 0.42 | go go town update | 改 title/description |
+| /guides/faq-guide | 252 | 2 | 0.79% | 6.8 | 1.37% | 0.58 | go go town cross platform | — |
+| /guides/treasure-hunting-guide | 116 | 0 | 0.00% | 6.7 | 1.37% | 0.00 | — | 改 title/description |
 
