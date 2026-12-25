@@ -2,21 +2,21 @@
   "description": "每日内容扩充跟踪（docs/每日内容扩充计划.md）—— 名单由 scripts/expansion-targets.mjs --apply 生成，MUST NOT 手改 sites 数组",
   "mechanism": "daily-per-site",
   "ruleUpdated": "2026-09-02",
-  "pvSnapshotDate": "2026-12-24",
+  "pvSnapshotDate": "2026-12-25",
   "sites": [
     {
       "site": "shiftatmidnightwiki",
-      "pv": 1330,
+      "pv": 1352,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-24",
-      "lastProduced": "stutter-fps-cap-not-working-guide (1,600w)"
+      "lastExpanded": "2026-12-25",
+      "lastProduced": "gpu-crash-pc-restart-guide (1,508w)"
     },
     {
       "site": "godzillameleewiki",
-      "pv": 1103,
+      "pv": 1106,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-24",
-      "lastProduced": "gigan-megalon-1v1-rumor-guide (1,465w)"
+      "lastExpanded": "2026-12-25",
+      "lastProduced": "molten-pit-stage-guide (1,257w)"
     },
     {
       "site": "sephiriawiki",
@@ -243,7 +243,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-24",
+  "lastRun": "2026-12-25",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -575,8 +575,15 @@
           "reason": "今日已产出 1 篇 mac-controller-not-working-guide（12-24 04:00 轮，本轮补提交），按名单内每站每天 1 篇不写第 2 篇"
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 2,
+      "skipped": 0,
+      "note": "2026-12-25 21:00 轮：STEP -1 新站体检 4 站（agameaboutdiggingaholetogetherwiki / helaofmicemagicwiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 124、提交 1（shroomandgloomwiki — 新站自动提交）、已是最新 121、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0：发现 2 站已部署未提交（godzillameleewiki custom-battle-settings-guide + shiftatmidnightwiki forest-creatures-endless-guide，上一轮 04:00 部署后未 commit），本轮先提交（696107f2）。pending-deploys 为空；Vercel 今日已用 0/6000。扩充 eligible[] 2 站（shiftatmidnightwiki PV30=1352 / godzillameleewiki PV30=1106，均加码），--verify 均 exit 0：shiftatmidnightwiki +1 gpu-crash-pc-restart-guide（1,508w，SVG+表，9 源含 4 官方，QA quick PASS）；godzillameleewiki +1 molten-pit-stage-guide（1,257w，SVG+4 表，6 源含 3 官方，QA quick 发现引文日期失实 Dec 11→Dec 10 / Dec 24→Dec 23，主 Agent 已修并重部署）。daily-scan 21:00 轮沿用今日 04:00 扫描（三池 A1470/B38/C1182，类型闸拦 30，采词 20，过闸1 6、可建 6）：主 Agent SERP 复核 quadrillioncarrots P_eff=2.5、havencraft 1.5、freestylefootball2 1、grimkeep 1、motocrossthegame 2.5（均 <3），cartomancy 撞名闸门3 排除（150 独立词几乎全为占卜词义）。建站队列 #1 Quadrillion Carrots 派建站子 Agent 建站（BUILD-2026-12-25-quadrillioncarrotswiki）。"
     }
   ],
   "pvCheckedAt": "2026-12-24T14:04:14.631Z",
-  "roundNote": "2026-12-24 21:00 轮：新站体检 4 站（agameaboutdiggingaholetogetherwiki / glorytotheheroeswiki / mudandbloodwiki / rejecteddraftwiki）全部无缺口；GSC sitemap 检查 123、提交 1（agameaboutdiggingaholetogetherwiki — 新站已自动提交）、已是最新 120、跳过 2（gunfirerebornbuildswiki / steclassbuildswiki — GSC 里没有属性，待人工）、失败 0。STEP 0：上一轮（04:00）有 2 站已部署未提交 —— sephiriawiki mac-controller-not-working-guide + shiftatmidnightwiki stutter-fps-cap-not-working-guide，本轮先提交（0e91d243）。pending-deploys 为空。扩充 eligible[] 3 站（shiftatmidnightwiki PV30=1330 / godzillameleewiki PV30=1103 / sephiriawiki PV30=1004，均加码），--verify 全部 exit 0；shiftatmidnightwiki 与 sephiriawiki 今日已各产出 1 篇（12-24 04:00 轮，本轮补提交），按「名单内每站每天 1 篇」本轮不写第 2 篇；godzillameleewiki 本轮产出 1 篇 gigan-megalon-1v1-rumor-guide（1,465 词，10 源含 3 官方，原创 SVG + 3 表，seo-check --live exit 0，ad-slots --live exit 0，QA quick PASS，已部署 21:15，commit 84a6e0ab）。daily-scan 21:00 轮三池 A1314/B38/C1224（类型闸拦 28，B 池 EA 判定 38 在营 / 32 转正剔除），采词 20，过闸1 4、可建 4：Hela: of Mice & Magic（C，appid 3161310，668 评测，75/25，P_eff=1）、FreeStyle Football 2（C，appid 4004820，1021 评测，95/19，P_eff=1）、GrimKeep（C，appid 3509380，557 评测，47/17，P_eff=1）、Motocross The Game（B，appid 3188660，1021 评测，149/15，P_eff=1）。WebSearch 复核全部落盘 serp-verdicts.json（新站同批合并口径）：hela → old0/new2（helaofmicemagics.wiki 32 URL + helawalkthrough.com 88 URL）；freestylefootball2 → old0/new2（freestylefootball2.wiki 39 URL + freestylefootball2.org 57 URL）；motocrossthegame → old0/new4（motocross-the-game.wiki 31 + motocrossthegamewiki.wiki 41 + motocrossthegame.fun 60 + motocrossthegame.wiki 53）；grimkeep → old0/new2 复核（grimkeepwiki.wiki 51 + grimkeep.net 27）；无 Fextralife/Game8/Fandom 专属 hub。建站：#1 Hela: of Mice & Magic 本轮派发建站（QUEUE #1，P_eff=1）。注：daily-scan 21:00 跑 58 分钟（store 两次成片超时，恢复后完成）；采词候选多站 0 词（A 池 Into Ember Depths 独立词 0）。"
+  "roundNote": "2026-12-25 21:00 轮：新站体检 4 站全部无缺口；GSC 提交 1（shroomandgloomwiki）；扩充 2 站各 +1 篇（shiftatmidnight gpu-crash-pc-restart-guide / godzilla molten-pit-stage-guide）；建站队列 #1 Quadrillion Carrots 派建（BUILD-2026-12-25-quadrillioncarrotswiki）。"
 }
