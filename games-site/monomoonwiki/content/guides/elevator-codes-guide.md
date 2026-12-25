@@ -2,9 +2,9 @@
 title: "MONOMOON Elevator Codes Guide: Floors, 79 and Feathers"
 description: "MONOMOON elevator codes explained: the sky-tower floor numbers 16, 13, 7 and 2, the 79 button order, the Red Temple lift trick, and the elevator golden feather."
 category: "Puzzle Solutions"
-version: "1.0"
-updated: "2026-12-15"
-keywords: ["monomoon elevator codes", "monomoon elevator code", "monomoon elevator 79", "monomoon elevator hint", "monomoon elevator puzzle", "monomoon elevator puzzle hint", "monomoon tower elevator", "monomoon blue elevator", "monomoon elevator feather"]
+version: "1.1"
+updated: "2026-12-26"
+keywords: ["monomoon elevator codes", "monomoon elevator code", "monomoon elevator 79", "monomoon elevator hint", "monomoon elevator puzzle", "monomoon elevator puzzle hint", "monomoon tower elevator", "monomoon blue elevator", "monomoon elevator feather", "monomoon elevator coordinates", "monomoon elevator location", "monomoon blue lift"]
 related:
   - red-temple-puzzle-solutions
   - golden-feathers-locations
@@ -23,6 +23,14 @@ sources:
     text: "First golden feather: read Tome page 13 under the red moon, enter 7 and 9 in the elevator, then press the right-panel buttons in the order 4th, 2nd, 1st, 3rd from top to bottom; ride to the top, transform and jump across — warpnav, https://warpnav.com/monomoon-game-guide (fetched 2026-12-04)"
   - tier: "Community"
     text: "Red Temple lift: start at (13,07), activate the lift, teleport to the save at (13,05), move up one screen and board before it leaves — yekpeak, https://yekpeak.com/monomoon-all-red-temple-puzzle-solutions/ (fetched 2026-12-04)"
+  - tier: "Community"
+    text: "Outdoor tower lift floor registration: 'enter the two glyphs for its row (Y) only. For example, enter 07 for row 7'; 'Hover over the moon on the map to inspect the relevant digits'; the outdoor platform has 'grassy ledges and a round control above it'; the enclosed blue lift 'has four stacked square glyphs' and its clue comes from 'crimson moonlight on Tome page 23' — monomoon.quest, https://monomoon.quest/en/elevator/ (fetched 2026-12-26)"
+  - tier: "Community"
+    text: "Blue Tower wall route at (11,02): activate the blue gear and stay curled as the lower platform carries you toward the crack; a numbered machine at (22,06) is the lead for the Scales relic — monomoon.quest, https://monomoon.quest/en/elevator/ (fetched 2026-12-26)"
+  - tier: "Community"
+    text: "Map grid reading: 29 columns by 18 rows, '(01,01)' at the lower left, read the left group as X and right as Y, keep leading zeros; update 1.0.33 changes listed for (05,18), (10,01), (20,06) → (21,06), (12,02), (28,11) — gemelog, https://gemelog.jp/en/games/monomoon/map-hints/ (fetched 2026-12-26; page updated 2026-12-03, checked through update 1.0.33)"
+  - tier: "Editorial"
+    text: "The elevator coordinate table is our synthesis of the community pages above; coordinates are community-reported and the page notes two entries (Red Temple entrance, save point) differ by one tile between sources."
 ---
 
 # MONOMOON Elevator Codes Guide: Floors, 79 and Feathers
@@ -47,6 +55,23 @@ The lift is not a simple "press up" elevator. Each floor must be woken individua
 Enter the code with the moon, then press the button to send the lift. You are teaching the lift where each floor is, not just riding it once. A floor that has not been woken will not respond later, which is why players sometimes think the elevator is broken.
 
 The codes use the game's numeral glyphs. They are not Arabic digits. If you have not learned the glyphs yet, the [runes and language guide](/guides/runes-translation-guide) explains the two-digit pair system, and the [map coordinates guide](/guides/map-coordinates-guide) gives you a low-stakes place to practise reading them.
+
+## MONOMOON Elevator Coordinates: Which Lift Is Where
+
+Searches for "MONOMOON elevator coordinates" usually want the map position of the lift. MONOMOON's map is a 29 by 18 grid read as (X, Y), counted from (01,01) at the lower left; the elevator rooms and their save points sit at these community-reported coordinates. [Community]
+
+| Lift or save point | Coordinates | How it works |
+|---|---|---|
+| Sky-tower lift (outdoor) | **(10,07)** — behind the swamp door | Hold the moon on the door, then draw floor codes at the round control |
+| Sky-tower floor codes | Rows **16**, **13**, **07**, **02** | The code is the map row (Y) value only, drawn as two glyphs — e.g. enter **07** for row 7 [Community] |
+| Red Temple lift | **(13,07)** | Movement puzzle, no numeric panel: activate it, teleport to **(13,05)**, step up to **(13,06)** and board before it leaves |
+| Red Temple save point | **(13,05)** | The Crystal Monument you teleport to for the lift trick |
+| Red Temple entrance | roughly **(15,08)–(16,08)** | Sources differ by one column |
+| Blue lift (indoor) | Four stacked square glyphs | Not the sky-tower panel: its clue comes from Tome page 23 under crimson moonlight — enter the four revealed glyphs at the blue panel |
+
+Two coordinate facts are easy to miss. First, the sky-tower floor codes are **row values, not full coordinates** — one source puts it plainly: "To register a floor on the outdoor lift, enter the two glyphs for its row (Y) only," with the worked example "For example, enter 07 for row 7." That is why the swamp code is written 7 on one guide and 07 on another: they are the same row, and the panel expects the two-glyph form. [Community] Second, I would check the digits against the map before drawing them: "Hover over the moon on the map to inspect the relevant digits," as the same guide words it. [Community]
+
+The **blue lift** in the opening castle is a different machine from the outdoor tower lift: indoor, enclosed, four stacked square glyphs instead of two, and its clue is read from Tome page 23 under crimson moonlight rather than from the floor codes on this page. If the panel rejects a two-glyph code, check that you are at the outdoor lift and not the blue one. The related Blue Tower wall trick sits at **(11,02)** — activate the blue gear and stay curled as the lower platform carries you to the crack. [Community]
 
 ## The 79 Sequence
 

@@ -2,8 +2,8 @@
 title: "Queen's Domain Map, All Chests & 5 Treasure Rooms"
 description: "Queen's Domain has no in-game map, only a compass. All chest types, the Emptied Coffers rule, and how to open the five Blood, Velvet and Jade treasure rooms."
 category: "Exploration"
-version: "1.0"
-updated: "2026-12-22"
+version: "1.1"
+updated: "2026-12-26"
 date: "2026-11-25"
 keywords:
   - "queen's domain full map"
@@ -25,6 +25,9 @@ keywords:
   - "queens domain first chest"
   - "queens domain raiders chest"
   - "queens domain wraith blade"
+  - "queens domain red chest"
+  - "queens domain red chests"
+  - "queens domain blood angel josami key"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -94,11 +97,36 @@ sources:
     url: "https://primagames.com/tips/all-captain-aganmis-raider-crew-member-locations-in-queens-domain"
     date: "2026-12-22 (search index)"
     text: "Independently lists the same four crew locations, the Raiders' Chest Key reward, and the shipwreck behind bushes near the water; the first chest holds the Wraith Blade and the second the Elegant Compass."
+  - tier: "Community"
+    title: "Output Lag — Queen's Domain Siraatsu Castle Walkthrough & Seal Breakers"
+    url: "https://outputlag.com/guides/queens-domain-siraatsu-castle-walkthrough-seal-breakers/"
+    date: "2026-12-26 (fetched; article updated 2026-12-17, verified on patch 1.01.07)"
+    text: "The red chest sits in Apartment 3 in the castle's apartment corridor off the library exit (counting the first door on your left), behind a Swords-suit seal, with Josami guards inside; it needs the Blood Angel Josami Key and holds the Josami Mechanical Mace. Says the key is a post-credits reward for beating the Blood Angel Sisterhood (guide FAQ: 'a reward for beating the Blood Angel Sisterhood after the credits') and that the chest cannot be opened on the main route. Seal Breaker of Swords is found in a chest behind the bar in the dining hall (via Apartment 5, a Wands door)."
+  - tier: "Community"
+    title: "Queen's Domain WikiTactics - Siraatsu Castle"
+    url: "https://queensdomain.wikitactics.com/areas/siraatsu-castle"
+    date: "2026-12-26 (fetched)"
+    text: "Chest #73: 'Locked: Blood Angel Josami Key', holds the 'Josami Mechanical Mace', in the Main area, 64 m from the Lift Room Crystal Monument, map reference Castle_Chest_00_BP6_8. The page does not use the term 'red chest'."
+  - tier: "Community"
+    title: "Queen's Domain WikiTactics - Blood Angel Sisterhood"
+    url: "https://queensdomain.wikitactics.com/bosses/blood-angel-sisterhood/"
+    date: "2026-12-26 (fetched)"
+    text: "Places the Blood Angel Sisterhood in Verdant Hollow, '127 m from the Lakeside Crystal Monument'; walking into the area spawns it and it does not respawn; lists the Blood Angel Josami Key as a reward 'after the fight'. Gives no post-credits timing or unlock requirement — conflicting with the Output Lag walkthrough's 'after the credits' wording."
+  - tier: "Community"
+    title: "Queen's Domain Database - Blood Angel Josami Key"
+    url: "https://queensdomaindatabase.com/items/blood-angel-josami-key/"
+    date: "2026-12-26 (fetched)"
+    text: "Key item; description 'A blood red key forged in the style of Josami armor.' Lists four Blood Angel bosses (Berserker, Sentinel, Templar, Warden) near Lakeside in Verdant Hollow, each giving the key as 'Reward for defeating' and instructing to 'Talk to the spirit left behind after the fight.' Opens the locked chest near Lift Room, Siraatsu Castle; the locked door near Pit of Despair, Forgotten Dungeon; and 2 locked chests near Lakeside, Verdant Hollow."
+  - tier: "Community"
+    title: "Queen's Domain WikiTactics - Josami Mechanical Mace"
+    url: "https://queensdomain.wikitactics.com/weapons/josami-mechanical-mace"
+    date: "2026-12-26 (fetched)"
+    text: "Josami Mechanical Mace stats: Power 19 base, 26 upgraded; Speed Slow; damage type Slash and Impact; max level 10; multipliers primary x1.9 (x2.6 upgraded), secondary x0.5 (x0.75 upgraded); power meter 4 s to fill. Found at Siraatsu Castle, 64 m from the Lift Room Crystal Monument. Upgrades with Siraatsu's Data Module (53 m from the Halls of Disrepair Crystal Monument) plus 7 Ancient Coins at level MAX."
   - tier: "Editorial"
     title: "Navigation habits, route order and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/map-and-treasure-rooms"
     date: "2026-11-25"
-    text: "The landmark-navigation method, recommended vault order and FAQ answers are our synthesis. They are practical recommendations, not developer statements."
+    text: "The landmark-navigation method, recommended vault order and FAQ answers are our synthesis. They are practical recommendations, not developer statements. The red chest section was added 2026-12-26 from the Output Lag, WikiTactics and Queen's Domain Database pages above."
 ---
 
 # Queen's Domain Map, All Chests & 5 Treasure Rooms
@@ -146,10 +174,28 @@ Chests you can verify from community sources, and why they matter:
 | Growth Apparatus chest | Sealed room off the green-carpet corridor on the second floor of Siraatsu Castle | Late-game upgrade item |
 | Soldiers' chest | The starting camp, opened with the Expedition Key that Nu lost | A maul and an amulet early on |
 | Castle library chest | Northwest corner of the Siraatsu Castle library | Seal Breaker of Cups |
-| Red chest, Swords apartment | Siraatsu Castle, needs the Blood Angel Josami Key from after the credits | Post-credits pickup |
+| Red chest, Swords apartment | Siraatsu Castle Apartment 3 (Swords-suit door off the apartment corridor); needs the Blood Angel Josami Key | Josami Mechanical Mace |
 | Summit chest | Top of the Tower of Knowledge, beside a Strange Silver Etched Skull | Collectible route marker |
 
 So: use this page for the five vaults and the Keystone chain, and treat "open every chest" as a long-tail goal that needs your own notes. If a chest is locked, the key is usually in the same area, and the key items guide covers the ones tied to progression.
+
+## Red Chests and Red Doors: What the Blood Angel Josami Key Opens
+
+Searches for "red chest" in Queen's Domain mostly mean the **red chest in Apartment 3 of Siraatsu Castle**, the one sealed behind the **Blood Angel Josami Key**. It is not a treasure vault and not one of the yellow merchant chests. [Community]
+
+- **Where:** Siraatsu Castle apartment corridor, Apartment 3 — counting from the first door on your left, west of the library exit. The room is behind a Swords-suit seal (Seal Breaker of Swords) and holds Josami guards. [Community]
+- **What you get:** the **Josami Mechanical Mace** — 19 Power (26 upgraded), Slash + Impact, Slow speed, max level 10. [Community]
+- **The key:** **Blood Angel Josami Key**. Sources disagree on when you get it: one walkthrough places the reward after the credits (reward for the Blood Angel Sisterhood fight), while a fan wiki places that boss in Verdant Hollow, about 127 m from the Lakeside Crystal Monument, and a fan database lists the key as the reward for defeating each of four Blood Angel bosses near Lakeside, talking to the spirit left behind after the fight. Save first and treat "post-credits" as one source's wording, not confirmed. [Community]
+- **What else the key opens:** the locked chest near the Lift Room in Siraatsu Castle; the locked door near the Pit of Despair in the Forgotten Dungeon; and two locked chests near the Lakeside blood pool in Verdant Hollow. [Community]
+
+| Red chest / Josami Key detail | Answer |
+|---|---|
+| Chest location | Siraatsu Castle, Apartment 3 (apartment corridor, first door on the left; Swords-suit seal) [Community] |
+| Distance from a save | About 64 m from the Lift Room Crystal Monument [Community] |
+| Chest contents | Josami Mechanical Mace — Power 19 (26 upgraded), Slash + Impact, Slow [Community] |
+| Key required | Blood Angel Josami Key — "A blood red key forged in the style of Josami armor" [Community] |
+| Where the key comes from | Blood Angel Sisterhood / four Blood Angel bosses near Lakeside, Verdant Hollow; sources disagree on when (one says after the credits) [Community] |
+| Other locks the key opens | Locked door near the Pit of Despair (Forgotten Dungeon), 2 chests near Lakeside (Verdant Hollow), the Lift Room chest (Siraatsu Castle) [Community] |
 
 ## Yellow Merchant Chests: Umbada's Lost Merchandise Key
 

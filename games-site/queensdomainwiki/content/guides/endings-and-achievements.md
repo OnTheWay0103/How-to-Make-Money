@@ -2,8 +2,8 @@
 title: "Queen's Domain All Endings (1-4): How to Get Each"
 description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
 category: "Endings"
-version: "1.1"
-updated: "2026-12-18"
+version: "1.2"
+updated: "2026-12-26"
 date: "2026-11-25"
 keywords:
   - "queen's domain all endings"
@@ -28,6 +28,8 @@ keywords:
   - "queens domain 3rd ending"
   - "queens domain third ending"
   - "which ending is the good ending queens domain"
+  - "queens domain skull door"
+  - "skull door queens domain"
 related:
   - beginner-guide
   - weapons-and-evolutions
@@ -92,11 +94,21 @@ sources:
     url: "https://tposegaming.com/all-queens-domain-endings-and-how-to-unlock-them/"
     date: "2026-12-18 (accessed)"
     text: "Uses only the labels default for Ending 1 and secret for Ending 4, and describes Ending 4 (Eat) as the most time-consuming route. Lists the same four conditions and says you can continue on the same save after finishing."
+  - tier: "Community"
+    title: "Queen's Domain Wiki - Petrified Garden Guide"
+    url: "https://queens-domain.wiki/guide/petrified-garden/"
+    date: "2026-12-26 (fetched; published 2026-11-25, updated 2026-12-09)"
+    text: "Skull door / Strange Voices: reached through the hole in the Stone Hut floor, down the teleport pad and along the cave to a round door carved with skulls; two gates — garden awake with all five Trident Keys, and all four lenses for the Mask of Second Sight; the Strange Voices take Strange Silver Etched Skulls in any batch; every ten hand-ins releases the next reward; the game ships no counter in the UI. Milestones: 10 Ancient Stone Duck Figurine, 20 Fossilized Fish, 30 Flying Mushroom Fossil, 40 Fossilized Anemone, 50 Sonic Crystal Fossil, 69 the door opens and the Pigeon Fossil is inside — on one of the old screens along the corridor right of the door, 'easy to walk past'; permanent item, teleports to any Crystal Monument you have visited; PS5 crash reports, save first."
+  - tier: "Community"
+    title: "GameHandbooks - Queen's Domain Petrified Garden and Silver Skull Ritual"
+    url: "https://gamehandbooks.com/queens-domain/guides/silver-skulls/"
+    date: "2026-12-26 (fetched; page updated 2026-11-19, version 1.01.07)"
+    text: "Skull door below the Petrified Garden; game shows no hand-in counter; rewards at 10/20/30/40/50/69, with 69 giving ritual access plus the Pigeon Fossil (taken from a television along the right wall of the hallway past the skull door). Says the Petrified Garden statue puzzle opens the hand-in route and is not the final ritual itself. If the door will not open, try leaving and returning by teleport. PS5 crash reports dated 12-13 November 2026."
   - tier: "Editorial"
     title: "Order advice, achievement priorities and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/endings-and-achievements"
     date: "2026-11-25"
-    text: "The save-first workflow, the achievement priority list and the FAQ answers are our synthesis. Ending conditions remain community-reported and may change if the developer patches or documents them."
+    text: "The save-first workflow, the achievement priority list and the FAQ answers are our synthesis. Ending conditions remain community-reported and may change if the developer patches or documents them. The Skull Door section was added 2026-12-26 from the two pages listed above and the site's own silver-skulls-and-mementos guide."
 ---
 
 # Queen's Domain All Endings (1-4): How to Get Each
@@ -185,12 +197,34 @@ The most common mistake is treating the final choice as cosmetic. It is not. If 
 
 Ending 4 builds on ending 3, so do them back to back while Okbujo's Judgement is still equipped. The preparation is the Petrified Garden ritual, and it is the longest collectible chain in the game.
 
-1. **Collect all 69 Strange Silver Etched Skulls.** Hand them to the door under the Petrified Garden. The door accepts batches and gives milestone rewards, including the Flying Mushroom Fossil at 10. The game has no skull counter, so track them yourself.
+1. **Collect all 69 Strange Silver Etched Skulls.** Hand them to the door under the Petrified Garden. The door accepts batches and pays milestone rewards — the Ancient Stone Duck Figurine at 10, the Flying Mushroom Fossil at 30. The game has no skull counter, so track them yourself.
 2. **Complete the Petrified Garden ritual.** Community guides describe five Trident Keys inserted in the order shown by the central statue's gem colours, four Lenses, hitting each glowing fish statue three to four times, and dropping into one of the houses to reach the hidden skull door below the garden. The Mask of Second Sight and breaking the four seals help open the way.
 3. **Finish the ritual after the last skull.** If the door stays closed, rest or reload the area. Handing in skulls alone is not enough; the ritual must be performed.
 4. **Repeat the God Slayer route.** Beat Siraatsu with Okbujo's Judgement, defeat the Soul of Sipeha, interact with the corpse, and choose **Eat** instead of Banish.
 
 Some skulls require the final Wind Gem dash upgrade, which is why the [Map and Treasure Rooms Guide](/guides/map-and-treasure-rooms) recommends finishing mobility upgrades before the collectible hunt. Community estimates put this ending at a low single-digit percentage of players, but that figure is not official.
+
+## The Skull Door: What It Is and Where to Find It
+
+The **skull door** is the round, skull-carved door of the **Strange Voices** in the cave under the Petrified Garden. It is the only place the 69 Strange Silver Etched Skulls are counted, and it is where Ending 4's ritual is started. Players also call it the Skull Collector door; it is not a named NPC in the game's menus. [Community]
+
+Getting to it, short version:
+
+1. Get into the Petrified Garden by leaving any Wing Altar platform mid-teleport (the Stone Hut lands you at its Crystal Monument).
+2. Wake the garden with five Trident Keys (Sapphire, Emerald, Ruby, Amethyst, Onyx) and clear the four seals with the Mask of Second Sight and all four lenses.
+3. Drop through the hole in the Stone Hut floor, take the teleport pad and follow the cave to the door.
+4. Hand in skulls in any batch size. Rewards land at 10, 20, 30, 40, 50 and 69; the game has no counter, so keep your own tally.
+
+| Skull door question | Answer |
+|---|---|
+| What it is called in guides | The Strange Voices / Skull Collector / skull door under the Petrified Garden [Community] |
+| Where it is | Cave below the Petrified Garden, about 250–257 m from the Stone Hut Crystal Monument [Community] |
+| How it opens | Petrified Garden awake (five Trident Keys) + four seals cleared with the Mask of Second Sight [Community] |
+| What it takes | Strange Silver Etched Skulls — hand in any batch, every skull carried is counted [Community] |
+| Rewards | 10 Ancient Stone Duck Figurine · 20 Fossilized Fish · 30 Flying Mushroom Fossil · 40 Fossilized Anemone · 50 Sonic Crystal Fossil · 69 ritual + Pigeon Fossil [Community] |
+| Door stays shut at 69 | Leave, rest at a Crystal Monument, come back — players report it opening on the return [Community] |
+
+Once the 69th skull opens the door, take the **Pigeon Fossil** on the old TV along the right-hand wall of the corridor beyond it — it is easy to walk past. [Community] The full area-by-area skull list and the door route are in the [Silver Skulls and All 8 Mementos guide](/guides/silver-skulls-and-mementos).
 
 ## The efficient order: 1, then 2, then 3, then 4
 

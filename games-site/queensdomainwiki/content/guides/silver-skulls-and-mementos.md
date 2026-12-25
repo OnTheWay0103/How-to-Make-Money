@@ -2,8 +2,8 @@
 title: "Queen's Domain Silver Skulls and All 8 Mementos"
 description: "All 69 Queen's Domain silver skull locations by area, all 8 Mementos and where to use the Memento Mirror, plus how both chains unlock endings 3 and 4."
 category: "Collectibles"
-version: "1.0"
-updated: "2026-12-23"
+version: "1.1"
+updated: "2026-12-26"
 date: "2026-12-05"
 keywords:
   - "queen's domain silver skull locations"
@@ -17,6 +17,11 @@ keywords:
   - "queens domain skull collector"
   - "queens domain strange voices"
   - "queens domain skull door"
+  - "pigeon fossil queens domain"
+  - "queens domain pigeon fossil"
+  - "queen's domain pigeon fossil"
+  - "queens domain skull charm"
+  - "queen's domain skull charm"
 related:
   - endings-and-achievements
   - map-and-treasure-rooms
@@ -48,11 +53,41 @@ sources:
     url: "https://queensdomain.wikitactics.com/npcs/strange-voices"
     date: "2026-12-23 (fetched)"
     text: "Calls the hand-in NPC the Strange Voices, 'Voices behind a door' in the Petrified Garden, about 257 m from the Stone Hut Crystal Monument; quotes 'Bring usssss Silver Etched Skulls'; says every skull carried is handed over and counted, with rewards at 10, 20, 30, 40, 50 and 69; tying the interaction to the achievement The Call From Beyond; Queen's Domain ships no skull tracker."
+  - tier: "Community"
+    title: "Output Lag - Queen's Domain Fossils: Fish, Flying Mushroom, Pigeon"
+    url: "https://outputlag.com/guides/queens-domain-fossil-locations/"
+    date: "2026-12-26 (fetched; page updated 2026-12-09, verified on patch 1.01.07)"
+    text: "The Pigeon Fossil sits on an old TV on the right-hand wall of the hallway behind the Strange Voices door (which opens only once all 69 silver skulls are handed in); it is a reusable use item kept in the bag, 'Teleports you to any Crystal Monument you have visited, as often as you like', superior to the Wing Stone (which only reaches Wing Altars); no equipping needed, use it from the item menu; PS5 players reported crashes on first use, so save first. Also lists the four fossil accessories: Fossilized Fish (20 skulls; +25 Luck and +15% to every status resistance), Flying Mushroom Fossil (30 skulls; jump then hold Jump mid-air, ~34-second recharge, unlocks 15 skulls), Fossilized Anemone (40 skulls; no damage from dangerous water or pits), Sonic Crystal Fossil (50 skulls; doubles movement speed)."
+  - tier: "Community"
+    title: "Queen's Domain Database - Pigeon Fossil"
+    url: "https://queensdomaindatabase.com/items/pigeon-fossil/"
+    date: "2026-12-26 (fetched)"
+    text: "Lists the Pigeon Fossil as a consumable (not an accessory), pickup 'Lying in the world Final Zone'; effect 'Opens a travel menu for Crystal Monuments', 'Not used up: you can use it again and again'. Flags one thing as not confirmed: which Crystal Monuments the menu lists. In-game flavor text: 'The fossil of a creature that long ago walked the streets of a grand city'; 'Holding it in your hand brings a strange A/V image into your mind.'"
+  - tier: "Community"
+    title: "GameHandbooks - Queen's Domain Petrified Garden and Silver Skull Ritual"
+    url: "https://gamehandbooks.com/queens-domain/guides/silver-skulls/"
+    date: "2026-12-26 (fetched; page updated 2026-11-19, version 1.01.07)"
+    text: "Reward milestones: 10 Ancient Stone Duck Figurine (adds collectible-marking charms to Umbada's shop), 20 Fossilized Fish, 30 Flying Mushroom Fossil ('a short upward float'), 40 Fossilized Anemone, 50 Sonic Crystal Fossil, 69 ritual access plus the Pigeon Fossil. Says the Pigeon Fossil is taken from a television along the right wall of the hallway past the skull door after the 69-skull cutscene; no separate boss fight. PS5 crash reports dated 12-13 November 2026, 'save at a Crystal Monument before using'. Notes one player says 67 skulls were enough while every guide gives 69."
+  - tier: "Community"
+    title: "Queen's Domain Database - Skull Charm"
+    url: "https://queensdomaindatabase.com/items/skull-charm/"
+    date: "2026-12-26 (fetched)"
+    text: "Key item (Keys). Flavor text: 'A charm that can be attached to the Mask of Second Sight.' and 'It will help you find Strange Silver Etched Skulls.' Vendor: Trader Umbada at Umbada's Trading Outpost on Umbada's Islet; price 20 Ancient Coins; conditions: the outpost must reach level 4 and you must own the Mask of Second Sight."
+  - tier: "Community"
+    title: "Queen's Domain WikiTactics - Shops"
+    url: "https://queensdomain.wikitactics.com/shops"
+    date: "2026-12-26 (fetched)"
+    text: "Lists the Skull Charm under Umbada's Tier 4 stock: key item, 20 Ancient Coins, one in stock; condition 'Listed while you carry Mask of Second Sight'. Umbada sells 74 items across 5 stock tiers; the tier 4 opener is the Ancient Stone Duck Figurine, 'reward from Strange Voices for 10 Silver Skulls'; the Stone Duck Figurine (Shrine Guardian reward) opens the shop button at Crystal Monuments."
+  - tier: "Community"
+    title: "QueensDomainGuide - Save and Fast Travel"
+    url: "https://queensdomainguide.wiki/guides/save-and-fast-travel/"
+    date: "2026-12-26 (fetched; page updated 2026-12-20)"
+    text: "Fast-travel reference used for the comparison table: Wing Altars are discovered waypoints, 'generally one altar per zone'; a Wing Stone Fragment is a one-use travel from anywhere to any discovered Wing Altar; the Wing Stone is the reusable version found in the hidden Petrified Garden; a Travel Crystal Fragment is a consumable from world crates that 'teleports you to the last Crystal Monument you used'; Crystal Monuments are save points, not a teleport network, and only they write checkpoints."
   - tier: "Editorial"
     title: "Route order, checklist and FAQ"
     url: "https://queensdomainwiki.vercel.app/guides/silver-skulls-and-mementos"
     date: "2026-12-05"
-    text: "The recommended order, the pre-flight sweep and the FAQ answers are our synthesis of the two community sources. They are practical advice, not developer statements, and the counts remain community-reported."
+    text: "The recommended order, the pre-flight sweep and the FAQ answers are our synthesis of the two community sources. They are practical advice, not developer statements, and the counts remain community-reported. The Pigeon Fossil section and fast-travel comparison table were added 2026-12-26 from the Output Lag, Queen's Domain Database, GameHandbooks and QueensDomainGuide pages listed above."
 ---
 
 # Queen's Domain Silver Skulls and All 8 Mementos
@@ -90,9 +125,46 @@ Hand in at 10 for the charm and at 30 for flight. Do not wait for 69. A large ba
 | 30 | Flying Mushroom Fossil | Accessory that lets you propel yourself upward; required for the 15 flight skulls |
 | 40 | Fossilized Anemone | Accessory; the source says its exact effect is unconfirmed |
 | 50 | Sonic Crystal Fossil | Movement-speed accessory |
-| 69 | Skull ritual | Opens the way to the ritual Ending 4 needs |
+| 69 | Skull ritual | Opens the way to the ritual Ending 4 needs — and puts the Pigeon Fossil in reach |
 
-The Petrified Garden also holds the Pigeon Fossil, which teleports you to any crystal monument you have visited; it sits on a TV in the hallway on the way in. The Stone Hut crystal monument is the save point for the garden, and the skull door is roughly 250 meters from it (community-reported).
+The Stone Hut crystal monument is the save point for the garden, and the Skull Collector door is roughly 250 meters from it (community-reported). The Pigeon Fossil is the bonus that waits past the last hand-in — see the next section.
+
+### The Skull Charm: Where to Buy It and What It Marks
+
+The **skull charm** is a key item you attach to the Mask of Second Sight. Its in-game text reads: "A charm that can be attached to the Mask of Second Sight. It will help you find Strange Silver Etched Skulls." It marks nearby skulls as you explore; its range is limited, and guides single out the Endu Shrine roof skull as one that sits outside it. [Community]
+
+It is **not** a skull-hand-in reward itself — it is shop stock. Hand the 10-skull reward, the Ancient Stone Duck Figurine, to Umbada to open her fourth stock tier, then buy the charm from Umbada's Trading Outpost while carrying the Mask of Second Sight. [Community]
+
+| Skull charm detail | Answer |
+|---|---|
+| Type | Key item — attach to the Mask of Second Sight [Community] |
+| Sold by | Trader Umbada, Umbada's Trading Outpost on Umbada's Islet [Community] |
+| Price | 20 Ancient Coins [Community] |
+| Unlock | Outpost tier 4 — hand Umbada the Ancient Stone Duck Figurine (the 10-skull reward) [Community] |
+| Condition | Listed while you carry the Mask of Second Sight [Community] |
+| Effect | Helps you find Strange Silver Etched Skulls — marks skulls near you [Community] |
+| Limit | Short range; the Endu Shrine roof skull is outside it [Community] |
+
+## The Pigeon Fossil: Where It Is and How the Teleport Works
+
+The Pigeon Fossil is not one of the milestone rewards. It is the item you collect **after** the 69th skull opens the Strange Voices door: walk through the door and it sits on one of the old television screens along the **right-hand wall** of the corridor beyond. Most guides warn that it is easy to walk past, because the corridor's cables lead you straight on to the Ending 4 ritual. [Community]
+
+- **It is a use item, not an accessory.** You do not equip it; open the item menu and use it from your bag. [Community]
+- **It is never consumed.** Use it as often as you like; each use opens the same Crystal Monument travel list the monuments themselves offer. [Community]
+- **It reaches every Crystal Monument you have visited** — not just the Wing Altars the Wing Stone covers. That is what makes it the best fast-travel item in the game once the skull hunt is done. [Community]
+- **Save before your first use on PS5.** Players reported the game crashing when using it there (reports dated 12–13 November 2026). [Community]
+- **If the door will not open after the 69th skull,** leave the area, rest at a Crystal Monument and come back; several players reported the door opening on the return trip. [Community]
+
+One fan database still lists "which Crystal Monuments the menu shows" as unconfirmed and calls the item simply a reusable Crystal Monument travel item. [Community]
+
+| Fast-travel option | How you get it | Where it takes you | Reusable? |
+|---|---|---|---|
+| Crystal Monument menu | Rest at any Crystal Monument you have found | Saves, rests, and after the Shrine Guardian reward (Stone Duck Figurine) adds a Shop option that reaches Umbada's store [Community] | Always there |
+| Wing Altar | Discovered waypoints, generally one altar per zone | The other activated Wing Altars [Community] | Free, between altars only |
+| Wing Stone Fragment | A one-use travel item from anywhere | Any discovered Wing Altar [Community] | Single use |
+| Wing Stone | The reusable version, found in the hidden Petrified Garden [Community] | Any discovered Wing Altar [Community] | Unlimited |
+| Travel Crystal Fragment | Consumable found in world crates, e.g. the broken tilted tower on the Isle of Neasied route | The last Crystal Monument you used [Community] | Single use |
+| Pigeon Fossil | Hallway past the Strange Voices door, after all 69 skulls; on a TV at the right-hand wall | Any Crystal Monument you have visited [Community] | Unlimited |
 
 ## The Skull Collector: Where to Hand In Skulls
 
