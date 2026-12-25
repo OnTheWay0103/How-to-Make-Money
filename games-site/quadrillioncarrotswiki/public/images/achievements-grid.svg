@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots achievements difficulty bands</title>
+<desc id="d">32 Steam achievements grouped by global unlock rate: 90 to 100 percent includes first carrot and first zone clear; 70 to 89 percent includes mandrake, maze, portal; 40 to 69 percent includes great gate clear, character max, airstrike; 29 to 39 percent includes robot angry, all tools maxed, all figurines.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Achievement difficulty bands (global unlock %, Dec 25, 2026)</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="64" width="840" height="40" rx="8" fill="#0f766e"/><text x="40" y="90" fill="#ccfbf1">99–98%: first carrot · Skylight Field clear · buy a sales point · fountain</text>
+  <rect x="24" y="112" width="840" height="40" rx="8" fill="#166534"/><text x="40" y="138" fill="#dcfce7">94–77%: first figurine · first chest · first robot · mandrake · portal · Maze clear · robot types max</text>
+  <rect x="24" y="160" width="840" height="40" rx="8" fill="#1e40af"/><text x="40" y="186" fill="#dbeafe">75–50%: Cave clear · portal · final gate · Great Gate clear · half collection · character max · airstrike</text>
+  <rect x="24" y="208" width="840" height="40" rx="8" fill="#7c2d12"/><text x="40" y="234" fill="#ffedd5">44–40%: all tools · Carrot Dunk · all carrots sold</text>
+  <rect x="24" y="256" width="840" height="40" rx="8" fill="#374151"/><text x="40" y="282" fill="#e5e7eb">39–29%: robot angry · all tools maxed · all 10 figurines (rarest 29.2%)</text>
+</g>
+</svg>

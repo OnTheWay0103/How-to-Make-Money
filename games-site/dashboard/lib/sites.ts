@@ -771,4 +771,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571520786',
     gaId: 'G-M5PT98QPF4',
   },
+  {
+    name: 'Quadrillion Carrots Wiki',
+    propertyId: '571598217',
+    gaId: 'G-2YGSJ2MRXB',
+  },
 ];

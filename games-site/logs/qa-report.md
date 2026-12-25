@@ -416,3 +416,23 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
 - **虚构检查**：引文脚本逐字核对 22 条带引号片段对 12-25 抓取的 5 个来源页面 + News API JSON **命中 0 失配**；日期/作者/回复数逐条对上 —— GPU 帖 OP `19 December, 2026 @ 6:23:17 pm PST`（6 回复：GoldenSmack 12-21、Kain 12-21、SirensV 12-22、ShatteredPumpkin 12-22、Bloody Bubba 12-22、DjCesarWTF 12-24）、`craash pc`（9-12 时间戳，OP Magicapple + 1 回复 Mannyrue）、置顶 Guide（7-16，hermionekw）、Microsoft Q&A（9-14，`nvlddmkm.sys` / 0x113 / DDU 未解决 / MSI Stealth 14 Studio A13VF / RTX 4060）、8-04 黑屏帖（OP 8-04 10:38 pm PST，8 回复：Booty Warrior 8-15、starry dark 8-16 2400Mhz、Icy 8-29 CPU 过热、UnL1k3 9-07 80%、War Inc. 8-20/9-21）；**Steam News API 39 条全量扫描证实**：`gpu` 0 命中，`crash` 仅 5 条通用句（1.2 / 9-01 / 8-20 / 7-29 / 7-23），`restart`/`driver` 仅 2-23 demo 公告无关语境 → 「无公告点名 GPU 崩溃 / 蓝屏 / 驱动故障 / 整机重启」为真；1.2 gid `1851729137134092` / 2026-12-15 / 两句引文 / discord 链接逐字命中；store appdetails（Bun Muen / Kwalee / 22 Jul 2026 / GTX 1050 Ti+DX11 / GTX 1660 Ti+DX12）一致。未编造开发者回复或修复承诺；未确认项标 `[Unconfirmed]` / `[Community]` / `[Editorial]`。无竞品截图 / AI 假游戏画面（SVG 原创矢量）。
 - **需人工**：无（新增）。
 - 详报：`logs/qa-expand-shiftatmidnightwiki-2026-12-25.md`。
+
+---
+
+# QA Report — 2026-12-25 21:00 — BUILD quadrillioncarrotswiki (new site)
+
+> 模式：**quick**（子 Agent 执行，只报告未改站点/内容，未 commit）。**0 🔴 阻断 / 3 🟡 警告（2 内容小警告 + 1 模板文案残留）。**
+
+| 站点 | 任务 | 页面 | QA | 检查 |
+|---|---|---|---|---|
+| quadrillioncarrotswiki | 新建（8 篇 guide + /faq + /tier-list） | 8 篇：safe-code（1,600w）/ beginner（1,599w）/ great-gate-and-portal（1,600w）/ robots-and-propeller（1,430w）/ tools-and-upgrades（1,296w）/ collectibles-and-targets（1,220w）/ release-date-platforms-faq（1,283w）/ achievements（1,219w）；合计 11,247w；title 54–60 / desc 152–160 / 首段 49–57 词 / H1=1 / related 5–6 块状 / 每篇原创 SVG + ≥3 表（最大表 7–14 行）/ sources 3–4 Official（总 5–6） | ⚠️ PASS with warnings | residue 0 / lint 0 ERROR 0 WARN（--changed + 全站）/ keyword-coverage exit 0（P0 8/8 = 100%，P1 2/4 = 50%）/ seo-check --live exit 0（ERROR 0 / WARN 13 均 10-29 暂不处理项）/ check-dashboard-registry exit 0 / ad-slots exit 1（空 zone 预期）/ 线上 12 路由 + 8 SVG + sitemap/robots/GSC 文件 200，guide H1=1，sitemap 16 loc 含全部 8 guide / GA4 G-2YGSJ2MRXB（真 id） |
+
+- **虚构检查**：现抓 appdetails / News API（14 条）/ 成就页 JSON（32 条，hidden 0）/ 成就全局 API / 商店页 HTML（Very Positive 89% of 1,468）/ quadcarrots.wiki 10 页对照 8 篇 + 2 路由。32 条成就名/描述 32/32 一致、% 与 API 差 ≤0.1；safe code 机制（4 符号每存档随机、10 glyph、4 区蓝卖管、Field 编号 = 拨槽、Air Strike）逐条命中社区页；圣甲虫/Mandrake 22/7HP/7+15+7=29 stones/22 Souls、机器人 14/28/10 Propeller、升级 14 组 51 项 240,572 / 8 工具 21,110 / Carrot Price 四档、Hidden Pass 7,777 +15%、Forgotten Island 30,000、Elden Mandrake、PS5/$5.99/13 语言/单人等均对上；未确认项标 [Unconfirmed] / [Community]（引擎、PS5 价、demo 日期、Leaping Heights 映射、时长）。未发现 🔴 虚构或竞品逐段抄写；无竞品截图 / AI 假画面。
+- **🟡 警告（需 Builder 改，非阻断）**：
+  1. 模板文案残留：`quadrillioncarrotswiki/app/page.tsx:55-56`「Stuck on a boss or a system? / fight」、`app/about/page.tsx:28`「Bosses and challenges: fight structure」、`app/guides/page.tsx:10`「boss strategies」、`lib/metadata.ts:34`「Quadrillion Carrots boss guide」—— 本站无常规 boss 战。
+  2. `quadrillioncarrotswiki/content/guides/beginner-guide.md:97-98`：Inventory tier 1/2「5 → 15 / → 50 carrots」容量数未见源（价格 3/10 有源），建议标 [Community] 或删数字。
+  3. `quadrillioncarrotswiki/content/guides/tools-and-upgrades-guide.md`：Carrot Price 表含 0.45/30,000 终档，同页正文称 Day One Patch 已移除最后 Carrot Price 升级（社区表同样并列），建议加一句提示。
+  4. `quadrillioncarrotswiki/app/page.tsx:12` 注释里残留 `// TODO(per site)`（非正文占位符，lint 不打，不阻断）。
+- **需人工**：飞书「站点台账(人工)2026-12」填 `quadrillioncarrotswiki` 两个广告位（zones 空，ad-slots exit 1 预期）；GSC 属性未建/未验证（验证文件 `google12f8715471cef7b7.html` 在线 200）；`public/icon.png` 仍模板图标；STATS 未跑 update-stats；dashboard 线上生效待确认；P1 候选 2 个未建（patch-notes-history / hidden-pass-and-secrets）。
+- 详报：`logs/qa-build-quadrillioncarrotswiki-2026-12-25.md`。
+- **主 Agent 处置（21:45）**：警告 2 已修（`beginner-guide.md:97-98` 容量数改标 [Community] 且 tier 2 不再写无源 50 → 写「full track 5→1,000」）；警告 3 已修（`tools-and-upgrades-guide.md` Carrot Price 段加「社区数据采于 Day One Patch 前 [Community]」）；两者已 rebuild + 重部署（deploy-log `2026-12-25T21:4x ok`），线上复验命中。警告 1（模板文案 boss 措辞）与警告 4（注释 TODO）为非阻断遗留，记入下轮清理。

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-25",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "gpu-crash-pc-restart-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/gpu-crash-pc-restart-guide",
+      "verify": "200",
+      "commit": "017514ee",
+      "words": 1508
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "molten-pit-stage-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/molten-pit-stage-guide",
+      "verify": "200",
+      "commit": "017514ee",
+      "words": 1257
+    },
+    {
+      "site": "quadrillioncarrotswiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "safe-code-guide",
+        "beginner-guide",
+        "great-gate-and-portal-guide",
+        "robots-and-propeller-guide",
+        "tools-and-upgrades-guide",
+        "collectibles-and-targets-guide",
+        "release-date-platforms-faq",
+        "achievements-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://quadrillioncarrotswiki.vercel.app",
+      "verify": "200",
+      "commit": "pending",
+      "words": 11247
+    }
+  ]
+}

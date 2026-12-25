@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots release and update timeline</title>
+<desc id="d">Timeline of announcements: demo and wishlist milestones October to November 2026, Steam Deck and Steam Machine verified November 30, launch December 3 on Steam and PS5, day one patch December 4, free expansion with new island and alternate ending December 12, and the December 18 update with FSR and robot fixes.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Quadrillion Carrots release timeline (Steam News, 2026)</text>
+<line x1="40" y1="170" x2="860" y2="170" stroke="#484f58" stroke-width="3"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="12">
+  <circle cx="80" cy="170" r="7" fill="#58a6ff"/><text x="52" y="150" fill="#e6edf3">Oct 19–23</text><text x="44" y="200" fill="#8b949e">demo + localized demo</text>
+  <circle cx="230" cy="170" r="7" fill="#58a6ff"/><text x="200" y="150" fill="#e6edf3">Oct 28</text><text x="188" y="200" fill="#8b949e">Dec 3 date: Steam + PS5</text>
+  <circle cx="390" cy="170" r="7" fill="#58a6ff"/><text x="366" y="150" fill="#e6edf3">Nov 30</text><text x="356" y="200" fill="#8b949e">Deck + Steam Machine</text>
+  <circle cx="530" cy="170" r="9" fill="#3fb950"/><text x="506" y="150" fill="#e6edf3">Dec 3</text><text x="500" y="200" fill="#8b949e">launch</text>
+  <circle cx="640" cy="170" r="7" fill="#d29922"/><text x="616" y="150" fill="#e6edf3">Dec 4</text><text x="612" y="200" fill="#8b949e">day one patch</text>
+  <circle cx="750" cy="170" r="7" fill="#a371f7"/><text x="726" y="150" fill="#e6edf3">Dec 12</text><text x="718" y="200" fill="#8b949e">free expansion</text>
+  <circle cx="860" cy="170" r="7" fill="#f0883e"/><text x="836" y="150" fill="#e6edf3">Dec 18</text><text x="826" y="200" fill="#8b949e">FSR + robot fixes</text>
+  <text x="40" y="250" fill="#8b949e">Price: $5.99 USD on Steam (checked Dec 25, 2026) · 32 Steam achievements · Very Positive 89% (1,468 English-language reviews)</text>
+</g>
+</svg>

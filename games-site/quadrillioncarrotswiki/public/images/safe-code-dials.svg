@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots Barn safe code flow</title>
+<desc id="d">How the 4-symbol Barn safe code works: each of four zones has one blue selling pipe with an engraved glyph, the field number beside the pipe sets the dial slot from left to right, and dialling the four symbols opens the safe for the Air Strike tool.</desc>
+<rect width="900" height="340" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Barn safe: read 4 symbols on blue selling pipes, dial them left to right</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="70" width="160" height="66" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="98" fill="#e6edf3">Terraced Hills</text><text x="42" y="118" fill="#8b949e">engraved pipe + Field no.</text>
+  <rect x="24" y="146" width="160" height="66" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="174" fill="#e6edf3">The Clearing</text><text x="42" y="194" fill="#8b949e">engraved pipe + Field no.</text>
+  <rect x="24" y="222" width="160" height="66" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="250" fill="#e6edf3">The Maze</text><text x="42" y="270" fill="#8b949e">engraved pipe + Field no.</text>
+  <rect x="24" y="298" width="160" height="0" fill="none"/>
+  <rect x="200" y="146" width="150" height="66" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="218" y="174" fill="#e6edf3">The Mesas</text><text x="218" y="194" fill="#8b949e">engraved pipe + Field no.</text>
+  <rect x="390" y="70" width="200" height="170" rx="10" fill="#161b22" stroke="#d29922"/><text x="408" y="100" fill="#e6edf3">Field 1 → dial 1</text><text x="408" y="130" fill="#e6edf3">Field 2 → dial 2</text><text x="408" y="160" fill="#e6edf3">Field 3 → dial 3</text><text x="408" y="190" fill="#e6edf3">Field 4 → dial 4</text><text x="408" y="222" fill="#8b949e">field no. = slot order</text>
+  <rect x="630" y="70" width="240" height="80" rx="10" fill="#161b22" stroke="#3fb950"/><text x="648" y="100" fill="#e6edf3">Barn safe: 4 dials</text><text x="648" y="122" fill="#8b949e">10 glyphs, repeats allowed</text><text x="648" y="142" fill="#8b949e">code is rolled per save file</text>
+  <rect x="630" y="166" width="240" height="60" rx="10" fill="#161b22" stroke="#3fb950"/><text x="648" y="192" fill="#e6edf3">Reward: Air Strike tool</text><text x="648" y="214" fill="#8b949e">then upgrade it for Cleanup Crew</text>
+  <path d="M184 103 L390 103 M184 179 L390 155 M184 255 L390 200 M350 179 L390 179" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M590 155 L630 110 M590 170 L630 196" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="390" y="300" fill="#8b949e" font-size="12">No universal code exists: other players' combinations will not open your safe.</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

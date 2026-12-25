@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots portal and Great Gate path</title>
+<desc id="d">Path diagram: catchment mandrakes in the zones, activate seven teleport stones around the Barn portal to open the way to The Great Gate, activate fifteen chain stones with the Great Gate mandrakes to open the final gate, then reach the ending or the alternate ending.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">From Mandrakes to the final gate</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="80" width="170" height="76" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="110" fill="#e6edf3">Catch Mandrakes</text><text x="42" y="130" fill="#8b949e">12 spawn spots, 22 total</text><text x="42" y="148" fill="#8b949e">7 in mainland + Cave</text>
+  <rect x="230" y="80" width="180" height="76" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="248" y="110" fill="#e6edf3">Barn portal ring</text><text x="248" y="130" fill="#8b949e">7 teleport stones</text><text x="248" y="148" fill="#8b949e">→ portal opens</text>
+  <rect x="446" y="80" width="180" height="76" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="464" y="110" fill="#e6edf3">The Great Gate</text><text x="464" y="130" fill="#8b949e">15 Mandrakes, 15 chain stones</text><text x="464" y="148" fill="#8b949e">+ Boomerang pickup</text>
+  <rect x="662" y="80" width="214" height="76" rx="10" fill="#161b22" stroke="#3fb950"/><text x="680" y="110" fill="#e6edf3">Final gate opens</text><text x="680" y="130" fill="#8b949e">ending scene: drink juice</text><text x="680" y="148" fill="#8b949e">→ New Game+ unlocked</text>
+  <rect x="230" y="210" width="396" height="66" rx="10" fill="#161b22" stroke="#d29922"/><text x="248" y="238" fill="#e6edf3">Carrot Souls: 22 from all 22 Mandrakes</text><text x="248" y="258" fill="#8b949e">8 tool ultimates cost 1 / 2 / 2 / 3 / 3 / 3 / 4 / 4</text>
+  <rect x="662" y="210" width="214" height="66" rx="10" fill="#161b22" stroke="#d29922"/><text x="680" y="238" fill="#e6edf3">Alternate ending</text><text x="680" y="258" fill="#8b949e">sell 100% incl. Forgotten Island</text>
+  <path d="M194 118 L230 118 M410 118 L446 118 M626 118 L662 118" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M109 156 L109 243 L230 243" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M536 156 L536 210" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M626 243 L662 243" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

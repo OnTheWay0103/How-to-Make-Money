@@ -2481,6 +2481,27 @@
       "pipeline": "daily-scan 12-24 C Hela: of Mice & Magic appid 3161310 (D+22, 668 reviews, 75 indep / 25 guide) -> SERP P=2 (probe helaofmicemagic.wiki 301 / .wiki.gg 401 / wikit.com 000 unreadable; helaofmicemagics.wiki 32 URLs thick + helawalkthrough.com 88 URLs thick; no Fextralife/Game8/Fandom hub) -> 8 P0 guides + /faq (15 Q&As) + /tier-list -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 (x2) -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
       "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table + original SVG; 8 guides 10,490 words; ad zones + GSC property pending human ledger; lifecycle script 未核 -> 实测长期候选 (co-op/online 4P, 2 patches in 22d, open-world, ability/recipe depth)",
       "ga4": "G-M5PT98QPF4"
+    },
+    {
+      "game": "Quadrillion Carrots",
+      "date": "2026-12-25",
+      "genre": "First-person incremental carrot harvester (TryMyGames / Own It Interactive; Steam 2026-12-03, 1,468 English reviews 89% Very Positive, 176 indep / 69 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 12-25 21:00 C pool #1; appid 5152560; D+21; 1,446 reviews; 176 indep / 69 guide; P_probe=1, SERP P_eff=1; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11247,
+      "deployed": true,
+      "url": "https://quadrillioncarrotswiki.vercel.app",
+      "pipeline": "daily-scan 12-25 21:00 C Quadrillion Carrots appid 5152560 (D+21, 1,446 reviews, 176 indep / 69 guide) -> P_eff=1 (probe quadrillioncarrotswiki.com 56 URLs thick; competitors quadcarrots.wiki / quadrillioncarrotswiki.wiki / whisperofthehouse.com) -> 8 P0 guides (safe-code, beginner, great-gate-and-portal, robots-and-propeller, tools-and-upgrades, collectibles-and-targets, release-date-platforms-faq, achievements) + /faq (15 Q&As) + /tier-list (5 tiers + sources) -> pnpm build exit 0 (21 pages) -> seo local exit 0 -> deploy HTTP 200 -> seo live exit 0 -> dashboard registry exit 0 -> keyword-coverage P0 8/8 100%",
+      "qa": "QA quick PASS: 0 blocker; no template residue, no ca-pub; every guide has Official source + >=5-row data table + original SVG; 8 guides 11,247 words (1,210-1,600); ad zones + GSC property pending human ledger; PS5 price / engine / Leaping Heights mapping marked community or [Unconfirmed]",
+      "ga4": "G-2YGSJ2MRXB",
+      "issues": [
+        "Ad zones global/guide pending human ledger fill (check-ad-slots exit 1 expected)",
+        "GSC property pending (verification file live 200)",
+        "Quadrillion Carrots safe code is an in-game per-save puzzle, not a redeem code: --no-codes build, safe-code page typed codes, no codes page"
+      ],
+      "lessons": "2026-12-25 quadrillioncarrotswiki: 8 guides 11,247 words. Official Steam data sparse (store page names tools only); community datamining (quadcarrots.wiki) supplies costs/spawns labelled [Community]; achievement global % taken from API 2026-12-25, never from community pages (stale). Python regexes on content files do not edit .tsx with JSX braces."
     }
   ],
   "knownIssues": [

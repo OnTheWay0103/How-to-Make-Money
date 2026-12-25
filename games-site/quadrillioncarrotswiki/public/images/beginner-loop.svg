@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">The Quadrillion Carrots first-hour loop</title>
+<desc id="d">Opening loop: clear the 200-carrot Skylight Field, take the key to the Barn, buy Hold to Pull and the Pitchfork, repair a first robot, then unlock mainland zones in any order and return to the Barn for tools.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">The first-hour loop: pull → sell → buy → automate → unlock next zone</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="122" fill="#e6edf3">Skylight Field</text><text x="42" y="142" fill="#8b949e">200 carrots → key</text>
+  <rect x="205" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="223" y="122" fill="#e6edf3">Barn hub</text><text x="223" y="142" fill="#8b949e">tools, chests, safe</text>
+  <rect x="386" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="404" y="122" fill="#e6edf3">First buys</text><text x="404" y="142" fill="#8b949e">Hold to Pull 1 coin</text>
+  <rect x="567" y="90" width="150" height="70" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="585" y="122" fill="#e6edf3">Pitchfork</text><text x="585" y="142" fill="#8b949e">333 coins, area dig</text>
+  <rect x="750" y="90" width="126" height="70" rx="10" fill="#161b22" stroke="#3fb950"/><text x="768" y="122" fill="#e6edf3">First robot</text><text x="768" y="142" fill="#8b949e">450 coins Collector</text>
+  <rect x="250" y="210" width="400" height="56" rx="10" fill="#161b22" stroke="#d29922"/><text x="272" y="234" fill="#e6edf3">Mainland zones: any order from the Barn</text><text x="272" y="252" fill="#8b949e">Terraced Hills · The Clearing · The Maze · The Mesas</text>
+  <path d="M174 125 L205 125 M355 125 L386 125 M536 125 L567 125 M717 125 L750 125" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M813 160 Q813 240 650 238" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+  <path d="M250 238 Q100 238 99 163" stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

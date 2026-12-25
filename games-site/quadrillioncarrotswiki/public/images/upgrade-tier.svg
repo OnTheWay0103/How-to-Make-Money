@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots upgrade priority tiers</title>
+<desc id="d">Editorial upgrade priority chart: S tier Hold to Pull, Pitchfork and first Collector; A tier Carrot Price, Inventory boxing and second robot types; B tier Rake, Carrot Vision, larger tools; C tier Grenade Launcher, Vacuum and Turbo Motor; D tier Fountain and completion-only tracks.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Upgrade priority: what to buy first (editorial)</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="64" width="60" height="42" rx="8" fill="#0f766e"/><text x="46" y="91" fill="#ccfbf1" font-weight="700">S</text><text x="100" y="90" fill="#e6edf3">Hold to Pull (1) · Pitchfork (333) · First Collector (450)</text>
+  <rect x="24" y="114" width="60" height="42" rx="8" fill="#166534"/><text x="46" y="141" fill="#dcfce7" font-weight="700">A</text><text x="100" y="140" fill="#e6edf3">Carrot Price tier 1 (1,500) · Inventory → auto-box · Sprint · Jump</text>
+  <rect x="24" y="164" width="60" height="42" rx="8" fill="#1e40af"/><text x="46" y="191" fill="#dbeafe" font-weight="700">B</text><text x="100" y="190" fill="#e6edf3">Rake (777) · Carrot Vision · Plucker/Hauler upgrades</text>
+  <rect x="24" y="214" width="60" height="42" rx="8" fill="#7c2d12"/><text x="46" y="241" fill="#ffedd5" font-weight="700">C</text><text x="100" y="240" fill="#e6edf3">Grenade Launcher (9,000) · Carrot Vacuum + Turbo Motor</text>
+  <rect x="24" y="264" width="60" height="42" rx="8" fill="#374151"/><text x="46" y="291" fill="#e5e7eb" font-weight="700">D</text><text x="100" y="290" fill="#e6edf3">Fountains · maxing every track (240,572 coins total)</text>
+</g>
+</svg>

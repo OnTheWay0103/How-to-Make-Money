@@ -133,6 +133,7 @@
 | 122 | 🆕 agameaboutdiggingaholetogetherwiki | ❓ | 8 | agameaboutdiggingaholetogetherwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 123 | 🆕 mudandbloodwiki | ❓ | 8 | mudandbloodwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 | 124 | 🆕 helaofmicemagicwiki | ❓ | 8 | helaofmicemagicwiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
+| 125 | 🆕 quadrillioncarrotswiki | ❓ | 8 | quadrillioncarrotswiki.vercel.app | ✅ | ✅ | ✅ | ⚠️ 新站点，需手动补全信息 |
 <!-- AUTO-END:overview-table -->
 
 ---
@@ -222,11 +223,11 @@
 <!-- AUTO-START:summary -->
 | 指标 | 数值 |
 |------|:--:|
-| **总站点数** | 124 |
-| **总攻略数** | 1789 |
-| **Vercel 部署** | 124/124 ✅ |
-| **GA4 已配置** | 124/124 |
-| **GSC 文件部署** | 124/124 ✅（账户级令牌，所有站共用同一文件） |
+| **总站点数** | 125 |
+| **总攻略数** | 1797 |
+| **Vercel 部署** | 125/125 ✅ |
+| **GA4 已配置** | 125/125 |
+| **GSC 文件部署** | 125/125 ✅（账户级令牌，所有站共用同一文件） |
 <!-- AUTO-END:summary -->
 
 | **Dashboard 注册** | 39/41（anomalypresidentwiki 本次已加入，PENDING；⚠️ doloctownwiki/sovereigntowerwiki 未注册 dashboard——预存在缺口，待主 Agent 补）；PENDING 待 GA4 Property 后补 propertyId：bombananawiki/crimsonmoonwiki/welcomeelderfieldwiki/fallentearwiki/anomalypresidentwiki |

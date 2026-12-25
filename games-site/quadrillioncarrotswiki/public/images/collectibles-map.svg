@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots collectibles and targets by zone</title>
+<desc id="d">Zone table diagram: 10 carrot figurines spread over Barn, Cave, Terraced Hills, The Clearing, The Maze, The Mesas, The Great Gate and outer borders; 25 targets across Barn, Cave, Terraced Hills, The Mesas, The Maze, The Great Gate and borders.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Where the figurines and targets sit</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="60" width="200" height="34" rx="6" fill="#161b22" stroke="#30363d"/><text x="36" y="82" fill="#8b949e">Zone</text>
+  <rect x="232" y="60" width="200" height="34" rx="6" fill="#161b22" stroke="#30363d"/><text x="244" y="82" fill="#8b949e">Figurines (10)</text>
+  <rect x="440" y="60" width="200" height="34" rx="6" fill="#161b22" stroke="#30363d"/><text x="452" y="82" fill="#8b949e">Targets (25)</text>
+  <rect x="648" y="60" width="228" height="34" rx="6" fill="#161b22" stroke="#30363d"/><text x="660" y="82" fill="#8b949e">Note</text>
+  <g fill="#e6edf3">
+  <text x="36" y="122">Barn</text><text x="244" y="122">1 (Chef)</text><text x="452" y="122">2</text><text x="660" y="122" fill="#8b949e">hub, safe, chests x3</text>
+  <text x="36" y="148">Cave</text><text x="244" y="148">1 (King)</text><text x="452" y="148">3</text><text x="660" y="148" fill="#8b949e">underground layer</text>
+  <text x="36" y="174">Terraced Hills</text><text x="244" y="174">1 (Goggles)</text><text x="452" y="174">1</text><text x="660" y="174" fill="#8b949e">plus border targets</text>
+  <text x="36" y="200">The Clearing</text><text x="244" y="200">1 (Ninja)</text><text x="452" y="200">0</text><text x="660" y="200" fill="#8b949e">targets outside zone</text>
+  <text x="36" y="226">The Maze</text><text x="244" y="226">1 (Knight)</text><text x="452" y="226">3</text><text x="660" y="226" fill="#8b949e">maze centre robots</text>
+  <text x="36" y="252">The Mesas</text><text x="244" y="252">1 (Detective)</text><text x="452" y="252">2</text><text x="660" y="252" fill="#8b949e">southern beach figurine</text>
+  <text x="36" y="278">The Great Gate</text><text x="244" y="278">1 (Astronaut)</text><text x="452" y="278">3</text><text x="660" y="278" fill="#8b949e">portal zone</text>
+  <text x="36" y="304">Outside named zones</text><text x="244" y="304">3 (Witch, Cowboy, Pirate)</text><text x="452" y="304">11</text><text x="660" y="304" fill="#8b949e">Hidden Pass, beach, bridge</text>
+  </g>
+</g>
+</svg>

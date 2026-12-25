@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Quadrillion Carrots robot workflow</title>
+<desc id="d">The three helper robot classes in order: Plucker pulls planted carrots from the soil, Collector gathers loose carrots and packs boxes, Hauler carries boxes to the nearest sell point; the Beacon can summon robots to one spot.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Robot workflow: Plucker → Collector → Hauler → sell point</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="90" width="170" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="42" y="120" fill="#e6edf3">Plucker</text><text x="42" y="140" fill="#8b949e">pulls planted carrots</text><text x="42" y="158" fill="#8b949e">450 → 5,000 coins</text>
+  <rect x="230" y="90" width="170" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="248" y="120" fill="#e6edf3">Collector</text><text x="248" y="140" fill="#8b949e">collects loose carrots</text><text x="248" y="158" fill="#8b949e">450 → 7,500 coins</text>
+  <rect x="436" y="90" width="170" height="80" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="454" y="120" fill="#e6edf3">Hauler</text><text x="454" y="140" fill="#8b949e">carries packed boxes</text><text x="454" y="158" fill="#8b949e">1,000 → 3,000 coins</text>
+  <rect x="642" y="90" width="234" height="80" rx="10" fill="#161b22" stroke="#3fb950"/><text x="660" y="120" fill="#e6edf3">Sell point</text><text x="660" y="140" fill="#8b949e">nearest by travel distance (12-12)</text><text x="660" y="158" fill="#8b949e">30 s auto-pull when opened</text>
+  <rect x="230" y="210" width="376" height="60" rx="10" fill="#161b22" stroke="#d29922"/><text x="248" y="236" fill="#e6edf3">Beacon (5,000 coins)</text><text x="248" y="256" fill="#8b949e">summons active robots; Number of Robots 2 → 14</text>
+  <path d="M194 130 L230 130 M400 130 L436 130 M606 130 L642 130" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M418 210 L418 170" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="24" y="250" fill="#8b949e" font-size="12">First run: 14 robots (6 Collector, 5 Plucker, 3 Hauler)</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>
