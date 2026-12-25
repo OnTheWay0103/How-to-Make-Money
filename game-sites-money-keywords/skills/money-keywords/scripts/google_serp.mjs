@@ -17,8 +17,12 @@ if (!queries.length || !outPath) {
   process.exit(2);
 }
 
-const task = await taskSpace(config.taskSpace || 'google-serp');
-const page = await task.newPage();
+// ego-browser 0.6.5: taskSpace()/newPage() 不存在，改用 createTaskSpace() 或 useTaskSpace() + task.page("p1")
+const spaceName = config.taskSpace || 'google-serp';
+const task = typeof useTaskSpace === 'function'
+  ? await useTaskSpace(spaceName).catch(() => createTaskSpace(spaceName))
+  : await createTaskSpace(spaceName);
+const page = task.page('p1');
 const results = {};
 
 for (const q of queries) {
