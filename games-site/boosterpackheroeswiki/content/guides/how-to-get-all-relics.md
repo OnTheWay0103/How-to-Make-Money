@@ -2,9 +2,9 @@
 title: "How to Get All Relics in Booster Pack Heroes"
 description: "Get all 40 Booster Pack Heroes relics: the four skill-tree purchases, quest relic packs, shop jackpot farming, and how to finish Museum Curator."
 category: "Guides"
-version: "1.0.35"
-updated: "2026-12-07"
-keywords: ["booster pack heroes how to get all relics", "booster pack heroes how to farm relics", "booster pack heroes unlock all relics", "booster pack heroes discover every relic", "booster pack heroes all relics"]
+version: "1.1"
+updated: "2026-12-26"
+keywords: ["booster pack heroes how to get all relics", "booster pack heroes how to farm relics", "booster pack heroes unlock all relics", "booster pack heroes discover every relic", "booster pack heroes all relics", "booster pack heroes last relic", "booster pack heroes missing relic", "booster pack heroes 39/39"]
 related:
   - relic-tier-list
   - best-relic-builds
@@ -19,6 +19,16 @@ sources:
     text: "Relic Packs come from skill-tree quests, Iron Legion rewards, and shop reroll jackpots; one jackpot per shop window; the Plane of Death has a 'Sacrifice 6 EPIC heroes' relic-pack quest — TposeGaming all-relics guide, fetched 2026-12-07"
   - tier: "Community"
     text: "Shop jackpot mechanics and patch 1.0.44's fix for a potentially unobtainable final relic come from Grindnstrat's relics guide, fetched 2026-12-07"
+  - tier: "Community"
+    title: "GameHandbooks — Booster Pack Heroes: Missing Last Relic (38/39)"
+    url: "https://gamehandbooks.com/booster-pack-heroes/guides/missing-relic/"
+    date: "2026-12-26 (accessed)"
+    text: "Covers the 38/39 stall and the 40-vs-39 discrepancy: launch material advertised 40 relics but Steam reports show 39/39, and 'neither number establishes the relic total for every build or platform'; a player found Shock Needle unclaimed in the upgrade tree; two separate saves linked the Plane of Death 'Sacrifice 6 EPIC heroes' quest to a missing relic; Portal Seal sits on a Rift-to-Plane-of-Frost branch between the Illusionist tree and the Defeat the Beast quest; patches — Steam 1.0.30D fixed the missing final relic-pack quest reward and Steam 1.0.52D added achievement checks on load and lets quests advance during chapter replays, itch.io 1.0.44 listed a fix for an unobtainable last relic on those downloads; if 39/39 with Museum Curator locked, update then load the same save before opening packs and file a bug report rather than resetting."
+  - tier: "Community"
+    title: "Gamerblurb — Booster Pack Heroes: How to Get All Relics"
+    url: "https://gamerblurb.com/articles/booster-pack-heroes-how-to-get-all-relics"
+    date: "2026-12-26 (accessed)"
+    text: "Confirms the four skill-tree direct purchases (Shock Needle, Echoing Bones, Automatic Ballista, Portal Seal), the Jackpot Relic loop (reported 25% relic chance per qualifying jackpot, one jackpot chance per shop trip), Museum Curator unlocking by discovering every relic rather than by beating the campaign, and that destroyed or sacrificed relics keep their discovery record."
 ---
 
 # How to Get All Relics in Booster Pack Heroes
@@ -111,6 +121,25 @@ The **Museum Curator** achievement requires you to **discover every relic**, not
 That said, slot pressure is real. If you destroy a relic you have not yet discovered, you may be delaying the achievement. The safe approach is to keep a relic long enough to register it in the collection, then destroy it for slots only after it is recorded.
 
 If you have "every relic discovered" but the achievement will not pop, update the game and restart. Patch 1.0.30D included achievement fixes, and the community reports that most missing unlocks resolve on the current build.
+
+## How to Get the Last Relic (39/39 and the "40 Relics" Question)
+
+If you are one relic short, the number you see may not match the number the launch announcement quotes. The launch material said **40 relics**, but Steam players report the in-game Relic page topping out at **39/39** — and some players say the counter arrived at 39/39 while **Museum Curator** still did not pop. [Community] Neither number by itself establishes the total for your build or platform, so use the **Discovered counter on the Relic page** as your source of truth, not the marketing number. [Community]
+
+The practical step order for a missing last relic:
+
+| Step | What to do | Why it is the first place to look |
+|---|---|---|
+| 1 | **Update the game** | 1.0.30D fixed a missing final relic-pack quest reward (the 38/39 stall); 1.0.52D added achievement checks on load and lets quests advance during chapter replays; an itch.io 1.0.44 listed a fix for an unobtainable last relic on those downloads [Community] |
+| 2 | **Recheck unclaimed rewards** in the current upgrade tree | One player found Shock Needle sitting unclaimed; a completed quest's reward is not auto-collected [Community] |
+| 3 | **Finish the easy-to-miss quest nodes** | Two separate saves linked the Plane of Death quest "Sacrifice 6 EPIC heroes" to a missing relic — it can be skipped if the boss dies first [Community] |
+| 4 | **Open one more relic pack** after the above | A pack returning Foilium instead of a relic usually means the random pool is exhausted — the missing entry is probably a tree/quest source, not a drop [Community] |
+| 5 | **Then farm Jackpot Relics** | Players report roughly a 25% relic chance per qualifying jackpot; several lingering relics came from this loop [Community] |
+
+Two more details from the same community reports:
+
+- **Portal Seal** was traced to a Rift-to-Plane-of-Frost branch in the last act, positioned between the Illusionist tree and the Defeat the Beast quest — check that it is bought rather than left in the tree. [Community]
+- **If Steam reads 39/39 but Museum Curator stays locked:** update first, then load the same save *before* opening further packs. Clearing the campaign alone will not pop it — the achievement needs discovering all relics. If it still stays locked, note your build and counter and file the in-game bug report (which can now attach save data). Do not reset your save as an early step — fixes differ by save. [Community]
 
 ## Relics You Can Skip Farming
 

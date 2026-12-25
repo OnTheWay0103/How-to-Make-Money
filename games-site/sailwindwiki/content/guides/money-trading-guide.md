@@ -2,8 +2,8 @@
 title: "Sailwind Money Guide: Missions, Trading, and Trade Routes"
 description: "How to make money in Sailwind: office missions, reputation gates, the dynamic trade economy, currency exchange, and profitable early trade routes."
 category: "Guides"
-version: "1.0"
-updated: "2026-12-20"
+version: "1.1"
+updated: "2026-12-26"
 date: "2026-12-06"
 keywords:
   - sailwind best way to make money
@@ -14,6 +14,7 @@ keywords:
   - sailwind how to get gold
   - sailwind gold lions fast
   - sailwind cargo
+  - sailwind trade winds
 related:
   - beginner-guide
   - ships-guide
@@ -30,8 +31,16 @@ sources:
     text: "Steam discussion 'The economy downwind' (read 2026-12-20): at Gold Rock City the exchange table above the mission book converts Al'Ankh lions into Gold Lions — roughly 4,000 Al'Ankh lions converts to more than 120 Gold Lions, and a Sanbuq costs 75 Gold Lions. Al'Ankh price gaps shrink to about 20 lions or less after ~80 days; recovery estimates range from 2–3 weeks away to ~75 days for a full map circuit; one reply disputes that leaving resets the market. Cross-region trade to Emerald and Aestrin is described as much more profitable; cargo suggestions include spices and silk; a box of hooks can yield more than 20 lions profit from fish, which spoil unless caught off the docks; one player mentions smuggling for roughly 30 Gold Lions without giving a method. https://steamcommunity.com/app/1764530/discussions/0/599638390296645119"
   - tier: "Community"
     text: "Ship prices in Gold Lions (read via search summary 2026-12-20): Sanbuq 75, Junk 88, Brig 110, Baghlah 260, Jong 333. https://sailwind.fandom.com/wiki/Category:Ships"
+  - tier: "Community"
+    text: "Steam discussion 'What's with this new wind engine?' (fetched 2026-12-26): regional prevailing winds — Emerald west-southwest, Al'Ankh northeast, Aestrin east-northeast; wind shifts randomly and the trade wind biases those shifts; apparent wind (boat speed shifting the felt angle) explains the 'wind follows me' feeling; advice to hold trimmed for the prevailing direction rather than re-tacking on a brief headwind. https://steamcommunity.com/app/1764530/discussions/0/597389143875566346"
+  - tier: "Community"
+    text: "Steam discussion 'I put the following in a cooking pot' (fetched 2026-12-26): 'there are tradewinds. they are mostly following the archipelagos clockwise, but on the aestrin - emerald leg the tradewinds are blowing back towards aestrin, and near the halfway mark they shift to blow to emerald.' https://steamcommunity.com/app/1764530/discussions/0/591813437999295524"
+  - tier: "Community"
+    text: "Sailwind Wiki 'Trade winds' page (read via search summary 2026-12-26; the wiki returns a Cloudflare challenge to direct fetch): wind direction changes at random intervals and inside a trade-wind region each change is nudged toward the regional direction; North region blows from 243.4° (WSW), West region from 225° (SW), South region from 63.4° (ENE); priority North > West > South; a dead zone east of −2° longitude and between 32–33°N where wind is fully random; practical tip to stay above 33° latitude for Gold Rock City → Emerald. https://sailwind.fandom.com/wiki/Trade_winds"
+  - tier: "Community"
+    text: "SailwindClimate mod (bryon82/SailwindClimate on GitHub, read 2026-12-26): replaces the base game's trade winds with seasonal ones generated from pressure systems, and adds purchasable ocean maps with wind barbs. https://github.com/bryon82/SailwindClimate"
   - tier: "Editorial"
-    text: "The route examples and profit ranges are player-reported. We do not present them as guaranteed returns."
+    text: "The route examples and profit ranges are player-reported. We do not present them as guaranteed returns. The trade winds section was added 2026-12-26 from the Steam wind-engine thread and the Sailwind Wiki Trade winds page."
 ---
 
 # Sailwind Money Guide: Missions, Trading, and Trade Routes
@@ -106,6 +115,29 @@ Community players report several reliable early loops. Treat these as starting p
 
 These are player-reported, not developer-published. Prices move, and a route that works in one patch can be mediocre in the next.
 
+## Sailwind Trade Winds: Which Way the Wind Blows in Each Region
+
+Sailwind's wind is not random across the whole map. The wind direction changes at random intervals, but inside a **trade-wind region** each change is nudged toward that region's prevailing direction — the community reference puts the weighting at around 25% — so the wind jitters around a bias instead of wandering freely. [Community] Routes that run with the wind are faster and safer than routes that fight it.
+
+Two community descriptions of those regions exist, and they are not written the same way:
+
+| Source | How it describes the trade winds |
+|---|---|
+| Sailwind Wiki, "Trade winds" | Three coordinate zones — **North** (north of 33°N) blows from **243.4° (WSW)**; **West** (west of −2° longitude) from **225° (SW)**; **South** (south of 32°N) from **63.4° (ENE)**. Overlaps resolve North > West > South, and the band east of −2° between 32–33°N is a dead zone where wind is fully random. [Community] |
+| Steam discussion, "What's with this new wind engine?" | By archipelago — **Emerald** west-southwest prevailing, **Al'Ankh** northeast, **Aestrin** east-northeast. [Community] |
+
+The two disagree on the exact headings for some regions (the wiki's South zone and the Steam thread's Al'Ankh are close, while the West zone and Emerald read differently), so treat the directions as **approximate and patch-sensitive** rather than a fixed compass table. What both sources agree on: each region is biased toward one prevailing direction.
+
+One leg has its own reported quirk: on the **Aestrin ↔ Emerald crossing**, players report the wind blows back toward Aestrin at first and then shifts to blow toward Emerald near the halfway mark. [Community]
+
+Three practical rules follow:
+
+1. **Plan the route around the wind, not just the distance.** A short upwind leg can take longer than a long downwind one — use the chart to judge distance but the wind to judge time. [Community] The community's clockwise "triangle run" (Al'Ankh → Aestrin → Emerald) is built on this.
+2. **Do not fight a temporary headwind.** Players report the wind drifts back toward the regional direction; hold your sails trimmed for the prevailing wind and wait it out instead of re-tacking constantly. A wind that seems to follow you is often *apparent wind* — your own boat speed shifts the felt angle. [Community]
+3. **The Aestrin ↔ Emerald crossing is the awkward one.** On that leg the prevailing wind reverses partway, so watch for the shift and re-trim rather than assuming one tack holds for the whole ocean crossing. [Community]
+
+The wind direction also changes at random intervals — the regional trade wind is a **bias** on those changes, not a guarantee, and storms can make the local wind erratic before and after they pass. [Community] If you install the Climate mod, the trade winds become seasonal instead of fixed. [Community]
+
 ## Cargo Selection and Ship Choice
 
 Your ship determines what trading strategy is available to you.
@@ -156,3 +188,5 @@ None of these mistakes is fatal on its own. The captains who go broke are usuall
 Official: [Sailwind store page](https://store.steampowered.com/app/1764530/Sailwind/), the [1.0 release announcement](https://steamcommunity.com/games/1764530/announcements/detail/1851095567583603), and the 0.39 patch notes, checked 2026-12-06.
 
 Community-reported: Sailwind Wiki [Sailwind Offices](https://sailwind.fandom.com/wiki/Sailwind_Offices), Steam discussion "Best way to earn gold?", and reddit route threads, checked 2026-12-06. Profit figures, route names and price behaviour are player-reported and change with patches and playthroughs.
+
+Trade winds section added 2026-12-26: Sailwind Wiki [Trade winds](https://sailwind.fandom.com/wiki/Trade_winds), Steam discussion "What's with this new wind engine?" (regional prevailing directions, apparent wind, tacking advice), the Steam cooking-pot thread (the Aestrin ↔ Emerald shift), and the [SailwindClimate](https://github.com/bryon82/SailwindClimate) mod page (seasonal trade winds).

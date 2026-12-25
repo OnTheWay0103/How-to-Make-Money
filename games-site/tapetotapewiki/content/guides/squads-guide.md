@@ -13,9 +13,10 @@ keywords:
   - "tape to tape benchwarmer boost"
   - "tape to tape bench slots"
   - "tape to tape bench development"
+  - "tape to tape bench bonus"
 category: "Core Systems"
-version: "1.0"
-updated: "2026-12-18"
+version: "1.1"
+updated: "2026-12-26"
 related:
   - beginner-guide
   - unlock-guide
@@ -49,6 +50,8 @@ sources:
     url: "https://dq7reimagined.com/tape-to-tape/benchwarmer-quests/"
     date: "2026-12-18 (accessed)"
     text: "Lists the eight single-run Benchwarmer quests and notes Comfy Cushion creates a Bench that gives a random Talent after every game; Boring Dude's eight-talent objective does not count an attribute boost as a Talent; Mark Bench must stay in the active lineup for every game."
+  - tier: "Editorial"
+    text: "The Bench Bonus FAQ table (added 2026-12-26) restates facts from the two community sources above — no new claims; Excellent Rectangle does not publish bench growth numbers."
 ---
 
 # Tape to Tape Squads Guide — All 19 Squads and How to Choose
@@ -172,6 +175,19 @@ Caveats worth knowing before you plan around it:
 - **Bench boost is not a Benchwarmer quest.** Benchwarmer quests are single-run objectives (for example Boring Dude's eight Talents); an attribute gain from a bench slot is not another Talent. [Community]
 - **The numbers are not official.** Excellent Rectangle does not publish a growth table, and the fan guide above says it is based on a release-period guide rather than a gameplay test. Treat the menu as the authority. [Community]
 - **Comfy Cushion changes the bench.** That relic creates a Bench that awards a random Talent after each game, according to community documentation — a separate effect from a slot's attribute reward. [Community]
+
+### Tape to Tape Bench Bonus: What You Get for Sitting a Player Out
+
+"Bench bonus" is the same thing as the benchwarmer boost above — the attribute or OVR increase you see after a reserve sits out a match. Players search it both ways, and the answer is identical: read the reward printed on each Bench slot in **Edit Lineup** before you assign anyone, because slots are not interchangeable. [Community]
+
+| What you might expect | What actually happens |
+|---|---|
+| A fixed bench bonus for every player | Each Bench slot has its own attached reward — read it on the slot [Community] |
+| The bonus is a Talent | No — it is an attribute or OVR increase; a Talent is a separate Benchwarmer-quest reward [Community] |
+| It works on any squad | Only squads with bench space have Bench slots; Oldschool removes the Bench [Community] |
+| The benched player still plays | No — the player sits out that match; the boost arrives afterwards [Community] |
+
+If you want a *Talent* from a bench, that is Comfy Cushion's separate effect, not the bench bonus. [Community]
 
 ## Squad-specific challenges and unlocks
 

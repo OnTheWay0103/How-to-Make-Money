@@ -4,6 +4,7 @@ description: "A Tape to Tape 1.0 beginner guide: how a run works, how to score w
 keywords:
   - "tape to tape beginner tips"
   - "tape to tape tips"
+  - "tape to tape tips and tricks"
   - "tape to tape tutorial"
   - "tape to tape guide"
   - "tape to tape how to play"
@@ -14,8 +15,8 @@ keywords:
   - "tape to tape scoring drought"
   - "how to score in tape to tape"
 category: "Beginner"
-version: "1.0"
-updated: "2026-12-18"
+version: "1.1"
+updated: "2026-12-26"
 related:
   - squads-guide
   - unlock-guide
@@ -54,6 +55,8 @@ sources:
     url: "https://steamcommunity.com/app/1566200/discussions/0/4331977981789676097/"
     date: "2026-12-18 (accessed)"
     text: "Community thread on scoring droughts: sweep to one side then pass across for a tap-in one-timer, change the shooting angle with passing or stickhandling, and use screens and low shots for rebounds. Calls rebounds the easiest way to score; notes long or slow one-timer passes are easier to save and suggests a pass-pass-one-timer sequence to move the goalie further out of position."
+  - tier: "Editorial"
+    text: "The 'Tape to Tape Tips and Tricks' table (added 2026-12-26) is a restatement of facts already sourced on this page and the squads guide — no new claims. The warning against pre-1.0 tier lists and the 'don't spread stops across themes' advice come from the 1.0 announcement and the map-stops section above."
 ---
 
 # Tape to Tape Beginner Guide — First Run Tips and Scoring
@@ -171,6 +174,27 @@ Tape to Tape has four difficulties: Rookie, Pro, Veteran and Nightmare. Nightmar
 For a first run, Rookie or Pro is the sensible choice. Because one loss ends the run, picking a difficulty above your comfort level mostly costs you the upgrades you would have earned by finishing more matches. Move up once you are winning consistently, not after a single lucky run.
 
 Expect to lose early runs. That is not wasted time: challenges completed during a failed run still count toward permanent unlocks, so a loss that finishes three challenges is worth more than a win that finishes none.
+
+## Tape to Tape Tips and Tricks
+
+Ten quick tips that apply to your first few runs, each anchored to a section of this guide or a community source. They assume the 1.0 build — Early Access advice (farming the old rubber currency, pre-rework relics) no longer applies. [Official][Community]
+
+| # | Tip | Why it works | Where it is covered |
+|---|---|---|---|
+| 1 | Do the **tutorial** once before your first campaign run | It teaches aiming at spots on the net and wind-up shots — the two inputs scoring depends on | [How to score](#how-to-score-the-one-timer-is-the-foundation) |
+| 2 | **Stop forcing shots.** Wait for a lane, rebound or one-timer | Goalies track the puck carrier, so repeated shots from the same angle get saved | [Can't Score?](#tape-to-tape-can-t-score-how-to-fix-a-scoring-drought) |
+| 3 | Build the **one-timer**: carry wide, wait for the goalie to square up, pass across, shoot on the catch | The pass crosses the goalie's face and the shot leaves the stick before the goalie slides over | [How to score](#how-to-score-the-one-timer-is-the-foundation) |
+| 4 | **Pick the squad before the talent** | Squads rewrite rules — Slapshot removes the wrist shot, Modern adds offsides — so a talent for a removed action is dead weight | [squads guide](/guides/squads-guide) |
+| 5 | Aim faceoffs at a teammate and press pass **as the puck drops** | Clean draws give you a set play; lost draws give the opponent first touch | [Faceoffs](#faceoffs-bodychecks-and-defence) |
+| 6 | Take **low shots for rebounds** when a goalie is hot | Rebounds are the easiest second chance — crash the net after a soft perimeter shot | [Can't Score?](#tape-to-tape-can-t-score-how-to-fix-a-scoring-drought) |
+| 7 | Balance **Accuracy with Shot Power** — power alone sails wide | Shot Power without Accuracy sends pucks wide or out of play | [Can't Score?](#tape-to-tape-can-t-score-how-to-fix-a-scoring-drought) |
+| 8 | **Fill the bench** — sit a reserve and read the slot's reward | A player in a Bench slot sits out and gains the attribute/OVR bonus printed on that slot | [squads guide](/guides/squads-guide) |
+| 9 | Don't play an **Elite match** with a thin lineup | An Elite loss ends the run; the reward is not worth a roster you are not sure of | [Five mistakes](#five-mistakes-that-end-runs-early) |
+| 10 | Remember **a lost run still counts** | Challenges finished during a failed run still unlock things permanently | [Difficulty and the first run](#difficulty-and-the-first-run) |
+
+Two things to avoid, because they are the most common traps: **copying an Early Access tier list** (the 1.0 announcement says relics and power-ups were reworked and rebalanced) and **spreading stops across themes** (pick speed and passing, or checking and size, or shooting and crit chances — and reinforce that one theme). [Official][Community]
+
+The [talents tier list](/guides/talents-tier-list) has a second, talent-focused tips list, and the [squads guide](/guides/squads-guide) covers each squad's rule changes. If you are already finishing runs, read the [boss guide](/guides/boss-guide) next.
 
 ## Five mistakes that end runs early
 
