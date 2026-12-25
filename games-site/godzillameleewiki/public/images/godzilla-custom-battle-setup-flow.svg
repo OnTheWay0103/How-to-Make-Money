@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered Custom Battle setup: how to add monsters and what mode you get</title>
+  <desc id="desc">A flowchart of the Custom Battle lobby. Step 1: add the monsters first — with one opponent the match defaults to 1v1. Step 2: add a third monster and the match switches to points-based Melee, which is the four-player free-for-all mode. Step 3: Melee and Destruction end on the clock, while a 1v1 stays best-of-three with no round or timer option. A note lists what the menu does and does not let you change.</desc>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="620" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="618" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="48" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="25" font-weight="700" fill="#f8fafc">Godzilla Melee Remastered — Custom Battle setup</text>
+  <text x="600" y="76" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" fill="#94a3b8">Add all the monsters first — the mode follows from how many are in the lobby · unofficial diagram</text>
+
+  <!-- Step 1 -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="112" width="340" height="210" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="62" cy="146" r="17" fill="#f59e0b"/>
+  <text x="62" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">1</text>
+  <text x="90" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Add the monsters first</text>
+  <text x="48" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Open Custom Battle and add a second</text>
+  <text x="48" y="212" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">fighter. With only two monsters the</text>
+  <text x="48" y="234" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">lobby shows just two choices: 1v1 and</text>
+  <text x="48" y="256" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Destruction. There is no Melee option</text>
+  <text x="48" y="278" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">yet — that is what confuses players.</text>
+  <text x="48" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">"When I look I only see 1v1 and destruction."</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="372" y1="217" x2="424" y2="217" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <g filter="url(#shadow)">
+    <rect x="432" y="112" width="360" height="210" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="3"/>
+  </g>
+  <circle cx="464" cy="146" r="17" fill="#38bdf8"/>
+  <text x="464" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#082f49">2</text>
+  <text x="492" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">Add a third monster → Melee</text>
+  <text x="450" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">Once a third fighter is added, Melee</text>
+  <text x="450" y="212" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">becomes the default and the only mode</text>
+  <text x="450" y="234" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">that can be played. Add three CPU</text>
+  <text x="450" y="256" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">monsters to get a four-monster free-</text>
+  <text x="450" y="278" font-family="system-ui, sans-serif" font-size="14" fill="#bae6fd">for-all.</text>
+  <text x="450" y="302" font-family="system-ui, sans-serif" font-size="13" fill="#7dd3fc">"Melee can only be done if there are more than 2 players."</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="794" y1="217" x2="846" y2="217" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <g filter="url(#shadow)">
+    <rect x="854" y="112" width="316" height="210" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  </g>
+  <circle cx="886" cy="146" r="17" fill="#22c55e"/>
+  <text x="886" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#052e16">3</text>
+  <text x="914" y="152" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#f8fafc">The match ends on the clock</text>
+  <text x="872" y="190" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">Melee is points-based: defeated</text>
+  <text x="872" y="212" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">monsters respawn, and the match</text>
+  <text x="872" y="234" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">runs until the timer expires. A 1v1</text>
+  <text x="872" y="256" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">is last-monster-standing, best of</text>
+  <text x="872" y="278" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">three rounds. Neither can be changed.</text>
+
+  <!-- Settings split -->
+  <rect x="30" y="350" width="555" height="200" rx="12" fill="#111c33" stroke="#22c55e" stroke-width="2"/>
+  <text x="52" y="384" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#86efac">What Custom Battle lets you set</text>
+  <text x="52" y="414" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• How many fighters: 1–4 locally, mixing human and CPU</text>
+  <text x="52" y="438" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• Mode that fits the count: 1v1, Melee (3–4) or Destruction</text>
+  <text x="52" y="462" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• Teams in a four-player Melee match</text>
+  <text x="52" y="486" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• Stage, forecast and weather; COM difficulty</text>
+  <text x="52" y="514" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Custom Destruction scores are not recorded on the high-score table.</text>
+
+  <rect x="615" y="350" width="555" height="200" rx="12" fill="#111c33" stroke="#f59e0b" stroke-width="2"/>
+  <text x="637" y="384" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#fcd34d">What the menu does NOT offer</text>
+  <text x="637" y="414" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• No round-count option — a 1v1 is always best of three</text>
+  <text x="637" y="438" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• No timer option — match length cannot be set or turned off</text>
+  <text x="637" y="462" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• No CPU-only match — player one must be a human</text>
+  <text x="637" y="486" font-family="system-ui, sans-serif" font-size="14" fill="#cbd5e1">• No cheat codes — Tournament Mode is a Settings toggle</text>
+  <text x="637" y="514" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Players report these options existed in the 2002 original.</text>
+
+  <text x="600" y="585" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#94a3b8">Sources: Steam General Discussions threads (Nov–Dec 2026); Toho Kingdom review and Atari/Pipeworks interview; Steams store feature list.</text>
+  <text x="600" y="605" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#64748b">Original explanatory diagram by godzillameleewiki — no game footage or screenshots used.</text>
+</svg>
