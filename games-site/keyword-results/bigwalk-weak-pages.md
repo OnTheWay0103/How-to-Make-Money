@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 2714 | 29 | 1.07% | 7.3 | 1.07% | 1.00 | big walk controls | — |
-| /guides/hidden-secrets-guide | 2686 | 40 | 1.49% | 8.8 | 1.07% | 1.39 | big walk gourd | — |
-| /guides/puzzles-guide | 948 | 8 | 0.84% | 24.4 | 0.00% | — | big walk puzzles | — |
-| /guides/beginner-guide | 754 | 1 | 0.13% | 19.5 | 0.35% | 0.38 | how to play big walk | 改 title/description |
-| / | 396 | 3 | 0.76% | 12.7 | 0.35% | 2.14 | big walk wiki | — |
-| /guides/island-exploration-guide | 292 | 1 | 0.34% | 15.7 | 0.35% | 0.97 | big walk island | — |
-| /guides/tools-guide | 283 | 1 | 0.35% | 13.9 | 0.35% | 1.00 | laser pointer vs walkie talkie | — |
-| /guides/how-long-to-beat | 241 | 0 | 0.00% | 8.2 | 1.07% | 0.00 | give an estimation | 改 title/description |
-| /faq | 158 | 0 | 0.00% | 32.6 | 0.00% | — | big walk faq | — |
-| /guides/walkthrough-guide | 134 | 0 | 0.00% | 25.2 | 0.00% | — | — | — |
-| /tier-list | 102 | 1 | 0.98% | 11.5 | 0.35% | 2.77 | big walk puzzle tier list | — |
+| /guides/controls-guide | 2811 | 28 | 1.00% | 7.2 | 1.00% | 1.00 | big walk controls | — |
+| /guides/hidden-secrets-guide | 2772 | 40 | 1.44% | 8.7 | 1.00% | 1.45 | big walk what happens if you lose a gourd | — |
+| /guides/puzzles-guide | 944 | 8 | 0.85% | 24.4 | 0.00% | — | big walk puzzles | — |
+| /guides/beginner-guide | 760 | 1 | 0.13% | 19.3 | 0.35% | 0.37 | how to play big walk | 改 title/description |
+| / | 388 | 3 | 0.77% | 12.6 | 0.35% | 2.20 | big walk wiki | — |
+| /guides/island-exploration-guide | 288 | 1 | 0.35% | 15.8 | 0.35% | 0.99 | big walk island | — |
+| /guides/tools-guide | 284 | 1 | 0.35% | 13.9 | 0.35% | 1.00 | laser pointer vs walkie talkie | — |
+| /guides/how-long-to-beat | 244 | 0 | 0.00% | 8.2 | 1.00% | 0.00 | give an estimation | 改 title/description |
+| /faq | 157 | 0 | 0.00% | 32.6 | 0.00% | — | big walk faq | — |
+| /guides/walkthrough-guide | 135 | 0 | 0.00% | 25.1 | 0.00% | — | — | — |
+| /tier-list | 103 | 1 | 0.97% | 11.4 | 0.35% | 2.76 | big walk puzzle tier list | — |
 
