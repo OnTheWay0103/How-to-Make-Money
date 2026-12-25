@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-24T14:02:57.085Z",
+  "updatedAt": "2026-12-25T13:02:45.403Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -665,11 +665,27 @@
     },
     "motocrossthegame": {
       "name": "Motocross The Game",
-      "note": "2026-12-24 21:00 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki (31 urls, created 2026-11-10 → new) + motocrossthegamewiki.wiki (41 urls, created 2026-11-16 → new) + motocrossthegame.fun (60 urls, dedicated hub appid 3188660, age unknown → new) + probe motocrossthegame.wiki (53 urls, age unknown → new) = 4 new-cohort sites merged to 1; no Fextralife/Game8/Fandom hub; probe 1 → P_eff=1",
-      "checkedAt": "2026-12-24T14:02:57.053Z",
-      "old": 0,
-      "new": 4,
-      "p": 1
+      "note": "2026-12-25 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki（guides/tracks/physics/setup，厚站）+ motocrossthegame.fun（ratings/license，厚站）+ motocrossthegamewiki.wiki（customization，薄站）；3 个独立专属站 → P_SERP=2.5，max(探测1,2.5)=2.5<3；撞名检查：词表全指向 Virtual MX Studios 的 motocross 模拟器，非通用词（mtg=游戏缩写，多站同款）→ 闸门3 过（攻略型 15 余量偏薄，主要 FAQ/发售日词）",
+      "checkedAt": "2026-12-25T13:02:45.403Z",
+      "p": 2.5
+    },
+    "cartomancy": {
+      "name": "cartomancy",
+      "note": "SERP 'Cartomancy game wiki' 无本作专属 hub：结果全是塔罗占卜/其他游戏（Mabinogi/Moonstone Island/Balatro/The Cartomancy Anthology）。撞名：150 独立词里绝大多数是 cartomancy 占卜词义（card meanings/spreads/hoodoo/PDF/books/5e/pathfinder/Destiny 2），指向 appid 3079730（Nu-Phyte RPG，2026-12-24 发售）的仅 cartomancy game/steam/rpg/anthology 等极少数 + tierlist 探针；攻略型 16 条同样虚高 → 闸门3 撞名不通过",
+      "checkedAt": "2026-12-25T13:02:37.566Z",
+      "p": 0.5
+    },
+    "quadrillioncarrots": {
+      "name": "quadrillioncarrots",
+      "note": "2026-12-25 WebSearch 'Quadrillion Carrots wiki': quadcarrots.wiki（data-mined 9 zones/39 fields + guides，厚站）+ quadrillioncarrotswiki.wiki（robots/goals/upgrades 多页，厚站）+ 探测 quadrillioncarrotswiki.com(56 urls, 厚)；三个独立专属站中 2 个属当前 cohort → P_SERP=2.5，max(探测1, 2.5)=2.5<3 可建",
+      "checkedAt": "2026-12-25T13:02:39.952Z",
+      "p": 2.5
+    },
+    "havencraft": {
+      "name": "havencraft",
+      "note": "2026-12-25 WebSearch 'HavenCraft wiki': indiegameswiki.com/wiki/havencraft（模板页，'No guides yet'，薄站 0.5）+ 探测 havencraft.wiki(37 urls, 厚)；gametruth 单篇 / 313veegaming 单篇 / MobyGames 非攻略站不计；另有同名 Minecraft SMP 服务器(hvnbd.net)不算游戏攻略站 → P_SERP=1.5，max(探测1,1.5)=1.5<3",
+      "checkedAt": "2026-12-25T13:02:39.982Z",
+      "p": 1.5
     }
   }
 }

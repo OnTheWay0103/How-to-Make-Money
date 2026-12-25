@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-23T13:51:18.755Z",
+  "updatedAt": "2026-12-25T13:02:39.920Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -221,6 +221,11 @@
       "name": "metalstorm",
       "reason": "2026-12-23 21:00 主 Agent 复核：闸门3不通过——词表错配。词库 keyword-results/metalstorm.md 来自 Starform 的免费手游/Epic 游戏 Metalstorm: Modern Air Combat (appid 1461423243, 2023 起)：全部 217 词是 codes/promo code (约40条)、best level N plane、mobile codes、android、best mods for f14 等 F2P 手游词；而闸门采词挂的 Steam appid 2453200 是 Starform 2026-12-16 才在 Steam 上线的同名 PC 版 (EA, 123 评测, 0 dev page news 同步)，Steam 版没有 redeem codes 体系且 aircraft 进度/角色不在官方资料中 → 词指向的不是可写实体。叠加闸门2: metalstorm.wiki.gg (wiki.gg 官方 wiki, KF-21 等机体页 200) + metalstorm.fandom.com + namu.wiki → P=3。不做建站",
       "rejectedAt": "2026-12-23T13:51:18.754Z"
+    },
+    "cartomancy": {
+      "name": "cartomancy",
+      "reason": "撞名：150 独立词绝大多数是占卜词义的 cartomancy（card meanings/spreads/hoodoo/PDF/books/5e/pathfinder/Destiny 2），指向 appid 3079730 的仅 cartomancy game/steam/rpg 等极少数；SERP 'Cartomancy game wiki' 无本作专属 hub → 闸门3 不通过",
+      "rejectedAt": "2026-12-25T13:02:39.920Z"
     }
   }
 }

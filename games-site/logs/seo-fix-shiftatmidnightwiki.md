@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-23
+# SEO 修复清单 — 2026-12-25
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
 ERROR 0 / WARN 81

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight GPU crash: does the whole PC restart, power down or show a BSOD?</title>
+  <desc id="desc">Triage diagram for whole-PC crashes reported in Shift At Midnight, checked 25 December 2026. First separate three symptoms: the PC powers down without warning, a blue screen appears and the PC restarts, or the game goes black while the PC stays on. The first two are whole-PC events reported in the 19 December 2026 Steam thread "Anyone experiencing GPU crashes?" and a 14 September 2026 Microsoft Q&amp;A report that names Shift At Midnight alongside a VIDEO_DXGKRNL_FATAL_ERROR blue screen. No official Steam announcement names a GPU crash or whole-PC restart fix.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="760" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: PC restarts, powers down or blue-screens?</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 25 December 2026 · Steam threads + Microsoft Q&amp;A + Steam announcements · three different symptoms</text>
+
+  <rect x="60" y="66" width="780" height="52" rx="12" class="box-warn"/>
+  <text x="450" y="89" text-anchor="middle" class="t h" font-size="13.5">"My whole PC crashes / restarts / powers down when I play Shift At Midnight"</text>
+  <text x="450" y="108" text-anchor="middle" class="t muted" font-size="11.5">No Steam announcement names a GPU crash or whole-PC restart. Patch notes only say "bug fixes and crash fixes" [Official]</text>
+
+  <line x1="450" y1="118" x2="450" y2="146" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="150" width="280" height="196" rx="12" class="box-step"/>
+  <text x="158" y="172" text-anchor="middle" class="t h" font-size="12.5">1. PC powers down, no warning</text>
+  <text x="158" y="196" text-anchor="middle" class="t muted" font-size="11">"my PC will power down without</text>
+  <text x="158" y="212" text-anchor="middle" class="t muted" font-size="11">warning. Only happens when this</text>
+  <text x="158" y="228" text-anchor="middle" class="t muted" font-size="11">game is running." (21 Dec 2026)</text>
+  <text x="158" y="252" text-anchor="middle" class="t" font-size="11">Looks like a power / PSU or</text>
+  <text x="158" y="268" text-anchor="middle" class="t" font-size="11">thermal shutdown, not a game</text>
+  <text x="158" y="284" text-anchor="middle" class="t" font-size="11">crash. Check thermals, PSU and</text>
+  <text x="158" y="300" text-anchor="middle" class="t" font-size="11">GPU power before blaming the game.</text>
+  <text x="158" y="328" text-anchor="middle" class="t accent" font-size="11">[Community]</text>
+
+  <line x1="296" y1="248" x2="314" y2="248" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="316" y="150" width="268" height="196" rx="12" class="box-step"/>
+  <text x="450" y="172" text-anchor="middle" class="t h" font-size="12.5">2. Blue screen, then restart</text>
+  <text x="450" y="196" text-anchor="middle" class="t muted" font-size="11">"bluescreen message about my gpu</text>
+  <text x="450" y="212" text-anchor="middle" class="t muted" font-size="11">before it restarts." (21 Dec 2026)</text>
+  <text x="450" y="236" text-anchor="middle" class="t" font-size="11">A 14 Sep 2026 Microsoft Q&amp;A</text>
+  <text x="450" y="252" text-anchor="middle" class="t" font-size="11">post names Shift At Midnight:</text>
+  <text x="450" y="268" text-anchor="middle" class="t" font-size="11">VIDEO_DXGKRNL_FATAL_ERROR</text>
+  <text x="450" y="284" text-anchor="middle" class="t" font-size="11">(bug check 0x113). Read the</text>
+  <text x="450" y="300" text-anchor="middle" class="t" font-size="11">Windows minidump, then clean-install</text>
+  <text x="450" y="316" text-anchor="middle" class="t" font-size="11">the GPU driver (DDU).</text>
+  <text x="450" y="338" text-anchor="middle" class="t accent" font-size="11">[Community]</text>
+
+  <line x1="584" y1="248" x2="602" y2="248" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="604" y="150" width="280" height="196" rx="12" class="box-ok"/>
+  <text x="744" y="172" text-anchor="middle" class="t h" font-size="12.5">3. Game black screen, PC stays on</text>
+  <text x="744" y="196" text-anchor="middle" class="t muted" font-size="11">Not a whole-PC event. This is the</text>
+  <text x="744" y="212" text-anchor="middle" class="t muted" font-size="11">reported game crash: black screen,</text>
+  <text x="744" y="228" text-anchor="middle" class="t muted" font-size="11">monitor loses signal / audio stays.</text>
+  <text x="744" y="252" text-anchor="middle" class="t" font-size="11">Go to the launch black-screen guide</text>
+  <text x="744" y="268" text-anchor="middle" class="t" font-size="11">(wait 10 min, restart Steam, GPU</text>
+  <text x="744" y="284" text-anchor="middle" class="t" font-size="11">clock/power cap) or the mid-game</text>
+  <text x="744" y="300" text-anchor="middle" class="t" font-size="11">crash guide. Different fault.</text>
+  <text x="744" y="328" text-anchor="middle" class="t accent" font-size="11">[Community]</text>
+
+  <line x1="450" y1="348" x2="450" y2="386" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="200" y="388" width="500" height="40" rx="10" class="box"/>
+  <text x="450" y="413" text-anchor="middle" class="t h" font-size="12.5">Both whole-PC cases: make the crash repeatable, then rule out the PC</text>
+
+  <line x1="450" y1="430" x2="450" y2="452" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="456" width="240" height="150" rx="12" class="box-step"/>
+  <text x="180" y="478" text-anchor="middle" class="t h" font-size="12.5">A. Capture evidence</text>
+  <text x="180" y="500" text-anchor="middle" class="t muted" font-size="11">Windows minidump / Event Viewer</text>
+  <text x="180" y="516" text-anchor="middle" class="t muted" font-size="11">temps + GPU model + driver version</text>
+  <text x="180" y="540" text-anchor="middle" class="t" font-size="11">Note the night, mode and solo/</text>
+  <text x="180" y="556" text-anchor="middle" class="t" font-size="11">co-op. "I get this frequently" is</text>
+  <text x="180" y="572" text-anchor="middle" class="t" font-size="11">not a report; a dump is.</text>
+  <text x="180" y="594" text-anchor="middle" class="t accent" font-size="11">[Editorial]</text>
+
+  <line x1="302" y1="531" x2="320" y2="531" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="322" y="456" width="256" height="150" rx="12" class="box-step"/>
+  <text x="450" y="478" text-anchor="middle" class="t h" font-size="12.5">B. Test the PC, not the game</text>
+  <text x="450" y="500" text-anchor="middle" class="t muted" font-size="11">Clean GPU driver (DDU),</text>
+  <text x="450" y="516" text-anchor="middle" class="t muted" font-size="11">check temps &amp; PSU, test another</text>
+  <text x="450" y="532" text-anchor="middle" class="t muted" font-size="11">heavy game. Try GPU power limit</text>
+  <text x="450" y="548" text-anchor="middle" class="t muted" font-size="11">(e.g. 80%) / clock cap (e.g. 2400 MHz).</text>
+  <text x="450" y="572" text-anchor="middle" class="t" font-size="11">Community workarounds, not</text>
+  <text x="450" y="588" text-anchor="middle" class="t" font-size="11">official advice. Change one at a time.</text>
+  <text x="450" y="604" text-anchor="middle" class="t accent" font-size="11">[Community]</text>
+
+  <line x1="580" y1="531" x2="598" y2="531" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="600" y="456" width="284" height="150" rx="12" class="box-ok"/>
+  <text x="742" y="478" text-anchor="middle" class="t h" font-size="12.5">C. Report it where the dev reads</text>
+  <text x="742" y="500" text-anchor="middle" class="t muted" font-size="11">Steam Bugs sub-forum + official</text>
+  <text x="742" y="516" text-anchor="middle" class="t muted" font-size="11">Discord. Include platform,</text>
+  <text x="742" y="532" text-anchor="middle" class="t muted" font-size="11">GPU, driver, minidump link, night.</text>
+  <text x="742" y="556" text-anchor="middle" class="t" font-size="11">The pinned Bugs post asks for:</text>
+  <text x="742" y="572" text-anchor="middle" class="t" font-size="11">platform, crash or bug, and</text>
+  <text x="742" y="588" text-anchor="middle" class="t" font-size="11">"any images or videos to support".</text>
+  <text x="742" y="604" text-anchor="middle" class="t accent" font-size="11">[Official]</text>
+
+  <rect x="60" y="628" width="824" height="60" rx="10" class="box-warn"/>
+  <text x="472" y="650" text-anchor="middle" class="t h" font-size="12">Status as of 25 December 2026: no announcement names a GPU crash or whole-PC restart fix.</text>
+  <text x="472" y="670" text-anchor="middle" class="t muted" font-size="11.5">Update 1.2 (15 Dec 2026) says only "Many bug fixes and optimizations" and asks for crash reports in the Discord. Nothing is confirmed fixed.</text>
+
+  <text x="450" y="708" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam thread "Anyone experiencing GPU crashes?" (19 Dec 2026, 6 replies); "craash pc" (11 Sep 2026); Microsoft Q&amp;A "Video DXGNRL Fatal Error" (14 Sep 2026);</text>
+  <text x="450" y="724" text-anchor="middle" class="t muted" font-size="10.5">Steam announcements: MAJOR UPDATE 1.2 (15 Dec 2026), 30 NEW CUSTOMERS + MORE (1 Sep 2026), 15 CUSTOMERS + BUG FIXES (20 Aug 2026), BALANCING + BUG FIXES (29 Jul 2026)</text>
+  <text x="450" y="742" text-anchor="middle" class="t muted" font-size="10.5">Tags: [Official] / [Community] / [Unconfirmed] · Player reports are not developer statements · shiftatmidnightwiki</text>
+</svg>

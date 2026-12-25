@@ -386,3 +386,33 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
   - 存量 `gunfirerebornbuildswiki`：3 条结构层 SEO ERROR（空站：无攻略文件/sitemap 未读攻略/无 H1）+ 无 GSC 属性，待人工决策（改造成合规站或迁出矩阵）。
   - 存量 `steclassbuildswiki`：无 GSC 属性。
 - **遗留**：godzilla 12-21 大更新后仍待校准页：military-tanks-freeze / achievements / audio-sound-fix / adventure-challenge / unlock-all-monsters / tier-list / combat-mechanics / all-characters（详见 `logs/expand-godzillameleewiki-2026-12-23.md` §7）。shiftatmidnight 可选后续校准：achievements-guide（仍写「exactly ten achievements」）、character-customization-guide（帽子数/解锁方式仍为未知）。
+
+---
+
+# QA Report — 2026-12-25 21:00 — EXPAND godzillameleewiki molten-pit-stage-guide
+
+> 模式：**quick**（子 Agent 执行，只报告未改站点/内容，未 commit）。**0 🔴 阻断 / 1 🟡 警告。**
+
+| 站点 | 任务 | 页面 | QA | 检查 |
+|---|---|---|---|---|
+| godzillameleewiki | 扩充（新页 1 篇） | `molten-pit-stage-guide`（title 60 / desc 155 / 首段 49 词 / 正文 ~902–1,241 词 / 原创 SVG + 4 表 / 6 sources = Official 3 + Community 2 + Editorial 1） | ⚠️ PASS with warnings | residue 0 / lint 0 ERROR / seo-check --live exit 0（ERROR 0 / WARN 9 均存量）/ ad-slots exit 0 / live 200 单 H1 / sitemap 28 条含新页 / SVG 线上 200 |
+
+- **虚构检查**：引文逐条对 Steam 讨论原帖 `563675782653991985` 逐字命中（OP + 3 回复：`It's legit, game calls it "Molten Pit"` / `destructable wall` / `Basketball…fly or drill…grab them back`）；12-21 官方 patch notes 与 12-22 hotfix 经 Steam News API 复核**确未提** Molten Pit / stage option（`lava/pit/stage/Monster Island/option/toggle/disable` 计数 0）；store 页 `12 Kaiju`、`8 locations…`、Pipeworks/Atari、Nov 3 2026 一致 → 未发现 🔴 明确虚构，未编造开发者回复/机制/名称。未确认项（能否关闭、在线列表过滤、墙投是否必出）标 `[Unconfirmed]`，玩家报告标 `[Community]`。无竞品截图 / AI 假游戏画面（SVG 为原创矢量）。
+- **🟡 警告（需 Coordinator/Builder 改）**：`molten-pit-stage-guide.md:28-29,60,76-80,85,103-106,108,140` 与 SVG 第 72/111 行日期失实 —— 线上原帖是 **10 Dec @ 6:40pm** 发帖、**共 3 条评论**（#2 23 Dec @ 9:57am、#3 **23 Dec @ 7:39pm**），页面误写「December 11」与「A December 24 reply / Dec 24 reply ×4 / Dec 23–24 / Dec 11–24」，且与既有 `custom-battle-settings-guide.md:149` 的正确「December 10」矛盾。引文文本真实，只改日期。
+- **需人工**：无（新增）。
+- 详报：`logs/qa-expand-godzillameleewiki-2026-12-25.md`。
+- **主 Agent 处置（21:14）**：已修日期（`molten-pit-stage-guide.md` frontmatter/正文 10 处 + SVG 2 处：Dec 11→Dec 10、Dec 24 reply→Dec 23、Dec 23–24→Dec 23；引文文本未动），重新 build + 部署（deploy-log `2026-12-25T21:1x ok`），线上复验 200、`Dec 10 thread` ×2、无残留 `Dec 11 thread / Dec 24 reply`，SVG 线上含 `Dec 23 thread reply` / `Dec 10–23`。qa 警告关闭。
+
+---
+
+# QA Report — 2026-12-25 21:00 — EXPAND shiftatmidnightwiki gpu-crash-pc-restart-guide
+
+> 模式：**quick**（子 Agent 执行，只报告未改站点/内容，未 commit）。**0 🔴 阻断 / 0 🟡 警告。**
+
+| 站点 | 任务 | 页面 | QA | 检查 |
+|---|---|---|---|---|
+| shiftatmidnightwiki | 扩充（新页 1 篇） | `gpu-crash-pc-restart-guide`（title 55 / desc 149 / 首段 49 词 / 正文 ~1,491–1,508 词 / 原创 SVG + 1 表 / 9 sources = Official 4 + Community 4 + Editorial 1） | ✅ PASS | residue 0 / lint 0 ERROR（1 WARN 为存量 forest-creatures 超字数）/ seo-check --live exit 0（ERROR 0 / WARN 81 均存量，新页 0 条）/ ad-slots exit 0 / live 200 单 H1 / sitemap 97 条含新页 / SVG 线上 200 `image/svg+xml` 10,567 bytes |
+
+- **虚构检查**：引文脚本逐字核对 22 条带引号片段对 12-25 抓取的 5 个来源页面 + News API JSON **命中 0 失配**；日期/作者/回复数逐条对上 —— GPU 帖 OP `19 December, 2026 @ 6:23:17 pm PST`（6 回复：GoldenSmack 12-21、Kain 12-21、SirensV 12-22、ShatteredPumpkin 12-22、Bloody Bubba 12-22、DjCesarWTF 12-24）、`craash pc`（9-12 时间戳，OP Magicapple + 1 回复 Mannyrue）、置顶 Guide（7-16，hermionekw）、Microsoft Q&A（9-14，`nvlddmkm.sys` / 0x113 / DDU 未解决 / MSI Stealth 14 Studio A13VF / RTX 4060）、8-04 黑屏帖（OP 8-04 10:38 pm PST，8 回复：Booty Warrior 8-15、starry dark 8-16 2400Mhz、Icy 8-29 CPU 过热、UnL1k3 9-07 80%、War Inc. 8-20/9-21）；**Steam News API 39 条全量扫描证实**：`gpu` 0 命中，`crash` 仅 5 条通用句（1.2 / 9-01 / 8-20 / 7-29 / 7-23），`restart`/`driver` 仅 2-23 demo 公告无关语境 → 「无公告点名 GPU 崩溃 / 蓝屏 / 驱动故障 / 整机重启」为真；1.2 gid `1851729137134092` / 2026-12-15 / 两句引文 / discord 链接逐字命中；store appdetails（Bun Muen / Kwalee / 22 Jul 2026 / GTX 1050 Ti+DX11 / GTX 1660 Ti+DX12）一致。未编造开发者回复或修复承诺；未确认项标 `[Unconfirmed]` / `[Community]` / `[Editorial]`。无竞品截图 / AI 假游戏画面（SVG 原创矢量）。
+- **需人工**：无（新增）。
+- 详报：`logs/qa-expand-shiftatmidnightwiki-2026-12-25.md`。
