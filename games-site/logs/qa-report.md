@@ -435,4 +435,4 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
   4. `quadrillioncarrotswiki/app/page.tsx:12` 注释里残留 `// TODO(per site)`（非正文占位符，lint 不打，不阻断）。
 - **需人工**：飞书「站点台账(人工)2026-12」填 `quadrillioncarrotswiki` 两个广告位（zones 空，ad-slots exit 1 预期）；GSC 属性未建/未验证（验证文件 `google12f8715471cef7b7.html` 在线 200）；`public/icon.png` 仍模板图标；STATS 未跑 update-stats；dashboard 线上生效待确认；P1 候选 2 个未建（patch-notes-history / hidden-pass-and-secrets）。
 - 详报：`logs/qa-build-quadrillioncarrotswiki-2026-12-25.md`。
-- **主 Agent 处置（21:45）**：警告 2 已修（`beginner-guide.md:97-98` 容量数改标 [Community] 且 tier 2 不再写无源 50 → 写「full track 5→1,000」）；警告 3 已修（`tools-and-upgrades-guide.md` Carrot Price 段加「社区数据采于 Day One Patch 前 [Community]」）；两者已 rebuild + 重部署（deploy-log `2026-12-25T21:4x ok`），线上复验命中。警告 1（模板文案 boss 措辞）与警告 4（注释 TODO）为非阻断遗留，记入下轮清理。
+- **主 Agent 处置（21:45）**：警告 2 已修（`beginner-guide.md:97-98` 容量数改标 [Community] 且 tier 2 不再写无源 50 → 写「full track 5→1,000」）；警告 3 已修（`tools-and-upgrades-guide.md` Carrot Price 段加「社区数据采于 Day One Patch 前 [Community]」）；两者已 rebuild + 重部署（deploy-log 21:44:13 + 21:49:43 两行 ok），线上复验命中。警告 1（模板文案 boss 措辞）与警告 4（注释 TODO）为非阻断遗留，记入下轮清理。
