@@ -1238,5 +1238,15 @@
       "hash": "0b94f6956412",
       "deployedAt": "2026-12-24T14:46:36.510Z"
     }
+  },
+  "quadrillioncarrotswiki": {
+    "global": {
+      "hash": "a76d343e74f0",
+      "deployedAt": "2026-12-26T00:53:29.841Z"
+    },
+    "guide": {
+      "hash": "f74b759af88c",
+      "deployedAt": "2026-12-26T00:53:29.841Z"
+    }
   }
 }
