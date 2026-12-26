@@ -9,18 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/walkthrough-guide | 2503 | 82 | 3.28% | 7.3 | 1.17% | 2.81 | restory or re-story | — |
-| /guides/game-length-guide | 1936 | 14 | 0.72% | 6.5 | 1.17% | 0.62 | restory how long to beat | — |
-| /guides/repair-process-guide | 1463 | 32 | 2.19% | 7.7 | 1.17% | 1.88 | restory soldering iron | — |
-| /guides/characters-guide | 697 | 26 | 3.73% | 8.1 | 1.17% | 3.20 | restory characters | — |
-| /guides/cleaning-guide | 508 | 4 | 0.79% | 8.9 | 1.17% | 0.68 | restory how to clean | — |
-| /guides/reprogramming-guide | 478 | 3 | 0.63% | 11.4 | 0.80% | 0.79 | restory hacking program | — |
-| / | 359 | 0 | 0.00% | 14.5 | 0.80% | 0.00 | restory wiki | 改 title/description |
-| /guides/license-guide | 226 | 3 | 1.33% | 8.1 | 1.17% | 1.14 | how to unlock license | — |
-| /faq | 199 | 2 | 1.01% | 9.9 | 1.17% | 0.86 | restory time limit | — |
-| /tier-list | 198 | 2 | 1.01% | 16.1 | 0.80% | 1.26 | restory best upgrades | — |
-| /guides/achievement-guide | 186 | 3 | 1.61% | 15.4 | 0.80% | 2.02 | restory chill electronics repairs ronin achievement | — |
-| /guides/faq-content | 113 | 0 | 0.00% | 16.6 | 0.80% | 0.00 | — | 改 title/description |
-| /guides/save-file-backup-guide | 106 | 0 | 0.00% | 7.7 | 1.17% | 0.00 | — | 改 title/description |
-| /guides/device-database | 103 | 1 | 0.97% | 12.7 | 0.80% | 1.21 | autorolla | — |
+| /guides/walkthrough-guide | 2619 | 85 | 3.25% | 7.3 | 1.28% | 2.54 | restory or re-story | — |
+| /guides/game-length-guide | 2013 | 15 | 0.75% | 6.4 | 1.28% | 0.58 | restory how long to beat | — |
+| /guides/repair-process-guide | 1554 | 34 | 2.19% | 7.6 | 1.28% | 1.71 | restory soldering iron | — |
+| /guides/characters-guide | 716 | 26 | 3.63% | 8.0 | 1.28% | 2.84 | restory characters | — |
+| /guides/cleaning-guide | 555 | 4 | 0.72% | 8.8 | 1.28% | 0.56 | restory how to clean | — |
+| /guides/reprogramming-guide | 489 | 4 | 0.82% | 11.3 | 0.87% | 0.94 | restory hacking program | — |
+| / | 355 | 0 | 0.00% | 14.3 | 0.87% | 0.00 | restory wiki | 改 title/description |
+| /guides/license-guide | 235 | 3 | 1.28% | 8.0 | 1.28% | 1.00 | how to unlock license | — |
+| /faq | 207 | 2 | 0.97% | 9.7 | 1.28% | 0.76 | restory time limit | — |
+| /guides/achievement-guide | 199 | 4 | 2.01% | 14.7 | 0.87% | 2.31 | restory chill electronics repairs ronin achievement | — |
+| /tier-list | 199 | 2 | 1.01% | 16.1 | 0.87% | 1.15 | restory best upgrades | — |
+| /guides/faq-content | 117 | 0 | 0.00% | 16.2 | 0.87% | 0.00 | — | 改 title/description |
+| /guides/device-database | 108 | 1 | 0.93% | 12.3 | 0.87% | 1.06 | autorolla | — |
 

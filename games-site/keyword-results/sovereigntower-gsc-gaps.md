@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| soverign tower wiki | 11 | 0 | 0.00% | 9.5 | wiki | beginner-guide | 观察 |
+| （无） | — | — | — | — | — | — | — |
 
-共 1 条候选，其中「该写」0 条。
+共 0 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sovereign tower knights ranked | 18 | 16.2 | recruit-chester |
-| sovereign tower time travel consequences | 14 | 9.9 | rewind-guide |
+| sovereign tower knights ranked | 16 | 17.4 | recruit-chester |
+| sovereign tower time travel consequences | 13 | 9.8 | rewind-guide |
 

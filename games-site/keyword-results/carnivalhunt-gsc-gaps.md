@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| carnival hunt characters | 18 | 2.1 | beginner-guide |
+| carnival hunt characters | 19 | 2.1 | beginner-guide |
 
