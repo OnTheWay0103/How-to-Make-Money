@@ -1,6 +1,6 @@
 # Football Life Simulator Wiki（footballlifesimulatorwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-27 → 2026-12-24（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-28 → 2026-12-25（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 425 | 23 | 5.41% | 5.0 | 5.41% | 1.00 | how to play football life | — |
-| / | 290 | 26 | 8.97% | 4.3 | 5.41% | 1.66 | football life wiki | — |
-| /guides/city-guide | 137 | 12 | 8.76% | 4.6 | 5.41% | 1.62 | football life simulator guide | — |
-| /guides/match-guide | 111 | 1 | 0.90% | 5.6 | 5.41% | 0.17 | thats not how the game works | 改 title/description |
-| /guides/money-guide | 105 | 2 | 1.90% | 7.4 | 5.41% | 0.35 | a oplaca sie | 改 title/description |
+| /guides/beginner-guide | 441 | 22 | 4.99% | 5.0 | 4.99% | 1.00 | football life simulator guide | — |
+| / | 349 | 26 | 7.45% | 4.1 | 4.99% | 1.49 | football life simulator memorial banner | — |
+| /guides/city-guide | 134 | 11 | 8.21% | 4.5 | 4.99% | 1.65 | football life simulator guide | — |
+| /guides/match-guide | 122 | 1 | 0.82% | 5.6 | 4.99% | 0.16 | football life simulator guide | 改 title/description |
+| /guides/money-guide | 104 | 2 | 1.92% | 6.9 | 4.99% | 0.39 | a oplaca sie | 改 title/description |
 
