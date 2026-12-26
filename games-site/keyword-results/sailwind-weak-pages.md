@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/ships-guide | 1357 | 13 | 0.96% | 8.0 | 0.96% | 1.00 | sailwind ships | — |
-| /guides/fishing-cooking-guide | 1083 | 14 | 1.29% | 7.0 | 0.96% | 1.35 | sailwind scurvy | — |
-| /guides/money-trading-guide | 921 | 8 | 0.87% | 7.9 | 0.96% | 0.91 | sailwind trade winds | — |
-| /guides/navigation-guide | 800 | 7 | 0.88% | 8.1 | 0.96% | 0.91 | sailwind map | — |
-| /guides/sails-rigging-guide | 621 | 9 | 1.45% | 7.7 | 0.96% | 1.51 | sailwind sails | — |
-| / | 588 | 8 | 1.36% | 8.3 | 0.96% | 1.42 | sailwind wiki | — |
-| /guides | 578 | 7 | 1.21% | 9.2 | 0.96% | 1.26 | sailwind wiki | — |
-| /guides/mods-coop-guide | 532 | 3 | 0.56% | 7.3 | 0.96% | 0.59 | sailwind multiplayer | — |
-| /guides/beginner-guide | 508 | 2 | 0.39% | 8.5 | 0.96% | 0.41 | sailwind ships | 改 title/description |
+| /guides/ships-guide | 1435 | 13 | 0.91% | 8.0 | 0.92% | 0.98 | sailwind ships | — |
+| /guides/fishing-cooking-guide | 1110 | 15 | 1.35% | 7.0 | 0.92% | 1.46 | sailwind scurvy | — |
+| /guides/money-trading-guide | 975 | 9 | 0.92% | 7.8 | 0.92% | 1.00 | sailwind trade winds | — |
+| /guides/navigation-guide | 845 | 7 | 0.83% | 8.0 | 0.92% | 0.90 | sailwind map | — |
+| /guides/sails-rigging-guide | 656 | 11 | 1.68% | 7.5 | 0.92% | 1.82 | sailwind sails | — |
+| /guides | 607 | 7 | 1.15% | 9.1 | 0.92% | 1.25 | sailwind wiki | — |
+| / | 600 | 8 | 1.33% | 8.2 | 0.92% | 1.44 | sailwind wiki | — |
+| /guides/mods-coop-guide | 547 | 3 | 0.55% | 7.3 | 0.92% | 0.59 | sailwind multiplayer | — |
+| /guides/beginner-guide | 526 | 2 | 0.38% | 8.5 | 0.92% | 0.41 | sailwind ships | 改 title/description |
 
