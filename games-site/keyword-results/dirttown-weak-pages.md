@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 4105 | 84 | 2.05% | 7.0 | 1.59% | 1.29 | dirt town tutorial | — |
-| /guides/multiplayer-guide | 3436 | 24 | 0.70% | 7.9 | 1.59% | 0.44 | dirt town multiplayer | 改 title/description |
-| /guides/money-guide | 1734 | 20 | 1.15% | 7.3 | 1.59% | 0.73 | pay dirt town | — |
-| /guides/demo-walkthrough-guide | 1196 | 19 | 1.59% | 8.4 | 1.59% | 1.00 | dirt town demo | — |
-| /guides/machines-guide | 1060 | 25 | 2.36% | 6.9 | 1.59% | 1.48 | dirt town roller | — |
-| / | 970 | 22 | 2.27% | 8.3 | 1.59% | 1.43 | dirt town wiki | — |
-| /guides/grade-sticks-guide | 638 | 7 | 1.10% | 7.2 | 1.59% | 0.69 | dirt town grade sticks | — |
-| /guides/controls-guide | 196 | 0 | 0.00% | 7.0 | 1.59% | 0.00 | dirt town what does float do | 改 title/description |
-| /about | 155 | 5 | 3.23% | 8.4 | 1.59% | 2.03 | dirt town wiki | — |
+| /guides/beginner-guide | 4416 | 96 | 2.17% | 6.9 | 1.48% | 1.47 | dirt town tutorial | — |
+| /guides/multiplayer-guide | 3614 | 24 | 0.66% | 7.9 | 1.48% | 0.45 | dirt town multiplayer | 改 title/description |
+| /guides/money-guide | 1800 | 20 | 1.11% | 7.3 | 1.48% | 0.75 | pay dirt town | — |
+| /guides/demo-walkthrough-guide | 1352 | 20 | 1.48% | 8.3 | 1.48% | 1.00 | dirt town demo | — |
+| /guides/machines-guide | 1149 | 26 | 2.26% | 6.8 | 1.48% | 1.53 | dirt town roller | — |
+| / | 989 | 22 | 2.22% | 8.3 | 1.48% | 1.50 | dirt town wiki | — |
+| /guides/grade-sticks-guide | 670 | 7 | 1.04% | 7.2 | 1.48% | 0.71 | dirt town grade sticks | — |
+| /guides/controls-guide | 317 | 0 | 0.00% | 6.9 | 1.48% | 0.00 | dirt town what does float do | 改 title/description |
+| /about | 168 | 5 | 2.98% | 8.3 | 1.48% | 2.01 | dirt town wiki | — |
 

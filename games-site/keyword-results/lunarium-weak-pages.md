@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 1080 | 7 | 0.65% | 9.6 | 1.94% | 0.33 | lunarium | 改 title/description |
-| /guides/archipelago-walkthrough | 497 | 14 | 2.82% | 5.9 | 1.94% | 1.45 | lunarium walkthrough | — |
-| /guides/skill-tree-guide | 403 | 11 | 2.73% | 8.7 | 1.94% | 1.41 | lunar academy | — |
-| /guides/beginner-guide | 275 | 3 | 1.09% | 9.3 | 1.94% | 0.56 | lunarium | — |
-| /guides/equipment-guide | 257 | 6 | 2.33% | 8.1 | 1.94% | 1.20 | any outfits | — |
-| /guides/faq | 243 | 0 | 0.00% | 13.4 | — | — | lunarium | 样本不足 |
+| / | 1037 | 7 | 0.68% | 9.7 | 1.94% | 0.35 | lunarium | 改 title/description |
+| /guides/archipelago-walkthrough | 477 | 11 | 2.31% | 6.0 | 1.94% | 1.19 | lunarium walkthrough | — |
+| /guides/skill-tree-guide | 400 | 11 | 2.75% | 8.6 | 1.94% | 1.42 | lunar academy | — |
+| /guides/beginner-guide | 275 | 2 | 0.73% | 9.2 | 1.94% | 0.37 | lunarium | 改 title/description |
+| /guides/equipment-guide | 269 | 7 | 2.60% | 7.8 | 1.94% | 1.34 | any outfits | — |
+| /guides/faq | 242 | 0 | 0.00% | 13.0 | — | — | lunarium | 样本不足 |
 | /guides/tier-list | 206 | 4 | 1.94% | 8.1 | 1.94% | 1.00 | lunarium mods | — |
-| /guides/lune-guide | 117 | 0 | 0.00% | 8.8 | 1.94% | 0.00 | lunarium | 改 title/description |
+| /guides/lune-guide | 123 | 0 | 0.00% | 8.7 | 1.94% | 0.00 | lunarium | 改 title/description |
 

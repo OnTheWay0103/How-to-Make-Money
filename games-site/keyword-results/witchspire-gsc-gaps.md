@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| site:vercel.app (intitle:base builders or inurl:base builders) | 14 | 0 | 0.00% | 7.1 | 核心机制 | all-familiars-guide | 观察 |
+| site:vercel.app (intitle:base builders or inurl:base builders) | 15 | 0 | 0.00% | 7.1 | 核心机制 | all-familiars-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
