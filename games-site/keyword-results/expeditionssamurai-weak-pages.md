@@ -9,16 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/best-builds-guide | 717 | 34 | 4.74% | 6.6 | 3.82% | 1.24 | bows | — |
-| /guides/romance-guide | 565 | 46 | 8.14% | 5.5 | 3.82% | 2.13 | expeditions samurai romance | — |
-| /guides/classes-guide | 564 | 22 | 3.90% | 7.3 | 3.82% | 1.02 | expeditions samurai classes | — |
-| / | 462 | 23 | 4.98% | 9.4 | 3.82% | 1.30 | expeditions samurai | — |
-| /guides | 343 | 8 | 2.33% | 8.3 | 3.82% | 0.61 | expeditions samurai wiki | — |
-| /guides/walkthrough-act-one | 235 | 10 | 4.26% | 4.3 | 3.82% | 1.11 | does this matter | — |
-| /tier-list | 170 | 7 | 4.12% | 9.3 | 3.82% | 1.08 | expeditions samurai companions | — |
-| /guides/stealth-guide | 170 | 2 | 1.18% | 6.5 | 3.82% | 0.31 | how to sneak expedition | 改 title/description |
-| /guides/mistakes-to-avoid-guide | 164 | 2 | 1.22% | 7.4 | 3.82% | 0.32 | expeditions samurai classes | 改 title/description |
-| /guides/beginner-guide | 150 | 5 | 3.33% | 9.0 | 3.82% | 0.87 | opening story | — |
-| /guides/coop-multiplayer-guide | 145 | 1 | 0.69% | 9.8 | 3.82% | 0.18 | what is cooperative samurai | 改 title/description |
-| /guides/progression-skills-guide | 107 | 4 | 3.74% | 5.5 | 3.82% | 0.98 | how to expand samurai | — |
+| /guides/best-builds-guide | 677 | 31 | 4.58% | 6.6 | 3.73% | 1.23 | bows | — |
+| /guides/romance-guide | 564 | 43 | 7.62% | 5.4 | 3.73% | 2.04 | expeditions samurai romance | — |
+| /guides/classes-guide | 545 | 22 | 4.04% | 7.3 | 3.73% | 1.08 | expeditions samurai classes | — |
+| / | 448 | 21 | 4.69% | 9.4 | 3.73% | 1.26 | expeditions samurai | — |
+| /guides | 339 | 7 | 2.06% | 8.3 | 3.73% | 0.55 | expeditions samurai wiki | — |
+| /guides/walkthrough-act-one | 249 | 10 | 4.02% | 4.2 | 3.73% | 1.08 | does this matter | — |
+| /guides/stealth-guide | 170 | 2 | 1.18% | 6.5 | 3.73% | 0.32 | how to sneak expedition | 改 title/description |
+| /tier-list | 168 | 7 | 4.17% | 9.3 | 3.73% | 1.12 | expeditions samurai companions | — |
+| /guides/mistakes-to-avoid-guide | 159 | 2 | 1.26% | 7.4 | 3.73% | 0.34 | expeditions samurai classes | 改 title/description |
+| /guides/beginner-guide | 145 | 5 | 3.45% | 9.0 | 3.73% | 0.92 | opening story | — |
+| /guides/coop-multiplayer-guide | 142 | 1 | 0.70% | 9.8 | 3.73% | 0.19 | what is cooperative samurai | 改 title/description |
+| /guides/progression-skills-guide | 111 | 3 | 2.70% | 5.4 | 3.73% | 0.72 | how to expand samurai | — |
 

@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endings-and-deaths | 1086 | 83 | 7.64% | 5.3 | 7.91% | 0.97 | psycho sleuth deaths | — |
-| / | 819 | 67 | 8.18% | 6.9 | 7.91% | 1.03 | psycho sleuth wiki | — |
-| /guides/cognitive-disorders-guide | 227 | 21 | 9.25% | 5.2 | 7.91% | 1.17 | psycho sleuth all disorders | — |
-| /guides/platforms-and-release | 127 | 0 | 0.00% | 6.2 | 7.91% | 0.00 | psycho sleuth ps5 | 改 title/description |
+| /guides/endings-and-deaths | 1312 | 88 | 6.71% | 5.3 | 7.41% | 0.91 | psycho sleuth ending | — |
+| / | 863 | 70 | 8.11% | 6.8 | 7.41% | 1.09 | psycho sleuth wiki | — |
+| /guides/cognitive-disorders-guide | 246 | 22 | 8.94% | 5.2 | 7.41% | 1.21 | psycho sleuth all disorders | — |
+| /guides/platforms-and-release | 139 | 0 | 0.00% | 6.4 | 7.41% | 0.00 | psycho sleuth ps5 | 改 title/description |
 

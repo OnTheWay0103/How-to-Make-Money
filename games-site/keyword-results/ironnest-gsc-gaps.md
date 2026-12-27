@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 36 条、已有专门小节 6 条、只在正文提过 3 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 35 条、已有专门小节 5 条、只在正文提过 2 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|---|---|---|
 | iron nest why should i use scout plane instead of the cheaper star shell | 28 | 0 | 0.00% | 10.3 | 核心机制 | reconnaissance-guide | 观察 |
 | iron nest enemy symbols | 16 | 0 | 0.00% | 30.3 | 核心机制 | enemy-types-guide | 观察 |
-| iron nest master power switch | 11 | 0 | 0.00% | 11.1 | 核心机制 | achievements-medals-guide | 观察 |
+| iron nest master power switch | 10 | 0 | 0.00% | 11.7 | 核心机制 | achievements-medals-guide | 观察 |
 
 共 3 条候选，其中「该写」0 条。
 
@@ -22,7 +22,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| iron nest tutorial | 34 | 17.0 | beginner-guide |
-| iron nest flight time | 10 | 19.4 | ballistic-calculator-guide |
+| iron nest tutorial | 37 | 16.3 | beginner-guide |
 | iron nest how to calculate flight time | 10 | 6.8 | ballistic-calculator-guide |
 

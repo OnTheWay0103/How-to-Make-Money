@@ -9,12 +9,12 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/boss-walkthrough-guide | 671 | 55 | 8.20% | 5.2 | 4.68% | 1.75 | booster pack heroes final boss | — |
-| /tier-list | 540 | 51 | 9.44% | 6.7 | 4.68% | 2.02 | booster pack heroes best relics | — |
-| /guides/faq-guide | 447 | 2 | 0.45% | 5.9 | 4.68% | 0.10 | booster pack heroes ps5 | 改 title/description |
-| /guides/how-to-get-all-relics | 445 | 3 | 0.67% | 8.5 | 4.68% | 0.14 | booster pack heroes how to get all relics | 改 title/description |
-| / | 334 | 38 | 11.38% | 6.9 | 4.68% | 2.43 | booster pack heroes wiki | — |
-| /guides/beginner-guide | 253 | 9 | 3.56% | 6.2 | 4.68% | 0.76 | booster pack heroes gate to the stars | — |
-| /guides | 175 | 2 | 1.14% | 8.1 | 4.68% | 0.24 | booster pack heroes wiki | 改 title/description |
-| /guides/unit-synergies | 138 | 8 | 5.80% | 5.1 | 4.68% | 1.24 | booster pack heroes best build | — |
+| /guides/boss-walkthrough-guide | 792 | 65 | 8.21% | 5.2 | 4.80% | 1.71 | booster pack heroes final boss | — |
+| /tier-list | 589 | 52 | 8.83% | 6.7 | 4.80% | 1.84 | booster pack heroes best relics | — |
+| /guides/how-to-get-all-relics | 529 | 5 | 0.95% | 8.3 | 4.80% | 0.20 | booster pack heroes how to get all relics | 改 title/description |
+| /guides/faq-guide | 466 | 2 | 0.43% | 5.8 | 4.80% | 0.09 | booster pack heroes ps5 | 改 title/description |
+| / | 357 | 40 | 11.20% | 6.8 | 4.80% | 2.33 | booster pack heroes wiki | — |
+| /guides/beginner-guide | 272 | 11 | 4.04% | 6.0 | 4.80% | 0.84 | booster pack heroes gate to the stars | — |
+| /guides | 181 | 2 | 1.10% | 8.1 | 4.80% | 0.23 | booster pack heroes wiki | 改 title/description |
+| /guides/unit-synergies | 144 | 8 | 5.56% | 5.1 | 4.80% | 1.16 | booster pack heroes best build | — |
 

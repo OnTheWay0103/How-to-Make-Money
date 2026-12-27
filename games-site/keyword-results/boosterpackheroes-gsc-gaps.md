@@ -20,7 +20,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| booster pack heroes console | 12 | 4.3 | faq-guide |
-| booster pack heroes pyramid monster | 12 | 5.1 | boss-walkthrough-guide |
-| booster pack heroes how many acts | 11 | 7.0 | unit-synergies |
+| booster pack heroes console | 13 | 4.5 | faq-guide |
+| booster pack heroes pyramid monster | 13 | 5.4 | boss-walkthrough-guide |
+| booster pack heroes how many acts | 12 | 7.1 | unit-synergies |
 

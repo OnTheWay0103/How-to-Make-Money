@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| psycho sleuth death order | 38 | 3.5 | beginner-guide |
+| psycho sleuth death order | 40 | 3.6 | beginner-guide |
 

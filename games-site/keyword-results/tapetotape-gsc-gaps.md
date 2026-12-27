@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| tape to tape evil skater | 12 | 0 | 0.00% | 7.6 | 核心机制 | achievements-guide | 观察 |
+| （无） | — | — | — | — | — | — | — |
 
-共 1 条候选，其中「该写」0 条。
+共 0 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -22,6 +22,6 @@
 |---|---|---|---|
 | tape to tape tutorial | 11 | 9.1 | beginner-guide |
 | how many acts in tape to tape | 10 | 8.2 | achievements-guide |
-| tape to tape attributes | 10 | 8.9 | beginner-guide |
 | tape to tape how to deke | 10 | 6.7 | beginner-guide |
+| tape to tape point sniper | 10 | 8.5 | achievements-guide |
 

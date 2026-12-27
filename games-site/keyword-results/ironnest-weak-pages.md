@@ -9,20 +9,19 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/story-walkthrough-guide | 2193 | 15 | 0.68% | 9.9 | 0.96% | 0.72 | iron nest missions | — |
-| /guides/beginner-guide | 2042 | 8 | 0.39% | 15.9 | 0.42% | 0.92 | how to play iron nest heavy turret simulator | — |
-| /guides/target-spotting-guide | 1323 | 9 | 0.68% | 8.7 | 0.96% | 0.71 | iron nest position report | — |
-| /guides/loading-aiming-guide | 1282 | 9 | 0.70% | 12.0 | 0.42% | 1.65 | iron nest unload shell | — |
-| /guides/controls-guide | 1248 | 11 | 0.88% | 9.9 | 0.96% | 0.92 | iron nest controller | — |
-| /guides | 1177 | 6 | 0.51% | 29.9 | — | — | iron nest wiki | 样本不足 |
-| /guides/map-measurements-guide | 1166 | 12 | 1.03% | 9.5 | 0.96% | 1.08 | iron nest compass | — |
-| /guides/ballistic-calculator-guide | 936 | 7 | 0.75% | 11.1 | 0.42% | 1.76 | iron nest how to calculate flight time | — |
-| /guides/requisition-upgrade-guide | 655 | 5 | 0.76% | 8.4 | 0.96% | 0.80 | iron nest requisition console | — |
-| / | 610 | 0 | 0.00% | 22.0 | — | — | iron nest wiki | 样本不足 |
-| /guides/achievements-medals-guide | 578 | 12 | 2.08% | 9.0 | 0.96% | 2.17 | iron nest medals | — |
-| /faq | 573 | 0 | 0.00% | 19.8 | 0.42% | 0.00 | iron nest | 改 title/description |
-| /guides/reconnaissance-guide | 508 | 6 | 1.18% | 7.8 | 0.96% | 1.24 | iron nest why should i use scout plane instead of the cheaper star shell | — |
-| /tier-list | 486 | 2 | 0.41% | 12.1 | 0.42% | 0.97 | iron nest artillery ap or he | — |
-| /guides/shell-types-ammo-guide | 457 | 2 | 0.44% | 17.6 | 0.42% | 1.03 | drill shell iron nest | — |
-| /guides/cat-companion-guide | 159 | 2 | 1.26% | 5.0 | 0.96% | 1.32 | iron nest cat | — |
+| /guides/story-walkthrough-guide | 2156 | 17 | 0.79% | 10.0 | 0.95% | 0.83 | iron nest missions | — |
+| /guides/beginner-guide | 2041 | 8 | 0.39% | 15.9 | 0.43% | 0.92 | how to play iron nest heavy turret simulator | — |
+| /guides/target-spotting-guide | 1342 | 12 | 0.89% | 8.7 | 0.95% | 0.94 | iron nest bearing from spotter | — |
+| /guides/loading-aiming-guide | 1304 | 9 | 0.69% | 11.8 | 0.43% | 1.61 | iron nest unload shell | — |
+| /guides/controls-guide | 1248 | 11 | 0.88% | 9.9 | 0.95% | 0.92 | iron nest controller | — |
+| /guides/map-measurements-guide | 1183 | 12 | 1.01% | 9.5 | 0.95% | 1.06 | iron nest compass | — |
+| /guides | 1159 | 7 | 0.60% | 30.1 | — | — | iron nest wiki | 样本不足 |
+| /guides/ballistic-calculator-guide | 933 | 7 | 0.75% | 11.0 | 0.43% | 1.75 | iron nest how to calculate flight time | — |
+| /guides/requisition-upgrade-guide | 671 | 7 | 1.04% | 8.3 | 0.95% | 1.09 | iron nest requisition console | — |
+| / | 610 | 0 | 0.00% | 21.9 | — | — | iron nest wiki | 样本不足 |
+| /guides/achievements-medals-guide | 581 | 11 | 1.89% | 9.0 | 0.95% | 1.98 | iron nest medals | — |
+| /guides/reconnaissance-guide | 514 | 6 | 1.17% | 7.8 | 0.95% | 1.22 | iron nest why should i use scout plane instead of the cheaper star shell | — |
+| /tier-list | 485 | 2 | 0.41% | 12.2 | 0.43% | 0.96 | iron nest artillery ap or he | — |
+| /guides/shell-types-ammo-guide | 467 | 2 | 0.43% | 17.4 | 0.43% | 1.00 | drill shell iron nest | — |
+| /guides/cat-companion-guide | 161 | 1 | 0.62% | 5.0 | 0.95% | 0.65 | iron nest cat | — |
 
