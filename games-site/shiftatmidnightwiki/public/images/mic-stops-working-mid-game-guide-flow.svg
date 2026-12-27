@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight: mic stops working mid-shift — which symptom do you have and what to try</title>
+  <desc id="desc">Triage diagram for voice chat that stops working during a Shift At Midnight shift, checked 26 December 2026. Four symptoms players reported: the mic works for 5 to 10 seconds in the lobby and then dies; voices go silent mid-session for the whole party; the voice mode resets to voice activation when you host; or the microphone shows input in Windows but nobody hears it. Each box lists the first thing to check, and the footer states what is and is not confirmed by Steam announcements.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="780" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: mic stops working mid-shift?</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 26 December 2026 · Steam Discussions (Jul–Dec 2026) · four different symptoms, not one bug</text>
+
+  <rect x="40" y="66" width="820" height="52" rx="12" class="box-warn"/>
+  <text x="450" y="89" text-anchor="middle" class="t h" font-size="13.5">"My mic worked at the start of the shift, then stopped"</text>
+  <text x="450" y="108" text-anchor="middle" class="t muted" font-size="11.5">No Steam announcement names a voice-chat bug. Update 1.2 says only "Many bug fixes and optimizations" [Official]</text>
+
+  <line x1="450" y1="118" x2="450" y2="146" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="150" width="210" height="250" rx="12" class="box-step"/>
+  <text x="123" y="172" text-anchor="middle" class="t h" font-size="12">1. Works 5–10 sec, then dies</text>
+  <text x="123" y="196" text-anchor="middle" class="t muted" font-size="10.5">"First 5-10 sec in lobby it</text>
+  <text x="123" y="211" text-anchor="middle" class="t muted" font-size="10.5">does work … After some time</text>
+  <text x="123" y="226" text-anchor="middle" class="t muted" font-size="10.5">it just dies" (29 Jul 2026)</text>
+  <text x="123" y="250" text-anchor="middle" class="t" font-size="10.5">The mic indicator fires first,</text>
+  <text x="123" y="265" text-anchor="middle" class="t" font-size="10.5">then the game loses the mic.</text>
+  <text x="123" y="288" text-anchor="middle" class="t" font-size="10.5">Try: reopen in-game voice</text>
+  <text x="123" y="303" text-anchor="middle" class="t" font-size="10.5">settings, confirm the mic</text>
+  <text x="123" y="318" text-anchor="middle" class="t" font-size="10.5">picked in Windows, restart</text>
+  <text x="123" y="333" text-anchor="middle" class="t" font-size="10.5">Steam, then relaunch.</text>
+  <text x="123" y="368" text-anchor="middle" class="t accent" font-size="10.5">[Community]</text>
+  <text x="123" y="384" text-anchor="middle" class="t muted" font-size="10">No confirmed fix</text>
+
+  <rect x="238" y="150" width="210" height="250" rx="12" class="box-step"/>
+  <text x="343" y="172" text-anchor="middle" class="t h" font-size="12">2. Voices go silent mid-session</text>
+  <text x="343" y="196" text-anchor="middle" class="t muted" font-size="10.5">"everyone's voices became</text>
+  <text x="343" y="211" text-anchor="middle" class="t muted" font-size="10.5">silent for me … couldn't hear</text>
+  <text x="343" y="226" text-anchor="middle" class="t muted" font-size="10.5">me and I couldn't hear them"</text>
+  <text x="343" y="241" text-anchor="middle" class="t muted" font-size="10.5">(23 Jul 2026)</text>
+  <text x="343" y="262" text-anchor="middle" class="t" font-size="10.5">Switching mics and all three</text>
+  <text x="343" y="277" text-anchor="middle" class="t" font-size="10.5">voice input modes did not fix it.</text>
+  <text x="343" y="300" text-anchor="middle" class="t h" font-size="10.5">Dev/publisher reply: "Will</text>
+  <text x="343" y="315" text-anchor="middle" class="t h" font-size="10.5">get it checked for you :)"</text>
+  <text x="343" y="332" text-anchor="middle" class="t muted" font-size="10.5">(Jake Kwalee, 25 Jul 2026)</text>
+  <text x="343" y="352" text-anchor="middle" class="t" font-size="10.5">Try: relaunch the game, test</text>
+  <text x="343" y="366" text-anchor="middle" class="t" font-size="10.5">a 3-player lobby.</text>
+  <text x="343" y="384" text-anchor="middle" class="t accent" font-size="10.5">[Community] [Official]</text>
+
+  <rect x="458" y="150" width="210" height="250" rx="12" class="box-step"/>
+  <text x="563" y="172" text-anchor="middle" class="t h" font-size="12">3. Voice mode resets</text>
+  <text x="563" y="196" text-anchor="middle" class="t muted" font-size="10.5">"when hosting a game the</text>
+  <text x="563" y="211" text-anchor="middle" class="t muted" font-size="10.5">game automaticlly sets the</text>
+  <text x="563" y="226" text-anchor="middle" class="t muted" font-size="10.5">voice to voice activation"</text>
+  <text x="563" y="241" text-anchor="middle" class="t muted" font-size="10.5">(27 Jul 2026)</text>
+  <text x="563" y="262" text-anchor="middle" class="t" font-size="10.5">Voice settings (mic choice and</text>
+  <text x="563" y="277" text-anchor="middle" class="t" font-size="10.5">voice activation / push-to-talk)</text>
+  <text x="563" y="292" text-anchor="middle" class="t" font-size="10.5">live in the in-game menu only.</text>
+  <text x="563" y="315" text-anchor="middle" class="t" font-size="10.5">Try: open in-game settings,</text>
+  <text x="563" y="330" text-anchor="middle" class="t" font-size="10.5">set push-to-talk again after</text>
+  <text x="563" y="345" text-anchor="middle" class="t" font-size="10.5">hosting, re-check each night.</text>
+  <text x="563" y="368" text-anchor="middle" class="t accent" font-size="10.5">[Community]</text>
+  <text x="563" y="384" text-anchor="middle" class="t muted" font-size="10">A 2025 demo bug report logged it</text>
+
+  <rect x="678" y="150" width="210" height="250" rx="12" class="box-step"/>
+  <text x="783" y="172" text-anchor="middle" class="t h" font-size="12">4. Meter shows input, no voice</text>
+  <text x="783" y="196" text-anchor="middle" class="t muted" font-size="10.5">"the sound meter that appears</text>
+  <text x="783" y="211" text-anchor="middle" class="t muted" font-size="10.5">shows sound is coming from</text>
+  <text x="783" y="226" text-anchor="middle" class="t muted" font-size="10.5">our mics, but we still cant</text>
+  <text x="783" y="241" text-anchor="middle" class="t muted" font-size="10.5">hear each other" (25 Dec 2026)</text>
+  <text x="783" y="262" text-anchor="middle" class="t" font-size="10.5">Windows sees the mic, the game</text>
+  <text x="783" y="277" text-anchor="middle" class="t" font-size="10.5">is not passing the voice on.</text>
+  <text x="783" y="300" text-anchor="middle" class="t" font-size="10.5">Try: confirm the same mic is</text>
+  <text x="783" y="315" text-anchor="middle" class="t" font-size="10.5">selected in-game and in Steam</text>
+  <text x="783" y="330" text-anchor="middle" class="t" font-size="10.5">Voice, test proximity distance,</text>
+  <text x="783" y="345" text-anchor="middle" class="t" font-size="10.5">then restart the lobby.</text>
+  <text x="783" y="368" text-anchor="middle" class="t accent" font-size="10.5">[Community]</text>
+  <text x="783" y="384" text-anchor="middle" class="t muted" font-size="10">One thread, 0 replies</text>
+
+  <line x1="123" y1="400" x2="123" y2="430" stroke="#6366f1" stroke-width="2"/>
+  <line x1="343" y1="400" x2="343" y2="430" stroke="#6366f1" stroke-width="2"/>
+  <line x1="563" y1="400" x2="563" y2="430" stroke="#6366f1" stroke-width="2"/>
+  <line x1="783" y1="400" x2="783" y2="430" stroke="#6366f1" stroke-width="2"/>
+  <line x1="123" y1="430" x2="783" y2="430" stroke="#6366f1" stroke-width="2"/>
+  <line x1="450" y1="430" x2="450" y2="452" stroke="#6366f1" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="456" width="820" height="112" rx="12" class="box"/>
+  <text x="450" y="480" text-anchor="middle" class="t h" font-size="13">If it is still broken after the cheap checks: report it with evidence</text>
+  <text x="450" y="502" text-anchor="middle" class="t" font-size="11">Pinned Bugs post "Guide" (developer badge): give the platform, whether it is a crash or bug, and any images or videos</text>
+  <text x="450" y="520" text-anchor="middle" class="t" font-size="11">Add: mic model, wired or Bluetooth, solo or co-op, how many players, whether the mic indicator lit, and when it cut out</text>
+  <text x="450" y="540" text-anchor="middle" class="t muted" font-size="10.5">The 1.2 announcement asks for bug reports in the official Discord: "If you come across any bugs or crashes, please join the discord and let me know!"</text>
+  <text x="450" y="558" text-anchor="middle" class="t muted" font-size="10.5">A 6-player lobby is outside the designed 3-player size; test a 3-player lobby before reporting [Official]</text>
+
+  <rect x="40" y="584" width="400" height="130" rx="12" class="box-ok"/>
+  <text x="240" y="608" text-anchor="middle" class="t h" font-size="12">What is confirmed</text>
+  <text x="240" y="632" text-anchor="middle" class="t" font-size="10.5">· Proximity chat is an official feature [Official]</text>
+  <text x="240" y="651" text-anchor="middle" class="t" font-size="10.5">· 20 Aug 2026 added per-player volume sliders [Official]</text>
+  <text x="240" y="670" text-anchor="middle" class="t" font-size="10.5">· Dev/publisher replied "Will get it checked for you :)" [Community]</text>
+  <text x="240" y="689" text-anchor="middle" class="t" font-size="10.5">· 1.2 (15 Dec 2026): "Many bug fixes and optimizations" [Official]</text>
+  <text x="240" y="706" text-anchor="middle" class="t muted" font-size="10.5">No changelog names a voice or mic fix.</text>
+
+  <rect x="460" y="584" width="400" height="130" rx="12" class="box-warn"/>
+  <text x="660" y="608" text-anchor="middle" class="t h" font-size="12">What is NOT confirmed</text>
+  <text x="660" y="632" text-anchor="middle" class="t" font-size="10.5">· A single root cause for all four symptoms</text>
+  <text x="660" y="651" text-anchor="middle" class="t" font-size="10.5">· That a specific driver or Windows version causes it</text>
+  <text x="660" y="670" text-anchor="middle" class="t" font-size="10.5">· That any of the steps above is an official fix</text>
+  <text x="660" y="689" text-anchor="middle" class="t" font-size="10.5">· Whether the demo-era voice reset bug persists</text>
+  <text x="660" y="706" text-anchor="middle" class="t muted" font-size="10.5">Treat every workaround as a player report.</text>
+
+  <text x="450" y="742" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam threads "mic issues" (25 Dec 2026), "Mic input disappears mid game" (7 Aug 2026), "Microphone doesnt work :(" (29 Jul 2026), "voice activation" (27 Jul 2026),</text>
+  <text x="450" y="757" text-anchor="middle" class="t muted" font-size="10.5">"Issue with audio voices." (23 Jul 2026), "Voice chat bug" (12 Aug 2026), "BUG report" (30 Sep 2025); Steam store page; Steam News API (39 items)</text>
+  <text x="450" y="772" text-anchor="middle" class="t muted" font-size="10.5">Tags: [Official] / [Community] / [Unconfirmed] · Player reports are not developer statements · shiftatmidnightwiki</text>
+</svg>
