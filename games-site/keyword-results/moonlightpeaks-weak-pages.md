@@ -1,6 +1,6 @@
 # Moonlight Peaks Wiki（moonlightpeakswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-28 → 2026-12-25（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,16 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/romance-guide | 8436 | 54 | 0.64% | 8.3 | 0.60% | 1.08 | can you date multiple people in moonlight peaks | — |
-| /guides/money-guide | 7916 | 92 | 1.16% | 6.4 | 0.60% | 1.95 | moonlight peaks money making | — |
-| /guides/gift-guide | 7501 | 84 | 1.12% | 8.0 | 0.60% | 1.88 | moonlight peaks gifts | — |
-| /guides/potions-guide | 4096 | 8 | 0.20% | 7.9 | 0.60% | 0.33 | moonlight peaks alter ego elixir | 改 title/description |
-| /guides/fishing-guide | 2067 | 9 | 0.44% | 8.6 | 0.60% | 0.73 | moonlight peaks fish | — |
-| /guides/beginner-guide | 1935 | 8 | 0.41% | 12.9 | 0.42% | 0.98 | moonlight peaks beginner tips | — |
-| /guides/advanced-guide | 1425 | 6 | 0.42% | 13.2 | 0.42% | 1.00 | moonlight peaks tips | — |
-| / | 1059 | 6 | 0.57% | 11.8 | 0.42% | 1.35 | moonlight peaks wiki | — |
-| /guides | 474 | 7 | 1.48% | 16.2 | 0.42% | 3.51 | moonlight peaks guide | — |
-| /tier-list | 408 | 0 | 0.00% | 12.5 | 0.42% | 0.00 | moonlight peaks best crops | 改 title/description |
-| /guides/cooking-recipes-guide | 213 | 1 | 0.47% | 5.9 | 0.60% | 0.79 | gazpacho moonlight peaks | — |
-| /guides/mining-guide | 168 | 1 | 0.60% | 7.0 | 0.60% | 1.00 | how to mine moonlight | — |
+| /guides/romance-guide | 7955 | 49 | 0.62% | 8.3 | 0.58% | 1.06 | can you date multiple people in moonlight peaks | — |
+| /guides/money-guide | 7594 | 86 | 1.13% | 6.4 | 0.58% | 1.95 | moonlight peaks money making | — |
+| /guides/gift-guide | 7280 | 79 | 1.09% | 8.1 | 0.58% | 1.87 | ludo gifts moonlight peaks | — |
+| /guides/potions-guide | 3864 | 6 | 0.16% | 8.0 | 0.58% | 0.27 | moonlight peaks sunscreen | 改 title/description |
+| /guides/fishing-guide | 2025 | 8 | 0.40% | 8.5 | 0.58% | 0.68 | moonlight peaks fish | — |
+| /guides/beginner-guide | 1839 | 9 | 0.49% | 12.9 | 0.49% | 1.00 | moonlight peaks beginner tips | — |
+| /guides/advanced-guide | 1217 | 4 | 0.33% | 13.8 | 0.49% | 0.67 | moonlight peaks wiki | — |
+| / | 928 | 5 | 0.54% | 12.4 | 0.49% | 1.10 | moonlight peaks wiki | — |
+| /guides | 496 | 7 | 1.41% | 17.1 | 0.49% | 2.88 | moonlight peaks guide | — |
+| /tier-list | 357 | 0 | 0.00% | 13.2 | 0.49% | 0.00 | moonlight peaks best crops | 改 title/description |
+| /guides/cooking-recipes-guide | 189 | 1 | 0.53% | 6.3 | 0.58% | 0.91 | gazpacho moonlight peaks | — |
+| /guides/mining-guide | 172 | 1 | 0.58% | 7.1 | 0.58% | 1.00 | how to mine moonlight | — |
 
