@@ -1,9 +1,9 @@
 ---
-title: "Co-op Multiplayer Guide — Play With Friends (1.0)"
-description: "Waterpark Simulator co-op multiplayer guide — how 4-player co-op works, hosting and joining, shared park ownership, voice chat and walkie-talkies, role splits, and the best ways to divide park duties in 1.0."
+title: "Waterpark Simulator Multiplayer Guide: 4-Player Co-op"
+description: "Waterpark Simulator multiplayer guide: how 4-player co-op works, hosting and joining, shared park ownership, voice chat and walkie-talkies, and role splits."
 category: "Reference"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-29"
 keywords: ["waterpark simulator multiplayer", "waterpark simulator co-op", "waterpark simulator 4 player", "waterpark simulator friends", "waterpark simulator walkie talkie", "waterpark simulator multiplayer guide", "waterpark simulator voice chat"]
 related:
   - beginner-guide

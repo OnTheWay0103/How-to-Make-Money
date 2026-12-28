@@ -1,9 +1,9 @@
 ---
-title: "Blind Descent Survival Game: Platforms and Specs"
-description: "Blind Descent platforms and system requirements: PC on Steam, GOG and Epic at Early Access, PS5 and Xbox later, 40 GB storage, plus Steam Deck status."
+title: "Blind Descent Steam Deck, Platforms & System Specs"
+description: "Blind Descent on Steam Deck: Steam Deck status, PC specs, 40 GB storage, Steam, GOG and Epic at Early Access, PS5 and Xbox later, plus price and languages."
 category: "Platforms"
 version: "Pre-EA"
-updated: "2026-10-28"
+updated: "2026-12-29"
 keywords: ["blind descent platforms", "blind descent steam deck", "blind descent ps5 release date", "blind descent xbox", "blind descent system requirements", "blind descent price"]
 related:
   - blind-descent-demo-playtest-guide

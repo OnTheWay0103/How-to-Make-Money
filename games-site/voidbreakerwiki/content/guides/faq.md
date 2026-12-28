@@ -1,9 +1,9 @@
 ---
-title: "VOID/BREAKER FAQ: Platforms, Price, Demo and Game Pass"
-description: "VOID/BREAKER answered from official sources: PS5 and Xbox versions, release date, price history, the removed demo, Steam Deck status and Game Pass."
+title: "Is VOID/BREAKER Multiplayer? FAQ: Platforms, Price, Demo"
+description: "Is VOID/BREAKER multiplayer? No — single-player only. Plus platforms, release date, price history, the removed demo, Steam Deck status and Game Pass."
 category: "FAQ"
 version: "1.0"
-updated: "2026-12-08"
+updated: "2026-12-29"
 date: "2026-11-06"
 keywords:
   - "void breaker ps5"

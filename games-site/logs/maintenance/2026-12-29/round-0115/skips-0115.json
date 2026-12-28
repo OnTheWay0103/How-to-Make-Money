@@ -1,0 +1,1292 @@
+{
+ "date": "2026-12-29",
+ "round": "queue 2026-12-29 01:12 生成（GSC 窗口 2026-11-30 → 2026-12-27）— 本轮（约 01:15）执行；18 个 weak-page rewrite-title 全部处理，110 条 add-section/new-page 全部评估",
+ "queue": "logs/maintenance/2026-12-29/queue.json",
+ "generatedAt": "2026-12-28T17:12:29.679Z",
+ "total": 128,
+ "processedRows": 18,
+ "processed": [
+  {
+   "site": "themoundwiki",
+   "query": "how to play mound",
+   "score": 4448,
+   "impressions": 5889,
+   "action": "rewrite-title",
+   "target": "beginner-guide",
+   "reason": "rewrite-title：title 改为 \"How to Play The Mound: Omen of Cthulhu — Beginner Guide\"（55 字符）；description 改为 160 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "is cpm2 on ps5",
+   "score": 2926,
+   "impressions": 3041,
+   "action": "rewrite-title",
+   "target": "cpm2-faq",
+   "reason": "rewrite-title：title 改为 \"Is CPM 2 on PS5? Platforms, Release Date & Crossplay FAQ\"（56 字符）；description 改为 155 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "gone fishing game",
+   "score": 2892,
+   "impressions": 4099,
+   "action": "rewrite-title",
+   "target": "gone-fishing-beginner-guide",
+   "reason": "rewrite-title：title 改为 \"GONE Fishing Game Beginner Guide: Week One Tips and Tricks\"（58 字符）；description 改为 145 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks sunscreen",
+   "score": 2710,
+   "impressions": 3802,
+   "action": "rewrite-title",
+   "target": "potions-guide",
+   "reason": "rewrite-title：title 改为 \"Moonlight Peaks Potions Guide: Sunscreen, Love Potion & Dust\"（60 字符）；description 改为 160 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "the mound omen of cthulhu local co op",
+   "score": 1622,
+   "impressions": 2583,
+   "action": "rewrite-title",
+   "target": "coop-strategy-guide",
+   "reason": "rewrite-title：title 改为 \"The Mound Co-op Guide: Is There Local Co-op, Roles & Tips\"（57 字符）；description 改为 155 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "how to shop mound",
+   "score": 1296,
+   "impressions": 2137,
+   "action": "rewrite-title",
+   "target": "money-guide",
+   "reason": "rewrite-title：title 改为 \"How to Shop in The Mound: Coins, Tokens & Occult Shop Guide\"（59 字符）；description 改为 151 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "mycopunkwiki",
+   "query": "mycopunk ouroboros",
+   "score": 1265,
+   "impressions": 2254,
+   "action": "rewrite-title",
+   "target": "missions-guide",
+   "reason": "rewrite-title：title 改为 \"Mycopunk Ouroboros Guide: Mode Rules, Blitz & Mission Types\"（59 字符）；description 改为 154 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "is ground branch coming to console",
+   "score": 400,
+   "impressions": 400,
+   "action": "rewrite-title",
+   "target": "groundbranch-release-faq",
+   "reason": "rewrite-title：title 改为 \"Is GROUND BRANCH Coming to Console? PS5, Xbox & Release FAQ\"（59 字符）；description 改为 153 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spirit vale wiki",
+   "score": 383,
+   "impressions": 441,
+   "action": "rewrite-title",
+   "target": "crafting-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Crafting Guide — Stations, Materials & Refinement\"（60 字符）；description 改为 150 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "go go town update",
+   "score": 337,
+   "impressions": 521,
+   "action": "rewrite-title",
+   "target": "one-point-zero-update-guide",
+   "reason": "rewrite-title：title 改为 \"Go-Go Town! 1.0 Update Guide: What Changed in July 2026\"（55 字符）；description 改为 144 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "difficult mound",
+   "score": 322,
+   "impressions": 442,
+   "action": "rewrite-title",
+   "target": "nightmare-mode",
+   "reason": "rewrite-title：title 改为 \"The Mound Difficulty Guide: Is There a Nightmare Mode?\"（54 字符）；description 改为 156 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spirit vale cards",
+   "score": 305,
+   "impressions": 595,
+   "action": "rewrite-title",
+   "target": "cards-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Cards Guide: Rarities, Slots & Best Setups\"（53 字符）；description 改为 154 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "wie mache ich das ?",
+   "score": 280,
+   "impressions": 322,
+   "action": "rewrite-title",
+   "target": "combat-controls-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Combat Controls: Auto Attack, Stance & Dual Wield\"（60 字符）；description 改为 149 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spiritvale packet loss",
+   "score": 191,
+   "impressions": 233,
+   "action": "rewrite-title",
+   "target": "connection-server-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Packet Loss & Server Guide: Fix Lag, Disconnects\"（59 字符）；description 改为 154 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "",
+   "score": 153,
+   "impressions": 153,
+   "action": "rewrite-title",
+   "target": "treasure-hunting-guide",
+   "reason": "rewrite-title：title 改为 \"Go-Go Town! Treasure Hunting Guide: Locations & Finds\"（53 字符）；description 改为 146 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors demo",
+   "score": 105,
+   "impressions": 105,
+   "action": "rewrite-title",
+   "target": "warhammer-survivors-demo",
+   "reason": "rewrite-title：title 改为 \"Warhammer Survivors Demo: Is It Available, What Is In It?\"（57 字符）；description 改为 157 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spirit valley walkthrough",
+   "score": 101,
+   "impressions": 101,
+   "action": "rewrite-title",
+   "target": "dungeon-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Dungeon Walkthrough: Bosses, Loot & Entrances\"（56 字符）；description 改为 156 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "party exp",
+   "score": 67,
+   "impressions": 109,
+   "action": "rewrite-title",
+   "target": "party-exp-and-loot-sharing-guide",
+   "reason": "rewrite-title：title 改为 \"SpiritVale Party EXP Guide: Each Take vs Even Share\"（51 字符）；description 改为 153 字符；updated 2026-12-29；正文已有对应内容（无缺节）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "cpm2wiki",
+   "query": "how to get coins in car parking multiplayer 2",
+   "score": 111,
+   "impressions": 90,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：cpm2-beginner-guide 有 H2「The money loop you should start on day one」（每日任务 300 / Rally 3,500 / Drag 11,700 ≈ 15,200 coins），另链 cpm2-coins-money-guide 逐类表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to make money in cpm2",
+   "score": 88,
+   "impressions": 73,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：cpm2-coins-money-guide 有 H2「The short answer」+ 来源表（drag/rally/daily 全部金额）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors tier list",
+   "score": 83,
+   "impressions": 98,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：weapon-evolutions 有 H2「Warhammer Survivors Weapon Tier List (Community)」+ 10 行分级表；characters 页有 H2「Warhammer Survivors Character Tier List (Community)」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks glückspulver",
+   "score": 60,
+   "impressions": 33,
+   "action": "new-page",
+   "target": "",
+   "reason": "已覆盖：德语 Glückspulver = Lucky Dust；potions-guide 有 H2「Moonlight Peaks Lucky Dust — How to Get Luck Dust」+ 来源表（Rabbicula 2800、螺旋点挖掘）；无需新建德语页",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "gogo town",
+   "score": 53,
+   "impressions": 45,
+   "action": "add-section",
+   "target": "crafting-production-guide",
+   "reason": "已覆盖：游戏名泛词，首页即覆盖；队列 target crafting-production-guide 是 coverage 启发式误判",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "cpm2 drag race rewards",
+   "score": 50,
+   "impressions": 40,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：cpm2-coins-money-guide 有 H2「The one-time money: drag racing, class by class」+ 13 行分级表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "how to summon boss gone fishing",
+   "score": 50,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "cpm2 coin injection",
+   "score": 49,
+   "impressions": 29,
+   "action": "new-page",
+   "target": "",
+   "reason": "已覆盖（in spirit）：cpm2-coins-money-guide 的「What does not pay」已写 modded APKs/trainers 有风险且无 Workshop；coin injection 属同一类作弊查询，无官方/双源可写；且队列 new-page 无 ≥2 独立来源",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "can you date multiple people in moonlight peaks",
+   "score": 48,
+   "impressions": 56,
+   "action": "add-section",
+   "target": "romance-guide",
+   "reason": "已覆盖：romance-guide 有 H2「Can You Date Multiple People at Once?」；advanced-guide 的 dating 段也已写",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sovereigntowerwiki",
+   "query": "sovereign tower characters tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "knight-recruitment-guide",
+   "reason": "已覆盖：正文提及该主题（knight-recruitment-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "how far is the mound from home plate",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：棒球术语（投手丘），非游戏内容",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "how far is the mound from home plate in mlb",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：棒球术语（投手丘），非游戏内容",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "is the elder guardian a boss in minecraft",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：Minecraft 的 Elder Guardian，非 The Mound",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get gold coins in car parking multiplayer 2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get more coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-coins-money-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to make coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-coins-money-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "cpm 20cv vs magnacut",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：刀具钢材（CPM 20CV vs MagnaCut），非 CPM 2",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get coins in cpm2 fast",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：cpm2-coins-money-guide 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to collect coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-coins-money-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get gold coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：cpm2-coins-money-guide 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get 1000 coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get 10000 coins in cpm2",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get coins in car parking multiplayer 2 for free",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get coins in car parking multiplayer 2026",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get money in car parking multiplayer 2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get gold in car parking multiplayer 2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get lamborghini in car parking multiplayer 2",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get gg in car parking multiplayer 2026",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "下拉噪声：glitch/gg/拼写错误变体，无真实需求",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to get free money in car parking multiplayer 2",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to make glitch car in car parking multiplayer 2025",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉噪声：glitch/gg/拼写错误变体，无真实需求",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks fishy soup recipe",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "cooking-recipes-guide",
+   "reason": "已覆盖：正文提及该主题（cooking-recipes-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks fish and bug guide",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "money-guide",
+   "reason": "已覆盖：正文提及该主题（money-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "gone fishing best starting perks",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "gone-fishing-beginner-guide",
+   "reason": "已覆盖：正文提及该主题（gone-fishing-beginner-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "gone fishing guide service",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "gone-fishing-co-op-guide",
+   "reason": "已覆盖：正文提及该主题（gone-fishing-co-op-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "gone fishing guide service richland chambers",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：真实钓鱼导游服务（Richland Chambers / Texoma 湖），非 GONE Fishing",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gonefishingwiki",
+   "query": "gone fishing guide service texoma",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：真实钓鱼导游服务（Richland Chambers / Texoma 湖），非 GONE Fishing",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone how to boil water",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-survival-guide",
+   "reason": "已覆盖：正文已含该词（zed-zone-survival-guide）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone map size",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "已覆盖：正文已含该词（zed-zone-base-building）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone full map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "已覆盖：正文已含该词（zed-zone-base-building）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone interactive map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "已覆盖：正文已含该词（zed-zone-base-building）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone best place for base",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "已覆盖：正文提及该主题（zed-zone-base-building），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "is the zenith the best weapon in terraria",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：Terraria 的 Zenith 武器，非 ZED ZONE",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone best negative traits",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-best-build",
+   "reason": "已覆盖：正文提及该主题（zed-zone-best-build），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch vs operator vs ready or not",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch vs operator 2026",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：ground-branch-vs-operator 正文含 2026 对比",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch vs operator game",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：正文提及该主题（ground-branch-vs-operator），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch maps list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：正文提及该主题（ground-branch-vs-operator），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch map editor",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "groundbranch-mods",
+   "reason": "已覆盖：groundbranch-mods 有 map editor 段",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch map size",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：groundbranch-maps 已覆盖（队列 target 指向 vs 页，启发式误配）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "operator vs ground branch 2026",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：正文提及该主题（ground-branch-vs-operator），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "operator vs ground branch game",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ground-branch-vs-operator",
+   "reason": "已覆盖：正文提及该主题（ground-branch-vs-operator），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "operator vs ground branch vs ready or not",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "下拉词无实量（无 GSC 曝光），优先级低；主题在站内已有覆盖/为变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "mycopunkwiki",
+   "query": "mycopunk best character 2026",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "characters-guide",
+   "reason": "已覆盖：正文提及该主题（characters-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors tier list characters",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-characters",
+   "reason": "已覆盖：warhammer-survivors-characters 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors tier list weapons",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：warhammer-survivors-weapon-evolutions 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors evolutions tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：正文已含该词（warhammer-survivors-weapon-evolutions）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors 40k tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：warhammer-survivors-weapon-evolutions 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors hero tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-characters",
+   "reason": "已覆盖：正文已含该词（warhammer-survivors-characters）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors aos tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：正文提及该主题（warhammer-survivors-weapon-evolutions），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors enhancements tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-unlock-guide",
+   "reason": "已覆盖：正文已含该词（warhammer-survivors-unlock-guide）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors 40k weapon tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-weapon-evolutions",
+   "reason": "已覆盖：正文已含该词（warhammer-survivors-weapon-evolutions）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors imperial shipyard walkthrough",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-stages-guide",
+   "reason": "已覆盖：正文已含该词（warhammer-survivors-stages-guide）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sovereigntowerwiki",
+   "query": "tier list tower heroes",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：其他塔防游戏的 tier list，非 Sovereign Tower",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sovereigntowerwiki",
+   "query": "tower defense tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：其他塔防游戏的 tier list，非 Sovereign Tower",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sovereigntowerwiki",
+   "query": "ultimate tower defense tower tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：其他塔防游戏的 tier list，非 Sovereign Tower",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sovereigntowerwiki",
+   "query": "soul knight tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：其他塔防游戏的 tier list，非 Sovereign Tower",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spirit vale leveling guide scout",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "class-leveling-guide",
+   "reason": "已覆盖：class-leveling-guide 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spirit vale acolyte leveling guide",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "class-leveling-guide",
+   "reason": "已覆盖：class-leveling-guide 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "can you play mount and blade solo",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "patron-saints-guide",
+   "reason": "撞名：Mount & Blade 系列，非 The Mound",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "themoundwiki",
+   "query": "can the pitcher be on the mound without the ball",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：棒球术语（投手丘），非游戏内容",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "go go town map ideas",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "best-layout-guide",
+   "reason": "已覆盖：正文提及该主题（best-layout-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "gogo town map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "photo-mode-guide",
+   "reason": "已覆盖：正文提及该主题（photo-mode-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "gogo town map size",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "photo-mode-guide",
+   "reason": "已覆盖：正文提及该主题（photo-mode-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "gogo town farm layout",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "crafting-production-guide",
+   "reason": "已覆盖：正文提及该主题（crafting-production-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "gotownwiki",
+   "query": "gogo town best layout",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "crafting-production-guide",
+   "reason": "已覆盖：正文提及该主题（crafting-production-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zone by zip code",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：时区/邮编/收费站，非 ZED ZONE",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "z zone map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "撞名：时区/邮编/收费站，非 ZED ZONE",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "ez pass zone map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "撞名：时区/邮编/收费站，非 ZED ZONE",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "z time zone map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "撞名：时区/邮编/收费站，非 ZED ZONE",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed east location",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-best-build",
+   "reason": "已覆盖：zed-zone-best-build 已有对应小节（启发式判 heading 因为小标题措辞不同）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed best counters",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "zed-zone-best-build",
+   "reason": "已覆盖：正文提及该主题（zed-zone-best-build），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "head branch vs base branch",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "groundbranch-maps",
+   "reason": "撞名：git 分支/编程术语，非 GROUND BRANCH",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "branch vs company",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "groundbranch-beginner-guide",
+   "reason": "撞名：git 分支/编程术语，非 GROUND BRANCH",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "operators vs functions",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：git 分支/编程术语，非 GROUND BRANCH",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "operator vs operative",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "",
+   "reason": "撞名：git 分支/编程术语，非 GROUND BRANCH",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "can you play warhammer solo",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "warhammer-survivors-characters",
+   "reason": "已覆盖：正文提及该主题（warhammer-survivors-characters），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks dating multiple characters",
+   "score": 32,
+   "impressions": 37,
+   "action": "add-section",
+   "target": "advanced-guide",
+   "reason": "已覆盖：同上，romance-guide H2「Can You Date Multiple People at Once?」+ advanced-guide dating 条目",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "car parking 2 coins",
+   "score": 29,
+   "impressions": 23,
+   "action": "add-section",
+   "target": "cpm2-beginner-guide",
+   "reason": "已覆盖：cpm2-beginner-guide H2「The money loop you should start on day one」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks sunscreen",
+   "score": 29,
+   "impressions": 33,
+   "action": "add-section",
+   "target": "advanced-guide",
+   "reason": "已覆盖：advanced-guide 有 H2「Sunscreen Potion: What It Does and What It Costs」+ 4 行事实表；potions-guide 有配方/售价行",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "will ground branch come to console",
+   "score": 28,
+   "impressions": 23,
+   "action": "add-section",
+   "target": "groundbranch-game-modes",
+   "reason": "已覆盖：正文提及该主题（groundbranch-game-modes），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "casualtiesunknownwiki",
+   "query": "can you play casualties unknown multiplayer",
+   "score": 27,
+   "impressions": 22,
+   "action": "add-section",
+   "target": "multiplayer-and-coop-guide",
+   "reason": "已覆盖：正文提及该主题（multiplayer-and-coop-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "mycopunkwiki",
+   "query": "mycopunk boundary incursion",
+   "score": 27,
+   "impressions": 21,
+   "action": "add-section",
+   "target": "progression-guide",
+   "reason": "已覆盖：progression-guide 有 Boundary Incursion（weapon level 32 upgrade）条目",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "cpm2 money method",
+   "score": 25,
+   "impressions": 20,
+   "action": "add-section",
+   "target": "cpm2-cars-buy-sell-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-cars-buy-sell-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks most profitable items",
+   "score": 25,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "advanced-guide",
+   "reason": "已覆盖：advanced-guide 的 money/potion economy 段 + money-guide",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone dedicated server",
+   "score": 25,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "zed-zone-multiplayer",
+   "reason": "已覆盖：zed-zone-multiplayer 有 dedicated server 段（官方未公布，标 Unconfirmed）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "mycopunkwiki",
+   "query": "mycopunk sector id token",
+   "score": 24,
+   "impressions": 20,
+   "action": "add-section",
+   "target": "mycopunk-computer-codes",
+   "reason": "已覆盖：mycopunk-computer-codes 有 sector ID token 说明段",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks samael gifts",
+   "score": 22,
+   "impressions": 18,
+   "action": "add-section",
+   "target": "gift-guide",
+   "reason": "已覆盖：gift-guide 有 Samael 礼物条目",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors 5 followers not working",
+   "score": 22,
+   "impressions": 25,
+   "action": "add-section",
+   "target": "warhammer-survivors-followers-squad",
+   "reason": "已覆盖：warhammer-survivors-followers-squad 正文含该短语；队列 target 同名页",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks alter ego elixir",
+   "score": 21,
+   "impressions": 24,
+   "action": "add-section",
+   "target": "potions-guide",
+   "reason": "已覆盖：potions-guide 有 H3「Alter Ego Elixir」+ 配方/售价表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spiritvale fps drop",
+   "score": 20,
+   "impressions": 21,
+   "action": "add-section",
+   "target": "connection-server-guide",
+   "reason": "已覆盖：connection-server-guide 有 H2「FPS Drops, Packet Loss and \"FPS Boost\": Fix the Right Problem」+ 诊断表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "warhammersurvivorswiki",
+   "query": "warhammer survivors walkthrough",
+   "score": 20,
+   "impressions": 23,
+   "action": "add-section",
+   "target": "warhammer-survivors-stages-guide",
+   "reason": "已覆盖：warhammer-survivors-stages-guide 正文即 walkthrough 结构（各 stage）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "spiritvalewiki",
+   "query": "spiritvale fps boost",
+   "score": 19,
+   "impressions": 21,
+   "action": "add-section",
+   "target": "connection-server-guide",
+   "reason": "已覆盖：同上 H2 含 \"FPS Boost\" + 客户端 workaround 表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks dracula crest",
+   "score": 19,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "characters-guide",
+   "reason": "已覆盖：正文提及该主题（characters-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone best traits",
+   "score": 19,
+   "impressions": 21,
+   "action": "add-section",
+   "target": "zed-zone-best-build",
+   "reason": "已覆盖：zed-zone-best-build 有 best traits 内容 + 表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone map",
+   "score": 19,
+   "impressions": 22,
+   "action": "add-section",
+   "target": "zed-zone-base-building",
+   "reason": "已覆盖：正文已含该词（zed-zone-base-building）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "cpm2wiki",
+   "query": "how to make money in cpm 2",
+   "score": 18,
+   "impressions": 15,
+   "action": "add-section",
+   "target": "cpm2-coins-money-guide",
+   "reason": "已覆盖：正文提及该主题（cpm2-coins-money-guide），队列的 body 级判定是启发式（无精确短语）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks heart events",
+   "score": 18,
+   "impressions": 20,
+   "action": "add-section",
+   "target": "advanced-guide",
+   "reason": "已覆盖：advanced-guide 有 heart events 相关段落",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "zedzonewiki",
+   "query": "zed zone tips",
+   "score": 17,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "zed-zone-beginner-guide",
+   "reason": "已覆盖：zed-zone-beginner-guide 正文即 tips 页",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "groundbranchwiki",
+   "query": "ground branch console commands",
+   "score": 16,
+   "impressions": 18,
+   "action": "add-section",
+   "target": "groundbranch-settings-controls",
+   "reason": "已覆盖：groundbranch-settings-controls 含 console commands 段",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "moonlightpeakswiki",
+   "query": "moonlight peaks diamond",
+   "score": 13,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "advanced-guide",
+   "reason": "已覆盖：advanced-guide 有 H2「Where to Get Diamonds (and Whether to Sell Them)」",
+   "kind": "本轮首次评估：跳过"
+  }
+ ]
+}

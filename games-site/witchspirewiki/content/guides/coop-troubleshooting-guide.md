@@ -1,9 +1,9 @@
 ---
-title: "Witchspire Co-op Troubleshooting Guide — Can't Join Friends, Chests Empty & Desync Fixes"
-description: "Fix co-op problems in Witchspire: how joining actually works (Steam friend invite, not a session code), why chests look empty to your friends, why your character can't go to a friend's world, host requirements, version matching, and desync workarounds."
+title: "Witchspire Servers & Co-op Fixes: Can't Join, Empty Chests"
+description: "Witchspire servers explained: how joining works (Steam friend invite, host PC as server), why chests look empty to friends, host requirements and desync fixes."
 category: "Guides"
 version: "0.1.4"
-updated: "2026-08-10"
+updated: "2026-12-29"
 keywords: ["witchspire co-op not working", "witchspire can't join friend", "witchspire chest empty", "witchspire what carries over in co-op", "witchspire character tied to world", "witchspire desync", "witchspire multiplayer fix"]
 related:
   - coop-multiplayer-guide

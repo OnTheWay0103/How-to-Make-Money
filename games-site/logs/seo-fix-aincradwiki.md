@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-14
+# SEO 修复清单 — 2026-12-28
 
 站点：aincradwiki　模式：本地 + 线上
-ERROR 0 / WARN 112
+ERROR 0 / WARN 110
 
 ## ERROR（必须修）
 
@@ -69,8 +69,6 @@ ERROR 0 / WARN 112
 | P-DESC-LEN | aincradwiki/content/guides/mage-build.md | description 164 字符（口径 140–160） |
 | P-WORDS | aincradwiki/content/guides/mage-build.md | 743 词，低于项目口径 1200 |
 | P-INTERNAL | aincradwiki/content/guides/mage-build.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-TITLE-LEN | aincradwiki/content/guides/multiplayer-coop-guide.md | title 72 字符（口径 40–60） |
-| P-DESC-LEN | aincradwiki/content/guides/multiplayer-coop-guide.md | description 271 字符（口径 140–160） |
 | P-WORDS | aincradwiki/content/guides/multiplayer-coop-guide.md | 524 词，低于项目口径 1200 |
 | P-LEAD-LEN | aincradwiki/content/guides/multiplayer-coop-guide.md | 首段 11 词（口径 40–60） |
 | P-DESC-LEN | aincradwiki/content/guides/partner-guide.md | description 199 字符（口径 140–160） |

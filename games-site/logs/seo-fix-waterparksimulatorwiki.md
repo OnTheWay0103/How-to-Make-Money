@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-22
+# SEO 修复清单 — 2026-12-28
 
 站点：waterparksimulatorwiki　模式：本地 + 线上
-ERROR 0 / WARN 52
+ERROR 0 / WARN 51
 
 ## ERROR（必须修）
 
@@ -13,7 +13,6 @@ ERROR 0 / WARN 52
 |---|---|---|
 | S-CANONICAL-STATIC | waterparksimulatorwiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/beginner-guide.md | description 206 字符（口径 140–160） |
-| P-DESC-LEN | waterparksimulatorwiki/content/guides/co-op-multiplayer-guide.md | description 207 字符（口径 140–160） |
 | P-WORDS | waterparksimulatorwiki/content/guides/co-op-multiplayer-guide.md | 817 词，低于项目口径 1200 |
 | P-TITLE-LEN | waterparksimulatorwiki/content/guides/controls-guide.md | title 39 字符（口径 40–60） |
 | P-DESC-LEN | waterparksimulatorwiki/content/guides/controls-guide.md | description 180 字符（口径 140–160） |

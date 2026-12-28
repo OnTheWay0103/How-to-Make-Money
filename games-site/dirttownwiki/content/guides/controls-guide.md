@@ -1,9 +1,9 @@
 ---
-title: "Dirt Town Controls & Keybinds (All Vehicles)"
-description: "Every Dirt Town control for keyboard and mouse: on-foot movement, grade sticks, and keybinds for the excavator, crawler dozer, wheel loader, hauler and bike."
+title: "Dirt Town Controls: Switch Between Vehicles & Keybinds"
+description: "Dirt Town controls and keybinds: how to switch between vehicles, every keyboard and mouse bind, plus grade sticks for the excavator, dozer and hauler."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-29"
 date: "2026-12-06"
 keywords:
   - dirt town controls

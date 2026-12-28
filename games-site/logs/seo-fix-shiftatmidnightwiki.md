@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-28
 
 站点：shiftatmidnightwiki　模式：本地 + 线上
-ERROR 0 / WARN 81
+ERROR 0 / WARN 80
 
 ## ERROR（必须修）
 
@@ -56,7 +56,6 @@ ERROR 0 / WARN 81
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/money-guide.md | description 178 字符（口径 140–160） |
 | P-WORDS | shiftatmidnightwiki/content/guides/money-guide.md | 788 词，低于项目口径 1200 |
 | P-INTERNAL | shiftatmidnightwiki/content/guides/money-guide.md | 站内攻略链接 1 条（建议 ≥3） |
-| P-TITLE-LEN | shiftatmidnightwiki/content/guides/multiplayer-faq-guide.md | title 80 字符（口径 40–60） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/norbert-the-gnome-guide.md | title 78 字符（口径 40–60） |
 | P-DESC-LEN | shiftatmidnightwiki/content/guides/norbert-the-gnome-guide.md | description 194 字符（口径 140–160） |
 | P-TITLE-LEN | shiftatmidnightwiki/content/guides/patch-notes-history.md | title 76 字符（口径 40–60） |

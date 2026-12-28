@@ -1,9 +1,9 @@
 ---
-title: "Shift At Midnight Final Chase: Why the Last Part Is So Hard"
-description: "Stuck on the Shift At Midnight final chase? Why the last part feels too hard, how to get through the ending run, and whether failing costs you the ending."
+title: "Shift At Midnight Last Shift: Why the Final Chase Is Hard"
+description: "Stuck on the last shift in Shift At Midnight? Why the final chase feels too hard, how to get through the ending run, and whether failing costs you the ending."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-08"
+updated: "2026-12-29"
 date: "2026-12-08"
 keywords: ["shift at midnight final chase", "shift at midnight last part too hard", "shift at midnight ending chase", "shift at midnight platforming ending", "shift at midnight final shift hard", "shift at midnight cant finish ending", "shift at midnight shift 13 chase"]
 related:

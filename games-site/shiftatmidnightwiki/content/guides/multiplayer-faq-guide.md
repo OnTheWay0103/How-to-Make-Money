@@ -1,9 +1,9 @@
 ---
-title: "Shift At Midnight Multiplayer FAQ: How Many Players, Crossplay & Co-Op Questions"
-description: "Shift At Midnight player count, crossplay pools, couch co-op, inviting friends, and the official network-issues beta branch for failed join sessions."
+title: "Is Shift At Midnight 4 Players? Max Players & Co-op FAQ"
+description: "Is Shift At Midnight 4 players? How many players can play: the 3-player design target, the official 6-player lobby setting, crossplay, couch co-op and invites."
 category: "Guides"
 version: "1.1"
-updated: "2026-11-09"
+updated: "2026-12-29"
 keywords: ["how many players can shift at midnight have", "shift at midnight crossplay", "shift at midnight 6 players", "is shift at midnight couch co op", "shift at midnight how to play with friends", "shift at midnight local co op", "shift at midnight how to invite friends", "shift at midnight max players"]
 related:
   - coop-strategy-guide

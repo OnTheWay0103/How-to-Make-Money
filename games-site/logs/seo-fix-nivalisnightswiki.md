@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-18
+# SEO 修复清单 — 2026-12-28
 
 站点：nivalisnightswiki　模式：本地 + 线上
-ERROR 0 / WARN 66
+ERROR 0 / WARN 63
 
 ## ERROR（必须修）
 
@@ -15,11 +15,8 @@ ERROR 0 / WARN 66
 | P-TITLE-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | title 89 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/apartment-customization-guide.md | description 192 字符（口径 140–160） |
 | P-INTERNAL | nivalisnightswiki/content/guides/apartment-customization-guide.md | 站内攻略链接 1 条（建议 ≥3） |
-| P-DESC-LEN | nivalisnightswiki/content/guides/beginner-guide.md | description 218 字符（口径 140–160） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/best-business-guide.md | title 81 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/best-business-guide.md | description 279 字符（口径 140–160） |
-| P-TITLE-LEN | nivalisnightswiki/content/guides/character-customization-guide.md | title 78 字符（口径 40–60） |
-| P-DESC-LEN | nivalisnightswiki/content/guides/character-customization-guide.md | description 206 字符（口径 140–160） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/chess-tournament-guide.md | title 68 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/chess-tournament-guide.md | description 215 字符（口径 140–160） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/city-districts-guide.md | title 64 字符（口径 40–60） |

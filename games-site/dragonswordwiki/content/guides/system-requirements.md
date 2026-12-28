@@ -1,10 +1,10 @@
 ---
-title: 'DragonSword: Awakening System Requirements — PC Specs & Performance Guide'
-description: 'DragonSword: Awakening minimum and recommended PC specs — Windows 10/11, i5-9400F/GTX 1660 minimum, i7-9700F/RTX 3060 recommended, 25 GB storage, the SSD requirement, and Steam Deck status.'
+title: 'DragonSword: Awakening System Requirements for PC'
+description: 'DragonSword: Awakening system requirements: Windows 10/11, i5-9400F and GTX 1660 minimum, i7-9700F and RTX 3060 recommended, 25 GB storage and the SSD rule.'
 keywords: ['system requirements', 'pc specs', 'minimum requirements', 'recommended specs', 'dragonsword performance', 'steam deck', 'ssd requirement']
 category: 'Technical'
 version: '1.0'
-updated: '2026-08-11'
+updated: '2026-12-29'
 sources:
   - tier: "Official"
     text: "Minimum: Windows 10, i5-9400F, 8 GB RAM, GTX 1660, DirectX 12, 25 GB storage; recommended: i7-9700F, 16 GB RAM, RTX 3060, DirectX 12, 25 GB; an SSD is strictly required at both tiers — Steam store page"

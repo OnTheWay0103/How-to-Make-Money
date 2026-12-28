@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-15
+# SEO 修复清单 — 2026-12-28
 
 站点：witchspirewiki　模式：本地 + 线上
-ERROR 0 / WARN 103
+ERROR 0 / WARN 101
 
 ## ERROR（必须修）
 
@@ -29,8 +29,6 @@ ERROR 0 / WARN 103
 | P-TITLE-LEN | witchspirewiki/content/guides/coop-multiplayer-guide.md | title 73 字符（口径 40–60） |
 | P-DESC-LEN | witchspirewiki/content/guides/coop-multiplayer-guide.md | description 236 字符（口径 140–160） |
 | P-WORDS | witchspirewiki/content/guides/coop-multiplayer-guide.md | 1099 词，低于项目口径 1200 |
-| P-TITLE-LEN | witchspirewiki/content/guides/coop-troubleshooting-guide.md | title 88 字符（口径 40–60） |
-| P-DESC-LEN | witchspirewiki/content/guides/coop-troubleshooting-guide.md | description 252 字符（口径 140–160） |
 | P-WORDS | witchspirewiki/content/guides/coop-troubleshooting-guide.md | 895 词，低于项目口径 1200 |
 | P-TITLE-LEN | witchspirewiki/content/guides/crafting-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | witchspirewiki/content/guides/crafting-guide.md | description 246 字符（口径 140–160） |

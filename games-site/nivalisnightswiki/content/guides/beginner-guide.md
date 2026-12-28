@@ -1,9 +1,9 @@
 ---
-title: "Nivalis Nights Beginner Guide — Getting Started & First Hour"
-description: "Nivalis Nights beginner guide. Learn the cyberpunk life sim's core loop — inherit the noodle bar, run your first service, hire staff, and survive your first week in the city of Nivalis. First hour walkthrough included."
+title: "Nivalis Nights Beginner Guide: Cyberpunk Restaurant Game"
+description: "Nivalis Nights is a cyberpunk restaurant game: start your noodle bar, run the first service, hire staff, and survive the opening week with these beginner tips."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-16"
+updated: "2026-12-29"
 date: "2026-08-07"
 keywords: ["nivalis nights beginner guide", "nivalis nights getting started", "nivalis nights first hour", "nivalis nights how to play", "nivalis nights tips", "nivalis nights noodle bar", "cyberpunk restaurant game", "nivalis nights restaurant management", "nivalis nights try a new restaurant", "a hackers guide to exploring nivalis", "nivalis nights travel restrictions", "nivalis nights kai galosh"]
 related:

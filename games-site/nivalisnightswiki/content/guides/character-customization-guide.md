@@ -1,9 +1,9 @@
 ---
-title: "Character Customization Guide — Is There Character Creation in Nivalis Nights?"
-description: "Is there character creation in Nivalis Nights? The confirmed answer — first-person, no avatar creator, per the developer. What you CAN customize instead: apartments, businesses, homes for friends, and more."
+title: "Nivalis Nights Character Creation: Is There a Creator?"
+description: "Nivalis Nights character creation: is there an avatar creator? The confirmed answer is no — first-person, per the developer — and what you can customize."
 category: "Game Info"
 version: "Pre-release"
-updated: "2026-11-04"
+updated: "2026-12-29"
 date: "2026-08-09"
 keywords: ["nivalis nights character creation", "nivalis nights character customization", "nivalis nights create character", "nivalis nights first person", "nivalis nights avatar", "nivalis nights wardrobe", "nivalis nights clothing"]
 related:

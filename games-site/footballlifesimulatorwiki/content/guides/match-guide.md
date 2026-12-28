@@ -1,9 +1,9 @@
 ---
-title: "Football Life Simulator Match Guide: Scenarios and Scoring"
-description: "How matches work in Football Life Simulator: moment-to-moment scenarios instead of 90 minutes, the actions you control, and what each match achievement asks."
+title: "Football Life Simulator Guide: Matches, Scenarios & Scoring"
+description: "Football Life Simulator guide to matches: how moment-to-moment scenarios replace 90 minutes, the actions you control, and what each match achievement asks."
 category: "Matches"
 version: "v1.3.1"
-updated: "2026-12-19"
+updated: "2026-12-29"
 keywords: ["football life simulator gameplay", "football life simulator match", "football life simulator how to score", "football life simulator controls", "football life simulator matches not working", "football life simulator schedule bug"]
 related:
   - training-guide

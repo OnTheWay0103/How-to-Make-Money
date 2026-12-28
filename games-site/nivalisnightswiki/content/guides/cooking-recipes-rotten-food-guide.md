@@ -1,9 +1,9 @@
 ---
-title: "Nivalis Nights: Cooking, Recipes & Rotten Food Guide"
-description: "Nivalis Nights cooking guide: how recipes become meals at the Food Processor and Drink Machine, which storage keeps food fresh, and what to do with rotten food."
+title: "Nivalis Nights Rotten Food: Cooking Recipes & Storage"
+description: "Nivalis Nights rotten food: why ingredients spoil, how recipes become meals at the Food Processor, which storage keeps food fresh, and what to do with the rot."
 category: "Business"
 version: "1.0"
-updated: "2026-10-28"
+updated: "2026-12-29"
 date: "2026-10-28"
 keywords:
   - "nivalis nights cooking"

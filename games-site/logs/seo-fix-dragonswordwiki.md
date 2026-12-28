@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-23
+# SEO 修复清单 — 2026-12-28
 
 站点：dragonswordwiki　模式：本地 + 线上
-ERROR 0 / WARN 69
+ERROR 0 / WARN 65
 
 ## ERROR（必须修）
 
@@ -33,8 +33,6 @@ ERROR 0 / WARN 69
 | P-DESC-LEN | dragonswordwiki/content/guides/familiars-guide.md | description 176 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/familiars-guide.md | 561 词，低于项目口径 1200 |
 | P-LEAD-LEN | dragonswordwiki/content/guides/familiars-guide.md | 首段 11 词（口径 40–60） |
-| P-TITLE-LEN | dragonswordwiki/content/guides/faq.md | title 61 字符（口径 40–60） |
-| P-DESC-LEN | dragonswordwiki/content/guides/faq.md | description 197 字符（口径 140–160） |
 | P-LEAD-LEN | dragonswordwiki/content/guides/faq.md | 首段 22 词（口径 40–60） |
 | P-DESC-LEN | dragonswordwiki/content/guides/hero-builds-guide.md | description 249 字符（口径 140–160） |
 | P-DESC-LEN | dragonswordwiki/content/guides/hero-unlock-guide.md | description 186 字符（口径 140–160） |
@@ -57,8 +55,6 @@ ERROR 0 / WARN 69
 | P-TITLE-LEN | dragonswordwiki/content/guides/skill-tree-guide.md | title 70 字符（口径 40–60） |
 | P-DESC-LEN | dragonswordwiki/content/guides/skill-tree-guide.md | description 189 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/skill-tree-guide.md | 774 词，低于项目口径 1200 |
-| P-TITLE-LEN | dragonswordwiki/content/guides/system-requirements.md | title 73 字符（口径 40–60） |
-| P-DESC-LEN | dragonswordwiki/content/guides/system-requirements.md | description 189 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/system-requirements.md | 514 词，低于项目口径 1200 |
 | P-INTERNAL | dragonswordwiki/content/guides/system-requirements.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | dragonswordwiki/content/guides/team-compositions.md | title 62 字符（口径 40–60） |

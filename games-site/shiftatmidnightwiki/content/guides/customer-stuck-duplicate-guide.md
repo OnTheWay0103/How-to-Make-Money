@@ -1,9 +1,9 @@
 ---
-title: "Shift At Midnight Stuck Customer: Duplicate & Overlap Fixes"
-description: "When a Shift At Midnight customer gets stuck, duplicates, or blocks the register, here is what players report, why it happens, and what actually helps."
+title: "Shift At Midnight Stuck Stocking Shelf & Customer Fixes"
+description: "Stuck stocking shelf in Shift At Midnight? When a customer duplicates, overlaps or a shelf restock freezes you, here is what players report and what helps."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-03"
+updated: "2026-12-29"
 date: "2026-12-03"
 keywords:
   - "shift at midnight stuck customer"

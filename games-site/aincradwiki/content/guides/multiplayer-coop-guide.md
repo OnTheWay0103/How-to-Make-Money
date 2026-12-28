@@ -1,10 +1,10 @@
 ---
-title: 'Echoes of Aincrad Multiplayer Status — Is It Co-op? (Single-Player Only)'
-description: 'Is Echoes of Aincrad multiplayer or co-op? No — it is a single-player-only action JRPG. No co-op, no rooms, no online play. An earlier version of this page described nonexistent co-op modes; this is the correction and the partner system that actually plays alongside you.'
+title: 'Echoes of Aincrad Multiplayer Explained — Is There Co-op?'
+description: 'Echoes of Aincrad multiplayer: is there co-op or online play? The answer is no for the single-player JRPG, plus the partner system that fights alongside you.'
 keywords: ['echoes of aincrad multiplayer', 'aincrad co op', 'is echoes of aincrad multiplayer', 'echoes of aincrad how to play with friends', 'aincrad multiplayer guide', 'aincrad single player']
 category: Guides
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-12-29'
 related:
   - pvp-duel-guide
   - beginner-guide

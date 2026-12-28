@@ -1,9 +1,9 @@
 ---
-title: "Waterpark Simulator Royal Hammer & Repair Guide: Breakdowns"
-description: "What the Royal Hammer does in Waterpark Simulator ($100,000 cosmetic), how it compares to the free Golden Hammer, and how to repair breakdowns fast."
+title: "Waterpark Simulator Royal Hammer & Repair Breakdown Guide"
+description: "Royal Hammer in Waterpark Simulator: what the $100,000 cosmetic does, how it compares with the free Golden Hammer, and how to repair park breakdowns fast."
 category: "Reference"
 version: "1.0.120"
-updated: "2026-12-18"
+updated: "2026-12-29"
 date: "2026-11-02"
 keywords:
   - "waterpark simulator repair"
