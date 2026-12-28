@@ -2550,6 +2550,27 @@
       "qa": "QA quick PASS (logs/qa-expand-sephiriawiki-2026-12-28.md): co-op lag / non-host hit timing; 1,497w, 12 sources incl. 7 official, original SVG + 2 tables; commit 9facbef5",
       "issues": [],
       "lessons": ""
+    },
+    {
+      "game": "FreeStyle Football 2",
+      "date": "2026-12-28",
+      "genre": "5v5 arcade online football (WOORE / JOYCITY; Steam appid 4004820, 2026-12-03, 1,070 reviews 72% Mostly Positive, 95 indep / 19 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2026-12-28 差一点顺延三闸已过 #1; appid 4004820; D+25; 1070 reviews; 95 indep / 19 guide; P_eff=1; --no-codes)",
+      "guidesAdded": 9,
+      "guides": 9,
+      "words": 12240,
+      "deployed": true,
+      "url": "https://freestylefootball2wiki.vercel.app",
+      "pipeline": "daily-scan 2026-12-28 queue 5 all gate-3 rejected (name collision) -> slot rotation to 差一点 三闸已过 #1 FreeStyle Football 2 (appid 4004820, D+25, 1070 reviews, 95 indep / 19 guide) -> P_eff=1 (freestylefootball2.wiki + freestylefootball2.org thick hubs merged to 1) -> 9 guides 12,240 words -> QA quick PASS -> deploy -> seo-check --live exit 0",
+      "qa": "QA quick PASS with warnings (logs/qa-build-freestylefootball2wiki-2026-12-28.md): 0 blocking; residue clean; 9 guides, every page 1 H1 + original SVG + tables; all 25 achievement names verified vs Steam API",
+      "ga4": "G-F0KB9CYLTR",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected)",
+        "GSC property pending (verification file deployed; create + verify)",
+        "public/icon.png is template icon (replace)"
+      ],
+      "lessons": ""
     }
   ],
   "knownIssues": [

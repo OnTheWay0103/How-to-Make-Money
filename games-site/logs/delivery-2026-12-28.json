@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-28",
+  "rows": [
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "net-database-wrong-info-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/net-database-wrong-info-guide",
+      "verify": "200",
+      "commit": "084c600f",
+      "words": 1487
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "online-pvp-balance-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/online-pvp-balance-guide",
+      "verify": "200",
+      "commit": "a205e13c",
+      "words": 1491
+    },
+    {
+      "site": "sephiriawiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "coop-lag-ping-hit-timing-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sephiriawiki.vercel.app/guides/coop-lag-ping-hit-timing-guide",
+      "verify": "200",
+      "commit": "9facbef5",
+      "words": 1497
+    },
+    {
+      "site": "freestylefootball2wiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "achievements-guide",
+        "all-characters-roster",
+        "beginner-guide",
+        "best-characters-tier-list",
+        "controls-and-settings",
+        "editions-dlc-and-reyal-guide",
+        "ranked-league-guide",
+        "release-date-platforms-faq",
+        "shooting-and-defending-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://freestylefootball2wiki.vercel.app",
+      "verify": "200",
+      "commit": "05269984",
+      "words": 12240
+    }
+  ]
+}
