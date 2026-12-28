@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 20 条、已有专门小节 11 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 19 条、已有专门小节 11 条、只在正文提过 5 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,8 +20,9 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tape to tape tutorial | 11 | 9.1 | beginner-guide |
+| tape to tape how to deke | 11 | 6.7 | beginner-guide |
+| tape to tape positions | 11 | 6.5 | beginner-guide |
 | how many acts in tape to tape | 10 | 8.2 | achievements-guide |
-| tape to tape how to deke | 10 | 6.7 | beginner-guide |
 | tape to tape point sniper | 10 | 8.5 | achievements-guide |
+| tape to tape tutorial | 10 | 9.4 | beginner-guide |
 

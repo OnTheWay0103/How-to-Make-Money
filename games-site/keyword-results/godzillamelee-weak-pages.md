@@ -9,10 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/controls-guide | 12049 | 354 | 2.94% | 5.0 | 1.77% | 1.66 | godzilla destroy all monsters melee remastered controls | — |
-| /guides/tier-list-guide | 8782 | 216 | 2.46% | 5.4 | 1.77% | 1.39 | godzilla destroy all monsters melee remastered tier list | — |
-| /guides/stages-guide | 8184 | 89 | 1.09% | 4.4 | 1.77% | 0.61 | what are the two largest cities in godzilla destroy all monsters melee remastered | — |
-| /guides/faq-content | 669 | 1 | 0.15% | 7.8 | 1.77% | 0.08 | godzilla destroy all monsters melee remastered tournament mode | 改 title/description |
-| / | 163 | 5 | 3.07% | 8.8 | 1.77% | 1.73 | godzilla destroy all monsters melee remastered wiki | — |
-| /guides/online-multiplayer-guide | 125 | 1 | 0.80% | 6.1 | 1.77% | 0.45 | is godzilla destroy all monsters melee remastered cross platform | 改 title/description |
+| /guides/controls-guide | 12490 | 364 | 2.91% | 5.0 | 3.04% | 0.96 | godzilla destroy all monsters melee remastered controls | — |
+| /guides/tier-list-guide | 9555 | 227 | 2.38% | 5.4 | 3.04% | 0.78 | godzilla destroy all monsters melee remastered tier list | — |
+| /guides/stages-guide | 8930 | 88 | 0.99% | 4.4 | 3.04% | 0.32 | what are the two largest cities in godzilla destroy all monsters melee remastered | 改 title/description |
+| /guides/faq-content | 690 | 2 | 0.29% | 8.0 | 3.04% | 0.10 | godzilla destroy all monsters melee remastered tournament mode | 改 title/description |
+| /guides/online-multiplayer-guide | 265 | 4 | 1.51% | 5.6 | 3.04% | 0.50 | is godzilla destroy all monsters melee remastered cross platform | 改 title/description |
+| /guides/adventure-challenge-guide | 249 | 9 | 3.61% | 4.4 | 3.04% | 1.19 | godzilla adventure challenge | — |
+| /guides/sightings-guide | 213 | 19 | 8.92% | 4.8 | 3.04% | 2.93 | godzilla destroy all monsters melee remastered sightings | — |
+| / | 158 | 5 | 3.16% | 9.0 | 3.04% | 1.04 | godzilla destroy all monsters melee remastered wiki | — |
+| /guides/controller-rebinding-guide | 109 | 6 | 5.50% | 4.6 | 3.04% | 1.81 | godzilla destroy all monsters melee remastered controls ps5 | — |
+| /guides/gigan-megalon-1v1-rumor-guide | 106 | 4 | 3.77% | 4.1 | 3.04% | 1.24 | alien investigations godzilla | — |
 

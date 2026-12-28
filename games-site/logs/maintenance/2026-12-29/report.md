@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-29
 
-- 本批站点：12 个（skillsandraidswiki, shiftatmidnightwiki, dragonswordwiki, waterparksimulatorwiki, dirttownwiki, voidbreakerwiki, nivalisnightswiki, aincradwiki, witchspirewiki, blinddescentwiki, grainrotwiki, footballlifesimulatorwiki）
-- 任务总数：147
+- 本批站点：12 个（lunariumwiki, godzillameleewiki, boosterpackheroeswiki, tapetotapewiki, ironnestwiki, relicfirstguardianwiki, expeditionssamuraiwiki, fallentearwiki, psychosleuthwiki, vahrinscallwiki, sailwindwiki, mystraliawiki）
+- 任务总数：107
 - GSC 窗口：2026-11-30 → 2026-12-27
-- 生成时间：2026-12-28T19:12:42.889Z
+- 生成时间：2026-12-28T21:12:20.606Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | aincradwiki | weak-page | echoes of aincrad multiplayer | 3360 | 7.13 | meta | rewrite-title | multiplayer-coop-guide | 2740 |
-| 2 | nivalisnightswiki | weak-page | cyberpunk restaurant game | 3487 | 13.33 | meta | rewrite-title | beginner-guide | 2248 |
-| 3 | shiftatmidnightwiki | weak-page | shift at midnight | 1688 | 8.26 | meta | rewrite-title | faq-content | 1451 |
-| 4 | waterparksimulatorwiki | weak-page | royal hammer waterpark simulator | 2254 | 6.11 | meta | rewrite-title | repair-breakdown-golden-hammer-guide | 1227 |
-| 5 | shiftatmidnightwiki | weak-page | is shift at midnight 4 players | 1193 | 5.88 | meta | rewrite-title | multiplayer-faq-guide | 1193 |
-| 6 | waterparksimulatorwiki | weak-page | waterpark simulator multiplayer | 1496 | 6.62 | meta | rewrite-title | co-op-multiplayer-guide | 925 |
-| 7 | voidbreakerwiki | weak-page | is void breaker multiplayer | 677 | 6.46 | meta | rewrite-title | faq | 677 |
-| 8 | dragonswordwiki | weak-page | dragonsword awakening system requirements | 692 | 6.57 | meta | rewrite-title | system-requirements | 605 |
-| 9 | nivalisnightswiki | weak-page | nivalis nights rotten food | 867 | 9.41 | meta | rewrite-title | cooking-recipes-rotten-food-guide | 481 |
-| 10 | nivalisnightswiki | weak-page | nivalis nights character creation | 534 | 6.78 | meta | rewrite-title | character-customization-guide | 405 |
-| 11 | shiftatmidnightwiki | weak-page | shift at midnight stuck stocking shelf | 330 | 4.54 | meta | rewrite-title | customer-stuck-duplicate-guide | 330 |
-| 12 | dirttownwiki | weak-page | dirt town switch between vehicles | 498 | 7.08 | meta | rewrite-title | controls-guide | 317 |
-| 13 | blinddescentwiki | weak-page | blind descent steam deck | 270 | 7.41 | meta | rewrite-title | blind-descent-platforms-system-requirements | 242 |
-| 14 | witchspirewiki | weak-page | witchspire servers | 179 | 6.68 | meta | rewrite-title | coop-troubleshooting-guide | 179 |
-| 15 | dirttownwiki | gsc-gap | dirt town dedicated server | 187 | 9.16 | heading | add-section | faq | 158 |
-| 16 | aincradwiki | gsc-gap | echoes of aincrad max level | 167 | 7.9 | heading | add-section | beginner-guide | 145 |
-| 17 | dragonswordwiki | weak-page | dragon sword awakening wiki | 141 | 8.04 | meta | rewrite-title | faq | 141 |
-| 18 | shiftatmidnightwiki | weak-page | shift at midnight forest | 113 | 4.06 | meta | rewrite-title | outdoor-tasks-forest-guide | 113 |
-| 19 | shiftatmidnightwiki | weak-page | last shift at midnight | 112 | 5.24 | meta | rewrite-title | final-chase-too-hard-guide | 112 |
-| 20 | footballlifesimulatorwiki | weak-page | football life simulator guide | 133 | 5.3 | meta | rewrite-title | match-guide | 102 |
-| 21 | dirttownwiki | gsc-gap | dirt town max players | 76 | 7.8 | body | add-section | multiplayer-guide | 93 |
-| 22 | aincradwiki | gsc-gap | echos of aincrad mods | 52 | 7.71 | none | new-page | - | 91 |
-| 23 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 64 | 7.47 | body | add-section | pvp-duel-guide | 78 |
-| 24 | shiftatmidnightwiki | gsc-gap | toby finch shift at midnight | 53 | 9.64 | body | add-section | new-customers-guide | 62 |
-| 25 | dirttownwiki | gsc-gap | dirt town first mission | 50 | 7.64 | body | add-section | beginner-guide | 61 |
-| 26 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 68 | 6.63 | heading | add-section | builds-guide | 60 |
-| 27 | voidbreakerwiki | gsc-gap | voidbreaker mods | 41 | 6.12 | body | add-section | beginner-guide | 52 |
-| 28 | dirttownwiki | gsc-gap | who made dirt town | 29 | 7.93 | none | new-page | - | 50 |
-| 29 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
-| 30 | shiftatmidnightwiki | gsc-gap | time displacement headaches shift at midnight | 41 | 10 | body | add-section | new-customers-guide | 48 |
+| 1 | godzillameleewiki | weak-page | what are the two largest cities in godzilla destroy all monsters melee remastered | 8930 | 4.38 | meta | rewrite-title | stages-guide | 6035 |
+| 2 | tapetotapewiki | weak-page | tape to tape tips | 6752 | 6.55 | meta | rewrite-title | beginner-guide | 3938 |
+| 3 | godzillameleewiki | weak-page | godzilla destroy all monsters melee remastered tournament mode | 690 | 8 | meta | rewrite-title | faq-content | 624 |
+| 4 | boosterpackheroeswiki | weak-page | booster pack heroes how to get all relics | 604 | 8.15 | meta | rewrite-title | how-to-get-all-relics | 431 |
+| 5 | boosterpackheroeswiki | weak-page | booster pack heroes ps5 | 488 | 5.78 | meta | rewrite-title | faq-guide | 402 |
+| 6 | sailwindwiki | weak-page | sailwind ships | 570 | 8.34 | meta | rewrite-title | beginner-guide | 382 |
+| 7 | sailwindwiki | weak-page | sailwind multiplayer | 592 | 7.28 | meta | rewrite-title | mods-coop-guide | 310 |
+| 8 | mystraliawiki | weak-page | mages of mystralia 2 | 419 | 7.89 | meta | rewrite-title | echoes-of-mystralia-sequel-guide | 271 |
+| 9 | godzillameleewiki | gsc-gap | two largest cities in godzilla destroy all monsters melee remastered | 177 | 4.49 | body | add-section | stages-guide | 229 |
+| 10 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 172 | 4.71 | body | add-section | tier-list-guide | 222 |
+| 11 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered two largest cities | 146 | 5.08 | body | add-section | stages-guide | 187 |
+| 12 | relicfirstguardianwiki | weak-page | the relic first guardian system requirements | 308 | 7.89 | meta | rewrite-title | controls-settings-guide | 171 |
+| 13 | lunariumwiki | weak-page | lunarium | 266 | 8.82 | meta | rewrite-title | beginner-guide | 170 |
+| 14 | fallentearwiki | weak-page | fallen tear the ascension how long to beat | 149 | 6.85 | meta | rewrite-title | game-length-guide | 149 |
+| 15 | psychosleuthwiki | weak-page | psycho sleuth ps5 | 149 | 6.38 | meta | rewrite-title | platforms-and-release | 149 |
+| 16 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 168 | 7.14 | heading | add-section | beginner-guide | 148 |
+| 17 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities | 113 | 4.59 | body | add-section | stages-guide | 146 |
+| 18 | godzillameleewiki | weak-page | is godzilla destroy all monsters melee remastered cross platform | 265 | 5.59 | meta | rewrite-title | online-multiplayer-guide | 133 |
+| 19 | lunariumwiki | weak-page | lunarium | 122 | 8.75 | meta | rewrite-title | lune-guide | 122 |
+| 20 | expeditionssamuraiwiki | weak-page | what is cooperative samurai | 143 | 9.51 | meta | rewrite-title | coop-multiplayer-guide | 113 |
+| 21 | relicfirstguardianwiki | weak-page | the relic: first guardian + dlc | 112 | 12.12 | meta | rewrite-title | editions-preorder-guide | 112 |
+| 22 | relicfirstguardianwiki | weak-page | how to start relic guardian | 111 | 9.3 | meta | rewrite-title | combat-guide | 111 |
+| 23 | expeditionssamuraiwiki | weak-page | how to sneak expedition | 171 | 6.41 | meta | rewrite-title | stealth-guide | 110 |
+| 24 | expeditionssamuraiwiki | weak-page | expeditions samurai classes | 160 | 7.38 | meta | rewrite-title | mistakes-to-avoid-guide | 99 |
+| 25 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities to investigate | 76 | 4.84 | body | add-section | stages-guide | 98 |
+| 26 | expeditionssamuraiwiki | weak-page | how to expedite samurai | 111 | 9.17 | meta | rewrite-title | tips-and-tricks | 81 |
+| 27 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 53 | 7.17 | body | add-section | tier-list-guide | 65 |
+| 28 | godzillameleewiki | gsc-gap | godzilla damm remastered two largest cities | 34 | 4.21 | none | new-page | - | 63 |
+| 29 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 48 | 6.85 | body | add-section | tier-list-guide | 60 |
+| 30 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered 2 largest cities | 44 | 4.2 | body | add-section | stages-guide | 57 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| skillsandraidswiki | Skills & Raids | 116 | 加码 | ok | 259 | 20 | 0 | 50 | 12 | - |
-| shiftatmidnightwiki | Shift At Midnight | 1408 | 加码 | ok | 47469 | 92 | 35 | 60 | 41 | - |
-| dragonswordwiki | DragonSword: Awakening | 893 | 加码 | ok | 15262 | 24 | 1 | 60 | 4 | - |
-| waterparksimulatorwiki | Waterpark Simulator | 878 | 加码 | ok | 27080 | 32 | 3 | 43 | 6 | - |
-| dirttownwiki | Dirt Town | 443 | 维持 | ok | 15602 | 9 | 15 | 43 | 19 | - |
-| voidbreakerwiki | VOID/BREAKER | 391 | 加码 | ok | 8659 | 7 | 14 | 28 | 16 | - |
-| nivalisnightswiki | Nivalis Nights | 390 | 加码 | ok | 19198 | 32 | 13 | 40 | 16 | - |
-| aincradwiki | Echoes of Aincrad | 231 | 维持 | ok | 22898 | 41 | 13 | 60 | 18 | - |
-| witchspirewiki | Witchspire | 231 | 维持 | ok | 4164 | 37 | 1 | 33 | 6 | - |
-| blinddescentwiki | Blind Descent | 194 | 加码 | ok | 2317 | 9 | 0 | 31 | 3 | - |
-| grainrotwiki | Grain Rot | 185 | 维持 | ok | 4343 | 39 | 0 | 35 | 2 | - |
-| footballlifesimulatorwiki | Football Life Simulator | 183 | 加码 | ok | 1228 | 8 | 0 | 28 | 4 | - |
+| lunariumwiki | Lunarium | 111 | 维持 | ok | 2748 | 21 | 0 | 25 | 4 | - |
+| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1435 | 加码 | ok | 20953 | 24 | 30 | 35 | 38 | - |
+| boosterpackheroeswiki | Booster Pack Heroes | 441 | 维持 | ok | 3397 | 9 | 1 | 43 | 8 | - |
+| tapetotapewiki | Tape to Tape | 408 | 加码 | ok | 8391 | 8 | 9 | 53 | 16 | - |
+| ironnestwiki | IRON NEST: Heavy Turret Simulator | 387 | 加码 | ok | 14971 | 23 | 3 | 56 | 9 | - |
+| relicfirstguardianwiki | The Relic: First Guardian | 379 | 加码 | ok | 4633 | 33 | 0 | 42 | 6 | - |
+| expeditionssamuraiwiki | Expeditions: Samurai | 377 | 加码 | ok | 3197 | 35 | 0 | 20 | 4 | - |
+| fallentearwiki | Fallen Tear: The Ascension | 306 | 加码 | ok | 1990 | 19 | 0 | 39 | 9 | - |
+| psychosleuthwiki | Psycho-Sleuth | 283 | 维持 | ok | 2526 | 9 | 0 | 36 | 1 | - |
+| vahrinscallwiki | Vahrin | 197 | 维持 | ok | 2316 | 26 | 0 | 37 | 2 | - |
+| sailwindwiki | Sailwind | 188 | 维持 | ok | 7653 | 10 | 5 | 40 | 9 | - |
+| mystraliawiki | Echoes of Mystralia | 149 | 加码 | ok | 2496 | 31 | 0 | 33 | 1 | - |
 
 ## 规则
 
