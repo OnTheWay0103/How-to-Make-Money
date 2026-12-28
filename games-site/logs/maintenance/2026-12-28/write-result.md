@@ -1,46 +1,45 @@
-# 旧站维护补页执行结果 2026-12-28
+# 旧站维护补页执行结果 2026-12-28（22:10 轮，queue 22:06 重生成）
 
-队列：`logs/maintenance/2026-12-28/queue.json`（91 条，12 站中 9 站有任务：godzillameleewiki 38, tapetotapewiki 14, ironnestwiki 9, fallentearwiki 9, sailwindwiki 7, boosterpackheroeswiki 5, neonabyss2wiki 4, relicfirstguardianwiki 3, vahrinscallwiki 2；PV(30d) > 100 且 状态 ∈ 加码/维持；GSC 窗口 2026-11-29 → 2026-12-26；生成时间 2026-12-27T21:12:34Z）
+队列：`logs/maintenance/2026-12-28/queue.json`（258 条 / 12 站；PV(30d) > 100 且 状态 ∈ 加码/维持；GSC 窗口 2026-11-29 → 2026-12-26；generatedAt 2026-12-28T14:06:01Z）
 
-**本轮结论：0 个页面改动，0 个写入。** 91 条里 **84 条**是 12-20～12-27 各轮已逐条判过的词（GSC 窗口滚动重复出现，沿用前轮判定）；**5 条**是 12-26 已写进站点、只是 GSC 窗口滞后仍在的；**2 条**为首次出现。这 2 条核对后一条已覆盖、一条无来源，都不写。没有凑数的写入。
+> 今日凌晨 07:52 的 91 行旧判定（上一版 queue 91 条）已存档在 `logs/maintenance/2026-12-28/round-0700/skips-0700.json` + `write-result-0700.md`。
+> 快照后 queue 于 22:06 被重新生成（含当日新增的 weak-page → rewrite-title 任务），行号与站点都变了；本文件是 **22:06 版 258 条的判定**。
 
-## 已处理
+**本轮结论：改 2 个页面的 title/description（rewrite-title），0 个补节、0 个新页。** 258 条全部有判定：2 处理 + 256 跳过（206 沿用前轮判定 + 36 本轮首次评估：已覆盖/撞名/噪声 + 14 本轮首次评估：候选）。
 
-无（processed 0 行，无 add-section / new-page）。本轮未改任何站点内容 → 未跑 build / deploy / seo-check；`logs/deploy-log.jsonl` 无新条目。
+## 已处理（2，均为 weak-page / rewrite-title）
 
-## 首次出现的 2 条（本轮逐条核对线上页面后判跳过）
+| 站点 | GSC query | 曝光 | 排名 | 目标页 | 改动 | 线上 URL | 非文字元素 |
+|---|---:|---:|---:|---|---|---|---|
+| queensdomainwiki | queens domain endings | 9,486 | 8.31 | `content/guides/endings-and-achievements.md` | title「Queen's Domain All Endings (1-4): How to Get Each」→「All Endings (1-4): How to Get Each — Queen's Domain」（49→51 字符，主词前置）；description 157→152 字符；updated 2026-12-26→2026-12-28 | https://queensdomainwiki.vercel.app/guides/endings-and-achievements | 不适用（rewrite-title 不改正文；页内已有大量数据表） |
+| bigwalkwiki | can you play big walk with 2 players | 5,868 | 9.83 | `content/guides/multiplayer-coop-guide.md` | title「Multiplayer & Co-op Guide — 2-12 Players — Big Walk Wiki」→「Big Walk Multiplayer: Can You Play With 2 Players?」（56→52 字符，命中 query 主词）；description 169→151 字符；updated 2026-12-20→2026-12-28 | https://bigwalkwiki.vercel.app/guides/multiplayer-coop-guide | 不适用（同上；页内已有 Player Count 表） |
 
-| 站点 | query | 曝光 | 排名 | 队列动作 | 判定 |
-|---|---|---:|---:|---|---|
-| godzillameleewiki | godzilla damm two largest cities | 16 | 4.75 | new-page | **已覆盖（缩写变体）**：`stages-guide` 已有 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+「Beyond the Boundary: What "Two Largest Cities" Means in the Rumor」+ 5 行判定表（Seattle Complete / San Francisco Complete，Tokyo+Osaka 为日本两大、Tokyo+San Francisco 为发行稿两城）。全站三级覆盖 none 只是关键词匹配没认出 `damm` 缩写，不是缺页；同题材的 9 个变体本轮全落 `stages-guide` / `gigan-megalon-1v1-rumor-guide` 的 body/heading 命中，不新开页。 |
-| godzillameleewiki | can you beam clash in godzilla destroy all monsters melee remastered | 15 | 4.67 | new-page | **无来源（候选）**：`combat-mechanics-guide`「Shared Energy」只讲 beam trade / beam war 与共用 energy（「Do not beam-war a beam specialist」），`all-characters-guide` / `beginner-guide` / `faq-content` 同；全站无「beam clash」招式/机制条目，`keyword-results/godzillamelee-gsc-gaps.md` 对该词判「观察」；无官方/社区来源，不编。 |
+改前先确认正文有对应内容（4b）：endings-and-achievements 有 97 处 ending + Ending 1-4 各 H2 + 「The four endings at a glance」表；multiplayer-coop-guide 有 H2「Player Count: 2-12 Players」+ Common Co-op Questions 的 couch co-op 条目。**两个页面正文未改，未新加非文字元素**——Prompt 4b / `docs/维护任务说明.md` 写明 rewrite-title 不要求非文字元素。
 
-## 跳过（91 条全部写进 `logs/maintenance/2026-12-28/skips.json`）
+rewrite-title 名额：本轮 2 页 = 上限 2 页（按 score 取最高两个：6302 / 4717）。
 
-- **沿用前轮判定 84 条**（`source` 指 12-20～12-27 各轮 skips，`reason` 继续带更早轮出处）：含本轮最高分 godzillameleewiki「two largest cities」系 9 变体（score 213/190/126/106/87/54/39/33/29）、「tier list」系、tapetotapewiki「tips and tricks」「benchwarmer boost」「controls」、sailwindwiki「scurvy」「how to get gold」、ironnestwiki「scout plane vs star shell」等。
-- **沿用前轮已处理 5 条**（12-26 已 add-section，GSC 窗口滞后仍出现）：
-  - `sailwindwiki` `sailwind smoker` → `/guides/fishing-cooking-guide`（Fishing 页已有 H2「Sailwind Smoker: How It Works, Capacity and Fuel」）
-  - `sailwindwiki` `sailwind pot` → `/guides/fishing-cooking-guide`（H2「Sailwind Cooking Pot: Soup, Storage and the Spoilage Rule」）
-  - `sailwindwiki` `sailwind trade winds` → `/guides/money-trading-guide`（H2「Sailwind Trade Winds: Which Way the Wind Blows in Each Region」）
-  - `tapetotapewiki` `tape to tape bench bonus` → `/guides/squads-guide`（H3「Tape to Tape Bench Bonus: What You Get for Sitting a Player Out」）
-  - `tapetotapewiki` `tape to tape tips and tricks` → `/guides/beginner-guide`（H2「Tape to Tape Tips and Tricks」+ 10 行表）
-- **本轮首次评估 2 条**：见上表（1 已覆盖 + 1 无来源候选）。
+## QA / 部署 / 线上验证
 
-## 复核证据（只读）
+- `node scripts/lint-guides.mjs <site>`：queensdomainwiki 0 ERROR / 1 WARN（endings 正文 3197 字超出建议区间，改前已有）；bigwalkwiki 0 ERROR / 2 WARN（sources-tier，改前已有）。`--changed` 复跑同样 0 ERROR。
+- `pnpm install && pnpm build`：两站 exit 0；构建 HTML 的 `<title>` 已是新标题。
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：两站 **ERROR 0**（queensdomainwiki WARN 13 / bigwalkwiki WARN 52，均为已知口径项；bigwalk 改后多出 1 条 P-DESC-LEN 类口径项已随 description 缩短消除——本页在报告里只剩 P-WORDS 924 词、P-INTERNAL 2 条两条改前已有的 WARN）。
+- `node scripts/check-ad-slots.mjs <site> --live`：两站通过。
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh <site>`。**第一次 queensdomainwiki 裸跑报 `deploy_failed / fetch failed`**（api.vercel.com 解析到死 IP 76.76.21.21；按项目记忆用 DNS preload，IP 改为现测可达的 76.76.21.61）后成功。deploy-log 里 queensdomainwiki 记录 1 条 fail（22:08）+ 1 条 ok（22:09），bigwalkwiki ok（22:10）。
+- 线上验证（`dig @1.1.1.1` 拿 IP + `curl --resolve`）：
+  - queensdomainwiki `/guides/endings-and-achievements` HTTP 200、`<title>All Endings (1-4): How to Get Each — Queen's Domain · Queen's Domain Wiki</title>`、meta description 新值、H1=1、sitemap.xml 含该 slug
+  - bigwalkwiki `/guides/multiplayer-coop-guide` HTTP 200、`<title>Big Walk Multiplayer: Can You Play With 2 Players? · Big Walk Wiki</title>`、meta description 新值、H1=1、sitemap.xml 含该 slug
+  - `/tmp/vercel-dns-patch.cjs`、本机 DNS 并非站点内容，不入库。
+- 提交：`e7481c98`「fix(maintenance): 2026-12-28 rewrite-title — Queen's Domain endings + Big Walk 2 players (top 2 weak pages)」（含 2 个 md + deploy-log + 2 份 seo-fix 报告）。
 
-- `logs/maintenance/2026-12-28/skips.json`：`total 91` / `processedRows 0` / `skipped 91`，kind 分布：沿用前轮判定 84、沿用前轮已处理（12-26）5、本轮首次评估：已覆盖（缩写变体）1、本轮首次评估：无来源（候选）1
-- 线上页面 dump（`curl` 抓 `godzillameleewiki.vercel.app`，2026-12-28）：
-  - `/guides/stages-guide` 文本含 H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」（HTML 里 H2 计 4 次，含 JSON 序列化）+ Beyond the Boundary 判定表；结论与 12-16 补节一致
-  - `/guides/gigan-megalon-1v1-rumor-guide` 只提一次「largest-cities Melee task wants 3-4 monster custom battles」（来源引文），无该题材专节——同题材已在 stages-guide 有专节，不重复写
-  - `sailwindwiki.vercel.app/guides/fishing-cooking-guide` 线上 H2「Sailwind Smoker: How It Works, Capacity and Fuel」「Sailwind Cooking Pot: Soup, Storage and the Spoilage Rule」均在（各 4 次，含 Next RSC payload）
-  - `sailwindwiki.vercel.app/guides/money-trading-guide` 线上 H2「Sailwind Trade Winds: Which Way the Wind Blows in Each Region」在（4 次）
-- 内容核对（`grep` 站内 guides + keyword-results）：
-  - `godzillameleewiki/content/guides/` 全 22 篇无 `beam clash` / `beam-clash`；`combat-mechanics-guide.md` L61 / L72 / L134 用 `beam-war` / `beam exchange` 表述
-  - `keyword-results/godzillamelee-gsc-gaps.md` L17：`can you beam clash…` 判定「观察」（该词是「该新建页」表最后一条候选，0 条「该写」）
-  - `tapetotapewiki/content/guides/squads-guide.md` L179 `### Tape to Tape Bench Bonus: What You Get for Sitting a Player Out`；`beginner-guide.md` L178 `## Tape to Tape Tips and Tricks` 10 行表
-- `git log`：`e209e663`（2026-12-26 01:27）「2026-12-26 round — smoker/pot/trade winds (sailwind), bench bonus + tips (tape to tape), last relic 39/39 (booster pack heroes)」——5 条「前轮已处理」即此次提交
-- 未改任何站点内容 → 未跑 lint / build / deploy / seo-check；`logs/deploy-log.jsonl` 无新条目
+## 跳过（256 条）
+
+- **沿用前轮判定 206 条**：这些行在 12-20～12-27 的 skips 文件里已有判定（其中 204 条取自 12-27 的 skips，2 条命中更早轮次），`skips.json` 的 `source` 指最后一次判定的文件。
+- **本轮首次评估 36 条（已覆盖 / 撞名 / 噪声）+ 14 条候选**，共 50 条；全部写进 `logs/maintenance/2026-12-28/skips.json`（`kind` = `本轮首次评估：跳过` / `本轮首次评估：候选`）。要点：
+  - 已覆盖（36 条的一部分）：dinobladewiki `dinoblade characters`（beginner-guide H2「Dinoblade Characters — Who You Play」）；sephiriawiki `bond artifact`（专节在 combo-system-guide，artifacts-guide 只链）、`sephiria coop` / `inscription wiki` / `release date` / `skill tree` / `resonance stone` / `curse build`；monomoonwiki `ps5`（faq H2）、`red temple`、`golden feathers translation`、`golden items`、`who made monomoon`；restorywiki `how to clean` + 2 条空白 query；tearsofmetalwiki `bosses` / `weapon tier list` 等；bigwalkwiki `how to play`、`give an estimation`、`lost gourd`、`couch co op`（multiplayer-coop-guide 已有该 Q，队列误指 controls-guide）、`what are the red things called`；queensdomainwiki `castle`、`shop key`、`ventilation shaft skull`、`sell treasures`、`shipwreck chests`、`coin farming`、`money farm`、`skull collector`、`chest at beginning`；phantomtowerwiki 空白 query（sephiria 的 `game-length-guide`）。
+  - **本轮名额已用完而留待下轮改 title 的弱页（19 页，已覆盖、正文有对应内容，不是不写）**：monomoonwiki faq（1432）、red-temple-puzzle-solutions（756）；laceysflashgameswiki faq（756）；bigwalkwiki beginner-guide（585）、how-long-to-beat（266）；queensdomainwiki siraatsu-castle-walkthrough（431）、key-items-and-lenses（381）；sephiriawiki artifacts-guide（399）、coop-guide（336）、inscriptions-guide（333）、full-release-guide（218）、game-length-guide（125）、mods-workshop-guide（98）；restorywiki cleaning-guide（358）、faq-content（124）、save-file-backup-guide（118）；tearsofmetalwiki boss-guide（285）、beginner-guide（280）；monomoonwiki runes-translation-guide（273）。下轮 queue 的 weak-page 段会再带出来（若届时仍判弱页）。
+  - 候选（14 条）：撞名 / 下拉噪声 / 无第二来源，不写：queensdomainwiki `queen's gambit ending explained`（Netflix 剧集）、`mimic weakness`；phantomtowerwiki `line tower wars best maze`、`naruto blazing phantom castle tier list`、`phantom skin tier list`；sephiriawiki 4 条下拉；tearsofmetalwiki 5 条下拉 tier list 变体；monomoonwiki 2 条数字码；restorywiki `how to repair broken render`。详见 skips.json `reason`。
 
 ## 剩余队列
 
-91 条队列：0 条处理；91 条全判跳过（84 沿用前轮判定 + 5 沿用前轮已处理 + 1 已覆盖（缩写变体） + 1 无来源候选）；**0 条未判定**。1 个候选（beam clash）等第二来源后再写；「damm two largest cities」的覆盖识别缺口属 `site-pages.mjs` 的缩写归一化问题（`godzilla damm` ≠ `godzilla destroy all monsters melee` 的 tokens），不是内容缺口，留待脚本侧处理。
+258 条：2 处理（rewrite-title）+ 256 跳过（206 沿用前轮 + 36 首次评估已覆盖/撞名/噪声 + 14 候选）；**0 条未判定**。
+下轮优先：weak-page 段未在本轮处理的 19 个页面（见上，「本轮名额已用完」），以及 14 条候选；均留待下轮 queue 重生成后按 score 取。
