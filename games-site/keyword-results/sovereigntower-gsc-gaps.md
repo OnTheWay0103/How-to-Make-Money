@@ -1,6 +1,6 @@
 # Sovereign Tower Wiki（sovereigntowerwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 9 条、已有专门小节 0 条、只在正文提过 2 条。
 
@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sovereign tower knights ranked | 16 | 17.4 | recruit-chester |
-| sovereign tower time travel consequences | 13 | 9.8 | rewind-guide |
+| sovereign tower time travel consequences | 14 | 9.9 | rewind-guide |
+| sovereign tower knights ranked | 13 | 19.5 | recruit-chester |
 

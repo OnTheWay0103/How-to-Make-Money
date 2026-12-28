@@ -1,6 +1,6 @@
 # Mycopunk Wiki（mycopunkwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,11 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/missions-guide | 2202 | 12 | 0.54% | 6.0 | 1.48% | 0.37 | mycopunk ouroboros | 改 title/description |
-| /guides/builds-guide | 1755 | 40 | 2.28% | 7.7 | 1.48% | 1.54 | mycopunk builds | — |
-| /guides/progression-guide | 1754 | 28 | 1.60% | 6.6 | 1.48% | 1.08 | mycopunk best way to level up | — |
-| /guides/coop-guide | 1725 | 16 | 0.93% | 6.5 | 1.48% | 0.63 | mycopunk crossplay | — |
-| /guides/characters-guide | 1095 | 23 | 2.10% | 6.4 | 1.48% | 1.42 | mycopunk characters | — |
-| /guides/mycopunk-computer-codes | 367 | 4 | 1.09% | 7.4 | 1.48% | 0.74 | mycopunk computer code | — |
-| /tier-list | 203 | 3 | 1.48% | 9.2 | 1.48% | 1.00 | mycopunk tier list | — |
+| /guides/missions-guide | 2254 | 12 | 0.53% | 6.0 | 1.21% | 0.44 | mycopunk ouroboros | 改 title/description |
+| /guides/coop-guide | 1779 | 18 | 1.01% | 6.5 | 1.21% | 0.83 | mycopunk crossplay | — |
+| /guides/progression-guide | 1730 | 21 | 1.21% | 6.6 | 1.21% | 1.00 | mycopunk best way to level up | — |
+| /guides/builds-guide | 1718 | 36 | 2.10% | 7.7 | 1.21% | 1.73 | mycopunk builds | — |
+| /guides/characters-guide | 1080 | 24 | 2.22% | 6.3 | 1.21% | 1.83 | mycopunk characters | — |
+| /guides | 668 | 5 | 0.75% | 11.1 | — | — | mycopunk wiki | 样本不足 |
+| / | 494 | 4 | 0.81% | 11.1 | — | — | mycopunk wiki | 样本不足 |
+| /guides/mycopunk-computer-codes | 391 | 4 | 1.02% | 7.3 | 1.21% | 0.84 | mycopunk computer code | — |
+| /tier-list | 208 | 3 | 1.44% | 9.3 | 1.21% | 1.19 | mycopunk tier list | — |
 

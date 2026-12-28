@@ -1,6 +1,6 @@
 # CPM 2 Wiki（cpm2wiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
 - 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 26 条、已有专门小节 7 条、只在正文提过 18 条。
 
@@ -20,22 +20,22 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| how to get coins in car parking multiplayer 2 | 83 | 6.9 | cpm2-beginner-guide |
-| is cpm2 on ps5 | 76 | 8.9 | cpm2-faq |
-| how to make money in cpm2 | 71 | 8.3 | cpm2-cars-buy-sell-guide |
-| is cpm 2 on ps5 | 43 | 8.8 | cpm2-faq |
-| cpm2 drag race rewards | 38 | 6.1 | cpm2-beginner-guide |
-| car parking 2 coins | 22 | 6.1 | cpm2-beginner-guide |
+| how to get coins in car parking multiplayer 2 | 90 | 7.1 | cpm2-beginner-guide |
+| is cpm2 on ps5 | 83 | 9.1 | cpm2-faq |
+| how to make money in cpm2 | 73 | 8.3 | cpm2-cars-buy-sell-guide |
+| is cpm 2 on ps5 | 47 | 8.8 | cpm2-faq |
+| cpm2 drag race rewards | 40 | 6.0 | cpm2-beginner-guide |
+| car parking 2 coins | 23 | 6.2 | cpm2-beginner-guide |
 | cpm2 money method | 20 | 7.2 | cpm2-cars-buy-sell-guide |
 | how to make coins in cpm2 | 19 | 6.6 | cpm2-cars-buy-sell-guide |
 | how to get more coins in cpm2 | 18 | 6.7 | cpm2-beginner-guide |
 | how to get gold coins in car parking multiplayer 2 | 15 | 6.0 | cpm2-beginner-guide |
-| cpm 2 size | 14 | 8.9 | cpm2-beginner-guide |
+| how to make money in cpm 2 | 15 | 9.7 | cpm2-cars-buy-sell-guide |
+| cpm 2 size | 13 | 8.8 | cpm2-beginner-guide |
 | cpm2 codes for money and cars | 12 | 9.6 | cpm2-beginner-guide |
 | car parking 2 coin | 12 | 13.0 | cpm2-beginner-guide |
-| cpm 2 ps5 | 12 | 8.4 | cpm2-faq |
+| car parking multiplayer 2 coins | 12 | 8.7 | cpm2-beginner-guide |
+| cpm 2 ps5 | 12 | 8.1 | cpm2-faq |
 | cpm2 size | 12 | 9.1 | cpm2-beginner-guide |
-| is cpm 2 offline | 12 | 9.8 | cpm2-faq |
 | how to make money on cpm2 | 11 | 8.5 | cpm2-cars-buy-sell-guide |
-| how to make money in cpm 2 | 10 | 10.0 | cpm2-cars-buy-sell-guide |
 

@@ -1,8 +1,8 @@
 # Queen（queensdomainwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-11-29 → 2026-12-26（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 162 条、已有专门小节 108 条、只在正文提过 93 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 0 条、已有独立页 165 条、已有专门小节 109 条、只在正文提过 89 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -35,11 +35,9 @@
 | queen's domain strange silver etched skull | 58 | 6.3 | all-bosses |
 | queens domain hardest boss | 57 | 6.8 | all-bosses |
 | silver etched skulls queens domain | 51 | 7.5 | all-bosses |
-| queens domain ending 4 explained | 48 | 7.3 | tower-of-knowledge-walkthrough |
 | queens domain witch boss | 41 | 7.3 | all-bosses |
 | queens domain fish boss | 35 | 6.4 | all-bosses |
 | queens domain credits | 33 | 7.2 | endings-and-achievements |
-| queens domain endings explained | 33 | 7.3 | tower-of-knowledge-walkthrough |
 | queens domain chest at start | 32 | 7.3 | all-bosses |
 | queens domain every chest | 28 | 7.0 | all-bosses |
 | queens domain crystal skulls | 28 | 8.2 | all-bosses |
@@ -65,7 +63,6 @@
 | queens domain where to turn in skulls | 19 | 6.9 | all-bosses |
 | queens domain chest at beginning of game | 18 | 4.3 | endings-and-achievements |
 | hardest boss queens domain | 18 | 6.6 | all-bosses |
-| queens domain eat ending explained | 18 | 7.1 | tower-of-knowledge-walkthrough |
 | queens domain open tower of knowledge | 18 | 8.3 | all-bosses |
 | strange etched skull queens domain | 18 | 7.6 | all-bosses |
 | queens domain how many bosses | 17 | 10.1 | all-bosses |
@@ -118,7 +115,6 @@
 | queens domain getting started | 10 | 8.5 | endings-and-achievements |
 | queens domain money grind | 10 | 8.4 | shop-and-ancient-coins |
 | queens domain reach top of tower of knowledge | 10 | 7.0 | all-bosses |
-| queens domain shop key | 10 | 9.5 | all-bosses |
 | queens domain skull turn in | 10 | 8.2 | all-bosses |
 | queens domain strange skulls | 10 | 7.6 | all-bosses |
 | silver skull door queens domain | 10 | 8.3 | all-bosses |
