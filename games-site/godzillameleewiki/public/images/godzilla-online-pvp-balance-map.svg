@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered online PvP balance at a glance, December 28, 2026</title>
+  <desc id="desc">A diagram of what is official and what players report about online PvP balance in Godzilla Melee Remastered. Official: the December 21, 2026 update says it is not looking at character balance at this time, but Rage Attacks are now unblockable and online throws behave better. Official: no ranked mode and no skill-based matchmaking are mentioned in the patch notes or store page. Player-reported: there is no matchmaking by skill, there is no leaver penalty. Player debates: Destoroyah, Mecha-King Ghidorah and Kiryu are each called unfair, and cross-region lag is blamed for many lost hits.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; fill: #111827; }
+      .h { font-size: 26px; font-weight: 700; }
+      .sub { font-size: 16px; fill: #374151; }
+      .boxh { font-size: 18px; font-weight: 700; }
+      .body { font-size: 14px; fill: #1f2937; }
+      .tag { font-size: 13px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="720" fill="#f8fafc"/>
+  <text x="40" y="46" class="t h">Godzilla Melee Remastered: Online PvP Balance Map</text>
+  <text x="40" y="74" class="t sub">What official notes say versus what Steam players report. Checked December 28, 2026.</text>
+
+  <!-- legend -->
+  <rect x="800" y="24" width="150" height="34" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="815" y="46" class="t tag" fill="#166534">[Official]</text>
+  <rect x="962" y="24" width="196" height="34" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="977" y="46" class="t tag" fill="#9a3412">[Community]</text>
+
+  <!-- Official column -->
+  <rect x="40" y="110" width="520" height="250" rx="12" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <rect x="40" y="110" width="520" height="44" rx="12" fill="#dcfce7"/>
+  <text x="62" y="139" class="t boxh" fill="#166534">What the makers say [Official]</text>
+  <text x="62" y="186" class="t body">December 21, 2026 update: "NOT looking at</text>
+  <text x="62" y="206" class="t body">character balance at this time."</text>
+  <text x="62" y="240" class="t body">Despite that, the update made Rage Attacks</text>
+  <text x="62" y="260" class="t body">unblockable and improved online throws.</text>
+  <text x="62" y="296" class="t body">Patch notes and store page list no ranked mode,</text>
+  <text x="62" y="316" class="t body">no skill-based matchmaking, no leaver penalty.</text>
+
+  <!-- Community column -->
+  <rect x="640" y="110" width="520" height="250" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+  <rect x="640" y="110" width="520" height="44" rx="12" fill="#ffedd5"/>
+  <text x="662" y="139" class="t boxh" fill="#9a3412">What Steam players report [Community]</text>
+  <text x="662" y="186" class="t body">"there's no sbmm" - matched with practised</text>
+  <text x="662" y="206" class="t body">players or runners in the same session</text>
+  <text x="662" y="240" class="t body">"There's no penalty for quitting"</text>
+  <text x="662" y="274" class="t body">"the meta-game revolves around grabbing</text>
+  <text x="662" y="294" class="t body">your opponent" (Dec 21 negative review)</text>
+  <text x="662" y="328" class="t body">Quickplay "hit or miss"; invite-friend is calmer</text>
+
+  <!-- Arrow between columns -->
+  <line x1="566" y1="235" x2="632" y2="235" stroke="#6b7280" stroke-width="3" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+
+  <!-- Debate boxes -->
+  <text x="40" y="410" class="t boxh">Who gets called unfair? Players disagree (thread: "Why nerf Destroyah and Mecha king-Ghidorah?", 25 replies)</text>
+
+  <rect x="40" y="430" width="340" height="160" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="60" y="462" class="t boxh" fill="#9a3412">Mecha-King Ghidorah</text>
+  <text x="60" y="490" class="t body">Shield change after Dec 21:</text>
+  <text x="60" y="510" class="t body">1 energy cell + 1 second blocking</text>
+  <text x="60" y="538" class="t body">Poster: nerfed "his main form of</text>
+  <text x="60" y="558" class="t body">defense" and he is among the slowest</text>
+  <text x="60" y="582" class="t body">Gravity Beam damage slightly up</text>
+
+  <rect x="430" y="430" width="340" height="160" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="450" y="462" class="t boxh" fill="#9a3412">Destoroyah</text>
+  <text x="450" y="490" class="t body">One reply: "the most unfair character</text>
+  <text x="450" y="510" class="t body">in the game. You just spam and win."</text>
+  <text x="450" y="538" class="t body">Poster: "is NOT OP at all"</text>
+  <text x="450" y="566" class="t body">Dec 21 fix: jump punch no longer</text>
+  <text x="450" y="586" class="t body">hits prone characters</text>
+
+  <rect x="820" y="430" width="340" height="160" rx="12" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+  <text x="840" y="462" class="t boxh" fill="#9a3412">Kiryu (Dec 26 thread)</text>
+  <text x="840" y="490" class="t body">"He is still too slow and most of his</text>
+  <text x="840" y="510" class="t body">attacks recover too slowly"</text>
+  <text x="840" y="538" class="t body">Reply: "His tail attack especially</text>
+  <text x="840" y="558" class="t body">is far too slow"</text>
+  <text x="840" y="584" class="t body">Dec 21: Hover weapon damage increased</text>
+
+  <!-- Bottom bar -->
+  <rect x="40" y="614" width="1120" height="80" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="60" y="640" class="t tag" fill="#3730a3">Other factor players blame: connection</text>
+  <text x="60" y="660" class="t body">"from my experience the online has been fine until you run into someone hosting the match from the other side of the world"</text>
+  <text x="60" y="682" class="t body">No official win rates or matchup data exist. A poster in the Dec 24 thread says the game has "NO RANK SYSTEM".</text>
+</svg>
