@@ -1,9 +1,9 @@
 ---
-title: "Artifacts Guide — The ~300 Per-Run Items & How to Use Them"
-description: "Everything about artifacts in Sephiria — the ~300 per-run passive items at 1.0. How the grid inventory works, artifact rarity, tablets that empower them, the Mystic Pot conversion rules, and how to farm artifact unlocks."
+title: "Sephiria Bond Artifacts Guide: All Items & How to Use Them"
+description: "Sephiria bond artifacts guide: the ~300 per-run passive items, grid inventory, rarity tiers, tablets, Mystic Pot conversion and how to use bond artifacts."
 category: "Artifacts"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-28"
 keywords: ["Sephiria artifacts", "artifacts guide", "Sephiria artifact catalog", "best artifacts", "how to get artifacts", "Sephiria artifact farming", "Sephiria artifact grid", "Sephiria mystic pot"]
 related:
   - tablets-guide

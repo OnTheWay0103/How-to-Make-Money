@@ -1,9 +1,9 @@
 ---
-title: "Inscriptions Guide — Permanent Socketed Progression"
-description: "Complete guide to Sephiria's Inscription system. How Destiny Inscriptions work, socket slots and Inscription Shards, what to unlock first, and how inscriptions complement Talents and artifacts."
+title: "Sephiria Inscriptions Guide: Destiny Inscription & Unlocks"
+description: "Sephiria Inscriptions guide: how Destiny Inscriptions work, socket slots and Inscription Shards, what to unlock first and how inscriptions differ from Talents."
 category: "Mechanics"
 version: "1.0"
-updated: "2026-10-26"
+updated: "2026-12-28"
 keywords: ["Sephiria inscriptions", "inscription system", "socketing guide", "destiny inscriptions", "best inscriptions", "inscription farming", "socket slots"]
 related:
   - builds-guide

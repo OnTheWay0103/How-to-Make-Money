@@ -1,9 +1,9 @@
 ---
-title: "Sephiria 1.0 Full Release Guide — What's Actually New in the Launch"
-description: "Sephiria 1.0 launched July 31, 2026 (TEAM HORAY, after 484 days of Early Access and 58 updates). The real launch content: final Chapter 6 and ending, 6 weapon branches with 200+ upgrades, Side Bag, Mystic Pot rework, and Hard Mode extended to level 60."
+title: "Sephiria Release Date & 1.0 Launch: What's New"
+description: "Sephiria release date and 1.0 launch (July 31, 2026): what is actually new, final Chapter 6 and ending, 6 weapon branches and what didn't change."
 category: "Updates"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-28"
 keywords: ["Sephiria 1.0", "Sephiria full release", "Sephiria what's new", "Sephiria launch guide", "Sephiria final chapter", "Sephiria 1.0 release date"]
 related:
   - beginner-guide

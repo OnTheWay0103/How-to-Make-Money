@@ -1,9 +1,9 @@
 ---
-title: "Sephiria Mods Guide: Steam Workshop & Manual Install"
-description: "Sephiria 1.1.0 beta adds Steam Workshop mods. How to opt into workshop-beta, enable subscribed mods, install AddOns and BepInEx mods, and fix failures."
+title: "Sephiria Mods: Steam Workshop, Compass of Breakthrough"
+description: "Sephiria mods guide: Steam Workshop in 1.1.0 beta, AddOns and BepInEx installs, the Compass of Breakthrough and how to fix workshop failures."
 category: "Guides"
 version: "1.1.0"
-updated: "2026-10-30"
+updated: "2026-12-28"
 date: "2026-10-30"
 keywords:
   - "sephiria mods"

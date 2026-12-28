@@ -1,9 +1,9 @@
 ---
-title: "MONOMOON Runes and Language Guide: 26 Symbols"
-description: "How MONOMOON's runes and numerals work: the 26-symbol alphabet, the Translation Room at 14,18, two-digit numbers, hidden red-moon text, and how to decode clues."
+title: "MONOMOON Runes Translation: Golden Feathers & Alphabet"
+description: "MONOMOON runes translation: the 26-symbol alphabet, golden feathers translation, the Translation Room, two-digit numbers and red-moon hidden text."
 category: "Language"
 version: "1.0"
-updated: "2026-12-04"
+updated: "2026-12-28"
 keywords: ["monomoon runes", "monomoon translation", "monomoon language", "monomoon symbols", "monomoon golden feathers translation", "monomoon numbers"]
 related:
   - map-coordinates-guide

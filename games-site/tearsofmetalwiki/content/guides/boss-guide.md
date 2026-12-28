@@ -1,9 +1,9 @@
 ---
-title: "Tears of Metal Boss Guide — Gilles the Hog, Iseult the Banshee & All Boss Encounters"
-description: "Complete Tears of Metal boss guide: the verified boss roster (Gilles the Hog, Iseult the Banshee), act-by-act boss strategy and quick-reference chart, how Threat Level buffs boss fights, hero matchups, and the no-healing boss arena economy."
+title: "Tears of Metal Bosses: Gilles the Hog & All Boss Fights"
+description: "Tears of Metal bosses: Gilles the Hog, Iseult the Banshee and the full act-by-act boss roster, strategy, Threat Level effects and hero matchups."
 category: "Bosses"
 version: "Early Access"
-updated: "2026-08-11"
+updated: "2026-12-28"
 keywords: ["Tears of Metal boss guide", "Tears of Metal Gilles the Hog", "Tears of Metal Iseult the Banshee", "Tears of Metal boss fight tips", "Tears of Metal Act 1 boss", "how to beat Tears of Metal bosses"]
 related:
   - heroes-tier-list

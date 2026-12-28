@@ -1,10 +1,10 @@
 ---
-title: 'FAQ & Known Issues — Everything About ReStory: Chill Electronics Repairs'
-description: 'The complete FAQ for ReStory: Chill Electronics Repairs — price, editions, platforms, game length, license system, devices, achievements, endings, Steam Deck, system requirements, plus all known issues and workarounds at launch.'
+title: "ReStory FAQ: Price, Platforms, Game Length & Known Issues"
+description: "ReStory FAQ & known issues: price, editions, platforms, game length, licenses, devices, achievements, endings, Steam Deck and system requirements."
 keywords: ['restory faq', 'restory is it multiplayer', 'restory how long', 'restory price', 'restory system requirements', 'restory steam deck', 'restory demo', 'restory worth buying', 'restory bug', 'restory issues', 'restory bugged achievement']
 category: Info
 version: '1.0.0'
-updated: '2026-08-08'
+updated: "2026-12-28"
 related:
   - price-platforms
   - license-guide

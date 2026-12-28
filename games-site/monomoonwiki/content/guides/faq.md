@@ -1,9 +1,9 @@
 ---
-title: "MONOMOON FAQ: Release Date, Price, Platforms, Length"
-description: "MONOMOON FAQ: release date November 11 2026, $11.99 price, PC and Steam Deck status, Switch and PS5 status, game length, combat, multiplayer and achievements."
+title: "MONOMOON on PS5, Switch & Console? Platforms FAQ"
+description: "MONOMOON FAQ: is it on PS5, Switch or Xbox? Release date, price, console and Steam Deck status, game length, combat and achievements answered."
 category: "FAQ"
 version: "1.3"
-updated: "2026-12-17"
+updated: "2026-12-28"
 keywords: ["monomoon release date", "monomoon price", "monomoon platforms", "monomoon switch", "monomoon ps5", "monomoon steam deck", "monomoon game length", "monomoon multiplayer", "monomoon golden feathers", "how many golden feathers monomoon", "monomoon console", "monomoon xbox"]
 related:
   - beginner-guide

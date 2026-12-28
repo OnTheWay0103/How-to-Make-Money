@@ -1,9 +1,9 @@
 ---
-title: "Big Walk How Long to Beat — Game Length & Completion Guide"
-description: "How long does Big Walk take to beat? Estimated playtime for the main story, main + extras and 100% completion, plus factors like group size and what early players report."
+title: "Big Walk How Long to Beat: Game Length & Completion"
+description: "Big Walk how long to beat: estimated playtime for main story, main + extras and 100% completion, act-by-act estimates and community-reported times."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-18"
+updated: "2026-12-28"
 date: "2026-08-05"
 keywords: ["big walk how long to beat", "big walk game length", "big walk playtime", "big walk completion time", "big walk 100 percent", "big walk dev team size", "big walk developer", "house house team size"]
 related:

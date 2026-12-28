@@ -1,10 +1,10 @@
 ---
-title: 'Cleaning Guide — Every Technique, Tool & Speed Tip'
-description: 'The complete cleaning guide for ReStory: Chill Electronics Repairs — brush, canned air and Sonic Bath techniques, hidden dirt, the stuck-cleaning bug, night grinding for clean-only jobs, and the cleaning achievements.'
+title: "ReStory How to Clean: Shop Cleaning Guide & Tips"
+description: "ReStory how to clean: brush, canned air and Sonic Bath techniques, hidden dirt, the stuck-cleaning bug, night grinding and how to clean the shop fast."
 keywords: ['restory cleaning guide', 'restory how to clean', 'restory cleaning tips', 'restory sonic bath', 'restory canned air', 'restory cleaning stuck', 'restory clean parts', 'restory big cleaning achievement', 'restory galactic cleaning']
 category: Mechanics
 version: '1.0.0'
-updated: '2026-08-09'
+updated: "2026-12-28"
 related:
   - repair-process-guide
   - tool-equipment-guide

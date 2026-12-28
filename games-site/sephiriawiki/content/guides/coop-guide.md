@@ -1,9 +1,9 @@
 ---
-title: "Co-op Guide — 4-Player Team Strategies & Coordination"
-description: "Master 4-player co-op in Sephiria. Learn optimal team compositions, role assignments, revive tactics, and boss coordination for seamless multiplayer runs."
+title: "Sephiria Co-op & Multiplayer Guide: 4-Player Tips"
+description: "Sephiria co-op and multiplayer guide: 4-player team compositions, role assignments, the revive system, boss coordination and tips for co-op runs."
 category: "Co-op"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-28"
 keywords: ["Sephiria co-op guide", "4 player co-op", "multiplayer strategy", "team composition", "co-op builds", "revive system"]
 related:
   - builds-guide

@@ -1,9 +1,9 @@
 ---
-title: "MONOMOON Red Temple Puzzle Solutions: All 9 Codes"
-description: "All nine MONOMOON Red Temple puzzle answers with the intended method: 503, 12, 616, 5297, 357, 64, 523, 097 and 9374, plus the entrance lift and rune wheel."
+title: "MONOMOON Red Temple Puzzle Answers: All 9 Codes"
+description: "All nine MONOMOON Red Temple puzzle answers: 503, 12, 616, 5297, 357, 64, 523, 097 and 9374, plus the entrance lift, rune wheel and how to reach it."
 category: "Puzzle Solutions"
 version: "1.0"
-updated: "2026-12-04"
+updated: "2026-12-28"
 keywords: ["monomoon red temple", "monomoon red temple puzzle solutions", "monomoon red temple hints", "monomoon puzzle guide", "monomoon walkthrough", "monomoon 9 puzzles"]
 related:
   - elevator-codes-guide

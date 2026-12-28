@@ -1,9 +1,9 @@
 ---
-title: "Lacey's Flash Games FAQ — Release, Price, Length & Horror"
-description: "Is Lacey's Flash Games a real game? How long is it, what does it cost, is it multiplayer, and how scary is it? Straight answers from official sources."
+title: "How Long Is Lacey's Flash Games? Length & FAQ"
+description: "How long is Lacey's Flash Games? FAQ answers: release, price, length, platforms, multiplayer, how scary it is and whether it is a real game."
 category: "FAQ"
 version: "1.0 (Steam, 2026-10-31)"
-updated: "2026-12-16"
+updated: "2026-12-28"
 keywords: ["Lacey's Flash Games release date", "is Lacey's Flash Games a real game", "is Lacey's Flash Games a horror game", "Lacey's Flash Games how long", "Lacey's Flash Games price", "Lacey's Flash Games platforms", "Lacey's Flash Games multiplayer", "how to play lacey games on mobile", "how to play lacey games for free", "how to play lacey games on mac", "lacey games mac"]
 related:
   - beginner-guide

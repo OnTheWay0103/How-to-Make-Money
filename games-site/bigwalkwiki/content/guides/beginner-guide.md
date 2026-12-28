@@ -1,9 +1,9 @@
 ---
-title: "Beginner Guide: Your First Walk — Big Walk Wiki"
-description: "New to Big Walk? Learn the core loop — how co-op works, grabbing your first walkie-talkie, solving your first puzzles, earning gourds and avoiding the biggest beginner mistakes."
+title: "How to Play Big Walk: Beginner Guide & First Walk"
+description: "New to Big Walk? How to play Big Walk: the core loop, co-op with friends, first tools, walkie-talkies, gourds and the first-night survival tips."
 category: "Beginner"
 version: "1.0"
-updated: "2026-11-04"
+updated: "2026-12-28"
 keywords:
   - "big walk beginner guide"
   - "getting started big walk"

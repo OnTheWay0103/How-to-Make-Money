@@ -10,12 +10,12 @@
 
 ## 做什么
 
-按 `score` 从高到低，最多处理 **5 条**；**默认在现有页面更新/扩写（add-section）**，只有站内确实没有可承接的页面时才 `new-page`——不需要为每条任务新建完整页面。
+按 `score` 从高到低，最多处理 **5 条**（**rewrite-title 的 weak-page 任务不占这 5 条名额**，按 score 全做）；**默认在现有页面更新/扩写（add-section）**，只有站内确实没有可承接的页面时才 `new-page`——不需要为每条任务新建完整页面。
 **当日检查完就当日处理**，不要只交报告。
 
 队列里有三种 `action`，处理顺序**照 score**（weak-page 通常分最高，先做）：
 
-- `rewrite-title`（type=weak-page）：页面排得上但 CTR < 同排名桶中位数×0.5 → 改该页 frontmatter 的 title/description，让标题命中 `query` 列的主词。**最多改 2 页 title**（每轮），不要求非文字元素、不改正文（正文已有对应内容）；改完 `updated` 改今天。
+- `rewrite-title`（type=weak-page）：页面排得上但 CTR < 同排名桶中位数×0.5 → 改该页 frontmatter 的 title/description，让标题命中 `query` 列的主词。**不占「最多 5 条」名额**，队列里全部 weak-page 按 score 处理（2026-12-28 由「每轮最多 2 页」放开：这个上限没有规则依据，19 个待改页被拖着）；不要求非文字元素、不改正文（正文已有对应内容）；改完 `updated` 改今天。
 - `add-section`：已有页缺这一节 → 原页加 H2/H3。
 - `new-page`：站内没有这个话题 → 新建页。
 

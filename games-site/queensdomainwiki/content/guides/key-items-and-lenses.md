@@ -1,9 +1,9 @@
 ---
-title: "Queen's Domain Key Items, Trident Keys and Lenses"
-description: "Where to find Queen's Domain Trident Keys, Storm Gem, Seal Breakers, Record of Sin and the Mask of Second Sight with four God Lenses, and what each opens."
+title: "Queen's Domain Keys: Trident Keys, Shop Key & Lenses"
+description: "Queen's Domain keys and items: Trident Keys (shop key, first key, green key), Storm Gem, Seal Breakers, Mask of Second Sight and the four God Lenses."
 category: "Items"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-28"
 date: "2026-12-05"
 keywords:
   - "queen's domain key items"

@@ -1,10 +1,10 @@
 ---
-title: 'How to Back Up Your ReStory Save & Fix Save Problems (5 Slots)'
-description: 'ReStory: Chill Electronics Repairs save guide — where the save folder is on Windows, macOS and Linux, how to back it up before a patch, how to use the five save slots safely, and what to try when a save will not load.'
+title: "ReStory Save File Location, Backup & Fix (5 Save Slots)"
+description: "ReStory save file guide: where the save folder lives on Windows, macOS and Linux, how to back up your save, the five save slots and how to fix a lost save."
 keywords: ['restory save file location', 'restory save backup', 'restory save slots', 'restory save corrupted', 'restory lost save', 'restory save crash', 'restory steam cloud', 'restory save folder']
 category: 'Technical'
 version: '1.0.013r'
-updated: '2026-10-23'
+updated: "2026-12-28"
 related:
   - shop-management-guide
   - beginner-guide

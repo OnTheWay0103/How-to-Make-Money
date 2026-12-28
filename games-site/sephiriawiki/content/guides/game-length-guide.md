@@ -1,9 +1,9 @@
 ---
-title: "How Long to Beat Sephiria — Full Game Length Breakdown"
-description: "How long it takes to beat Sephiria at 1.0: full-run length, first-clear time, chapter-by-chapter pacing, and how co-op and Hard Mode change your playtime."
+title: "How Long to Beat Sephiria: Game Length & Completion Time"
+description: "How long to beat Sephiria at 1.0: full-run length, first-clear time, chapter-by-chapter pacing, and how co-op and Hard Mode change your playtime."
 category: "Content"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-28"
 keywords: ["how long to beat Sephiria", "Sephiria game length", "Sephiria playtime", "Sephiria hours", "Sephiria 100 percent", "Sephiria content"]
 related:
   - full-release-guide

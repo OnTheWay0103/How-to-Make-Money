@@ -1,9 +1,9 @@
 ---
-title: "Queen's Domain Siraatsu Castle Walkthrough: Seal Breakers"
-description: "A Queen's Domain Siraatsu Castle walkthrough: the four suit Seal Breakers, the Castle Lords, Dekanima, the High Spec Automatons and the route to Queen Siraatsu."
+title: "Queen's Domain Siraatsu Castle Walkthrough & Seal Breakers"
+description: "Queen's Domain Siraatsu Castle walkthrough: the four suit Seal Breakers, Castle Lords, Dekanima and the route to Queen Siraatsu through the castle."
 category: "Walkthrough"
 version: "1.0"
-updated: "2026-12-22"
+updated: "2026-12-28"
 date: "2026-12-05"
 keywords:
   - "queen's domain siraatsu castle"

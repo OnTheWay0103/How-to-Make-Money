@@ -1,10 +1,10 @@
 ---
-title: "Tears of Metal Beginner Guide — First Expedition Tips, Hero Selection, and Village Basics"
-description: "New to Tears of Metal? This beginner guide covers hero selection, combat basics, village upgrades, battalion permadeath, and the fastest progression path for solo and co-op players."
+title: "Tears of Metal Wiki: Beginner Guide & First Expedition Tips"
+description: "Tears of Metal wiki beginner guide: first expedition tips, hero selection, combat basics, village upgrades, battalion permadeath and the fastest progression."
 keywords: ["Tears of Metal beginner guide", "Tears of Metal first run", "Tears of Metal tips", "how to start Tears of Metal", "Tears of Metal starter guide"]
 category: "Guides"
 version: "Early Access"
-updated: "2026-08-11"
+updated: "2026-12-28"
 related:
   - heroes-tier-list
   - village-upgrade-guide

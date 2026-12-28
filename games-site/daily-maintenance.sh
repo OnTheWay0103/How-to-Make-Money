@@ -22,6 +22,13 @@
 set -euo pipefail
 setopt NULL_GLOB 2>/dev/null || true
 
+# 手动跑时 PATH 里没有 node24 bin → lark-cli ENOENT（2026-12-28 实测）。
+# 补上默认 PATH（与 launchd plist 一致），已存在的 PATH 段不重复。
+for _d in "$HOME/.nvm/versions/node/v24.4.0/bin" "$HOME/.nvm/versions/node/v26.13.0/bin" "$HOME/.local/bin" /opt/homebrew/bin; do
+    [[ -d "$_d" && ":$PATH:" != *":$_d:"* ]] && export PATH="$_d:$PATH"
+done
+unset _d
+
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 PROJECT_DIR="$SCRIPT_DIR"
 LOG_DIR="$HOME/Library/Logs/games-maintenance"
