@@ -31,6 +31,21 @@
       "noiseRate": 0.7143,
       "anchorRate": 0.2857,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-26T13:30:24.063Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 83,
+      "dedup": 60,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 44,
+      "noiseRate": 0.7333,
+      "anchorRate": 0.2667,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online ccg": {
@@ -51,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online decks": {
@@ -61,7 +76,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online ios": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online reddit": {
@@ -81,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online steam": {
@@ -91,19 +106,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online дата выхода": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:выхода",
         "google_suggest:二阶:дата",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online колоды": {
@@ -113,7 +127,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online скачать": {
@@ -123,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "berserk heroes online download": {
@@ -134,11 +148,76 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online google play": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:google",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online promo code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:promo",
+        "google_suggest:后缀:codes",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online промокоды": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "berserk heroes online скачать на андроид": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:скачать"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-19T20:32:23.651Z"
+  "updatedAt": "2026-12-26T13:30:24.063Z"
 }

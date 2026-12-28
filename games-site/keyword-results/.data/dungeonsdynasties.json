@@ -75,6 +75,21 @@
       "noiseRate": 0.8281,
       "anchorRate": 0.1719,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-26T13:20:31.414Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 111,
+      "dedup": 85,
+      "valid": 13,
+      "independent": 13,
+      "variants": 0,
+      "noise": 72,
+      "noiseRate": 0.8471,
+      "anchorRate": 0.1529,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -96,7 +111,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties game": {
@@ -106,7 +121,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties guide": {
@@ -117,7 +132,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties itch io": {
@@ -148,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties wiki": {
@@ -158,7 +173,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons and dynasties": {
@@ -244,10 +259,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:engine",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties demo": {
@@ -257,7 +274,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties gameplay": {
@@ -268,7 +285,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties review": {
@@ -278,17 +295,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties tips": {
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:后缀:guide",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "dungeons & dynasties mod": {
@@ -300,11 +318,43 @@
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-20",
       "variantOf": null
+    },
+    "dungeons & dynasties cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:二阶:cheats"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "dungeons & dynasties steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "dungeons & dynasties steamunlocked": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
     }
   },
   "aliases": [
     "Dungeons and Dynasties"
   ],
   "locale": "en",
-  "updatedAt": "2026-12-19T20:22:37.072Z"
+  "updatedAt": "2026-12-26T13:20:31.414Z"
 }

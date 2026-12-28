@@ -16,6 +16,21 @@
       "noiseRate": 0.9538,
       "anchorRate": 0.0462,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-26T13:23:49.468Z",
+      "locale": "en",
+      "requests": 27,
+      "failures": 0,
+      "raw": 142,
+      "dedup": 109,
+      "valid": 9,
+      "independent": 9,
+      "variants": 0,
+      "noise": 100,
+      "noiseRate": 0.9174,
+      "anchorRate": 0.0826,
+      "newKeywords": 6
     }
   ],
   "keywords": {
@@ -23,16 +38,22 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:fix",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:online",
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "farmer's diary game": {
@@ -42,25 +63,93 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     },
     "farmer's diary gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:二阶:fix",
+        "google_suggest:二阶:online",
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:update",
-        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary online fix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:fix",
+        "google_suggest:二阶:online",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "farmer's diary steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-04T20:43:38.520Z"
+  "updatedAt": "2026-12-26T13:23:49.468Z"
 }

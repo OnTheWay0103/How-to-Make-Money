@@ -1,0 +1,190 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+  C 池（已发售）：51 页 / 5100 行 / 最早 2026-11-24（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-22（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+    …池 A 已翻 30 页 / 3000 行
+  A 池（未发售）：35 页 / 3500 行 / 最晚 2026-12-26（已翻到窗口边界）
+  去重后 9675 个（C 5100 / B 1762 / A 2813）
+  预筛：A 1526 / B 72 / C 1172 ｜ 已建站 43 ｜ 无日期 1164 ｜ 评测不足 5343 ｜ 窗口外 142
+    EA 状态 50/72（本批 50 个）
+    EA 状态 72/72（本批 22 个）
+  B 池 EA 判定：在营 39 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 C 类型闸拦掉 26 个（例：OneShot: The Pancake Episode — 非攻略型类型（Casual/Indie/Free To Play））
+  闸门3（撞名/可写性）排除 14 个：Stormforge / Dirty Business / Nazi Zombies / HANDS OVER / Apple Crumble / Cecilia / HOOD / lucky me / HUNGER / Cucumber / Business Simulator / Horse Racing Manager / Paint the Town / Magic Kingdom（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 6 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / DRAGON QUEST MONSTERS: The Withered World（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: astratactics.wiki
+curl: (6) Could not resolve host: astratacticswiki.com
+curl: (6) Could not resolve host: australianrulesfootballmanager2027.wiki
+curl: (6) Could not resolve host: australianrulesfootballmanager2027wiki.com
+curl: (6) Could not resolve host: boomandbustaministersdilemma.wiki
+curl: (6) Could not resolve host: boomandbustaministersdilemmawiki.com
+curl: (6) Could not resolve host: cursecadepachinkoroguelite.wiki
+curl: (6) Could not resolve host: cursecadepachinkoroguelitewiki.com
+curl: (6) Could not resolve host: elsher.wiki
+curl: (6) Could not resolve host: elsherwiki.com
+curl: (6) Could not resolve host: fashionmallstory.wiki
+curl: (6) Could not resolve host: fashionmallstorywiki.com
+curl: (6) Could not resolve host: horderider.wiki
+curl: (6) Could not resolve host: horderiderwiki.com
+curl: (6) Could not resolve host: inadeepgreendrop.wiki
+curl: (6) Could not resolve host: inadeepgreendropwiki.com
+curl: (6) Could not resolve host: granule.wiki
+curl: (6) Could not resolve host: granulewiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6146 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (28) Resolving timed out after 6127 milliseconds
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: themortal.wiki
+curl: (6) Could not resolve host: themortalwiki.com
+curl: (6) Could not resolve host: farmersdiarywiki.com
+curl: (6) Could not resolve host: bloodrailswiki.com
+curl: (6) Could not resolve host: moonlightcorneliawiki.com
+curl: (6) Could not resolve host: nosuchperson.wiki
+curl: (6) Could not resolve host: nosuchpersonwiki.com
+curl: (6) Could not resolve host: apprenticemagegale.wiki
+curl: (6) Could not resolve host: apprenticemagegalewiki.com
+curl: (6) Could not resolve host: generaljeon.wiki
+curl: (6) Could not resolve host: generaljeonwiki.com
+curl: (6) Could not resolve host: universityarchitect.wiki
+curl: (6) Could not resolve host: universityarchitectwiki.com
+curl: (6) Could not resolve host: putoutthesunwiki.com
+curl: (6) Could not resolve host: tidybakery.wiki
+curl: (6) Could not resolve host: tidybakerywiki.com
+curl: (6) Could not resolve host: airsoftonline.wiki
+curl: (6) Could not resolve host: airsoftonlinewiki.com
+curl: (6) Could not resolve host: liminalwithin.wiki
+curl: (6) Could not resolve host: liminalwithinwiki.com
+curl: (6) Could not resolve host: punchuponatimewiki.com
+curl: (6) Could not resolve host: lostbitcoinwiki.com
+curl: (6) Could not resolve host: fishthemall.wiki
+curl: (6) Could not resolve host: fishthemallwiki.com
+curl: (6) Could not resolve host: unknownpassenger47.wiki
+curl: (6) Could not resolve host: unknownpassenger47wiki.com
+curl: (6) Could not resolve host: maydayairwayswiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 5 / 过期重采 15 / 5 天内已采跳过 6）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Astra Tactics：genre=rpg
+  ✗ [A] Astra Tactics：独立词 4｜攻略型 0（0%）｜词不足 4<12
+    Australian Rules Football Manager 2027：genre=sim
+  ✗ [A] Australian Rules Football Manager 2027：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Granule：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Granule：genre=sim
+  ✗ [B] Granule：独立词 115｜攻略型 6（5.1%）｜攻略型词 6<15
+  · One Way Tickets：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    One Way Tickets：genre=roguelite
+  ✗ [B] One Way Tickets：独立词 76｜攻略型 2（2.6%）｜攻略型词 2<15
+  · Geoplanetical：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Geoplanetical：genre=sim
+  ✗ [B] Geoplanetical：独立词 15｜攻略型 3（20%）｜词不足 15<20
+  · Guixu Cultivation：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Guixu Cultivation：genre=sim
+  ✗ [B] Guixu Cultivation：独立词 16｜攻略型 5（31.3%）｜词不足 16<20
+  · Japanese Ramen Simulator：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Japanese Ramen Simulator：genre=sim
+  ✗ [B] Japanese Ramen Simulator：独立词 38｜攻略型 9（23.7%）｜攻略型词 9<15
+  · Dungeons & Dynasties：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Dungeons & Dynasties：genre=sim
+  ✗ [B] Dungeons & Dynasties：独立词 13｜攻略型 3（23.1%）｜词不足 13<20
+    The Mortal：genre=sim
+  ✓ [C] The Mortal：独立词 206｜攻略型 21（10.2%）｜PASS
+    Dead Zone Revive：genre=rpg
+  ✗ [C] Dead Zone Revive：独立词 24｜攻略型 6（25%）｜攻略型词 6<15
+  · Farmer's Diary：已有 2026-12-05 报告，今天重采（窗口滚动 = 天然复采）
+    Farmer's Diary：genre=sim
+  ✗ [C] Farmer's Diary：独立词 9｜攻略型 1（11.1%）｜词不足 9<20
+    Blood Rails：genre=shooter
+  ✗ [C] Blood Rails：独立词 4｜攻略型 0（0%）｜词不足 4<20
+  · Moonlight Cornelia：已有 2026-12-05 报告，今天重采（窗口滚动 = 天然复采）
+    Moonlight Cornelia：genre=rpg
+  ✗ [C] Moonlight Cornelia：独立词 10｜攻略型 2（20%）｜词不足 10<20
+  · No Such Person：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    No Such Person：genre=default
+  ✗ [C] No Such Person：独立词 55｜攻略型 1（1.8%）｜攻略型词 1<15
+  · The Guild 1 Remake: Europa 1410：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    The Guild 1 Remake: Europa 1410：genre=sim
+  ✗ [B] The Guild 1 Remake: Europa 1410：独立词 24｜攻略型 4（16.7%）｜攻略型词 4<15
+  · Nuclear Design Bureau：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Nuclear Design Bureau：genre=sim
+  ✗ [B] Nuclear Design Bureau：独立词 28｜攻略型 5（17.9%）｜攻略型词 5<15
+  · Berserk Heroes Online：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Berserk Heroes Online：genre=default
+  ✗ [B] Berserk Heroes Online：独立词 16｜攻略型 1（6.3%）｜词不足 16<20
+  · Three Kingdoms:BOND：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Three Kingdoms:BOND：genre=roguelite
+  ✗ [B] Three Kingdoms:BOND：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Wonderia：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Wonderia：genre=survival
+  ✗ [B] Wonderia：独立词 52｜攻略型 1（1.9%）｜攻略型词 1<15
+  · Gunman Contracts - Stand Alone：已有 2026-12-20 报告，今天重采（窗口滚动 = 天然复采）
+    Gunman Contracts - Stand Alone：genre=shooter
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 49｜攻略型 10（20.4%）｜攻略型词 10<15
+
+▶ 历史已过闸顺延 4 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：HavenCraft(60/59@0d) / FreeStyle Football 2(19/95@1d) / GrimKeep(17/47@3d) / Motocross The Game(15/149@1d)
+
+▶ 竞争探测 5 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] The Mortal：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: havencraftwiki.com
+  ✓ [C] HavenCraft：P=1（老 0 / 新 1）｜havencraft.wiki:37?
+curl: (6) Could not resolve host: freestylefootball2wiki.com
+  ✓ [C] FreeStyle Football 2：P=1（老 0 / 新 1）｜freestylefootball2.wiki:39?
+curl: (6) Could not resolve host: grimkeepwiki.com
+  ✓ [C] GrimKeep：P=1（老 0 / 新 1）｜grimkeep.wiki:80?
+  ✓ [B] Motocross The Game：P=1（老 0 / 新 1）｜motocrossthegame.wiki:53?
+
+▶ SERP 结论回写：生效 4 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+  · HavenCraft：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+  · The Mortal：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+  · FreeStyle Football 2：长期候选｜绿灯 多人/合作/在线PvP、有 DLC（4 个）、系列/续作（标题推断）｜红灯 —｜未核 2 项
+  · GrimKeep：未定｜绿灯 —｜红灯 无多人/无工坊｜未核 3 项
+  · Motocross The Game：长期候选｜绿灯 多人/合作/在线PvP、在营 EA（有路线图）、模拟/经营/沙盒｜红灯 —｜未核 2 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | HavenCraft | 2026-12-09（D+16） | 86 | 59 | 60 | 100% | 1.5 | 长期候选
+  2 | C | — | The Mortal | 2026-12-24（D+1） | 154 | 206 | 21 | 10.2% | 0 | 未定
+  3 | C | — | FreeStyle Football 2 | 2026-12-03（D+22） | 1044 | 95 | 19 | 18.8% | 1 | 长期候选
+  4 | C | — | GrimKeep | 2026-11-30（D+25） | 565 | 47 | 17 | 36.2% | 1 | 未定
+  5 | B | in-ea | Motocross The Game | 2026-11-16（D+39） | 1030 | 149 | 15 | 9.5% | 2.5 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Gunman Contracts - Stand Alone（评测 1455，词 49，攻略型词 10<15）
+  · Japanese Ramen Simulator（评测 953，词 38，攻略型词 9<15）
+  · Granule（评测 300，词 115，攻略型词 6<15）
+  · Dead Zone Revive（评测 121，词 24，攻略型词 6<15）
+  · Nuclear Design Bureau（评测 559，词 28，攻略型词 5<15）
+
+已写入 logs/daily-scan-2026-12-26.json / .md

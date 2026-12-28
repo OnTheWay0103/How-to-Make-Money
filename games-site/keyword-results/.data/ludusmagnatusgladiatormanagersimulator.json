@@ -1,0 +1,199 @@
+{
+  "slug": "ludusmagnatusgladiatormanagersimulator",
+  "game": "Ludus Magnatus: Gladiator Manager Simulator",
+  "runs": [
+    {
+      "at": "2026-12-28T00:29:31.505Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 166,
+      "dedup": 53,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 37,
+      "noiseRate": 0.6981,
+      "anchorRate": 0.3019,
+      "newKeywords": 16
+    }
+  ],
+  "keywords": {
+    "ludus magnatus gladiator manager simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheats",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:multiplayer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator test": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:tips",
+        "google_suggest:二阶:tricks",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "ludus magnatus gladiator manager simulator trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trainer",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T00:29:31.505Z"
+}

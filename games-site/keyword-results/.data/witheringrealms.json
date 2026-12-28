@@ -76,6 +76,21 @@
       "noiseRate": 0.6597,
       "anchorRate": 0.3403,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-12-28T00:45:40.189Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 207,
+      "dedup": 141,
+      "valid": 48,
+      "independent": 48,
+      "variants": 0,
+      "noise": 93,
+      "noiseRate": 0.6596,
+      "anchorRate": 0.3404,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -96,8 +111,8 @@
         "google_suggest:二阶:all",
         "google_suggest:二阶:book",
         "google_suggest:二阶:bosses",
+        "google_suggest:二阶:builds",
         "google_suggest:二阶:card",
-        "google_suggest:二阶:clock",
         "google_suggest:二阶:date",
         "google_suggest:二阶:endings",
         "google_suggest:二阶:final",
@@ -121,7 +136,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms b2": {
@@ -142,7 +157,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms book of burdens location": {
@@ -152,7 +167,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms book of raum": {
@@ -163,7 +178,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms book puzzle": {
@@ -173,7 +188,7 @@
         "google_suggest:二阶:book"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms bosses": {
@@ -183,7 +198,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms card game": {
@@ -194,7 +209,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms clock puzzle": {
@@ -225,7 +240,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms early access": {
@@ -235,7 +250,7 @@
         "google_suggest:二阶:first"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms ending": {
@@ -245,7 +260,7 @@
         "google_suggest:二阶:final"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms endings": {
@@ -255,7 +270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms final boss": {
@@ -266,7 +281,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms first game": {
@@ -277,7 +292,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms first skin": {
@@ -287,7 +302,7 @@
         "google_suggest:二阶:first"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms game": {
@@ -297,7 +312,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms game engine": {
@@ -307,7 +322,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms game length": {
@@ -317,7 +332,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms gameplay": {
@@ -327,7 +342,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms guide": {
@@ -347,7 +362,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms ost": {
@@ -357,7 +372,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms pc gameplay": {
@@ -368,7 +383,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms ps5": {
@@ -378,7 +393,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms ps5 release date": {
@@ -391,7 +406,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms reddit": {
@@ -401,7 +416,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms release": {
@@ -411,7 +426,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms release date": {
@@ -423,7 +438,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms release time": {
@@ -434,7 +449,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms review": {
@@ -444,7 +459,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms spell book codes": {
@@ -455,7 +470,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms steam": {
@@ -465,7 +480,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms steam charts": {
@@ -475,7 +490,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms steam community": {
@@ -495,7 +510,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms steam discussion": {
@@ -505,7 +520,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms steam early access": {
@@ -526,7 +541,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms weapons": {
@@ -536,7 +551,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms wiki": {
@@ -546,7 +561,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms wikipedia": {
@@ -556,7 +571,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms x on map": {
@@ -566,7 +581,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering.realms price": {
@@ -576,7 +591,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms hidden boss": {
@@ -586,7 +601,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms hidden for": {
@@ -626,7 +641,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms all bosses": {
@@ -638,7 +653,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms all seeing eye": {
@@ -648,7 +663,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms all weapons": {
@@ -658,7 +673,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms full game": {
@@ -669,7 +684,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms fully birthed": {
@@ -679,7 +694,7 @@
         "google_suggest:二阶:full"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "withering realms patch notes": {
@@ -689,11 +704,21 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "withering realms builds": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T14:13:23.190Z"
+  "updatedAt": "2026-12-28T00:45:40.189Z"
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.3603,
       "anchorRate": 0.6397,
       "newKeywords": 87
+    },
+    {
+      "at": "2026-12-28T00:37:52.035Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 297,
+      "dedup": 216,
+      "valid": 163,
+      "independent": 161,
+      "variants": 2,
+      "noise": 53,
+      "noiseRate": 0.2454,
+      "anchorRate": 0.7546,
+      "newKeywords": 99
     }
   ],
   "keywords": {
@@ -43,22 +58,25 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:stories"
+        "google_suggest:二阶:recovered",
+        "google_suggest:二阶:stories",
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "largest lost bitcoin wallet": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:chart",
+        "google_suggest:二阶:layout",
         "google_suggest:二阶:stories",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin": {
@@ -69,7 +87,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin account": {
@@ -121,7 +139,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin cash": {
@@ -141,41 +159,40 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin chart": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:layout",
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin code": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
-        "google_suggest:二阶:cat",
+        "google_suggest:二阶:tool",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin count": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cat",
-        "google_suggest:二阶:chart",
-        "google_suggest:二阶:code",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin demo": {
@@ -195,18 +212,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin drive": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin drive found": {
@@ -216,7 +232,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin dumpster": {
@@ -226,7 +242,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin estimate": {
@@ -235,10 +251,11 @@
       "sources": [
         "google_suggest:后缀:price",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin factory": {
@@ -248,7 +265,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin flash drive": {
@@ -258,17 +275,18 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin found": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:recovered",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin full game": {
@@ -288,7 +306,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin game android": {
@@ -319,7 +337,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin game ps5": {
@@ -330,7 +348,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin game steam": {
@@ -350,7 +368,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive": {
@@ -361,7 +379,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive documentary": {
@@ -371,7 +389,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive found": {
@@ -381,7 +399,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive in landfill": {
@@ -391,7 +409,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive uk": {
@@ -401,7 +419,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin hard drive worth": {
@@ -411,7 +429,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin how to find": {
@@ -421,17 +439,17 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin in landfill": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:refinery"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin keys": {
@@ -441,20 +459,20 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin list": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:addresses",
-        "google_suggest:二阶:chart",
+        "google_suggest:二阶:layout",
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin login": {
@@ -472,21 +490,23 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:how to"
+        "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin password": {
       "category": "Weapons/Gear",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:keys",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:探针:ps5",
-        "google_suggest:裸词"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin password guy": {
@@ -496,7 +516,7 @@
         "google_suggest:二阶:password"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin password recovery story": {
@@ -506,7 +526,7 @@
         "google_suggest:二阶:password"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin password story": {
@@ -514,10 +534,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:password",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin private key": {
@@ -529,28 +550,30 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin recovered": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:refinery",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:探针:steam"
+        "google_suggest:二阶:refinery",
+        "google_suggest:后缀:mods",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin steam": {
@@ -560,28 +583,27 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin steam game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": "lost bitcoin game steam"
     },
     "lost bitcoin stories": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin stories reddit": {
@@ -589,45 +611,48 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:stories",
-        "google_suggest:后缀:reddit",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin total": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:how to",
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin tracker": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:chart",
+        "google_suggest:二阶:tool",
+        "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin transaction": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:how to",
+        "google_suggest:后缀:tips",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin usb drive": {
@@ -637,52 +662,47 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin value": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:chart",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet address": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet address list": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
-        "google_suggest:二阶:list",
         "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet addresses": {
@@ -699,11 +719,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet finder app": {
@@ -721,59 +740,50 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
-        "google_suggest:二阶:wallet",
-        "google_suggest:裸词"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet found": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
-        "google_suggest:二阶:wallet",
-        "google_suggest:二阶:wallets"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet in landfill": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:wallet",
-        "google_suggest:裸词"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet list": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
-        "google_suggest:二阶:list",
-        "google_suggest:二阶:wallet",
-        "google_suggest:裸词"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet miner": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet reddit": {
@@ -784,31 +794,28 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet seed phrase": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet story": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:account",
         "google_suggest:二阶:stories",
-        "google_suggest:二阶:wallet",
-        "google_suggest:探针:steam"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallet with balance": {
@@ -829,7 +836,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallets address": {
@@ -886,24 +893,20 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:list",
-        "google_suggest:二阶:wallet",
-        "google_suggest:二阶:wallets"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallets list free download": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:list",
-        "google_suggest:二阶:wallet",
-        "google_suggest:二阶:wallets"
+        "google_suggest:二阶:wallet"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lost bitcoin wallets list free reddit": {
@@ -935,7 +938,7 @@
         "google_suggest:二阶:drive"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "person lost bitcoin password": {
@@ -945,11 +948,1035 @@
         "google_suggest:二阶:password"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "biggest lost bitcoin wallet": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:best layout",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "guy lost bitcoin hard drive in landfill": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drive"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "how can i recover my lost bitcoin": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin address": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best fabric": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best factory": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best factory layout": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:factory",
+        "google_suggest:二阶:layout",
+        "google_suggest:后缀:best layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best factory setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:factory",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best layout": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best strategy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best upgrades": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin best way to make money": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat achievement": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat food": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat house": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat parts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat shelter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat shelter parts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cat stuck": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin cutting torch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin demo cheat engine": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin demo trainer": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin fabric layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin fabrik layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory blueprint": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory build": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory design": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:二阶:layout",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory plan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin factory setup": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game best factory layout": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:factory",
+        "google_suggest:二阶:layout",
+        "google_suggest:后缀:best layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game best factory setup": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game best strategy": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game cat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game cat food": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game cat house": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game cat shelter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game factory": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game factory guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game factory layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory",
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game factory setup": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:factory"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:keys",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game layout": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game oil": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game refinery": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:refinery",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game tool forge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tool",
+        "google_suggest:后缀:how to",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game what do keys do": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game what to do with keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin hidden achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how long to beat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to find cat": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to find the cat": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": "lost bitcoin how to find cat"
+    },
+    "lost bitcoin how to get cat": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:cat",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to get oil": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to make tracks": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to tame the cat": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin how to use refinery": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:refinery",
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin key steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin ledger": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:layout",
+        "google_suggest:后缀:best layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:layout"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin private keys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin progression guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin recovery": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recovered"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin recovery key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recovered"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin refinery": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin search": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tool"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin skill tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": "lost bitcoin key steam"
+    },
+    "lost bitcoin steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin stray cat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin tame cat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cat"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin the maw": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin tool forge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tool",
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin wallet finder apk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wallet"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin wallet key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:keys"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "lost bitcoin wallet recovery": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wallet"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "man lost bitcoin hard drive": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:drive"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "nexus mods lost bitcoin": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-05T20:22:02.526Z"
+  "updatedAt": "2026-12-28T00:37:52.035Z"
 }

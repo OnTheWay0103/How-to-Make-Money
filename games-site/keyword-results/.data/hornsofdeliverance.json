@@ -46,6 +46,21 @@
       "noiseRate": 0.8522,
       "anchorRate": 0.1478,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-28T00:44:33.039Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 177,
+      "dedup": 111,
+      "valid": 14,
+      "independent": 14,
+      "variants": 0,
+      "noise": 97,
+      "noiseRate": 0.8739,
+      "anchorRate": 0.1261,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance download": {
@@ -87,7 +102,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance gameplay": {
@@ -98,7 +113,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance mods": {
@@ -108,7 +123,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance ost": {
@@ -118,7 +133,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance price": {
@@ -128,7 +143,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance ps5": {
@@ -138,7 +153,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance reddit": {
@@ -158,7 +173,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance steam deck": {
@@ -169,7 +184,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance steam key": {
@@ -191,7 +206,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance xbox": {
@@ -201,7 +216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "games like horns of deliverance": {
@@ -213,7 +228,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "horns of deliverance steam rip": {
@@ -224,11 +239,23 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "horns of deliverance release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T14:17:34.124Z"
+  "updatedAt": "2026-12-28T00:44:33.039Z"
 }

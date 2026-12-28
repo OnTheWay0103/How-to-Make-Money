@@ -1,0 +1,231 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：48 页 / 4800 行 / 最早 2026-11-26（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-23（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+    …池 A 已翻 30 页 / 3000 行
+  A 池（未发售）：35 页 / 3500 行 / 最晚 2026-12-27（已翻到窗口边界）
+  去重后 9455 个（C 4800 / B 1786 / A 2869）
+  预筛：A 1550 / B 74 / C 1086 ｜ 已建站 41 ｜ 无日期 1168 ｜ 评测不足 5206 ｜ 窗口外 129
+curl: (28) Operation timed out after 15011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Operation timed out after 15011 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15011 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15003 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3011 ms: Timeout was reached
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 41 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：LiangYu — 非攻略型类型（Indie/Free To Play））
+  池 C 类型闸拦掉 24 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 12 个：Stormforge / Dirty Business / Nazi Zombies / HANDS OVER / HOOD / lucky me / HUNGER / Horse Racing Manager / Paint the Town / Magic Kingdom / Dig Up / Book Nook（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 6 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / DRAGON QUEST MONSTERS: The Withered World（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: brinkofbroken.wiki
+curl: (6) Could not resolve host: brinkofbrokenwiki.com
+curl: (6) Could not resolve host: cauldronchaoscooppotionshop.wiki
+curl: (6) Could not resolve host: cauldronchaoscooppotionshopwiki.com
+curl: (6) Could not resolve host: dustbloom.wiki
+curl: (6) Could not resolve host: dustbloomwiki.com
+curl: (6) Could not resolve host: cursecadepachinkoroguelite.wiki
+curl: (6) Could not resolve host: cursecadepachinkoroguelitewiki.com
+curl: (6) Could not resolve host: elsher.wiki
+curl: (6) Could not resolve host: elsherwiki.com
+curl: (6) Could not resolve host: horderider.wiki
+curl: (6) Could not resolve host: horderiderwiki.com
+curl: (6) Could not resolve host: afterlightwildpaperautobattler.wiki
+curl: (6) Could not resolve host: afterlightwildpaperautobattlerwiki.com
+curl: (6) Could not resolve host: blackbrewsimulatorprologue.wiki
+curl: (6) Could not resolve host: blackbrewsimulatorprologuewiki.com
+curl: (6) Could not resolve host: ludusmagnatusgladiatormanagersimulator.wiki
+curl: (6) Could not resolve host: ludusmagnatusgladiatormanagersimulatorwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (28) Failed to connect to worksmotorsportfactory.wiki port 443 after 6004 ms: Timeout was reached
+curl: (6) Could not resolve host: worksmotorsportfactorywiki.com
+curl: (6) Could not resolve host: rolloutinlinewiki.com
+curl: (6) Could not resolve host: alifeasthemingfades.wiki
+curl: (6) Could not resolve host: alifeasthemingfadeswiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6011 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: dungeonmunchies2wiki.com
+curl: (6) Could not resolve host: riftstormwiki.com
+curl: (6) Could not resolve host: hornsofdeliverance.wiki
+curl: (6) Could not resolve host: hornsofdeliverancewiki.com
+curl: (6) Could not resolve host: witheringrealmswiki.com
+curl: (6) Could not resolve host: applecrumble.wiki
+curl: (6) Could not resolve host: applecrumblewiki.com
+curl: (6) Could not resolve host: cecilia.wiki
+curl: (6) Could not resolve host: ceciliawiki.com
+curl: (6) Could not resolve host: lostbitcoinwiki.com
+curl: (6) Could not resolve host: summitswrong.wiki
+curl: (6) Could not resolve host: summitswrongwiki.com
+curl: (6) Could not resolve host: tidybakery.wiki
+curl: (6) Could not resolve host: tidybakerywiki.com
+curl: (6) Could not resolve host: liminalwithin.wiki
+curl: (6) Could not resolve host: liminalwithinwiki.com
+curl: (6) Could not resolve host: apprenticemagegale.wiki
+curl: (6) Could not resolve host: apprenticemagegalewiki.com
+curl: (6) Could not resolve host: daimyoreign.wiki
+curl: (6) Could not resolve host: daimyoreignwiki.com
+curl: (6) Could not resolve host: putoutthesunwiki.com
+curl: (6) Could not resolve host: universityarchitect.wiki
+curl: (6) Could not resolve host: universityarchitectwiki.com
+curl: (6) Could not resolve host: warpscape.wiki
+curl: (6) Could not resolve host: warpscapewiki.com
+curl: (6) Could not resolve host: edenwound.wiki
+curl: (6) Could not resolve host: edenwoundwiki.com
+curl: (6) Could not resolve host: maydayairwayswiki.com
+curl: (6) Could not resolve host: froguelike.wiki
+curl: (6) Could not resolve host: froguelikewiki.com
+curl: (6) Could not resolve host: drainthepool.wiki
+curl: (6) Could not resolve host: drainthepoolwiki.com
+curl: (6) Could not resolve host: valdryswiki.com
+curl: (6) Could not resolve host: airsoftonline.wiki
+curl: (6) Could not resolve host: airsoftonlinewiki.com
+curl: (6) Could not resolve host: myotakugirlfriend.wiki
+curl: (6) Could not resolve host: myotakugirlfriendwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 6 / 过期重采 14 / 5 天内已采跳过 7）：A 2 B 11 C 7
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Brink of Broken：genre=rpg
+  ✗ [A] Brink of Broken：独立词 1｜攻略型 0（0%）｜词不足 1<12
+    Cauldron Chaos: Co-op Potion Shop：genre=sim
+  ✗ [A] Cauldron Chaos: Co-op Potion Shop：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    Ludus Magnatus: Gladiator Manager Simulator：genre=roguelite
+  ✗ [B] Ludus Magnatus: Gladiator Manager Simulator：独立词 16｜攻略型 5（31.3%）｜词不足 16<20
+  · Cinderwake：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Cinderwake：genre=coop
+  ✗ [B] Cinderwake：独立词 11｜攻略型 2（18.2%）｜词不足 11<20
+  · Galvatein : Adventurers' Guild：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Galvatein : Adventurers' Guild：genre=sim
+  ✗ [B] Galvatein : Adventurers' Guild：独立词 12｜攻略型 5（35.7%）｜词不足 12<20
+  · WORKS: Motorsport Factory：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    WORKS: Motorsport Factory：genre=default
+  ✗ [B] WORKS: Motorsport Factory：独立词 27｜攻略型 4（14.8%）｜攻略型词 4<15
+  · Rollout Inline：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Rollout Inline：genre=sim
+  ✗ [B] Rollout Inline：独立词 32｜攻略型 10（30.3%）｜攻略型词 10<15
+  · A Life as the Ming Fades：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    A Life as the Ming Fades：genre=sim
+  ✗ [B] A Life as the Ming Fades：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Apple Crumble：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Apple Crumble：genre=default
+  ✓ [C] Apple Crumble：独立词 228｜攻略型 36（15.5%）｜PASS
+  · Cecilia：已有 2026-11-12 报告，今天重采（窗口滚动 = 天然复采）
+    Cecilia：genre=default
+  ✓ [C] Cecilia：独立词 259｜攻略型 59（22.5%）｜PASS
+  · Lost Bitcoin：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Lost Bitcoin：genre=sim
+  ✓ [C] Lost Bitcoin：独立词 161｜攻略型 42（25.8%）｜PASS
+    Summit's Wrong：genre=survival
+  ✗ [C] Summit's Wrong：独立词 4｜攻略型 0（0%）｜词不足 4<20
+    Tidy Bakery：genre=default
+  ✗ [C] Tidy Bakery：独立词 4｜攻略型 0（0%）｜词不足 4<20
+    LIMINAL: Within：genre=rpg
+  ✗ [C] LIMINAL: Within：独立词 4｜攻略型 0（0%）｜词不足 4<20
+  · Warota: I Live Next to The Demon King's Castle LOL：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Warota: I Live Next to The Demon King's Castle LOL：genre=default
+  ✗ [B] Warota: I Live Next to The Demon King's Castle LOL：独立词 13｜攻略型 2（15.4%）｜词不足 13<20
+  · Dungeon Munchies 2：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Dungeon Munchies 2：genre=rpg
+  ✗ [B] Dungeon Munchies 2：独立词 11｜攻略型 0（0%）｜词不足 11<20
+  · RIFTSTORM：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    RIFTSTORM：genre=shooter
+  ✗ [B] RIFTSTORM：独立词 25｜攻略型 2（8%）｜攻略型词 2<15
+  · Horns of Deliverance：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Horns of Deliverance：genre=shooter
+  ✗ [B] Horns of Deliverance：独立词 14｜攻略型 1（7.1%）｜词不足 14<20
+  · Withering Realms：已有 2026-12-21 报告，今天重采（窗口滚动 = 天然复采）
+    Withering Realms：genre=rpg
+  ✗ [B] Withering Realms：独立词 48｜攻略型 10（20.8%）｜攻略型词 10<15
+  · Apprentice Mage Gale：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Apprentice Mage Gale：genre=roguelite
+  ✗ [C] Apprentice Mage Gale：独立词 0｜攻略型 0（0%）｜词不足 0<20
+
+▶ 历史已过闸顺延 5 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：HavenCraft(60/59@2d) / The Mortal(21/206@1d) / FreeStyle Football 2(19/95@3d) / GrimKeep(17/47@5d) / Motocross The Game(15/149@3d)
+
+▶ 竞争探测 8 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Apple Crumble：P=0（老 0 / 新 0）｜无站
+  ✓ [C] Cecilia：P=0（老 0 / 新 0）｜无站
+  ✓ [C] Lost Bitcoin：P=1（老 1 / 新 0）｜lostbitcoin.wiki:444@44d
+curl: (6) Could not resolve host: havencraftwiki.com
+  ✓ [C] HavenCraft：P=1（老 0 / 新 1）｜havencraft.wiki:37?
+curl: (6) Could not resolve host: themortal.wiki
+curl: (6) Could not resolve host: themortalwiki.com
+  ✓ [C] The Mortal：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: freestylefootball2wiki.com
+  ✓ [C] FreeStyle Football 2：P=1（老 0 / 新 1）｜freestylefootball2.wiki:39?
+curl: (6) Could not resolve host: grimkeepwiki.com
+  ✓ [C] GrimKeep：P=1（老 0 / 新 1）｜grimkeep.wiki:80?
+  ✓ [B] Motocross The Game：P=1（老 0 / 新 1）｜motocrossthegame.wiki:53?
+
+▶ SERP 结论回写：生效 4 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+  · HavenCraft：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+curl: (28) Operation timed out after 10005 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10007 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Operation timed out after 10006 milliseconds with 0 bytes received
+  · Cecilia：未定｜绿灯 —｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3001 ms: Timeout was reached
+  · Lost Bitcoin：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3006 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3009 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10007 milliseconds with 0 bytes received
+  · Apple Crumble：未定｜绿灯 —｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3002 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3008 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3006 ms: Timeout was reached
+  · The Mortal：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | HavenCraft | 2026-12-09（D+18） | 88 | 59 | 60 | 100% | 1.5 | 长期候选
+  2 | C | — | Cecilia | 2026-12-02（D+25） | 12 | 259 | 59 | 22.5% | 0 | 未定
+  3 | C | — | Lost Bitcoin | 2026-12-04（D+23） | 737 | 161 | 42 | 25.8% | 1 | 长期候选
+  4 | C | — | Apple Crumble | 2026-12-02（D+25） | 401 | 228 | 36 | 15.5% | 0 | 未定
+  5 | C | — | The Mortal | 2026-12-24（D+3） | 188 | 206 | 21 | 10.2% | 0 | 未定
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · FreeStyle Football 2（评测 1070，词 95，排序靠后（三闸已过））
+  · GrimKeep（评测 569，词 47，排序靠后（三闸已过））
+  · Motocross The Game（评测 1044，词 149，排序靠后（三闸已过））
+  · Withering Realms（评测 472，词 48，攻略型词 10<15）
+  · Rollout Inline（评测 523，词 32，攻略型词 10<15）
+
+已写入 logs/daily-scan-2026-12-28.json / .md

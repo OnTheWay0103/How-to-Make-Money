@@ -1,0 +1,68 @@
+{
+  "slug": "astratactics",
+  "game": "Astra Tactics",
+  "runs": [
+    {
+      "at": "2026-12-26T13:13:01.375Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 32,
+      "dedup": 26,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 22,
+      "noiseRate": 0.8462,
+      "anchorRate": 0.1538,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "astra tactics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "astra tactics game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "astra tactics ios": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    },
+    "astra tactics review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-26T13:13:01.375Z"
+}

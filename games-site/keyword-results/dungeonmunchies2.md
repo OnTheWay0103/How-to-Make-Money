@@ -1,8 +1,8 @@
 # Dungeon Munchies 2 — Google Suggest 关键词
 
-> 采集日期: 2026-12-21 | 原始建议: 60 | 去重: 37 | 有效词条数: 11 | 独立词数: 11（近重复变体 0） | 噪声率: 70.3% | 品牌锚定率: 29.7%
+> 采集日期: 2026-12-28 | 原始建议: 60 | 去重: 37 | 有效词条数: 11 | 独立词数: 11（近重复变体 0） | 噪声率: 70.3% | 品牌锚定率: 29.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Dungeon Munchies 2`，--resolve suggestqueries.google.com:443:74.125.200.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（29 次请求，失败 0；locale=en，锚定词 `Dungeon Munchies 2`，--resolve suggestqueries.google.com:443:74.125.200.102）
 > 别名: — | 品类: rpg
 
 > ⚠️ 独立词数 11 < 20（有效词条数 11）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。

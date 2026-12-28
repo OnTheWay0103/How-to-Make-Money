@@ -1,0 +1,67 @@
+{
+  "slug": "summitswrong",
+  "game": "Summit's Wrong",
+  "runs": [
+    {
+      "at": "2026-12-28T00:38:41.297Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 76,
+      "dedup": 55,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 51,
+      "noiseRate": 0.9273,
+      "anchorRate": 0.0727,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "summit's wrong game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "summit's wrong steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:стим",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "summit's wrong игра": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "summit's wrong стим": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T00:38:41.297Z"
+}

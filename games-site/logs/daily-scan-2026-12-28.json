@@ -1,0 +1,595 @@
+{
+  "scannedAt": "2026-12-28T00:48:43.533Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-27",
+      "until": "2027-01-17"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-30"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-27"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9455,
+    "pools": {
+      "A": 1550,
+      "B": 41,
+      "C": 1086
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 24
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 8,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "hood",
+        "luckyme",
+        "hunger",
+        "horseracingmanager",
+        "paintthetown",
+        "magickingdom",
+        "digup",
+        "booknook"
+      ]
+    },
+    "skipped": {
+      "built": 41,
+      "noDate": 1168,
+      "tooFewReviews": 5206,
+      "outOfWindow": 129
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 6,
+      "stale": 14,
+      "skipped": 7
+    },
+    "historical": 5,
+    "gate1Pass": 8,
+    "buildable": 8,
+    "serp": {
+      "applied": 4,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 4,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 41,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "HavenCraft",
+      "appid": 2481240,
+      "slug": "havencraft",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-09",
+      "ageDays": 18,
+      "daysToRelease": -18,
+      "reviews": 88,
+      "words": 59,
+      "guideWords": 60,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1.5,
+      "serp": {
+        "p": 1.5,
+        "checkedAt": "2026-12-25T13:02:39.982Z",
+        "note": "2026-12-25 WebSearch 'HavenCraft wiki': indiegameswiki.com/wiki/havencraft（模板页，'No guides yet'，薄站 0.5）+ 探测 havencraft.wiki(37 urls, 厚)；gametruth 单篇 / 313veegaming 单篇 / MobyGames 非攻略站不计；另有同名 Minecraft SMP 服务器(hvnbd.net)不算游戏攻略站 → P_SERP=1.5，max(探测1,1.5)=1.5<3"
+      },
+      "probe": [
+        {
+          "domain": "havencraft.wiki",
+          "status": "200",
+          "urls": 37,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "havencraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "havencraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 5,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "Dionic Software"
+        ],
+        "publishers": [
+          "Dionic Software"
+        ]
+      }
+    },
+    {
+      "name": "Cecilia",
+      "appid": 5080570,
+      "slug": "cecilia",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-02",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 12,
+      "words": 259,
+      "guideWords": 59,
+      "guideShare": 22.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "cecilia.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "cecilia.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "ceciliawiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 69,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 3,
+        "shots": 8,
+        "developers": [
+          "Okendi Studio"
+        ],
+        "publishers": [
+          "Okendi Studio"
+        ]
+      }
+    },
+    {
+      "name": "Lost Bitcoin",
+      "appid": 5427110,
+      "slug": "lostbitcoin",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 23,
+      "daysToRelease": -23,
+      "reviews": 737,
+      "words": 161,
+      "guideWords": 42,
+      "guideShare": 25.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "lostbitcoin.wiki",
+          "status": "200",
+          "urls": 444,
+          "verdict": "厚",
+          "ageDays": 44
+        },
+        {
+          "domain": "lostbitcoin.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "lostbitcoinwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simulation"
+        ],
+        "movies": 1,
+        "shots": 17,
+        "developers": [
+          "Velto Games"
+        ],
+        "publishers": [
+          "Velto Games"
+        ]
+      }
+    },
+    {
+      "name": "Apple Crumble",
+      "appid": 4110770,
+      "slug": "applecrumble",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-02",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 401,
+      "words": 228,
+      "guideWords": 36,
+      "guideShare": 15.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "applecrumble.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "applecrumble.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "applecrumblewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Casual",
+          "Indie"
+        ],
+        "movies": 1,
+        "shots": 9,
+        "developers": [
+          "Happy Broccoli Games"
+        ],
+        "publishers": [
+          "Happy Broccoli Games"
+        ]
+      }
+    },
+    {
+      "name": "The Mortal",
+      "appid": 3868160,
+      "slug": "themortal",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-24",
+      "ageDays": 3,
+      "daysToRelease": -3,
+      "reviews": 188,
+      "words": 206,
+      "guideWords": 21,
+      "guideShare": 10.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "themortal.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themortal.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themortalwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 9,
+        "developers": [
+          "谭浩翔"
+        ],
+        "publishers": [
+          "谭浩翔"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "FreeStyle Football 2",
+      "slug": "freestylefootball2",
+      "eaState": null,
+      "reviews": 1070,
+      "words": 95,
+      "guideWords": 19,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:54.993Z",
+        "note": "2026-12-24 21:00 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (39 urls, already probed thick, age unknown → new) + freestylefootball2.org (57 urls, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki technical page only, IGN single explainer not counted; probe 1 → P_eff=1"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "GrimKeep",
+      "slug": "grimkeep",
+      "eaState": null,
+      "reviews": 569,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:57.085Z",
+        "note": "2026-12-24 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (51 urls, guides hub, thick) + grimkeep.net (27 urls, items/bosses, thick) = 2 new-cohort sites merged to 1; grindnstrat/prodigygamers single guides not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=1"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Motocross The Game",
+      "slug": "motocrossthegame",
+      "eaState": "in-ea",
+      "reviews": 1044,
+      "words": 149,
+      "guideWords": 15,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 2.5,
+      "serp": {
+        "p": 2.5,
+        "checkedAt": "2026-12-25T13:02:45.403Z",
+        "note": "2026-12-25 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki（guides/tracks/physics/setup，厚站）+ motocrossthegame.fun（ratings/license，厚站）+ motocrossthegamewiki.wiki（customization，薄站）；3 个独立专属站 → P_SERP=2.5，max(探测1,2.5)=2.5<3；撞名检查：词表全指向 Virtual MX Studios 的 motocross 模拟器，非通用词（mtg=游戏缩写，多站同款）→ 闸门3 过（攻略型 15 余量偏薄，主要 FAQ/发售日词）"
+      },
+      "why": "排序靠后（三闸已过）"
+    },
+    {
+      "name": "Withering Realms",
+      "slug": "witheringrealms",
+      "eaState": "in-ea",
+      "reviews": 472,
+      "words": 48,
+      "guideWords": 10,
+      "guideShare": 20.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Rollout Inline",
+      "slug": "rolloutinline",
+      "eaState": "in-ea",
+      "reviews": 523,
+      "words": 32,
+      "guideWords": 10,
+      "guideShare": 30.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Ludus Magnatus: Gladiator Manager Simulator",
+      "slug": "ludusmagnatusgladiatormanagersimulator",
+      "eaState": "in-ea",
+      "reviews": 777,
+      "words": 16,
+      "guideWords": 5,
+      "guideShare": 31.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Galvatein : Adventurers' Guild",
+      "slug": "galvateinadventurersguild",
+      "eaState": "in-ea",
+      "reviews": 998,
+      "words": 12,
+      "guideWords": 5,
+      "guideShare": 35.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 12<20"
+    },
+    {
+      "name": "WORKS: Motorsport Factory",
+      "slug": "worksmotorsportfactory",
+      "eaState": "in-ea",
+      "reviews": 360,
+      "words": 27,
+      "guideWords": 4,
+      "guideShare": 14.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "RIFTSTORM",
+      "slug": "riftstorm",
+      "eaState": "in-ea",
+      "reviews": 726,
+      "words": 25,
+      "guideWords": 2,
+      "guideShare": 8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Warota: I Live Next to The Demon King's Castle LOL",
+      "slug": "warotailivenexttothedemonkingscastlelol",
+      "eaState": "in-ea",
+      "reviews": 533,
+      "words": 13,
+      "guideWords": 2,
+      "guideShare": 15.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 13<20"
+    }
+  ]
+}

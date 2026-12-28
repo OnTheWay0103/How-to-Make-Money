@@ -1,0 +1,602 @@
+{
+  "scannedAt": "2026-12-26T13:34:32.483Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-25",
+      "until": "2027-01-15"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-06-28"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-25"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9675,
+    "pools": {
+      "A": 1526,
+      "B": 39,
+      "C": 1172
+    },
+    "typeRejected": {
+      "A": 0,
+      "B": 0,
+      "C": 26
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 10,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "applecrumble",
+        "cecilia",
+        "hood",
+        "luckyme",
+        "hunger",
+        "cucumber",
+        "businesssimulator",
+        "horseracingmanager",
+        "paintthetown",
+        "magickingdom"
+      ]
+    },
+    "skipped": {
+      "built": 43,
+      "noDate": 1164,
+      "tooFewReviews": 5343,
+      "outOfWindow": 142
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 5,
+      "stale": 15,
+      "skipped": 6
+    },
+    "historical": 4,
+    "gate1Pass": 5,
+    "buildable": 5,
+    "serp": {
+      "applied": 4,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 4,
+      "C": 1,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "dragonquestmonstersthewitheredworld"
+      ]
+    },
+    "eaState": {
+      "inEa": 39,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "HavenCraft",
+      "appid": 2481240,
+      "slug": "havencraft",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-09",
+      "ageDays": 16,
+      "daysToRelease": -16,
+      "reviews": 86,
+      "words": 59,
+      "guideWords": 60,
+      "guideShare": 100,
+      "P": 1,
+      "P_eff": 1.5,
+      "serp": {
+        "p": 1.5,
+        "checkedAt": "2026-12-25T13:02:39.982Z",
+        "note": "2026-12-25 WebSearch 'HavenCraft wiki': indiegameswiki.com/wiki/havencraft（模板页，'No guides yet'，薄站 0.5）+ 探测 havencraft.wiki(37 urls, 厚)；gametruth 单篇 / 313veegaming 单篇 / MobyGames 非攻略站不计；另有同名 Minecraft SMP 服务器(hvnbd.net)不算游戏攻略站 → P_SERP=1.5，max(探测1,1.5)=1.5<3"
+      },
+      "probe": [
+        {
+          "domain": "havencraft.wiki",
+          "status": "200",
+          "urls": 37,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "havencraft.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "havencraftwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 4,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 10,
+        "developers": [
+          "Dionic Software"
+        ],
+        "publishers": [
+          "Dionic Software"
+        ]
+      }
+    },
+    {
+      "name": "The Mortal",
+      "appid": 3868160,
+      "slug": "themortal",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-24",
+      "ageDays": 1,
+      "daysToRelease": -1,
+      "reviews": 154,
+      "words": 206,
+      "guideWords": 21,
+      "guideShare": 10.2,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "themortal.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themortal.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "themortalwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "模拟/经营/沙盒"
+        ],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 1,
+        "dlc": 1,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 9,
+        "developers": [
+          "谭浩翔"
+        ],
+        "publishers": [
+          "谭浩翔"
+        ]
+      }
+    },
+    {
+      "name": "FreeStyle Football 2",
+      "appid": 4004820,
+      "slug": "freestylefootball2",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-03",
+      "ageDays": 22,
+      "daysToRelease": -22,
+      "reviews": 1044,
+      "words": 95,
+      "guideWords": 19,
+      "guideShare": 18.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:54.993Z",
+        "note": "2026-12-24 21:00 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (39 urls, already probed thick, age unknown → new) + freestylefootball2.org (57 urls, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki technical page only, IGN single explainer not counted; probe 1 → P_eff=1"
+      },
+      "probe": [
+        {
+          "domain": "freestylefootball2.wiki",
+          "status": "200",
+          "urls": 39,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "freestylefootball2.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "freestylefootball2wiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（4 个）",
+          "系列/续作（标题推断）"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 4,
+        "dlc": 4,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Massively Multiplayer",
+          "Sports"
+        ],
+        "movies": 6,
+        "shots": 18,
+        "developers": [
+          "WOORE"
+        ],
+        "publishers": [
+          "JOYCITY"
+        ]
+      }
+    },
+    {
+      "name": "GrimKeep",
+      "appid": 3509380,
+      "slug": "grimkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 25,
+      "daysToRelease": -25,
+      "reviews": 565,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-24T14:02:57.085Z",
+        "note": "2026-12-24 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (51 urls, guides hub, thick) + grimkeep.net (27 urls, items/bosses, thick) = 2 new-cohort sites merged to 1; grindnstrat/prodigygamers single guides not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=1"
+      },
+      "probe": [
+        {
+          "domain": "grimkeep.wiki",
+          "status": "200",
+          "urls": 80,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "grimkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "grimkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 3,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 8,
+        "developers": [
+          "Resolution Games"
+        ],
+        "publishers": [
+          "Resolution Games"
+        ]
+      }
+    },
+    {
+      "name": "Motocross The Game",
+      "appid": 3188660,
+      "slug": "motocrossthegame",
+      "pool": "B",
+      "eaState": "in-ea",
+      "releaseDate": "2026-11-16",
+      "ageDays": 39,
+      "daysToRelease": -39,
+      "reviews": 1030,
+      "words": 149,
+      "guideWords": 15,
+      "guideShare": 9.5,
+      "P": 1,
+      "P_eff": 2.5,
+      "serp": {
+        "p": 2.5,
+        "checkedAt": "2026-12-25T13:02:45.403Z",
+        "note": "2026-12-25 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki（guides/tracks/physics/setup，厚站）+ motocrossthegame.fun（ratings/license，厚站）+ motocrossthegamewiki.wiki（customization，薄站）；3 个独立专属站 → P_SERP=2.5，max(探测1,2.5)=2.5<3；撞名检查：词表全指向 Virtual MX Studios 的 motocross 模拟器，非通用词（mtg=游戏缩写，多站同款）→ 闸门3 过（攻略型 15 余量偏薄，主要 FAQ/发售日词）"
+      },
+      "probe": [
+        {
+          "domain": "motocrossthegame.wiki",
+          "status": "200",
+          "urls": 53,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "motocrossthegame.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "motocrossthegamewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "B",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "在营 EA（有路线图）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 5,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Racing",
+          "Simulation",
+          "Sports",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 11,
+        "developers": [
+          "Virtual MX Studios"
+        ],
+        "publishers": [
+          "Virtual MX Studios"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1455,
+      "words": 49,
+      "guideWords": 10,
+      "guideShare": 20.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 953,
+      "words": 38,
+      "guideWords": 9,
+      "guideShare": 23.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Granule",
+      "slug": "granule",
+      "eaState": "in-ea",
+      "reviews": 300,
+      "words": 115,
+      "guideWords": 6,
+      "guideShare": 5.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Dead Zone Revive",
+      "slug": "deadzonerevive",
+      "eaState": null,
+      "reviews": 121,
+      "words": 24,
+      "guideWords": 6,
+      "guideShare": 25,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Nuclear Design Bureau",
+      "slug": "nucleardesignbureau",
+      "eaState": "in-ea",
+      "reviews": 559,
+      "words": 28,
+      "guideWords": 5,
+      "guideShare": 17.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Guixu Cultivation",
+      "slug": "guixucultivation",
+      "eaState": "in-ea",
+      "reviews": 633,
+      "words": 16,
+      "guideWords": 5,
+      "guideShare": 31.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 936,
+      "words": 24,
+      "guideWords": 4,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Geoplanetical",
+      "slug": "geoplanetical",
+      "eaState": "in-ea",
+      "reviews": 973,
+      "words": 15,
+      "guideWords": 3,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Dungeons & Dynasties",
+      "slug": "dungeonsdynasties",
+      "eaState": "in-ea",
+      "reviews": 554,
+      "words": 13,
+      "guideWords": 3,
+      "guideShare": 23.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 13<20"
+    },
+    {
+      "name": "One Way Tickets",
+      "slug": "onewaytickets",
+      "eaState": "in-ea",
+      "reviews": 1829,
+      "words": 76,
+      "guideWords": 2,
+      "guideShare": 2.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 # Apprentice Mage Gale — Google Suggest 关键词
 
-> 采集日期: 2026-12-06 | 原始建议: 69 | 去重: 27 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-28 | 原始建议: 70 | 去重: 31 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Apprentice Mage Gale`，--resolve suggestqueries.google.com:443:142.251.10.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Apprentice Mage Gale`，--resolve suggestqueries.google.com:443:74.125.200.102）
 > 别名: — | 品类: roguelite
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -15,12 +15,12 @@
 | 品牌+game | `Apprentice Mage Gale game` | 200 | 3 |
 | 后缀:release date | `Apprentice Mage Gale release date` | 200 | 0 |
 | 后缀:tier list | `Apprentice Mage Gale tier list` | 200 | 5 |
-| 后缀:best build | `Apprentice Mage Gale best build` | 200 | 0 |
+| 后缀:best build | `Apprentice Mage Gale best build` | 200 | 4 |
 | 后缀:unlock | `Apprentice Mage Gale unlock` | 200 | 5 |
 | 后缀:guide | `Apprentice Mage Gale guide` | 200 | 0 |
 | 后缀:boss | `Apprentice Mage Gale boss` | 200 | 5 |
 | 后缀:wiki | `Apprentice Mage Gale wiki` | 200 | 4 |
-| 后缀:beginner guide | `Apprentice Mage Gale beginner guide` | 200 | 3 |
+| 后缀:beginner guide | `Apprentice Mage Gale beginner guide` | 200 | 0 |
 | 后缀:items | `Apprentice Mage Gale items` | 200 | 0 |
 | 后缀:characters | `Apprentice Mage Gale characters` | 200 | 4 |
 | 后缀:demo | `Apprentice Mage Gale demo` | 200 | 5 |
@@ -62,10 +62,14 @@
 | apprentice quarters dragon age origins puzzle | 同名/系列混淆 |
 | apprentice quarters puzzle dragon age | 同名/系列混淆 |
 | apprentice wizard rotmg | 同名/系列混淆 |
+| best gale mage build | 同名/系列混淆 |
+| best mage build for gale bg3 | 同名/系列混淆 |
+| gale mage build bg3 | 同名/系列混淆 |
 | is gale a mage | 同名/系列混淆 |
 | mage apprentice | 同名/系列混淆 |
 | mage apprentice book | 同名/系列混淆 |
 | mage apprentice books | 同名/系列混淆 |
+| mage gale build | 同名/系列混淆 |
 | mage game ps5 | 同名/系列混淆 |
 | magician's apprentice game | 同名/系列混淆 |
 | steam mage game | 同名/系列混淆 |

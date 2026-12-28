@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-25T13:02:45.403Z",
+  "updatedAt": "2026-12-28T00:51:04.847Z",
   "verdicts": {
     "callofdutymodernwarfare4": {
       "name": "Call of Duty: Modern Warfare 4",
@@ -617,10 +617,8 @@
     },
     "grimkeep": {
       "name": "GrimKeep",
-      "note": "2026-12-24 21:00 WebSearch 'GrimKeep wiki' reconfirmed: grimkeepwiki.wiki (51 urls, guides hub, thick) + grimkeep.net (27 urls, items/bosses, thick) = 2 new-cohort sites merged to 1; grindnstrat/prodigygamers single guides not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=1",
-      "checkedAt": "2026-12-24T14:02:57.085Z",
-      "old": 0,
-      "new": 2,
+      "note": "2026-12-28 差一点顺延复核 WebSearch 'GrimKeep wiki': grimkeepwiki.wiki (guides hub: combos/damage formula/bosses, 51 urls, thick, new) + grimkeep.net (items DB ~296 records + bosses/monsters, 27 urls, thick, new) = 2 new-cohort merged to 1; grindnstrat single guide + prodigygamers 2 guides + intoindiegames single not counted; no official wiki; probe grimkeep.wiki 80 urls → P_eff=max(1,1)=1<3 gate2 passes; 撞名检查：dice roguelike 专属词 → 闸门3 过",
+      "checkedAt": "2026-12-28T00:51:04.811Z",
       "p": 1
     },
     "agameaboutdiggingaholetogether": {
@@ -657,16 +655,14 @@
     },
     "freestylefootball2": {
       "name": "FreeStyle Football 2",
-      "note": "2026-12-24 21:00 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (39 urls, already probed thick, age unknown → new) + freestylefootball2.org (57 urls, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki technical page only, IGN single explainer not counted; probe 1 → P_eff=1",
-      "checkedAt": "2026-12-24T14:02:54.993Z",
-      "old": 0,
-      "new": 2,
+      "note": "2026-12-28 差一点顺延复核 WebSearch 'FreeStyle Football 2 wiki': freestylefootball2.wiki (guides hub: getting started/how to play/score/defend/players/tier list, thick, new) + freestylefootball2.org (12 characters roster DB, thick, created 2026-12-07 → new) = 2 new-cohort sites merged to 1; PCGamingWiki tech page + IGN single article + mefmobile single guide + yahoo/baike not counted; no Fextralife/Game8/Fandom hub; probe freestylefootball2.wiki 39 urls → P_eff=max(1,1)=1<3 gate2 passes; 撞名检查：词表指向 Woore/Joycity 的 5v5 足球游戏（Son Heung-min 等）非通用词 → 闸门3 过",
+      "checkedAt": "2026-12-28T00:51:04.773Z",
       "p": 1
     },
     "motocrossthegame": {
       "name": "Motocross The Game",
-      "note": "2026-12-25 WebSearch 'Motocross The Game wiki': motocross-the-game.wiki（guides/tracks/physics/setup，厚站）+ motocrossthegame.fun（ratings/license，厚站）+ motocrossthegamewiki.wiki（customization，薄站）；3 个独立专属站 → P_SERP=2.5，max(探测1,2.5)=2.5<3；撞名检查：词表全指向 Virtual MX Studios 的 motocross 模拟器，非通用词（mtg=游戏缩写，多站同款）→ 闸门3 过（攻略型 15 余量偏薄，主要 FAQ/发售日词）",
-      "checkedAt": "2026-12-25T13:02:45.403Z",
+      "note": "2026-12-28 差一点顺延复核 WebSearch 'Motocross The Game wiki' reconfirmed: motocross-the-game.wiki (thick guides) + motocrossthegame.wiki (physics/roadmap, thick) + motocrossthegame.fun (ratings/licenses, thick) + motocrossthegamewiki.wiki (tracks, thin); whatoplay/gamingonlinux listings not counted; probe motocrossthegame.wiki 53 urls → P_SERP≈2.5-3 (3 thick + 1 thin), P_eff=max(1,2.5)=2.5<3 gate2 passes (borderline); 撞名检查：词表指向 Virtual MX Studios 摩托越野模拟器 → 闸门3 过，攻略型余量薄",
+      "checkedAt": "2026-12-28T00:51:04.847Z",
       "p": 2.5
     },
     "cartomancy": {
@@ -682,10 +678,34 @@
       "p": 2.5
     },
     "havencraft": {
-      "name": "havencraft",
-      "note": "2026-12-25 WebSearch 'HavenCraft wiki': indiegameswiki.com/wiki/havencraft（模板页，'No guides yet'，薄站 0.5）+ 探测 havencraft.wiki(37 urls, 厚)；gametruth 单篇 / 313veegaming 单篇 / MobyGames 非攻略站不计；另有同名 Minecraft SMP 服务器(hvnbd.net)不算游戏攻略站 → P_SERP=1.5，max(探测1,1.5)=1.5<3",
-      "checkedAt": "2026-12-25T13:02:39.982Z",
+      "name": "HavenCraft",
+      "note": "2026-12-28 WebSearch 'HavenCraft wiki' reconfirmed: indiegameswiki.com/wiki/havencraft (stub 'no guides yet', thin 0.5) + 313veegaming Getting Started article (single) + gametruth work-orders guide (single) + official site havencraft.dionicsoftware.com (not a wiki) + MobyGames/Kotaku listings; unrelated Minecraft SMP 'HavenCraft' (mc.havencraft.pro/hvnbd.net) not a guide site; probe havencraft.wiki 37 urls (unknown age, thick) → P_SERP=1.5, P_eff=max(1,1.5)=1.5<3 gate2 passes — BUT gate 3 fails: 59 独立词多数为 Shadowverse 'HavenCraft deck' 卡组（shadowverse/wb/amulet/ward/seraph deck 等）+ Minecraft server 命令 + 建材公司（havencraft builders/homes/tiny homes）；指向 appid 2481240（EA 2026-12-09）的仅 havencraft game/gameplay/steam/wiki/release date/ps5/xbox 等 ~10 条；攻略型 60 条虚高（deck/leader 类）→ reject",
+      "checkedAt": "2026-12-28T00:50:39.718Z",
       "p": 1.5
+    },
+    "lostbitcoin": {
+      "name": "Lost Bitcoin",
+      "note": "2026-12-28 WebSearch 'Lost Bitcoin game wiki': wikily.gg/lost-bitcoin — dedicated multi-page wiki hub (factory / upgrades / furnace / yard / radio cassettes / the heap / cat / USB sections, en+ko, sitemap-driven) = thick hub 1; grindnstrat.com — multi-article guide hub (Lost Bitcoin factory guide + upgrades guide) = thick hub 1; indiatimes / showgamer single guides not counted; no official wiki; probe lostbitcoin.wiki 444 urls = 1 (old); P=max(1,2)=2<3, passes gate 2 (but see gate-3 note: word list mixed with generic 'lost bitcoin' wallet/landfill news queries)",
+      "checkedAt": "2026-12-28T00:50:29.303Z",
+      "p": 2
+    },
+    "applecrumble": {
+      "name": "Apple Crumble",
+      "note": "2026-12-28 WebSearch 'Apple Crumble game wiki': no dedicated wiki/hub — only aggregator entries (digitalfoundry/kotaku/gamereactor/gematsu/mefmobile/hpoi single pages) and one Game8 release-date article (single article, not a hub); probe P=0 → P_eff=0.5<3 gate2 passes — BUT gate 3 fails: 232 词里只有约 25 条带 'game/steam game' 锚点（apple crumble game walkthrough / ending explained / wiki / steam），其余全是甜点食谱（recipe/betty crocker/reddit/co op 450g 超市/calories）→ 235 词中非游戏词占 ~90% → reject",
+      "checkedAt": "2026-12-28T00:50:32.051Z",
+      "p": 0.5
+    },
+    "themortal": {
+      "name": "The Mortal",
+      "note": "2026-12-28 WebSearch 'The Mortal game wiki Steam': no dedicated wiki/hub — results dominated by Steam page (appid 3868160, 谭浩翔, EA 2026-12-24, 67% of ~55 reviews per SteamDB), SteamDB info/history, indiedex/recapfeed aggregator pages, fhyx key shop; the name collides with Mortal Kombat / The Mortal Instruments (book/movie) / various 'The Mortal ...' titles; probe P=0 → P_eff=0.5<3 gate2 passes — BUT gate 3 fails: 206 独立词里绝大多数是 Mortal Kombat characters / The Mortal Instruments (books/movies) / The Mortal Storm / mortal sins 等其它作品词；指向 appid 3868160 的仅 'the mortal game steam' / 'the mortal game' / 'the mortal game trailer' 等极少量 + 无稳定攻略型词 → reject",
+      "checkedAt": "2026-12-28T00:50:34.404Z",
+      "p": 0.5
+    },
+    "cecilia": {
+      "name": "Cecilia",
+      "note": "2026-12-28 WebSearch 'Cecilia wiki': no dedicated wiki for appid 5080570 (game 2026-12-02) — results are Zenless Zone Zero Cecilia/Cecelia (Fandom + Game8 + Icy Veins), hololive Cecilia Immergreen (hololive.wiki), OSRS Cecilia, Fire Emblem Cecilia, Girls' Frontline Cecilia — all name collisions; probe P=0 → gate2 0.5<3 passes — BUT gate 3 fails: 259 独立词几乎全为撞名词（cecilia bossa/bossa nova singers、zzz/genhin/epic7 builds、cecilia code geass、hololive immergreen、saint cecilia）→ reject",
+      "checkedAt": "2026-12-28T00:50:36.733Z",
+      "p": 0
     }
   }
 }

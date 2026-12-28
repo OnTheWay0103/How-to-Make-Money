@@ -1,8 +1,8 @@
 # Wonderia — Google Suggest 关键词
 
-> 采集日期: 2026-12-20 | 原始建议: 245 | 去重: 232 | 有效词条数: 49 | 独立词数: 49（近重复变体 0） | 噪声率: 78.9% | 品牌锚定率: 21.1%
+> 采集日期: 2026-12-26 | 原始建议: 248 | 去重: 236 | 有效词条数: 52 | 独立词数: 52（近重复变体 0） | 噪声率: 78.0% | 品牌锚定率: 22.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:172.253.118.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `Wonderia`，--resolve suggestqueries.google.com:443:172.253.118.113）
 > 别名: — | 品类: survival
 
 ## 采集覆盖（证据链）
@@ -10,14 +10,14 @@
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
 | 裸词 | `Wonderia` | 200 | 15 |
-| 品牌+game | `Wonderia game` | 200 | 7 |
+| 品牌+game | `Wonderia game` | 200 | 8 |
 | 后缀:release date | `Wonderia release date` | 200 | 5 |
 | 后缀:codes | `Wonderia codes` | 200 | 15 |
-| 后缀:guide | `Wonderia guide` | 200 | 4 |
+| 后缀:guide | `Wonderia guide` | 200 | 5 |
 | 后缀:base building | `Wonderia base building` | 200 | 4 |
 | 后缀:resources | `Wonderia resources` | 200 | 4 |
 | 后缀:boss | `Wonderia boss` | 200 | 4 |
-| 后缀:map | `Wonderia map` | 200 | 13 |
+| 后缀:map | `Wonderia map` | 200 | 14 |
 | 后缀:wiki | `Wonderia wiki` | 200 | 5 |
 | 后缀:beginner guide | `Wonderia beginner guide` | 200 | 5 |
 | 后缀:multiplayer | `Wonderia multiplayer` | 200 | 15 |
@@ -27,24 +27,24 @@
 | 后缀:update | `Wonderia update` | 200 | 4 |
 | 后缀:reddit | `Wonderia reddit` | 200 | 6 |
 | 后缀:best weapons | `Wonderia best weapons` | 200 | 4 |
-| 探针:steam | `Wonderia steam` | 200 | 8 |
+| 探针:steam | `Wonderia steam` | 200 | 9 |
 | 探针:ps5 | `Wonderia ps5` | 200 | 5 |
 | 探针:characters | `Wonderia characters` | 200 | 15 |
 | 探针:skills | `Wonderia skills` | 200 | 15 |
 | 二阶:yokohama | `Wonderia yokohama` | 200 | 15 |
 | 二阶:semarang | `Wonderia semarang` | 200 | 15 |
 | 二阶:font | `Wonderia font` | 200 | 6 |
+| 二阶:review | `Wonderia review` | 200 | 5 |
 | 二阶:desert | `Wonderia desert` | 200 | 3 |
 | 二阶:discord | `Wonderia discord` | 200 | 5 |
 | 二阶:gameplay | `Wonderia gameplay` | 200 | 4 |
 | 二阶:regular | `Wonderia regular` | 200 | 5 |
-| 二阶:review | `Wonderia review` | 200 | 4 |
+| 二阶:steamdb | `Wonderia steamdb` | 200 | 3 |
 | 二阶:worm | `Wonderia worm` | 200 | 4 |
 | 二阶:deck | `Wonderia deck` | 200 | 4 |
-| 二阶:key | `Wonderia key` | 200 | 5 |
-| 二阶:maps | `Wonderia maps` | 200 | 6 |
+| 二阶:key | `Wonderia key` | 200 | 6 |
 
-## 有效关键词（49 条，其中近重复变体 0 条）
+## 有效关键词（52 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -52,30 +52,33 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| wonderia semarang maps | google_suggest:二阶:maps<br>google_suggest:二阶:semarang<br>google_suggest:后缀:map | 4 核心机制/Boss |  |
+| wonderia semarang maps | google_suggest:二阶:semarang<br>google_suggest:后缀:map | 4 核心机制/Boss |  |
 
-### Info/发售平台（12）
+### Info/发售平台（14）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | wonderia font download | google_suggest:二阶:font | 待定 |  |
 | wonderia font free | google_suggest:二阶:font | 待定 |  |
 | wonderia game reddit | google_suggest:后缀:reddit<br>google_suggest:品牌+game | 待定 |  |
+| wonderia game review | google_suggest:二阶:review<br>google_suggest:品牌+game | 5 FAQ |  |
 | wonderia review | google_suggest:裸词 | 5 FAQ |  |
 | wonderia steam | google_suggest:裸词 | 5 FAQ |  |
 | wonderia steam deck | google_suggest:二阶:deck<br>google_suggest:探针:steam | 5 FAQ |  |
 | wonderia steam key | google_suggest:二阶:key<br>google_suggest:探针:steam | 5 FAQ |  |
 | wonderia steam 攻略 | google_suggest:探针:steam | 5 FAQ |  |
+| wonderia steamdb | google_suggest:探针:steam | 5 FAQ |  |
 | wonderia yokohama prices | google_suggest:后缀:price | 5 FAQ |  |
 | wonderia yokohama reviews | google_suggest:二阶:review | 5 FAQ |  |
 | wonderia yokohama ticket price | google_suggest:二阶:yokohama | 5 FAQ |  |
 | 異星開拓記 wonderia ps5 | google_suggest:探针:ps5 | 5 FAQ |  |
 
-### Other（36）
+### Other（37）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | konser wonderia semarang | google_suggest:二阶:semarang | 待定 |  |
+| wonderia cd key | google_suggest:二阶:key | 待定 |  |
 | wonderia desert | google_suggest:裸词 | 待定 |  |
 | wonderia discord | google_suggest:裸词 | 待定 |  |
 | wonderia font | google_suggest:二阶:regular<br>google_suggest:裸词 | 待定 |  |
@@ -85,14 +88,14 @@
 | wonderia semarang | google_suggest:裸词 | 待定 |  |
 | wonderia semarang 2007 | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang alamat | google_suggest:二阶:semarang | 待定 |  |
-| wonderia semarang buka tahun berapa | google_suggest:二阶:semarang | 待定 |  |
+| wonderia semarang angker | google_suggest:二阶:semarang | 待定 |  |
+| wonderia semarang daerah mana | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang dimana | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang ditutup kapan | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang ditutup karena | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang dulu | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang jalan apa | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang kecelakaan | google_suggest:二阶:semarang | 待定 |  |
-| wonderia semarang mana | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang sekarang | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang terbengkalai | google_suggest:二阶:semarang | 待定 |  |
 | wonderia semarang tutup tahun berapa | google_suggest:二阶:semarang | 待定 |  |
@@ -105,11 +108,11 @@
 | wonderia yokohama klook | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama location | google_suggest:二阶:yokohama | 4 核心机制/Boss |  |
 | wonderia yokohama photos | google_suggest:二阶:yokohama | 待定 |  |
-| wonderia yokohama supported | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama supported by umios | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama ticket | google_suggest:二阶:yokohama<br>google_suggest:裸词 | 待定 |  |
+| wonderia yokohama 横浜 市 | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama 的 評論 | google_suggest:二阶:yokohama | 待定 |  |
-| wonderia yokohama 门票 | google_suggest:二阶:yokohama | 待定 |  |
+| wonderia yokohama 评价 | google_suggest:二阶:yokohama | 待定 |  |
 | wonderia yokohama(ワンダリア横浜) | google_suggest:二阶:yokohama | 待定 |  |
 
 ## 噪声词（已剔除）
@@ -130,6 +133,7 @@
 | mario wonder multiplayer reddit | 近音回退/无关 |
 | mario wonder multiplayer review | 近音回退/无关 |
 | regular wonder | 近音回退/无关 |
+| steamdb wonderful everyday | 近音回退/无关 |
 | super mario wonder multiplayer | 近音回退/无关 |
 | switch mario wonder multiplayer | 近音回退/无关 |
 | wiki fandom wonder | 近音回退/无关 |
@@ -146,11 +150,11 @@
 | wonder boys | 近音回退/无关 |
 | wonder buildings | 近音回退/无关 |
 | wonder characters | 近音回退/无关 |
+| wonder characters analysis | 近音回退/无关 |
 | wonder characters book | 近音回退/无关 |
 | wonder characters cartoon | 近音回退/无关 |
-| wonder characters charlotte | 近音回退/无关 |
+| wonder characters cast | 近音回退/无关 |
 | wonder characters description | 近音回退/无关 |
-| wonder characters in real life | 近音回退/无关 |
 | wonder characters jack will | 近音回退/无关 |
 | wonder characters julian | 近音回退/无关 |
 | wonder characters movie | 近音回退/无关 |
@@ -176,6 +180,7 @@
 | wonder codes roblox | 近音回退/无关 |
 | wonder codes that work | 近音回退/无关 |
 | wonder codes today | 近音回退/无关 |
+| wonder codes wonderful 101 | 近音回退/无关 |
 | wonder deck | 近音回退/无关 |
 | wonder deck plans | 近音回退/无关 |
 | wonder deck plans disney | 近音回退/无关 |
@@ -189,6 +194,7 @@
 | wonder game review | 近音回退/无关 |
 | wonder gameplay | 近音回退/无关 |
 | wonder games | 近音回退/无关 |
+| wonder guide | 近音回退/无关 |
 | wonder guide mario | 近音回退/无关 |
 | wonder guild | 近音回退/无关 |
 | wonder indie game | 近音回退/无关 |
@@ -206,16 +212,16 @@
 | wonder resources for teachers | 近音回退/无关 |
 | wonder resources free | 近音回退/无关 |
 | wonder skills | 近音回退/无关 |
+| wonder skills 1 | 近音回退/无关 |
 | wonder skills 2 | 近音回退/无关 |
 | wonder skills audio | 近音回退/无关 |
 | wonder skills basic | 近音回退/无关 |
 | wonder skills basic 2 | 近音回退/无关 |
 | wonder skills basic 3 | 近音回退/无关 |
 | wonder skills book | 近音回退/无关 |
-| wonder skills consultancy | 近音回退/无关 |
 | wonder skills pdf | 近音回退/无关 |
-| wonder skills ppt | 近音回退/无关 |
 | wonder skills reading | 近音回退/无关 |
+| wonder skills reading 2 | 近音回退/无关 |
 | wonder steam | 近音回退/无关 |
 | wonder steam deck | 近音回退/无关 |
 | wonder steam game | 近音回退/无关 |
@@ -244,8 +250,7 @@
 | wonderdiyy review | 近音回退/无关 |
 | wonderdraft desert | 近音回退/无关 |
 | wonderego reddit | 近音回退/无关 |
-| wonderful 101 wonder codes | 近音回退/无关 |
-| wonderguide | 近音回退/无关 |
+| wonderful 101 steamdb | 近音回退/无关 |
 | wondering font | 近音回退/无关 |
 | wonderla game free download | 近音回退/无关 |
 | wonderla game switch | 近音回退/无关 |
@@ -257,11 +262,11 @@
 | wonderla map download | 近音回退/无关 |
 | wonderla map hyd | 近音回退/无关 |
 | wonderla map hyderabad | 近音回退/无关 |
+| wonderla map hyderabad 2026 | 近音回退/无关 |
 | wonderla map inside | 近音回退/无关 |
 | wonderla map kochi | 近音回退/无关 |
 | wonderla map location | 近音回退/无关 |
 | wonderla map pdf | 近音回退/无关 |
-| wonderla maps | 近音回退/无关 |
 | wonderla price | 近音回退/无关 |
 | wonderla release date | 近音回退/无关 |
 | wonderla yokohama ticket price | 近音回退/无关 |
@@ -281,14 +286,12 @@
 | wonderlands best weapon type | 近音回退/无关 |
 | wonderlands best weapons 2023 | 近音回退/无关 |
 | wonderlands best weapons reddit | 近音回退/无关 |
-| wondermaps | 近音回退/无关 |
-| wondermaps free | 近音回退/无关 |
+| wonderlands steamdb | 近音回退/无关 |
 | wondernovacurious reddit | 近音回退/无关 |
 | wonderra reddit | 近音回退/无关 |
+| wonders guide pathfinder | 近音回退/无关 |
 | wonders guide pf2e | 近音回退/无关 |
-| wonders maps | 近音回退/无关 |
 | wonders resources 4th grade | 近音回退/无关 |
-| wondershare maps | 近音回退/无关 |
 | wondershare updates | 近音回退/无关 |
 | wonderskills basic 1 | 近音回退/无关 |
 | wonderskills intermediate | 近音回退/无关 |
@@ -296,6 +299,7 @@
 | wonderskills starter | 近音回退/无关 |
 | wonderwall beginner guitar | 近音回退/无关 |
 | wonderwall beginner guitar tabs | 近音回退/无关 |
+| wonderwall beginner tabs | 近音回退/无关 |
 | wonderwall beginner tutorial | 近音回退/无关 |
 | wonderware update | 近音回退/无关 |
 | wondrai pricing reviews | 近音回退/无关 |

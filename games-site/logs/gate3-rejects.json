@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-25T13:02:39.920Z",
+  "updatedAt": "2026-12-28T00:51:13.170Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -34,13 +34,13 @@
     },
     "applecrumble": {
       "name": "applecrumble",
-      "reason": "撞名：40 个攻略型词全是甜点食谱（best apple crumble recipe / with oats / bbc），非游戏词",
-      "rejectedAt": "2026-11-26T14:29:48.222Z"
+      "reason": "2026-12-28 撞名：228 独立词中只有约 25 条是 'apple crumble game *'（walkthrough/ending explained/wiki/steam game/tv tropes），其余为甜点食谱（best recipe/betty crocker/topping/oats/co op 450g/calories）；19 条攻略型词大多为 'best recipe' 食谱词 → 闸门3 不通过",
+      "rejectedAt": "2026-12-28T00:50:32.089Z"
     },
     "cecilia": {
       "name": "cecilia",
-      "reason": "撞名：36 个攻略型词指向 Code Geass 角色、动漫与烘焙，非本作",
-      "rejectedAt": "2026-11-26T14:29:48.262Z"
+      "reason": "2026-12-28 撞名：259 独立词几乎全是撞名词（bossa nova 歌手 cecilia bossa/bossi/bossano、ZZZ/Genshin/Fire Emblem/Epic Seven 角色 build、hololive Cecilia Immergreen、cecilia code geass、saint cecilia 等）；WebSearch 'Cecilia wiki' 结果全部是 ZZZ/hololive 等其它同名角色；指向 Steam appid 5080570（2026-12-02 发售）的几乎为 0 → 闸门3 不通过",
+      "rejectedAt": "2026-12-28T00:50:36.771Z"
     },
     "worship": {
       "name": "Worship",
@@ -226,6 +226,21 @@
       "name": "cartomancy",
       "reason": "撞名：150 独立词绝大多数是占卜词义的 cartomancy（card meanings/spreads/hoodoo/PDF/books/5e/pathfinder/Destiny 2），指向 appid 3079730 的仅 cartomancy game/steam/rpg 等极少数；SERP 'Cartomancy game wiki' 无本作专属 hub → 闸门3 不通过",
       "rejectedAt": "2026-12-25T13:02:39.920Z"
+    },
+    "themortal": {
+      "name": "themortal",
+      "reason": "2026-12-28 撞名：206 独立词主要是 Mortal Kombat characters、The Mortal Instruments (book/movie/parents guide)、The Mortal Storm、The Mortal Fates 等其它作品；指向 Steam appid 3868160（下凡，EA 2026-12-24）的仅 'the mortal game steam' / 'the mortal game' / 'the mortal game trailer' 约 3 条；攻略型 21 条基本为撞名词 → 闸门3 不通过",
+      "rejectedAt": "2026-12-28T00:50:34.442Z"
+    },
+    "havencraft": {
+      "name": "havencraft",
+      "reason": "2026-12-28 撞名：59 独立词里大量是 Shadowverse HavenCraft 卡组词（deck/meta deck/shadowverse worlds beyond/amulet/ward/seraph）、Minecraft SMP 服务器词、建材公司（havencraft builders/homes）；指向 Steam appid 2481240（EA 2026-12-09）的仅 havencraft game/gameplay/steam/wiki/release date/ps5/xbox/discord/mods ~10 条；攻略型 60 条多为 deck 类撞名词 → 闸门3 不通过",
+      "rejectedAt": "2026-12-28T00:50:39.754Z"
+    },
+    "lostbitcoin": {
+      "name": "lostbitcoin",
+      "reason": "2026-12-28 撞名复核（gate3 人工扫词表）：216 词里约 63 条是真实世界的「丢失比特币钱包/硬盘 landfill 新闻」类词（lost bitcoin wallet/hard drive/landfill/recovery/private key/price/chart 等），约 39 条新闻/价格类完全无关；指向本作（appid 5427110）的约 89 条（lost bitcoin game/factory/cat/refinery/skill tree/how to find the cat/如何…）。独立词 161 虽过闸 1，但游戏专属词 <100、其中攻略型约 41 且杂糅新闻词，不满足「可归因 ≥20 且 可建页 ≥10」的干净口径 → 先阻塞，30 天内不进队列；若 30 天后词表变干净可 unreject3",
+      "rejectedAt": "2026-12-28T00:50:46.632Z"
     }
   }
 }

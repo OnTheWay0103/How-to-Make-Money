@@ -181,6 +181,21 @@
       "noiseRate": 0.7281,
       "anchorRate": 0.2719,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-28T00:33:44.456Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 171,
+      "dedup": 123,
+      "valid": 33,
+      "independent": 32,
+      "variants": 1,
+      "noise": 90,
+      "noiseRate": 0.7317,
+      "anchorRate": 0.2683,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -198,10 +213,11 @@
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:map",
         "google_suggest:二阶:maps"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline discord": {
@@ -211,7 +227,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline discord link": {
@@ -219,11 +235,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:discord",
-        "google_suggest:二阶:link",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline discord mods": {
@@ -233,7 +248,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline discord server": {
@@ -243,7 +258,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game": {
@@ -253,7 +268,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game console": {
@@ -265,7 +280,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game mods": {
@@ -275,7 +290,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game platforms": {
@@ -295,7 +310,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game ps5": {
@@ -307,7 +322,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game ps5 release date": {
@@ -321,7 +336,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game ps5 review": {
@@ -338,11 +353,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game release date xbox": {
@@ -359,10 +373,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:品牌+game",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game xbox": {
@@ -372,7 +387,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game xbox series x": {
@@ -382,7 +397,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline map loader": {
@@ -394,7 +409,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline map mods": {
@@ -406,7 +421,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline maps": {
@@ -417,7 +432,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline mod maps": {
@@ -428,7 +443,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline mods": {
@@ -439,7 +454,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline release date": {
@@ -450,7 +465,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline review": {
@@ -470,19 +485,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:key",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline xbox": {
@@ -492,7 +506,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline mods discord": {
@@ -503,7 +517,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": "rollout inline discord mods"
     },
     "rollout inline xbox series x": {
@@ -513,7 +527,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline console": {
@@ -523,7 +537,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline game download": {
@@ -533,7 +547,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline ps4": {
@@ -543,17 +557,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline skate 3 map": {
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:map"
+        "google_suggest:二阶:map",
+        "google_suggest:二阶:skate"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "rollout inline xbox series s": {
@@ -563,11 +578,33 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "rollout inline skate game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skate",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "rollout inline video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T14:05:58.874Z"
+  "updatedAt": "2026-12-28T00:33:44.456Z"
 }

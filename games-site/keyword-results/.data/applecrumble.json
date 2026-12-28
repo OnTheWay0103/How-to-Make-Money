@@ -31,6 +31,21 @@
       "noiseRate": 0.3659,
       "anchorRate": 0.6341,
       "newKeywords": 138
+    },
+    {
+      "at": "2026-12-28T00:35:38.091Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 391,
+      "dedup": 362,
+      "valid": 232,
+      "independent": 228,
+      "variants": 4,
+      "noise": 130,
+      "noiseRate": 0.3591,
+      "anchorRate": 0.6409,
+      "newKeywords": 53
     }
   ],
   "keywords": {
@@ -51,7 +66,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble ba": {
@@ -81,7 +96,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bar": {
@@ -101,7 +116,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble batter": {
@@ -132,7 +147,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bon appetit": {
@@ -142,7 +157,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bourbon": {
@@ -152,7 +167,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble box": {
@@ -162,7 +177,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble box cake": {
@@ -173,7 +188,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble box mix": {
@@ -184,7 +199,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake": {
@@ -194,7 +209,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake betty bossi": {
@@ -204,7 +219,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake reddit": {
@@ -214,7 +229,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories reddit": {
@@ -225,7 +240,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble character": {
@@ -245,7 +260,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake": {
@@ -255,7 +270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake bars": {
@@ -266,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake reddit": {
@@ -276,7 +291,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble color": {
@@ -286,7 +301,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble delish": {
@@ -296,7 +311,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble denny's": {
@@ -306,7 +321,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble dessert bars": {
@@ -316,7 +331,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble desserts": {
@@ -326,7 +341,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble for beginners": {
@@ -336,7 +351,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble frosty": {
@@ -364,11 +379,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:frosty",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble game platforms": {
@@ -378,7 +392,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble game ps5": {
@@ -389,18 +403,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble game steam": {
@@ -420,7 +433,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble game voice actors": {
@@ -430,7 +443,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble gimme some oven": {
@@ -477,12 +490,12 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:guide",
+        "google_suggest:二阶:hot",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble instructions": {
@@ -532,7 +545,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble name": {
@@ -542,7 +555,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble next day": {
@@ -552,7 +565,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie": {
@@ -562,7 +575,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie baking time": {
@@ -572,7 +585,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie best recipe": {
@@ -583,7 +596,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie recipe": {
@@ -594,7 +607,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie reddit": {
@@ -604,7 +617,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie wikipedia": {
@@ -614,7 +627,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble read aloud": {
@@ -634,7 +647,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe atk": {
@@ -654,7 +667,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe food wishes": {
@@ -694,7 +707,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe ree drummond": {
@@ -711,11 +724,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:recipe",
-        "google_suggest:裸词"
+        "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe without oats": {
@@ -726,7 +738,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble ree drummond": {
@@ -746,7 +758,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble skillet recipe": {
@@ -756,7 +768,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble skinny": {
@@ -766,7 +778,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble skinnytaste": {
@@ -776,7 +788,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble steam game": {
@@ -786,7 +798,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": "apple crumble game steam"
     },
     "apple crumble stella parks": {
@@ -796,7 +808,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble streusel": {
@@ -806,7 +818,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble streusel pie": {
@@ -836,7 +848,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping recipe": {
@@ -848,7 +860,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble uk style": {
@@ -858,7 +870,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble unpeeled": {
@@ -868,7 +880,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble upside down": {
@@ -878,7 +890,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble upside down cake": {
@@ -888,7 +900,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble vs apple crisp": {
@@ -898,7 +910,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble weight watchers": {
@@ -918,7 +930,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble wikipedia": {
@@ -928,7 +940,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "basic crumble for apple crumble": {
@@ -937,13 +949,12 @@
       "sources": [
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "best apple crumble reddit": {
@@ -953,7 +964,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "best apple crumble with pie filling": {
@@ -993,7 +1004,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble calories": {
@@ -1003,7 +1014,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble cooking instructions": {
@@ -1013,7 +1024,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble hot cross buns": {
@@ -1023,7 +1034,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble ingredients": {
@@ -1033,7 +1044,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble mix": {
@@ -1043,7 +1054,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "co op apple crumble pots": {
@@ -1053,7 +1064,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "crumble for apple crumble": {
@@ -1066,7 +1077,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "crumble topping for apple crumble": {
@@ -1076,8 +1087,8 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
-      "variantOf": null
+      "lastSeen": "2026-12-28",
+      "variantOf": "apple crumble crumble topping"
     },
     "describe apple crumble": {
       "category": "Other",
@@ -1088,7 +1099,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "healthy apple crumble reddit": {
@@ -1098,18 +1109,17 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "how long to cook an apple crumble for": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "juicy apple crumble recipe": {
@@ -1119,7 +1129,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "quick crumble for apple crumble": {
@@ -1129,7 +1139,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "sticky toffee apple crumble co op": {
@@ -1149,7 +1159,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "what is the crumble in apple crumble": {
@@ -1159,7 +1169,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "why is my apple crumble not crispy": {
@@ -1169,7 +1179,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "world's best apple crumble": {
@@ -1189,7 +1199,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars easy": {
@@ -1209,7 +1219,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars healthy": {
@@ -1219,7 +1229,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars jane's patisserie": {
@@ -1229,7 +1239,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars no oats": {
@@ -1239,7 +1249,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars pioneer woman": {
@@ -1259,7 +1269,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars recipe with oats": {
@@ -1269,7 +1279,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars sally's baking addiction": {
@@ -1279,7 +1289,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars sokos kitchen": {
@@ -1299,7 +1309,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars with cake mix": {
@@ -1309,7 +1319,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars with caramel drizzle": {
@@ -1319,7 +1329,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble bars with oats": {
@@ -1329,7 +1339,7 @@
         "google_suggest:二阶:bars"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best apples to use": {
@@ -1339,7 +1349,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best bbc": {
@@ -1359,7 +1369,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best ever recipe": {
@@ -1369,7 +1379,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best recipe": {
@@ -1379,7 +1389,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best recipe reddit": {
@@ -1389,7 +1399,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best recipe uk": {
@@ -1399,7 +1409,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best recipe with oats": {
@@ -1409,7 +1419,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best topping": {
@@ -1419,7 +1429,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble best uk": {
@@ -1429,7 +1439,7 @@
         "google_suggest:二阶:best"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble better homes and gardens": {
@@ -1439,7 +1449,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble betty crocker": {
@@ -1449,7 +1459,7 @@
         "google_suggest:二阶:betty"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble boxpark": {
@@ -1459,7 +1469,7 @@
         "google_suggest:二阶:box"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake best recipe": {
@@ -1469,7 +1479,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake calories": {
@@ -1479,7 +1489,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake easy": {
@@ -1489,7 +1499,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake gluten free": {
@@ -1499,7 +1509,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake healthy": {
@@ -1509,7 +1519,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake jamie oliver": {
@@ -1519,7 +1529,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake loaf": {
@@ -1549,7 +1559,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake recipe": {
@@ -1559,7 +1569,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake recipe easy": {
@@ -1569,7 +1579,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake sally's baking addiction": {
@@ -1579,7 +1589,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake vegan": {
@@ -1589,7 +1599,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cake well made by kiley": {
@@ -1619,7 +1629,7 @@
         "google_suggest:二阶:cake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories 1 cup": {
@@ -1639,7 +1649,7 @@
         "google_suggest:二阶:calories"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories 100g": {
@@ -1659,7 +1669,7 @@
         "google_suggest:二阶:calories"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories homemade": {
@@ -1669,7 +1679,7 @@
         "google_suggest:二阶:calories"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories with custard": {
@@ -1679,7 +1689,7 @@
         "google_suggest:二阶:calories"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble calories with oats": {
@@ -1719,7 +1729,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake bites": {
@@ -1729,7 +1739,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake calories": {
@@ -1759,7 +1769,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake erin lives whole": {
@@ -1769,7 +1779,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake factory": {
@@ -1779,7 +1789,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake near me": {
@@ -1789,7 +1799,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake no bake": {
@@ -1799,7 +1809,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake pie": {
@@ -1809,17 +1819,18 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake recipe": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cheesecake"
+        "google_suggest:二阶:cheesecake",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble cheesecake teak and thyme": {
@@ -1829,7 +1840,7 @@
         "google_suggest:二阶:cheesecake"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble ingredients": {
@@ -1839,7 +1850,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble mix": {
@@ -1849,7 +1860,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble no oats": {
@@ -1859,7 +1870,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble ratio": {
@@ -1869,7 +1880,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble recipe": {
@@ -1879,7 +1890,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble recipe no oats": {
@@ -1889,7 +1900,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble recipe with oats": {
@@ -1899,7 +1910,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble crumble top": {
@@ -1919,7 +1930,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble frosty allergens": {
@@ -2059,7 +2070,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie preppy kitchen": {
@@ -2079,7 +2090,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie recipe jamie oliver": {
@@ -2089,7 +2100,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie recipe with oats": {
@@ -2099,7 +2110,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie sally's baking addiction": {
@@ -2109,7 +2120,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie starbucks": {
@@ -2119,7 +2130,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie strain": {
@@ -2129,7 +2140,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie topping": {
@@ -2139,7 +2150,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie topping recipe": {
@@ -2149,7 +2160,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie with canned filling": {
@@ -2159,7 +2170,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie with graham cracker crust": {
@@ -2169,7 +2180,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie with oats": {
@@ -2179,7 +2190,7 @@
         "google_suggest:二阶:pie"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble pie with store bought crust": {
@@ -2199,7 +2210,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe bbc": {
@@ -2209,7 +2220,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe bbc good food": {
@@ -2229,7 +2240,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe for two": {
@@ -2249,7 +2260,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe healthy": {
@@ -2259,7 +2270,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe nyt": {
@@ -2289,7 +2300,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe tips": {
@@ -2299,7 +2310,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe uk": {
@@ -2309,7 +2320,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe with canned apples": {
@@ -2319,7 +2330,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble recipe with pie filling": {
@@ -2329,7 +2340,7 @@
         "google_suggest:二阶:recipe"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble time and temp": {
@@ -2339,7 +2350,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble tin foil": {
@@ -2349,7 +2360,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble tips reddit": {
@@ -2359,7 +2370,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble too": {
@@ -2369,7 +2380,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping easy": {
@@ -2389,7 +2400,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping for ice cream": {
@@ -2399,7 +2410,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping for pie": {
@@ -2409,7 +2420,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": "apple crumble pie topping"
     },
     "apple crumble topping gluten free": {
@@ -2419,7 +2430,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping ingredients": {
@@ -2429,7 +2440,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping no oats": {
@@ -2439,7 +2450,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping recipe easy": {
@@ -2459,7 +2470,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping using oats": {
@@ -2479,7 +2490,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping with oats": {
@@ -2490,7 +2501,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping without butter": {
@@ -2500,7 +2511,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping without flour": {
@@ -2510,7 +2521,7 @@
         "google_suggest:二阶:topping"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "apple crumble topping without oats": {
@@ -2520,7 +2531,7 @@
         "google_suggest:二阶:crumble"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "best apple crumble betty crocker": {
@@ -2530,7 +2541,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "best apple crumble tips": {
@@ -2540,7 +2551,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "easy crumble for apple crumble": {
@@ -2550,7 +2561,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "how to make the best crumble for apple crumble": {
@@ -2560,11 +2571,543 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-11-12",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble bars 9x13 pan with oats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bars"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble bars vegan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bars"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble bars with shortbread crust": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:bars"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cake mix recipe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cake singapore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cake smitten kitchen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cake with cake mix": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble calories per 100g": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:calories"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cheesecake cupcakes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheesecake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cheesecake julie marie eats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheesecake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cheesecake no water bath": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheesecake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble cheesecake singapore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheesecake"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble crumble sandwich": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crumble"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble crumble sandwich sainsbury's": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crumble"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble crumble topping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crumble"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game ending": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game ending explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game logo": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game plot": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game press kit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game story": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game tv tropes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble game wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot chocolate": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot cross buns": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot cross buns coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot cross buns m&s": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot custard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hot drink": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble hotcake": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble pie betty crocker": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:betty"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble pie singapore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pie"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble pie trader joe's": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pie"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble recipe ina garten": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipe"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble recipe pie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipe"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": "apple crumble pie recipe"
+    },
+    "apple crumble recipe pioneer woman": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipe"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble recipe vegan": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipe"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble rubbing in method": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble topping recipe for pie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:topping"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": "apple crumble pie topping recipe"
+    },
+    "apple crumble topping with melted butter": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:topping"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble topping with oats and nuts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:topping"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "apple crumble with oats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "hot apple crumble dessert": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hot"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "how to fix apple crumble topping": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "sainsbury's apple crumble": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crumble"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "steampocket apple crumble": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-12T14:22:49.081Z"
+  "updatedAt": "2026-12-28T00:35:38.091Z"
 }
