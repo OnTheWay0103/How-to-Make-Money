@@ -1,0 +1,204 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+curl: (28) SSL connection timeout
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：49 页 / 4900 行 / 最早 2026-11-26（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-24（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+    …池 A 已翻 30 页 / 3000 行
+  A 池（未发售）：34 页 / 3400 行 / 最晚 2026-12-28（已翻到窗口边界）
+  去重后 9516 个（C 4899 / B 1780 / A 2837）
+  预筛：A 1518 / B 74 / C 1100 ｜ 已建站 42 ｜ 无日期 1216 ｜ 评测不足 5212 ｜ 窗口外 154
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 41 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：Blooming Courtyard — 非攻略型类型（Casual/Indie））
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3118 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3125 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+  池 C 类型闸拦掉 24 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 12 个：Stormforge / Dirty Business / Nazi Zombies / HANDS OVER / HOOD / lucky me / HUNGER / Horse Racing Manager / Paint the Town / Magic Kingdom / Dig Up / Book Nook（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 7 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: 10billionmosquitoes.wiki
+curl: (6) Could not resolve host: 10billionmosquitoeswiki.com
+curl: (6) Could not resolve host: afterlightwildpaperautobattler.wiki
+curl: (6) Could not resolve host: afterlightwildpaperautobattlerwiki.com
+curl: (6) Could not resolve host: dustbloom.wiki
+curl: (6) Could not resolve host: dustbloomwiki.com
+curl: (6) Could not resolve host: akviyo.wiki
+curl: (6) Could not resolve host: akviyowiki.com
+curl: (6) Could not resolve host: carrycrew.wiki
+curl: (6) Could not resolve host: carrycrewwiki.com
+curl: (6) Could not resolve host: countyoursheep.wiki
+curl: (6) Could not resolve host: countyoursheepwiki.com
+curl: (6) Could not resolve host: depositionalageologypuzzlesim.wiki
+curl: (6) Could not resolve host: depositionalageologypuzzlesimwiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6135 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: offbeatwiki.com
+curl: (6) Could not resolve host: frukt.wiki
+curl: (6) Could not resolve host: fruktwiki.com
+curl: (6) Could not resolve host: motocrossthegamewiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6042 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: lastpiratesdietogether.wiki
+curl: (6) Could not resolve host: lastpiratesdietogetherwiki.com
+curl: (6) Could not resolve host: battleforemboliawiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: maydayairwayswiki.com
+curl: (6) Could not resolve host: froguelike.wiki
+curl: (6) Could not resolve host: froguelikewiki.com
+curl: (6) Could not resolve host: drainthepool.wiki
+curl: (6) Could not resolve host: drainthepoolwiki.com
+curl: (6) Could not resolve host: myotakugirlfriend.wiki
+curl: (6) Could not resolve host: myotakugirlfriendwiki.com
+curl: (6) Could not resolve host: bleedingnightmare.wiki
+curl: (6) Could not resolve host: bleedingnightmarewiki.com
+curl: (6) Could not resolve host: unknownpassenger47.wiki
+curl: (6) Could not resolve host: unknownpassenger47wiki.com
+curl: (6) Could not resolve host: daimyoreign.wiki
+curl: (6) Could not resolve host: daimyoreignwiki.com
+curl: (6) Could not resolve host: 3dprintingstoresimulator.wiki
+curl: (6) Could not resolve host: 3dprintingstoresimulatorwiki.com
+curl: (6) Could not resolve host: putoutthesunwiki.com
+curl: (6) Could not resolve host: universityarchitect.wiki
+curl: (6) Could not resolve host: universityarchitectwiki.com
+curl: (6) Could not resolve host: warpscape.wiki
+curl: (6) Could not resolve host: warpscapewiki.com
+curl: (6) Could not resolve host: edenwound.wiki
+curl: (6) Could not resolve host: edenwoundwiki.com
+curl: (6) Could not resolve host: starlitarchiveidlecollector.wiki
+curl: (6) Could not resolve host: starlitarchiveidlecollectorwiki.com
+curl: (6) Could not resolve host: asciirealms.wiki
+curl: (6) Could not resolve host: asciirealmswiki.com
+curl: (6) Could not resolve host: valdryswiki.com
+curl: (6) Could not resolve host: airsoftonline.wiki
+curl: (6) Could not resolve host: airsoftonlinewiki.com
+curl: (6) Could not resolve host: fishthemall.wiki
+curl: (6) Could not resolve host: fishthemallwiki.com
+curl: (6) Could not resolve host: punchuponatimewiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 6 / 过期重采 14 / 5 天内已采跳过 11）：A 2 B 7 C 11
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    10 Billion Mosquitoes：genre=sim
+  ✗ [A] 10 Billion Mosquitoes：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    Afterlight: Wild Paper Autobattler：genre=roguelite
+  ✗ [A] Afterlight: Wild Paper Autobattler：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Zombie Apocalypse Together：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    Zombie Apocalypse Together：genre=survival
+  ✗ [B] Zombie Apocalypse Together：独立词 17｜攻略型 4（23.5%）｜词不足 17<20
+  · Sudden Attack Zero Point：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    Sudden Attack Zero Point：genre=shooter
+  ✗ [B] Sudden Attack Zero Point：独立词 34｜攻略型 7（20.6%）｜攻略型词 7<15
+  · OFFBEAT：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    OFFBEAT：genre=default
+  ✗ [B] OFFBEAT：独立词 196｜攻略型 10（5%）｜攻略型词 10<15
+  · FRUKT：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    FRUKT：genre=sim
+  ✗ [B] FRUKT：独立词 77｜攻略型 9（11.1%）｜攻略型词 9<15
+  · THE DEAD WE KNEW: Open World Survival：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    THE DEAD WE KNEW: Open World Survival：genre=shooter
+  ✗ [B] THE DEAD WE KNEW: Open World Survival：独立词 18｜攻略型 3（16.7%）｜词不足 18<20
+  · Last Pirates: Die Together：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    Last Pirates: Die Together：genre=coop
+  ✗ [B] Last Pirates: Die Together：独立词 39｜攻略型 8（20%）｜攻略型词 8<15
+  · Mayday Airways：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Mayday Airways：genre=coop
+  ✗ [C] Mayday Airways：独立词 19｜攻略型 1（5.3%）｜词不足 19<20
+  · Froguelike：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Froguelike：genre=roguelite
+  ✗ [C] Froguelike：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    Drain The Pool!：genre=sim
+  ✓ [C] Drain The Pool!：独立词 38｜攻略型 21（55.3%）｜PASS
+  · My Otaku Girlfriend：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    My Otaku Girlfriend：genre=default
+  ✗ [C] My Otaku Girlfriend：独立词 14｜攻略型 1（7.1%）｜词不足 14<20
+  · Bleeding Nightmare | 血に染まる悪夢：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Bleeding Nightmare | 血に染まる悪夢：genre=default
+  ✗ [C] Bleeding Nightmare | 血に染まる悪夢：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    UNKNOWN PASSENGER 47：genre=default
+  ✗ [C] UNKNOWN PASSENGER 47：独立词 13｜攻略型 0（0%）｜词不足 13<20
+  · Battle For Embolia：已有 2026-12-22 报告，今天重采（窗口滚动 = 天然复采）
+    Battle For Embolia：genre=default
+  ✗ [B] Battle For Embolia：独立词 16｜攻略型 2（12.5%）｜词不足 16<20
+  · Daimyo Reign：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Daimyo Reign：genre=default
+  ✗ [C] Daimyo Reign：独立词 3｜攻略型 0（0%）｜词不足 3<20
+  · 3D Printing Store Simulator：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    3D Printing Store Simulator：genre=sim
+  ✗ [C] 3D Printing Store Simulator：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Put Out The Sun：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    Put Out The Sun：genre=sim
+  ✗ [C] Put Out The Sun：独立词 56｜攻略型 9（15.8%）｜攻略型词 9<15
+    University Architect：genre=sim
+  ✗ [C] University Architect：独立词 10｜攻略型 0（0%）｜词不足 10<20
+    Warpscape：genre=roguelite
+  ✗ [C] Warpscape：独立词 0｜攻略型 0（0%）｜词不足 0<20
+
+▶ 历史已过闸顺延 2 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：GrimKeep(17/47@5d) / Motocross The Game(15/149@3d)
+
+▶ 竞争探测 3 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Drain The Pool!：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: grimkeepwiki.com
+  ✓ [C] GrimKeep：P=1（老 0 / 新 1）｜grimkeep.wiki:80?
+  ✓ [B] Motocross The Game：P=1（老 0 / 新 1）｜motocrossthegame.wiki:53?
+
+▶ SERP 结论回写：生效 2 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+curl: (28) Operation timed out after 10148 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10064 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10147 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+  · Drain The Pool!：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Operation timed out after 10015 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Operation timed out after 10141 milliseconds with 0 bytes received
+  · GrimKeep：未定｜绿灯 —｜红灯 无多人/无工坊｜未核 3 项
+  · Motocross The Game：长期候选｜绿灯 多人/合作/在线PvP、在营 EA（有路线图）、模拟/经营/沙盒｜红灯 —｜未核 2 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | Drain The Pool! | 2026-12-24（D+3） | 119 | 38 | 21 | 55.3% | 0 | 未定
+  2 | C | — | GrimKeep | 2026-11-30（D+27） | 569 | 47 | 17 | 36.2% | 1 | 未定
+  3 | B | in-ea | Motocross The Game | 2026-11-16（D+41） | 1045 | 149 | 15 | 9.5% | 2.5 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · OFFBEAT（评测 753，词 196，攻略型词 10<15）
+  · FRUKT（评测 393，词 77，攻略型词 9<15）
+  · Put Out The Sun（评测 485，词 56，攻略型词 9<15）
+  · Last Pirates: Die Together（评测 466，词 39，攻略型词 8<15）
+  · Sudden Attack Zero Point（评测 1910，词 34，攻略型词 7<15）
+
+已写入 logs/daily-scan-2026-12-28.json / .md
