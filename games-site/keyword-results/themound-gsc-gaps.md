@@ -21,5 +21,5 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | how to navigate mound | 16 | 3.0 | beginner-guide |
-| complete mound online | 11 | 5.0 | coop-strategy-guide |
+| complete mound online | 11 | 5.0 | game-length-guide |
 

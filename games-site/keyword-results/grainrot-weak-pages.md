@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/how-to-repair-weapons-guide | 940 | 12 | 1.28% | 5.9 | — | — | grain rot how to repair weapons | 样本不足 |
-| / | 815 | 16 | 1.96% | 15.0 | 0.83% | 2.38 | grain rot | — |
-| /guides/game-mechanics-systems-guide | 753 | 4 | 0.53% | 14.1 | 0.83% | 0.64 | grain rot | — |
-| /guides/beginner-guide | 294 | 0 | 0.00% | 37.0 | — | — | grain rot | 样本不足 |
-| /guides | 275 | 3 | 1.09% | 6.7 | — | — | grain rot wiki | 样本不足 |
-| /guides/all-enemies-guide | 256 | 5 | 1.95% | 11.8 | 0.83% | 2.36 | grain rot enemies | — |
-| /guides/outpost-upgrade-guide | 183 | 1 | 0.55% | 11.1 | 0.83% | 0.66 | grain rot basement upgrade | — |
-| /guides/solo-guide | 177 | 2 | 1.13% | 11.6 | 0.83% | 1.37 | grain rot solo | — |
-| /guides/crafting-resources-guide | 170 | 1 | 0.59% | 17.5 | 0.83% | 0.71 | grain rot guide | — |
-| /guides/co-op-guide | 121 | 1 | 0.83% | 17.3 | 0.83% | 1.00 | how many players is grain rot | — |
+| /guides/how-to-repair-weapons-guide | 1007 | 10 | 0.99% | 5.9 | 1.05% | 0.95 | grain rot how to repair weapons | — |
+| / | 824 | 18 | 2.18% | 14.8 | 1.01% | 2.16 | grain rot | — |
+| /guides/game-mechanics-systems-guide | 752 | 5 | 0.66% | 13.9 | 1.01% | 0.66 | grain rot | — |
+| /guides/elevator-modifiers-fuse-guide | 404 | 17 | 4.21% | 10.0 | 1.05% | 4.03 | grain rot elevator symbols | — |
+| /guides/beginner-guide | 291 | 0 | 0.00% | 37.0 | — | — | grain rot | 样本不足 |
+| /guides | 287 | 3 | 1.05% | 6.8 | 1.05% | 1.00 | grain rot wiki | — |
+| /guides/all-enemies-guide | 255 | 5 | 1.96% | 11.9 | 1.01% | 1.94 | grain rot enemies | — |
+| /guides/crafting-resources-guide | 166 | 1 | 0.60% | 17.2 | 1.01% | 0.60 | grain rot guide | — |
+| /guides/solo-guide | 162 | 2 | 1.23% | 12.0 | 1.01% | 1.22 | grain rot solo | — |
+| /guides/co-op-guide | 127 | 1 | 0.79% | 16.9 | 1.01% | 0.78 | how many players is grain rot | — |
 

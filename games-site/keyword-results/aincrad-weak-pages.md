@@ -9,25 +9,25 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/builds-guide | 12184 | 304 | 2.50% | 5.8 | 1.43% | 1.75 | echoes of aincrad best build | — |
-| /guides/multiplayer-coop-guide | 3294 | 11 | 0.33% | 7.1 | 1.43% | 0.23 | echoes of aincrad multiplayer | 改 title/description |
-| /guides/progression-guide | 2755 | 24 | 0.87% | 6.3 | 1.43% | 0.61 | echoes of aincrad max level | — |
-| /guides/leveling-guide | 2605 | 36 | 1.38% | 6.2 | 1.43% | 0.97 | max level in echoes of aincrad | — |
-| /guides/ex-mod-guide | 2602 | 53 | 2.04% | 7.0 | 1.43% | 1.43 | echoes of aincrad mods | — |
-| /guides/dual-wield-build | 1526 | 25 | 1.64% | 7.2 | 1.43% | 1.15 | echoes of aincrad dual wield | — |
-| /guides/stats-attributes-guide | 1021 | 15 | 1.47% | 6.7 | 1.43% | 1.03 | echoes of aincrad stats | — |
-| /guides/rapier-build | 758 | 17 | 2.24% | 8.2 | 1.43% | 1.57 | echoes of aincrad rapier build | — |
-| /guides/golden-gate-bosses-guide | 754 | 38 | 5.04% | 4.6 | 1.43% | 3.54 | echoes of aincrad golden gates | — |
-| /guides/gear-farming-guide | 632 | 8 | 1.27% | 9.0 | 1.43% | 0.89 | aincrad gear | — |
-| /guides/sword-skills | 544 | 9 | 1.65% | 9.4 | 1.43% | 1.16 | best weapon | — |
-| /guides/shield-build | 401 | 19 | 4.74% | 8.5 | 1.43% | 3.32 | echoes of aincrad sword and shield build | — |
-| /guides | 377 | 5 | 1.33% | 7.7 | 1.43% | 0.93 | echoes of aincrad curved sword | — |
-| /guides/pc-mods-guide | 361 | 4 | 1.11% | 6.5 | 1.43% | 0.78 | echoes of aincrad mods | — |
-| /guides/legendary-weapons | 291 | 11 | 3.78% | 6.4 | 1.43% | 2.65 | echoes of aincrad legendary weapons | — |
-| /guides/elemental-damage-guide | 267 | 1 | 0.37% | 15.1 | 0.37% | 1.00 | elemental damage | — |
-| /guides/solo-play-guide | 221 | 2 | 0.90% | 5.5 | 1.43% | 0.63 | echoes of aincrad | — |
-| /guides/status-effects-guide | 191 | 1 | 0.52% | 8.0 | 1.43% | 0.37 | chained echoes status effects | 改 title/description |
-| /guides/beginner-guide | 141 | 1 | 0.71% | 8.6 | 1.43% | 0.50 | near the start | 改 title/description |
-| /guides/speedrun-tips | 129 | 1 | 0.78% | 11.2 | 0.37% | 2.07 | how to speed eyrie | — |
-| /guides/consumables-items-chart | 105 | 0 | 0.00% | 11.3 | 0.37% | 0.00 | healing potion aac | 改 title/description |
+| /guides/builds-guide | 12829 | 316 | 2.46% | 5.7 | 1.61% | 1.53 | echoes of aincrad best build | — |
+| /guides/multiplayer-coop-guide | 3360 | 10 | 0.30% | 7.1 | 1.61% | 0.18 | echoes of aincrad multiplayer | 改 title/description |
+| /guides/progression-guide | 2811 | 24 | 0.85% | 6.3 | 1.61% | 0.53 | echoes of aincrad max level | — |
+| /guides/leveling-guide | 2717 | 37 | 1.36% | 6.0 | 1.61% | 0.84 | max level in echoes of aincrad | — |
+| /guides/ex-mod-guide | 2615 | 57 | 2.18% | 6.9 | 1.61% | 1.35 | echoes of aincrad mods | — |
+| /guides/dual-wield-build | 1577 | 28 | 1.78% | 7.0 | 1.61% | 1.10 | echoes of aincrad dual wield | — |
+| /guides/stats-attributes-guide | 1060 | 15 | 1.42% | 6.7 | 1.61% | 0.88 | echoes of aincrad stats | — |
+| /guides/rapier-build | 799 | 20 | 2.50% | 7.9 | 1.61% | 1.55 | echoes of aincrad rapier build | — |
+| /guides/golden-gate-bosses-guide | 784 | 40 | 5.10% | 4.6 | 1.61% | 3.16 | echoes of aincrad golden gates | — |
+| /guides/greatsword-build | 668 | 19 | 2.84% | 9.5 | 1.61% | 1.76 | echoes of aincrad best greatsword | — |
+| /guides/gear-farming-guide | 640 | 9 | 1.41% | 8.8 | 1.61% | 0.87 | aincrad gear | — |
+| /guides/sword-skills | 558 | 9 | 1.61% | 9.0 | 1.61% | 1.00 | best weapon | — |
+| /guides/pc-mods-guide | 483 | 7 | 1.45% | 6.5 | 1.61% | 0.90 | echoes of aincrad mods | — |
+| /guides/shield-build | 404 | 18 | 4.46% | 8.2 | 1.61% | 2.76 | echoes of aincrad sword and shield build | — |
+| /guides | 395 | 8 | 2.03% | 7.7 | 1.61% | 1.26 | echoes of aincrad curved sword | — |
+| /guides/legendary-weapons | 317 | 15 | 4.73% | 6.2 | 1.61% | 2.93 | echoes of aincrad legendary weapons | — |
+| /guides/elemental-damage-guide | 267 | 1 | 0.37% | 15.0 | — | — | elemental damage | 样本不足 |
+| /guides/solo-play-guide | 228 | 2 | 0.88% | 5.5 | 1.61% | 0.54 | echoes of aincrad | — |
+| /guides/status-effects-guide | 203 | 2 | 0.99% | 7.6 | 1.61% | 0.61 | chained echoes status effects | — |
+| /guides/beginner-guide | 160 | 2 | 1.25% | 8.5 | 1.61% | 0.78 | near the start | — |
+| /guides/consumables-items-chart | 101 | 0 | 0.00% | 11.1 | — | — | healing potion aac | 样本不足 |
 

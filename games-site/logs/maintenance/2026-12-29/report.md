@@ -1,61 +1,61 @@
 # 旧站维护队列 2026-12-29
 
-- 本批站点：12 个（casualtiesunknownwiki, sovereigntowerwiki, spiritvalewiki, themoundwiki, cpm2wiki, gotownwiki, moonlightpeakswiki, gonefishingwiki, zedzonewiki, groundbranchwiki, mycopunkwiki, warhammersurvivorswiki）
-- 任务总数：128
+- 本批站点：12 个（skillsandraidswiki, shiftatmidnightwiki, dragonswordwiki, waterparksimulatorwiki, dirttownwiki, voidbreakerwiki, nivalisnightswiki, aincradwiki, witchspirewiki, blinddescentwiki, grainrotwiki, footballlifesimulatorwiki）
+- 任务总数：147
 - GSC 窗口：2026-11-30 → 2026-12-27
-- 生成时间：2026-12-28T17:12:29.684Z
+- 生成时间：2026-12-28T19:12:42.889Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | themoundwiki | weak-page | how to play mound | 5889 | 6.29 | meta | rewrite-title | beginner-guide | 4448 |
-| 2 | cpm2wiki | weak-page | is cpm2 on ps5 | 3041 | 8.43 | meta | rewrite-title | cpm2-faq | 2926 |
-| 3 | gonefishingwiki | weak-page | gone fishing game | 4099 | 7.17 | meta | rewrite-title | gone-fishing-beginner-guide | 2892 |
-| 4 | moonlightpeakswiki | weak-page | moonlight peaks sunscreen | 3802 | 7.97 | meta | rewrite-title | potions-guide | 2710 |
-| 5 | themoundwiki | weak-page | the mound omen of cthulhu local co op | 2583 | 6.24 | meta | rewrite-title | coop-strategy-guide | 1622 |
-| 6 | themoundwiki | weak-page | how to shop mound | 2137 | 6.28 | meta | rewrite-title | money-guide | 1296 |
-| 7 | mycopunkwiki | weak-page | mycopunk ouroboros | 2254 | 6 | meta | rewrite-title | missions-guide | 1265 |
-| 8 | groundbranchwiki | weak-page | is ground branch coming to console | 400 | 8.3 | meta | rewrite-title | groundbranch-release-faq | 400 |
-| 9 | spiritvalewiki | weak-page | spirit vale wiki | 441 | 16.96 | meta | rewrite-title | crafting-guide | 383 |
-| 10 | gotownwiki | weak-page | go go town update | 521 | 7.46 | meta | rewrite-title | one-point-zero-update-guide | 337 |
-| 11 | themoundwiki | weak-page | difficult mound | 442 | 7.07 | meta | rewrite-title | nightmare-mode | 322 |
-| 12 | spiritvalewiki | weak-page | spirit vale cards | 595 | 19.7 | meta | rewrite-title | cards-guide | 305 |
-| 13 | spiritvalewiki | weak-page | wie mache ich das ? | 322 | 9.7 | meta | rewrite-title | combat-controls-guide | 280 |
-| 14 | spiritvalewiki | weak-page | spiritvale packet loss | 233 | 5.93 | meta | rewrite-title | connection-server-guide | 191 |
-| 15 | gotownwiki | weak-page |  | 153 | 6.93 | meta | rewrite-title | treasure-hunting-guide | 153 |
-| 16 | cpm2wiki | gsc-gap | how to get coins in car parking multiplayer 2 | 90 | 7.09 | body | add-section | cpm2-beginner-guide | 111 |
-| 17 | warhammersurvivorswiki | weak-page | warhammer survivors demo | 105 | 6.81 | meta | rewrite-title | warhammer-survivors-demo | 105 |
-| 18 | spiritvalewiki | weak-page | spirit valley walkthrough | 101 | 15.59 | meta | rewrite-title | dungeon-guide | 101 |
-| 19 | cpm2wiki | gsc-gap | how to make money in cpm2 | 73 | 8.27 | body | add-section | cpm2-coins-money-guide | 88 |
-| 20 | warhammersurvivorswiki | gsc-gap | warhammer survivors tier list | 98 | 9.38 | heading | add-section | warhammer-survivors-weapon-evolutions | 83 |
-| 21 | spiritvalewiki | weak-page | party exp | 109 | 7.61 | meta | rewrite-title | party-exp-and-loot-sharing-guide | 67 |
-| 22 | moonlightpeakswiki | gsc-gap | moonlight peaks glückspulver | 33 | 5.79 | none | new-page | - | 60 |
-| 23 | gotownwiki | gsc-gap | gogo town | 45 | 9.07 | body | add-section | crafting-production-guide | 53 |
-| 24 | cpm2wiki | gsc-gap | cpm2 drag race rewards | 40 | 6.03 | body | add-section | cpm2-coins-money-guide | 50 |
-| 25 | gonefishingwiki | autocomplete | how to summon boss gone fishing | - | - | none | new-page | - | 50 |
-| 26 | cpm2wiki | gsc-gap | cpm2 coin injection | 29 | 9.34 | none | new-page | - | 49 |
-| 27 | moonlightpeakswiki | gsc-gap | can you date multiple people in moonlight peaks | 56 | 8.48 | heading | add-section | romance-guide | 48 |
-| 28 | sovereigntowerwiki | autocomplete | sovereign tower characters tier list | - | - | body | add-section | knight-recruitment-guide | 45 |
-| 29 | themoundwiki | autocomplete | how far is the mound from home plate | - | - | none | new-page | - | 45 |
-| 30 | themoundwiki | autocomplete | how far is the mound from home plate in mlb | - | - | none | new-page | - | 45 |
+| 1 | aincradwiki | weak-page | echoes of aincrad multiplayer | 3360 | 7.13 | meta | rewrite-title | multiplayer-coop-guide | 2740 |
+| 2 | nivalisnightswiki | weak-page | cyberpunk restaurant game | 3487 | 13.33 | meta | rewrite-title | beginner-guide | 2248 |
+| 3 | shiftatmidnightwiki | weak-page | shift at midnight | 1688 | 8.26 | meta | rewrite-title | faq-content | 1451 |
+| 4 | waterparksimulatorwiki | weak-page | royal hammer waterpark simulator | 2254 | 6.11 | meta | rewrite-title | repair-breakdown-golden-hammer-guide | 1227 |
+| 5 | shiftatmidnightwiki | weak-page | is shift at midnight 4 players | 1193 | 5.88 | meta | rewrite-title | multiplayer-faq-guide | 1193 |
+| 6 | waterparksimulatorwiki | weak-page | waterpark simulator multiplayer | 1496 | 6.62 | meta | rewrite-title | co-op-multiplayer-guide | 925 |
+| 7 | voidbreakerwiki | weak-page | is void breaker multiplayer | 677 | 6.46 | meta | rewrite-title | faq | 677 |
+| 8 | dragonswordwiki | weak-page | dragonsword awakening system requirements | 692 | 6.57 | meta | rewrite-title | system-requirements | 605 |
+| 9 | nivalisnightswiki | weak-page | nivalis nights rotten food | 867 | 9.41 | meta | rewrite-title | cooking-recipes-rotten-food-guide | 481 |
+| 10 | nivalisnightswiki | weak-page | nivalis nights character creation | 534 | 6.78 | meta | rewrite-title | character-customization-guide | 405 |
+| 11 | shiftatmidnightwiki | weak-page | shift at midnight stuck stocking shelf | 330 | 4.54 | meta | rewrite-title | customer-stuck-duplicate-guide | 330 |
+| 12 | dirttownwiki | weak-page | dirt town switch between vehicles | 498 | 7.08 | meta | rewrite-title | controls-guide | 317 |
+| 13 | blinddescentwiki | weak-page | blind descent steam deck | 270 | 7.41 | meta | rewrite-title | blind-descent-platforms-system-requirements | 242 |
+| 14 | witchspirewiki | weak-page | witchspire servers | 179 | 6.68 | meta | rewrite-title | coop-troubleshooting-guide | 179 |
+| 15 | dirttownwiki | gsc-gap | dirt town dedicated server | 187 | 9.16 | heading | add-section | faq | 158 |
+| 16 | aincradwiki | gsc-gap | echoes of aincrad max level | 167 | 7.9 | heading | add-section | beginner-guide | 145 |
+| 17 | dragonswordwiki | weak-page | dragon sword awakening wiki | 141 | 8.04 | meta | rewrite-title | faq | 141 |
+| 18 | shiftatmidnightwiki | weak-page | shift at midnight forest | 113 | 4.06 | meta | rewrite-title | outdoor-tasks-forest-guide | 113 |
+| 19 | shiftatmidnightwiki | weak-page | last shift at midnight | 112 | 5.24 | meta | rewrite-title | final-chase-too-hard-guide | 112 |
+| 20 | footballlifesimulatorwiki | weak-page | football life simulator guide | 133 | 5.3 | meta | rewrite-title | match-guide | 102 |
+| 21 | dirttownwiki | gsc-gap | dirt town max players | 76 | 7.8 | body | add-section | multiplayer-guide | 93 |
+| 22 | aincradwiki | gsc-gap | echos of aincrad mods | 52 | 7.71 | none | new-page | - | 91 |
+| 23 | aincradwiki | gsc-gap | will echoes of aincrad have multiplayer | 64 | 7.47 | body | add-section | pvp-duel-guide | 78 |
+| 24 | shiftatmidnightwiki | gsc-gap | toby finch shift at midnight | 53 | 9.64 | body | add-section | new-customers-guide | 62 |
+| 25 | dirttownwiki | gsc-gap | dirt town first mission | 50 | 7.64 | body | add-section | beginner-guide | 61 |
+| 26 | aincradwiki | gsc-gap | can you dual wield in echoes of aincrad | 68 | 6.63 | heading | add-section | builds-guide | 60 |
+| 27 | voidbreakerwiki | gsc-gap | voidbreaker mods | 41 | 6.12 | body | add-section | beginner-guide | 52 |
+| 28 | dirttownwiki | gsc-gap | who made dirt town | 29 | 7.93 | none | new-page | - | 50 |
+| 29 | dirttownwiki | autocomplete | how to play dirt town with friends | - | - | heading | add-section | faq | 50 |
+| 30 | shiftatmidnightwiki | gsc-gap | time displacement headaches shift at midnight | 41 | 10 | body | add-section | new-customers-guide | 48 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| casualtiesunknownwiki | Casualties: Unknown | 116 | 维持 | ok | 14001 | 9 | 1 | 58 | 1 | - |
-| sovereigntowerwiki | Sovereign Tower | 105 | 加码 | ok | 3142 | 21 | 0 | 39 | 5 | - |
-| spiritvalewiki | SpiritVale | 947 | 加码 | ok | 9932 | 52 | 2 | 23 | 10 | - |
-| themoundwiki | The Mound: Omen of Cthulhu | 944 | 加码 | ok | 29765 | 46 | 0 | 38 | 9 | - |
-| cpm2wiki | CPM 2 | 905 | 加码 | ok | 15582 | 9 | 10 | 49 | 25 | - |
-| gotownwiki | Go-Go Town! | 524 | 加码 | ok | 12066 | 19 | 1 | 54 | 8 | - |
-| moonlightpeakswiki | Moonlight Peaks | 492 | 加码 | ok | 26408 | 19 | 10 | 57 | 13 | - |
-| gonefishingwiki | GONE Fishing | 490 | 加码 | ok | 9326 | 8 | 0 | 44 | 6 | - |
-| zedzonewiki | ZED ZONE | 351 | 加码 | ok | 6550 | 9 | 4 | 42 | 17 | - |
-| groundbranchwiki | GROUND BRANCH | 216 | 加码 | ok | 5886 | 10 | 2 | 53 | 16 | - |
-| mycopunkwiki | Mycopunk | 198 | 加码 | ok | 9006 | 10 | 2 | 33 | 4 | - |
-| warhammersurvivorswiki | Warhammer Survivors | 149 | 加码 | ok | 3712 | 10 | 3 | 38 | 14 | - |
+| skillsandraidswiki | Skills & Raids | 116 | 加码 | ok | 259 | 20 | 0 | 50 | 12 | - |
+| shiftatmidnightwiki | Shift At Midnight | 1408 | 加码 | ok | 47469 | 92 | 35 | 60 | 41 | - |
+| dragonswordwiki | DragonSword: Awakening | 893 | 加码 | ok | 15262 | 24 | 1 | 60 | 4 | - |
+| waterparksimulatorwiki | Waterpark Simulator | 878 | 加码 | ok | 27080 | 32 | 3 | 43 | 6 | - |
+| dirttownwiki | Dirt Town | 443 | 维持 | ok | 15602 | 9 | 15 | 43 | 19 | - |
+| voidbreakerwiki | VOID/BREAKER | 391 | 加码 | ok | 8659 | 7 | 14 | 28 | 16 | - |
+| nivalisnightswiki | Nivalis Nights | 390 | 加码 | ok | 19198 | 32 | 13 | 40 | 16 | - |
+| aincradwiki | Echoes of Aincrad | 231 | 维持 | ok | 22898 | 41 | 13 | 60 | 18 | - |
+| witchspirewiki | Witchspire | 231 | 维持 | ok | 4164 | 37 | 1 | 33 | 6 | - |
+| blinddescentwiki | Blind Descent | 194 | 加码 | ok | 2317 | 9 | 0 | 31 | 3 | - |
+| grainrotwiki | Grain Rot | 185 | 维持 | ok | 4343 | 39 | 0 | 35 | 2 | - |
+| footballlifesimulatorwiki | Football Life Simulator | 183 | 加码 | ok | 1228 | 8 | 0 | 28 | 4 | - |
 
 ## 规则
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 4 条、已有独立页 33 条、已有专门小节 7 条、只在正文提过 11 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 33 条、已有专门小节 8 条、只在正文提过 11 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| who made dirt town | 27 | 1 | 3.70% | 7.9 | FAQ | beginner-guide | 观察 |
+| who made dirt town | 29 | 1 | 3.45% | 7.9 | FAQ | beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,15 +20,15 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| dirt town max players | 70 | 7.7 | multiplayer-guide |
-| dirt town first mission | 40 | 7.8 | beginner-guide |
-| dirt town moraine | 23 | 5.1 | beginner-guide |
-| dirt town jump the gap | 22 | 7.5 | beginner-guide |
-| dirt town split screen | 20 | 7.5 | beginner-guide |
-| dirt town player limit | 17 | 8.7 | beginner-guide |
-| dirt town the gap | 14 | 5.8 | beginner-guide |
+| dirt town max players | 76 | 7.8 | multiplayer-guide |
+| dirt town first mission | 50 | 7.6 | beginner-guide |
+| dirt town moraine | 28 | 5.4 | beginner-guide |
+| dirt town jump the gap | 23 | 7.3 | beginner-guide |
+| dirt town split screen | 23 | 7.5 | beginner-guide |
+| dirt town player limit | 19 | 8.8 | beginner-guide |
+| dirt town the gap | 19 | 6.2 | beginner-guide |
+| is dirt town split screen | 17 | 8.4 | beginner-guide |
 | dirt town coop | 13 | 10.1 | faq |
-| is dirt town split screen | 13 | 8.5 | beginner-guide |
 | dirt town top soil | 10 | 4.6 | beginner-guide |
 | how many people can play dirt town together | 10 | 8.5 | multiplayer-guide |
 

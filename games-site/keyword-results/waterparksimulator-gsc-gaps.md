@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 54 条、已有专门小节 3 条、只在正文提过 4 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 2 条、已有独立页 56 条、已有专门小节 3 条、只在正文提过 4 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,9 +10,9 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
+| waterpark simulator controller support | 14 | 0 | 0.00% | 7.7 | 核心机制 | faq | 观察 |
 | in pwc simulator, can i land a flip and link straight into another trick without resetting? | 13 | 0 | 0.00% | 6.3 | 核心机制 | halloween-event-candy-guide | 观察 |
 | waterpark simulator channel energy through guests | 13 | 0 | 0.00% | 28.3 | 核心机制 | faq | 观察 |
-| waterpark simulator controller support | 13 | 0 | 0.00% | 7.5 | 核心机制 | faq | 观察 |
 
 共 3 条候选，其中「该写」0 条。
 
@@ -22,7 +22,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| waterpark simulator coop | 29 | 6.7 | chlorine-dirty-pool-water-guide |
+| waterpark simulator coop | 31 | 6.7 | chlorine-dirty-pool-water-guide |
 | how many people can play waterpark simulator | 15 | 7.4 | faq |
 | duck gun waterpark simulator | 14 | 7.3 | co-op-multiplayer-guide |
 | waterpark simulator golden sledgehammer beach | 13 | 4.2 | repair-breakdown-golden-hammer-guide |
