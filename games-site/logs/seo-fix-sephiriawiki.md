@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2026-12-28
 
 站点：sephiriawiki　模式：本地 + 线上
-ERROR 0 / WARN 107
+ERROR 0 / WARN 103
 
 ## ERROR（必须修）
 
@@ -12,7 +12,6 @@ ERROR 0 / WARN 107
 | 代码 | 位置 | 问题 |
 |---|---|---|
 | S-CANONICAL-STATIC | sephiriawiki/lib/metadata.ts | canonical 只在攻略页生成，静态页（/, /faq, /guides …）没有 canonical（已知缺口，暂不处理） |
-| P-DESC-LEN | sephiriawiki/content/guides/artifacts-guide.md | description 220 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/artifacts-guide.md | 1032 词，低于项目口径 1200 |
 | P-LEAD-LEN | sephiriawiki/content/guides/artifacts-guide.md | 首段 25 词（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/beginner-guide.md | description 169 字符（口径 140–160） |
@@ -54,8 +53,6 @@ ERROR 0 / WARN 107
 | P-TITLE-LEN | sephiriawiki/content/guides/farming-guide.md | title 70 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/farming-guide.md | description 190 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/farming-guide.md | 739 词，低于项目口径 1200 |
-| P-TITLE-LEN | sephiriawiki/content/guides/full-release-guide.md | title 67 字符（口径 40–60） |
-| P-DESC-LEN | sephiriawiki/content/guides/full-release-guide.md | description 252 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/full-release-guide.md | 517 词，低于项目口径 1200 |
 | P-WORDS | sephiriawiki/content/guides/game-length-guide.md | 405 词，低于项目口径 1200 |
 | P-DESC-LEN | sephiriawiki/content/guides/greatsword-build-guide.md | description 250 字符（口径 140–160） |
@@ -63,7 +60,6 @@ ERROR 0 / WARN 107
 | P-TITLE-LEN | sephiriawiki/content/guides/hard-mode-guide.md | title 62 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/hard-mode-guide.md | description 209 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/hard-mode-guide.md | 1189 词，低于项目口径 1200 |
-| P-DESC-LEN | sephiriawiki/content/guides/inscriptions-guide.md | description 193 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/inscriptions-guide.md | 479 词，低于项目口径 1200 |
 | P-TITLE-LEN | sephiriawiki/content/guides/katana-build-guide.md | title 98 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/katana-build-guide.md | description 297 字符（口径 140–160） |

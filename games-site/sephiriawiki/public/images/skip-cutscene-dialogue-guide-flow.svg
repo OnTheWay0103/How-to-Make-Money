@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria story stops: what the game shows and what players do</title>
+  <desc id="desc">Three kinds of story stop in Sephiria. One, skip prompt: the game shows a skip cutscene message, which the 0.11.7 patch notes say appears only where a cutscene can be skipped; use the prompt. Two, dialogue text: lines that advance when you press a key; players report pressing ESC skips a line or you can mash the advance key. Three, full cinematic: no prompt and no advance key, so let it play out. A separate note covers the Chapter 6 defeat cutscene, which the 1.1.0 beta notes say can now be skipped if you have defeated the boss before. A banner at the bottom warns not to change attributes, starting gear or multiplayer state during a transition or cutscene, a community-reported link to the Chapter 6 start reverting. Community synthesis from Steam discussions and Steam News patch notes, not an official TEAM HORAY diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="560" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="18">Sephiria story stops: what the game shows and what players do</text>
+  <text x="450" y="52" text-anchor="middle" class="t muted" font-size="12.5">Checked 29 December 2026 · Newest build 1.1.5 (4 December 2026) · Community + patch-note synthesis, not an official diagram</text>
+
+  <rect x="330" y="70" width="240" height="38" rx="10" class="box"/>
+  <text x="450" y="94" text-anchor="middle" class="t h" font-size="14">A story scene interrupts the run</text>
+
+  <path d="M 450 108 L 450 122 L 159 122 L 159 138" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 108 L 450 138" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 108 L 450 122 L 741 122 L 741 138" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="24" y="144" width="270" height="168" rx="12" class="box-ok"/>
+  <text x="159" y="170" text-anchor="middle" class="t h accent" font-size="14">1. Skip prompt appears</text>
+  <text x="40" y="196" class="t" font-size="12">A skip message is shown on screen.</text>
+  <text x="40" y="214" class="t" font-size="12">The 0.11.7 notes say the message now</text>
+  <text x="40" y="232" class="t" font-size="12">appears only where a cutscene can be</text>
+  <text x="40" y="250" class="t" font-size="12">skipped: use the prompt when you see it.</text>
+  <text x="40" y="276" class="t muted" font-size="11">No prompt on screen: not offered</text>
+  <text x="40" y="292" class="t muted" font-size="11">[Official — 0.11.7 Update, 16 Apr 2026]</text>
+
+  <rect x="315" y="144" width="270" height="168" rx="12" class="box"/>
+  <text x="450" y="170" text-anchor="middle" class="t h accent" font-size="14">2. Dialogue text</text>
+  <text x="331" y="196" class="t" font-size="12">Lines that advance when you press</text>
+  <text x="331" y="214" class="t" font-size="12">a key: players report pressing ESC</text>
+  <text x="331" y="232" class="t" font-size="12">skips a line, or mash the advance key</text>
+  <text x="331" y="250" class="t" font-size="12">to push through it.</text>
+  <text x="331" y="276" class="t muted" font-size="11">Player habit, not an official keybinding</text>
+  <text x="331" y="292" class="t muted" font-size="11">[Community — Steam discussion, 22 Dec 2025]</text>
+
+  <rect x="606" y="144" width="270" height="168" rx="12" class="box-warn"/>
+  <text x="741" y="170" text-anchor="middle" class="t h accent" font-size="14">3. Full cinematic</text>
+  <text x="622" y="196" class="t" font-size="12">No prompt and no dialogue to</text>
+  <text x="622" y="214" class="t" font-size="12">advance: let it play out. Do not</text>
+  <text x="622" y="232" class="t" font-size="12">assume a key skips it; check for a</text>
+  <text x="622" y="250" class="t" font-size="12">prompt first.</text>
+  <text x="622" y="276" class="t muted" font-size="11">Some rift scenes are intentionally blank</text>
+  <text x="622" y="292" class="t muted" font-size="11">[Community — Steam discussions]</text>
+
+  <rect x="24" y="330" width="852" height="46" rx="10" class="box"/>
+  <text x="450" y="358" text-anchor="middle" class="t" font-size="12.5">Special case: the Chapter 6 defeat cutscene "can now be skipped if you have defeated the boss before" [Official — 1.1.0 Beta Update, 29 Oct 2026]</text>
+
+  <rect x="24" y="392" width="852" height="72" rx="12" class="box-warn"/>
+  <text x="450" y="418" text-anchor="middle" class="t h accent" font-size="14">Do not change attributes, starting gear or multiplayer state during a transition or cutscene</text>
+  <text x="450" y="440" text-anchor="middle" class="t" font-size="12">Community reports link that to the Chapter 6 start reverting to "Talk to Rylie". 1.0.23: "Improved some issues where story progression could occasionally become blocked."</text>
+  <text x="450" y="458" text-anchor="middle" class="t muted" font-size="11">If you already hit it, see the Stuck / Soft-Lock Recovery and Chapter guides.</text>
+
+  <text x="450" y="492" text-anchor="middle" class="t muted" font-size="12">Players report the story is a small share of play time and can be button-mashed through [Community, 27 Dec 2025]</text>
+  <text x="450" y="514" text-anchor="middle" class="t muted" font-size="12">No official story-skip option exists in the 1.1.0 to 1.1.5 notes</text>
+  <text x="24" y="546" class="t muted" font-size="11">Original diagram for sephiriawiki. No game screenshots. Fan-made, not affiliated with TEAM HORAY.</text>
+</svg>
