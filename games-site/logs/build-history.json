@@ -2571,6 +2571,27 @@
         "public/icon.png is template icon (replace)"
       ],
       "lessons": ""
+    },
+    {
+      "game": "Motocross The Game",
+      "date": "2026-12-28",
+      "genre": "hyper-realistic motocross simulator, Early Access (Virtual MX Studios; Steam appid 3188660, EA 2026-11-16, 1,045 reviews 69% Mixed, 149 indep / 15 guide keywords)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2026-12-28 21:00 queue #3; appid 3188660; B pool in-EA; D+41; 1,045 reviews; 149 indep / 15 guide; P_eff=2.5; lifecycle 长期候选; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11468,
+      "deployed": true,
+      "url": "https://motocrossthegamewiki.vercel.app",
+      "pipeline": "daily-scan 2026-12-28 21:34 queue: #1 Drain The Pool! gate-3 rejected (name collision, on-topic words ~0) -> #2 GrimKeep buildable (P_eff=1) but not built this round (capacity) -> #3 Motocross The Game (P_eff=2.5) built -> 8 guides 11,468 words -> QA quick PASS -> deploy 21:57 -> seo-check --live exit 0",
+      "qa": "QA quick PASS (logs/qa-build-motocrossthegamewiki-2026-12-28.md): 8 guides 1,229-1,596 words, tables per page, lint 0E/0W, residue clean, seo-check --live 0 ERROR / 12 WARN deferred",
+      "ga4": "G-QPMLYXZ0VS",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected)",
+        "GSC property pending (verification file deployed; create + verify)",
+        "public/icon.png is template icon (replace)"
+      ],
+      "lessons": ""
     }
   ],
   "knownIssues": [

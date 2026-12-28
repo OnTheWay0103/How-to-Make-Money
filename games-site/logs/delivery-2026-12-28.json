@@ -64,6 +64,27 @@
       "verify": "200",
       "commit": "05269984",
       "words": 12240
+    },
+    {
+      "site": "motocrossthegamewiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "how-to-play-beginner-guide",
+        "controls-and-settings",
+        "how-to-whip",
+        "major-physics-update",
+        "roadmap-and-pit-board",
+        "early-access-price-and-platforms-faq",
+        "system-requirements",
+        "bikes-and-oem-partnerships"
+      ],
+      "qa": "PASS",
+      "url": "https://motocrossthegamewiki.vercel.app",
+      "verify": "200",
+      "commit": "96e6de3d",
+      "words": 11468
     }
   ]
 }
