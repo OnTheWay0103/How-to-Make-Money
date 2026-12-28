@@ -1258,5 +1258,15 @@
       "hash": "010c9b7af6b3",
       "deployedAt": "2026-12-28T05:58:30.408Z"
     }
+  },
+  "motocrossthegamewiki": {
+    "global": {
+      "hash": "60a0188e8c65",
+      "deployedAt": "2026-12-28T14:39:46.361Z"
+    },
+    "guide": {
+      "hash": "0d284c5b3417",
+      "deployedAt": "2026-12-28T14:39:46.361Z"
+    }
   }
 }
