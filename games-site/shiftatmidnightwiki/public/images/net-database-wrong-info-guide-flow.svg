@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight NET Database wrong information: when a real customer's record disagrees with what they say</title>
+  <desc id="desc">Triage diagram for the Shift At Midnight reports where the NET Database shows wrong, missing or deceased information on a real human customer, checked 28 December 2026. Four reported shapes: an age or birthday mismatch (Judy, Linda Carver, a priest in the German client, Yvonne), a deceased flag on a living customer (Francis Conroy, Linda Carver), a missing relative or child in the record (a driver's son, Trey's girlfriend Linda Carver), and a note or report card that reads the wrong way (a teacher's note, a driver report card). Two developer-badge replies acknowledged birthday reports in July and August 2026. No Steam announcement names a fix, so the guide advises stacking a second contradiction before shooting.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="780" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: the NET Database disagrees with a customer</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 28 December 2026 · Steam Discussions (July–December 2026) · wrong record vs real doppelganger</text>
+
+  <rect x="60" y="66" width="780" height="54" rx="12" class="box-warn"/>
+  <text x="450" y="88" text-anchor="middle" class="t h" font-size="13.5">"The computer says one thing, the customer says another — and they were human"</text>
+  <text x="450" y="107" text-anchor="middle" class="t muted" font-size="11.5">10 player threads report the NET Database being wrong, missing or deceased on real people [Community] · 2 developer-badge replies [Official]</text>
+
+  <line x1="450" y1="120" x2="450" y2="148" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="120" y="175" text-anchor="middle" class="t h" font-size="12.5">1. Birthday / age</text>
+  <text x="120" y="200" text-anchor="middle" class="t muted" font-size="10.5">"her id says february 4th,</text>
+  <text x="120" y="215" text-anchor="middle" class="t muted" font-size="10.5">but ... she says april 2nd"</text>
+  <text x="120" y="230" text-anchor="middle" class="t muted" font-size="10.5">(29 Sep 2025, demo era)</text>
+  <text x="120" y="252" text-anchor="middle" class="t" font-size="10.5">"said 21.06 ... database</text>
+  <text x="120" y="267" text-anchor="middle" class="t" font-size="10.5">22.06 ... he was a human"</text>
+  <text x="120" y="282" text-anchor="middle" class="t muted" font-size="10.5">(26 Jul 2026, German client)</text>
+  <text x="120" y="304" text-anchor="middle" class="t" font-size="10.5">Linda Carver: said 25,</text>
+  <text x="120" y="319" text-anchor="middle" class="t" font-size="10.5">file said 26 → penalized</text>
+  <text x="120" y="334" text-anchor="middle" class="t muted" font-size="10.5">(31 Jul 2026)</text>
+  <text x="120" y="358" text-anchor="middle" class="t accent" font-size="10.5">Two dev-badge replies</text>
+  <text x="120" y="373" text-anchor="middle" class="t accent" font-size="10.5">[Official]</text>
+
+  <rect x="232" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="334" y="175" text-anchor="middle" class="t h" font-size="12.5">2. Dead / missing</text>
+  <text x="334" y="200" text-anchor="middle" class="t muted" font-size="10.5">"computer said that he was</text>
+  <text x="334" y="215" text-anchor="middle" class="t muted" font-size="10.5">deceased ... counts as</text>
+  <text x="334" y="230" text-anchor="middle" class="t muted" font-size="10.5">killing a human"</text>
+  <text x="334" y="245" text-anchor="middle" class="t muted" font-size="10.5">(5 Oct 2026, Francis Conroy)</text>
+  <text x="334" y="267" text-anchor="middle" class="t" font-size="10.5">Linda Carver not in the</text>
+  <text x="334" y="282" text-anchor="middle" class="t" font-size="10.5">NET Database at all, though</text>
+  <text x="334" y="297" text-anchor="middle" class="t" font-size="10.5">she is a real customer</text>
+  <text x="334" y="312" text-anchor="middle" class="t muted" font-size="10.5">(26 Dec 2026)</text>
+  <text x="334" y="338" text-anchor="middle" class="t" font-size="10.5">Driver's son with no record</text>
+  <text x="334" y="353" text-anchor="middle" class="t" font-size="10.5">→ shot → penalized</text>
+  <text x="334" y="368" text-anchor="middle" class="t muted" font-size="10.5">(27 Jul 2026)</text>
+
+  <rect x="446" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="547" y="175" text-anchor="middle" class="t h" font-size="12.5">3. Note or card</text>
+  <text x="547" y="200" text-anchor="middle" class="t muted" font-size="10.5">"Driver had a note reffering</text>
+  <text x="547" y="215" text-anchor="middle" class="t muted" font-size="10.5">to a dead person ... from her</text>
+  <text x="547" y="230" text-anchor="middle" class="t muted" font-size="10.5">students" → human</text>
+  <text x="547" y="245" text-anchor="middle" class="t muted" font-size="10.5">(23 Jul 2026)</text>
+  <text x="547" y="267" text-anchor="middle" class="t" font-size="10.5">Report card said Mrs., driver</text>
+  <text x="547" y="282" text-anchor="middle" class="t" font-size="10.5">said HE was an idiot →</text>
+  <text x="547" y="297" text-anchor="middle" class="t" font-size="10.5">driver was legit</text>
+  <text x="547" y="312" text-anchor="middle" class="t muted" font-size="10.5">(19 Dec 2026)</text>
+  <text x="547" y="338" text-anchor="middle" class="t" font-size="10.5">"A guy who says his birthday</text>
+  <text x="547" y="353" text-anchor="middle" class="t" font-size="10.5">is wrong on the computer"</text>
+  <text x="547" y="368" text-anchor="middle" class="t muted" font-size="10.5">(27 Jul 2026 reply)</text>
+
+  <rect x="660" y="152" width="222" height="230" rx="12" class="box-warn"/>
+  <text x="771" y="175" text-anchor="middle" class="t h" font-size="12.5">4. Do this first</text>
+  <text x="771" y="200" text-anchor="middle" class="t" font-size="10.5">Ask yourself: would a real</text>
+  <text x="771" y="215" text-anchor="middle" class="t" font-size="10.5">doppelganger make this mistake?</text>
+  <text x="771" y="236" text-anchor="middle" class="t muted" font-size="10.5">Can the person explain it?</text>
+  <text x="771" y="251" text-anchor="middle" class="t muted" font-size="10.5">(bandage over a scar, exam</text>
+  <text x="771" y="266" text-anchor="middle" class="t muted" font-size="10.5">note, "my son")</text>
+  <text x="771" y="290" text-anchor="middle" class="t" font-size="10.5">Look for a SECOND</text>
+  <text x="771" y="305" text-anchor="middle" class="t" font-size="10.5">contradiction: ID, photo,</text>
+  <text x="771" y="320" text-anchor="middle" class="t" font-size="10.5">Emotiscope, Anomaly Lens</text>
+  <text x="771" y="345" text-anchor="middle" class="t accent" font-size="10.5">One mismatch alone is not</text>
+  <text x="771" y="360" text-anchor="middle" class="t accent" font-size="10.5">proof — let them leave</text>
+  <text x="771" y="375" text-anchor="middle" class="t muted" font-size="10.5">[Editorial]</text>
+
+  <line x1="450" y1="386" x2="450" y2="414" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="150" y="418" width="600" height="44" rx="12" class="box"/>
+  <text x="450" y="436" text-anchor="middle" class="t h" font-size="12.5">Stack a second clue: physical ID, photo, Emotiscope reading, Anomaly Lens or a dead relative</text>
+  <text x="450" y="453" text-anchor="middle" class="t muted" font-size="10.5">Two or three stacked contradictions confirm a fake. A database mismatch with nothing else is a record error, not a doppelganger. [Editorial]</text>
+
+  <line x1="300" y1="466" x2="300" y2="492" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="600" y1="466" x2="600" y2="492" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="496" width="360" height="86" rx="12" class="box-ok"/>
+  <text x="250" y="518" text-anchor="middle" class="t h" font-size="12.5">Second contradiction found → fake confirmed</text>
+  <text x="250" y="538" text-anchor="middle" class="t muted" font-size="10.5">Kill before the sale completes (except Blood Moon)</text>
+  <text x="250" y="554" text-anchor="middle" class="t muted" font-size="10.5">Doppelganger tells: wrong-side tattoo, dead</text>
+  <text x="250" y="570" text-anchor="middle" class="t muted" font-size="10.5">relative alive, impossible facts, Lens reading</text>
+
+  <rect x="470" y="496" width="360" height="86" rx="12" class="box-warn"/>
+  <text x="650" y="518" text-anchor="middle" class="t h" font-size="12.5">Only the record disagrees → don't shoot</text>
+  <text x="650" y="538" text-anchor="middle" class="t muted" font-size="10.5">Finish or refuse the sale; shooting an unconfirmed</text>
+  <text x="650" y="554" text-anchor="middle" class="t muted" font-size="10.5">human docks your pay, and community reports put</text>
+  <text x="650" y="570" text-anchor="middle" class="t muted" font-size="10.5">the penalty higher than a missed fake's hunt</text>
+
+  <text x="450" y="612" text-anchor="middle" class="t h" font-size="12">Status of the NET Database reports</text>
+  <text x="450" y="632" text-anchor="middle" class="t muted" font-size="10.5">• 2 developer-badge replies (hermionekw, 27 Jul and 3 Aug 2026) asked for more examples; a 2025 demo-era reply (beef) said "Will fix next patch" [Official]</text>
+  <text x="450" y="650" text-anchor="middle" class="t muted" font-size="10.5">• All 39 Steam announcements scanned on 28 Dec 2026: none names a NET Database accuracy, birthday or deceased-flag fix [Official]</text>
+  <text x="450" y="668" text-anchor="middle" class="t muted" font-size="10.5">• 1.2 (15 Dec 2026) says only "Many bug fixes and optimizations" [Official] — whether the record errors are fixed is [Unconfirmed]</text>
+
+  <text x="450" y="710" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam Discussions "judy says the wrong birthday" (29 Sep 2025), "In german language some birthdays are wrongs." (26 Jul 2026), "Incorrect information on Linda Carver" (31 Jul 2026),</text>
+  <text x="450" y="726" text-anchor="middle" class="t muted" font-size="10.5">"Yvonne's birthday == not in Spring" (3 Sep 2026), "Character bug in endless mode" (5 Oct 2026), "Linda Carver deceased?" (26 Dec 2026),</text>
+  <text x="450" y="742" text-anchor="middle" class="t muted" font-size="10.5">"I have a complaint about a human" (27 Jul 2026), "Possible mistake with a human's information?" (27 Jul 2026), "Teacher driver note oversight" (23 Jul 2026), "[Bug] inaccurate information for a driver with a report card" (19 Dec 2026).</text>
+  <text x="450" y="762" text-anchor="middle" class="t muted" font-size="10.5">Tags: [Official] / [Community] / [Unconfirmed] · Player reports are not developer statements · shiftatmidnightwiki</text>
+</svg>
