@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee Remastered FAQ: Release, Platforms, Online"
-description: "Straight answers on release date, price, platforms, online play, roster size, unlock order, remaster changes and the demo for the 2026 kaiju brawler."
+title: "Godzilla Melee FAQ: Release, Platforms, Tournament Mode"
+description: "FAQ for Godzilla Melee Remastered: release, platforms, Tournament Mode, crossplay, split screen, roster size and unlock order, plus patch changes."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-28"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered faq"

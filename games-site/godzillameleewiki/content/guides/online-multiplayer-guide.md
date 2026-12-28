@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee Remastered Online Multiplayer & Crossplay"
-description: "How online play works in Godzilla Melee Remastered: crossplay status, peer-to-peer lag and host advantage, friend invites, matchmaking, rage quits and reports."
+title: "Godzilla Melee Remastered Online Multiplayer & Split Screen"
+description: "Online play in Godzilla Melee Remastered: crossplay status, split screen, peer-to-peer lag, host advantage, friend invites, matchmaking and reports."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-16"
+updated: "2026-12-28"
 date: "2026-12-16"
 keywords:
   - "godzilla destroy all monsters melee remastered online multiplayer"

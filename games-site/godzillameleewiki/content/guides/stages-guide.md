@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee Remastered Stages: All 8 Maps Ranked by Use"
-description: "All eight destructible stages, day and night variants, weather, and which map suits beams, grabs, flyers and party play in the 2026 remaster."
+title: "Godzilla Melee Remastered: Two Largest Cities & All Maps"
+description: "Two largest cities in Godzilla Melee (Seattle Complete & San Francisco Complete), plus all 8 stage maps, day/night, weather and best map picks."
 category: "Guides"
 version: "1.2"
-updated: "2026-12-16"
+updated: "2026-12-28"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered stages"
