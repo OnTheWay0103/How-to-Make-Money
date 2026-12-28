@@ -1248,5 +1248,15 @@
       "hash": "f74b759af88c",
       "deployedAt": "2026-12-26T00:53:29.841Z"
     }
+  },
+  "freestylefootball2wiki": {
+    "global": {
+      "hash": "054777135ed7",
+      "deployedAt": "2026-12-28T05:58:30.408Z"
+    },
+    "guide": {
+      "hash": "010c9b7af6b3",
+      "deployedAt": "2026-12-28T05:58:30.408Z"
+    }
   }
 }
