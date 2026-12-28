@@ -1,9 +1,9 @@
 ---
-title: "Psycho-Sleuth Release Date, Price, Platforms and Demo"
-description: "Psycho-Sleuth release date, price, platforms and demo: 4 November 2026, $19.99 / ¥65, Windows PC, a free demo, playtime, and the PS5 and Switch status."
+title: "Is Psycho-Sleuth on PS5? Release, Price, Platforms & Demo"
+description: "Is Psycho-Sleuth on PS5? Release date, price, platforms and demo: 4 November 2026, $19.99, Windows PC, a free demo, playtime, and the PS5 and Switch status."
 category: "Platforms & Release"
 version: "1.0"
-updated: "2026-12-05"
+updated: "2026-12-29"
 keywords: ["psycho sleuth release date", "psycho sleuth price", "psycho sleuth demo", "psycho sleuth demo length", "psycho sleuth ps5", "psycho sleuth switch", "psycho sleuth steam", "psycho sleuth game length"]
 related:
   - faq

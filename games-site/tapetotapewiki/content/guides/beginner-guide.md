@@ -1,6 +1,6 @@
 ---
-title: "Tape to Tape Beginner Guide — First Run Tips and Scoring"
-description: "A Tape to Tape 1.0 beginner guide: how a run works, how to score with one-timers, which map stops to pick first, and the mistakes that end runs early."
+title: "Tape to Tape Tips Guide — Controls & One-Timer Scoring"
+description: "Tape to Tape tips for new players: how a run works, controls on Xbox, PlayStation and keyboard, one-timer scoring, and map stops to pick first."
 keywords:
   - "tape to tape beginner tips"
   - "tape to tape tips"
@@ -16,7 +16,7 @@ keywords:
   - "how to score in tape to tape"
 category: "Beginner"
 version: "1.1"
-updated: "2026-12-26"
+updated: "2026-12-29"
 related:
   - squads-guide
   - unlock-guide

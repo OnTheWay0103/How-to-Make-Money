@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Co-op Guide — The 2-Player Campaign"
-description: "How co-op works in Expeditions: Samurai — the series-first 2-player campaign mode, twin captains, shared dialogue checks, competing for decisions and companions, and coordinated combat."
+title: "What Is Cooperative Samurai? Expeditions Co-op Guide"
+description: "What is cooperative samurai in Expeditions: Samurai? The 2-player online campaign mode, twin captains, shared dialogue checks, rival decisions and co-op combat."
 category: "Co-op"
 version: "1.0"
-updated: "2026-08-06"
+updated: "2026-12-29"
 keywords: ["expeditions samurai co-op", "expeditions samurai multiplayer", "expeditions samurai 2 player", "expeditions samurai co-op guide", "expeditions samurai drop in drop out"]
 related:
   - stealth-guide

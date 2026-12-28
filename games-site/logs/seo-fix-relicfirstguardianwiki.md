@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-18
+# SEO 修复清单 — 2026-12-28
 
 站点：relicfirstguardianwiki　模式：本地 + 线上
-ERROR 0 / WARN 84
+ERROR 0 / WARN 80
 
 ## ERROR（必须修）
 
@@ -28,13 +28,9 @@ ERROR 0 / WARN 84
 | P-LEAD-LEN | relicfirstguardianwiki/content/guides/classes-guide.md | 首段 26 词（口径 40–60） |
 | P-DESC-LEN | relicfirstguardianwiki/content/guides/co-op-guide.md | description 170 字符（口径 140–160） |
 | P-WORDS | relicfirstguardianwiki/content/guides/co-op-guide.md | 1063 词，低于项目口径 1200 |
-| P-DESC-LEN | relicfirstguardianwiki/content/guides/combat-guide.md | description 222 字符（口径 140–160） |
-| P-DESC-LEN | relicfirstguardianwiki/content/guides/controls-settings-guide.md | description 233 字符（口径 140–160） |
 | P-DESC-LEN | relicfirstguardianwiki/content/guides/difficulty-guide.md | description 200 字符（口径 140–160） |
 | P-WORDS | relicfirstguardianwiki/content/guides/difficulty-guide.md | 777 词，低于项目口径 1200 |
 | P-LEAD-LEN | relicfirstguardianwiki/content/guides/difficulty-guide.md | 首段 22 词（口径 40–60） |
-| P-TITLE-LEN | relicfirstguardianwiki/content/guides/editions-preorder-guide.md | title 62 字符（口径 40–60） |
-| P-DESC-LEN | relicfirstguardianwiki/content/guides/editions-preorder-guide.md | description 168 字符（口径 140–160） |
 | P-WORDS | relicfirstguardianwiki/content/guides/editions-preorder-guide.md | 409 词，低于项目口径 1200 |
 | P-LEAD-LEN | relicfirstguardianwiki/content/guides/editions-preorder-guide.md | 首段 26 词（口径 40–60） |
 | P-TITLE-LEN | relicfirstguardianwiki/content/guides/endings-guide.md | title 61 字符（口径 40–60） |

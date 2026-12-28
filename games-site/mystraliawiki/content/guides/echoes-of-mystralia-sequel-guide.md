@@ -1,9 +1,9 @@
 ---
-title: 'Echoes of Mystralia vs Mages of Mystralia — What\'s New in the Sequel'
-description: 'Is Echoes of Mystralia a sequel to Mages of Mystralia? Yes — here\'s how the 2026 spellcrafting roguelite compares to the 2017 original, what carries over, and what changes.'
+title: 'Mages of Mystralia 2: Echoes of Mystralia Sequel Explained'
+description: 'Is Mages of Mystralia 2 out? Echoes of Mystralia is the sequel to Mages of Mystralia (2017) — how the roguelite compares, what carries over and what changes.'
 category: 'Game Info'
 version: 'Early Access'
-updated: '2026-08-11'
+updated: '2026-12-29'
 keywords: ['echoes of mystralia sequel', 'is echoes of mystralia a sequel', 'echoes of mystralia vs mages of mystralia', 'mages of mystralia 2', 'echoes of mystralia story', 'echoes of mystralia mazarim']
 related:
   - beginner-guide

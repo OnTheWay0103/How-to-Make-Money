@@ -1,9 +1,9 @@
 ---
 title: "Lunarium Lune Guide — Starfarer Abilities & Support Tactics"
-description: "How Lune works in Lunarium: her light arrows, Nihilus orb destruction, interrupts, healing, skill tree, and how to use your AI companion effectively in combat."
+description: "How Lune works in Lunarium: her light arrows, Nihilus orb destruction, interrupts, healing, skill tree, and how to use your AI companion in combat."
 category: "Characters"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-12-29"
 keywords:
   - Lunarium Lune guide
   - Lunarium Starfarer

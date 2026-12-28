@@ -1,9 +1,9 @@
 ---
-title: "Combat Guide — Mechanics, Parry & Stamina Deep Dive"
-description: "Complete combat mechanics guide for The Relic: First Guardian. The confirmed stamina-for-defense economy, cooldown skills, parry chains, unblockable tells, parry timing practice, and honest notes on unconfirmed frame data."
+title: "How to Start The Relic: First Guardian — Parry & Combat"
+description: "How to start The Relic: First Guardian: the combat rules (attacks cost no stamina), parry system, dodge timing, skill cooldowns and a beginner checklist."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-29"
 keywords: ["relic first guardian combat guide", "relic first guardian parry", "relic first guardian parry timing", "relic first guardian how to parry", "relic first guardian stamina", "relic first guardian combat mechanics", "relic first guardian dodge"]
 related:
   - boss-strategies

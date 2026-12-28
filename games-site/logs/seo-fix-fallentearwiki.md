@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-21
+# SEO 修复清单 — 2026-12-28
 
 站点：fallentearwiki　模式：本地 + 线上
-ERROR 0 / WARN 78
+ERROR 0 / WARN 76
 
 ## ERROR（必须修）
 
@@ -47,8 +47,6 @@ ERROR 0 / WARN 78
 | P-DESC-LEN | fallentearwiki/content/guides/fated-bonds-guide.md | description 186 字符（口径 140–160） |
 | P-WORDS | fallentearwiki/content/guides/fated-bonds-guide.md | 863 词，低于项目口径 1200 |
 | P-INTERNAL | fallentearwiki/content/guides/fated-bonds-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-TITLE-LEN | fallentearwiki/content/guides/game-length-guide.md | title 64 字符（口径 40–60） |
-| P-DESC-LEN | fallentearwiki/content/guides/game-length-guide.md | description 172 字符（口径 140–160） |
 | P-WORDS | fallentearwiki/content/guides/game-length-guide.md | 750 词，低于项目口径 1200 |
 | P-LEAD-LEN | fallentearwiki/content/guides/game-length-guide.md | 首段 11 词（口径 40–60） |
 | P-INTERNAL | fallentearwiki/content/guides/game-length-guide.md | 站内攻略链接 0 条（建议 ≥3） |

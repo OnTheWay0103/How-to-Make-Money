@@ -1,9 +1,9 @@
 ---
-title: "Controls, Settings & Performance Guide — PC & PS5 Setup"
-description: "Controls, settings and performance guide for The Relic: First Guardian. Official PC system requirements (as listed on the Steam store page), PS5 notes, launch-state performance, and honest settings advice for stutter and frame drops."
+title: "The Relic: First Guardian System Requirements & PS5"
+description: "The Relic: First Guardian system requirements: official PC minimum and recommended specs from the Steam store, launch-state performance, PS5 notes and fixes."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-29"
 keywords: ["relic first guardian controls", "relic first guardian settings", "relic first guardian keybinds", "relic first guardian PS5 controls", "relic first guardian PC controls", "relic first guardian best settings", "relic first guardian pc performance", "relic first guardian steam", "relic first guardian fps", "relic first guardian system requirements", "relic first guardian stutter fix", "relic first guardian pc issues"]
 related:
   - beginner-guide

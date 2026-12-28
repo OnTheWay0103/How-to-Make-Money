@@ -1,9 +1,9 @@
 ---
-title: "Lunarium Beginner Guide — Getting Started"
-description: "Complete beginner guide for Lunarium. What the game is, controls, parry and dodge basics, the first hour in Firleaves, Lune's support, and tips for new players."
+title: "Lunarium Beginner Guide — Getting Started in Lunarium"
+description: "Complete beginner guide for Lunarium: what the game is, controls, parry and dodge basics, the first hour in Firleaves, Lune's support, and tips for new players."
 category: "Beginner"
 version: "1.0"
-updated: "2026-08-01"
+updated: "2026-12-29"
 keywords:
   - Lunarium beginner guide
   - Lunarium getting started

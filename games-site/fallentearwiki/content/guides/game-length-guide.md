@@ -1,9 +1,9 @@
 ---
-title: "Fallen Tear Game Length — How Long to Beat, 100% Completion & EA"
-description: "How long is Fallen Tear: The Ascension? The confirmed numbers — 35-40 hours for the main story, 80+ hours for full completion at 1.0, and the 15-20 hour Early Access slice."
+title: "Fallen Tear: The Ascension How Long to Beat — Length Guide"
+description: "How long is Fallen Tear: The Ascension? The confirmed numbers — 35-40 hours for the main story, 80+ hours for 100% completion, and 15-20 hours in Early Access."
 category: "Info"
 version: "1.0"
-updated: "2026-08-31"
+updated: "2026-12-29"
 keywords:
   - fallen tear game length
   - fallen tear how long to beat

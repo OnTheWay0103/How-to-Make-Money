@@ -1,1482 +1,1122 @@
 {
-  "date": "2026-12-29",
-  "round": "queue 2026-12-29 03:12 生成（GSC 窗口 2026-11-30 → 2026-12-27，generatedAt 2026-12-28T19:12:42.884Z）— 本轮（约 03:15）执行；18 个 weak-page rewrite-title 全部处理，129 条 add-section/new-page 全部评估",
-  "queue": "logs/maintenance/2026-12-29/queue.json",
-  "generatedAt": "2026-12-28T19:12:42.884Z",
-  "total": 147,
-  "processedRows": 18,
-  "processed": [
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad multiplayer",
-      "score": 2740,
-      "impressions": 3360,
-      "action": "rewrite-title",
-      "target": "multiplayer-coop-guide",
-      "reason": "rewrite-title：title 改为 \"Echoes of Aincrad Multiplayer Explained — Is There Co-op?\"；description 改为 157 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "cyberpunk restaurant game",
-      "score": 2248,
-      "impressions": 3487,
-      "action": "rewrite-title",
-      "target": "beginner-guide",
-      "reason": "rewrite-title：title 改为 \"Nivalis Nights Beginner Guide: Cyberpunk Restaurant Game\"；description 改为 159 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight",
-      "score": 1451,
-      "impressions": 1688,
-      "action": "rewrite-title",
-      "target": "faq-content",
-      "reason": "rewrite-title：title 改为 \"Shift At Midnight FAQ: Price, Co-op, Endings & More\"；description 改为 156 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "royal hammer waterpark simulator",
-      "score": 1227,
-      "impressions": 2254,
-      "action": "rewrite-title",
-      "target": "repair-breakdown-golden-hammer-guide",
-      "reason": "rewrite-title：title 改为 \"Waterpark Simulator Royal Hammer & Repair Breakdown Guide\"；description 改为 154 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "is shift at midnight 4 players",
-      "score": 1193,
-      "impressions": 1193,
-      "action": "rewrite-title",
-      "target": "multiplayer-faq-guide",
-      "reason": "rewrite-title：title 改为 \"Is Shift At Midnight 4 Players? Max Players & Co-op FAQ\"；description 改为 159 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "waterpark simulator multiplayer",
-      "score": 925,
-      "impressions": 1496,
-      "action": "rewrite-title",
-      "target": "co-op-multiplayer-guide",
-      "reason": "rewrite-title：title 改为 \"Waterpark Simulator Multiplayer Guide: 4-Player Co-op\"；description 改为 156 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "is void breaker multiplayer",
-      "score": 677,
-      "impressions": 677,
-      "action": "rewrite-title",
-      "target": "faq",
-      "reason": "rewrite-title：title 改为 \"Is VOID/BREAKER Multiplayer? FAQ: Platforms, Price, Demo\"；description 改为 149 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "dragonswordwiki",
-      "query": "dragonsword awakening system requirements",
-      "score": 605,
-      "impressions": 692,
-      "action": "rewrite-title",
-      "target": "system-requirements",
-      "reason": "rewrite-title：title 改为 \"DragonSword: Awakening System Requirements for PC\"；description 改为 156 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights rotten food",
-      "score": 481,
-      "impressions": 867,
-      "action": "rewrite-title",
-      "target": "cooking-recipes-rotten-food-guide",
-      "reason": "rewrite-title：title 改为 \"Nivalis Nights Rotten Food: Cooking Recipes & Storage\"；description 改为 159 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights character creation",
-      "score": 405,
-      "impressions": 534,
-      "action": "rewrite-title",
-      "target": "character-customization-guide",
-      "reason": "rewrite-title：title 改为 \"Nivalis Nights Character Creation: Is There a Creator?\"；description 改为 153 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight stuck stocking shelf",
-      "score": 330,
-      "impressions": 330,
-      "action": "rewrite-title",
-      "target": "customer-stuck-duplicate-guide",
-      "reason": "rewrite-title：title 改为 \"Shift At Midnight Stuck Stocking Shelf & Customer Fixes\"；description 改为 155 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town switch between vehicles",
-      "score": 317,
-      "impressions": 498,
-      "action": "rewrite-title",
-      "target": "controls-guide",
-      "reason": "rewrite-title：title 改为 \"Dirt Town Controls: Switch Between Vehicles & Keybinds\"；description 改为 150 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "blinddescentwiki",
-      "query": "blind descent steam deck",
-      "score": 242,
-      "impressions": 270,
-      "action": "rewrite-title",
-      "target": "blind-descent-platforms-system-requirements",
-      "reason": "rewrite-title：title 改为 \"Blind Descent Steam Deck, Platforms & System Specs\"；description 改为 155 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "witchspire servers",
-      "score": 179,
-      "impressions": 179,
-      "action": "rewrite-title",
-      "target": "coop-troubleshooting-guide",
-      "reason": "rewrite-title：title 改为 \"Witchspire Servers & Co-op Fixes: Can't Join, Empty Chests\"；description 改为 159 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "dragonswordwiki",
-      "query": "dragon sword awakening wiki",
-      "score": 141,
-      "impressions": 141,
-      "action": "rewrite-title",
-      "target": "faq",
-      "reason": "rewrite-title：title 改为 \"DragonSword: Awakening Wiki — FAQ, Heroes & Combat\"；description 改为 156 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight forest",
-      "score": 113,
-      "impressions": 113,
-      "action": "rewrite-title",
-      "target": "outdoor-tasks-forest-guide",
-      "reason": "rewrite-title：title 改为 \"Shift At Midnight Forest: Outdoor Tasks & Meat Run Guide\"；description 改为 152 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "last shift at midnight",
-      "score": 112,
-      "impressions": 112,
-      "action": "rewrite-title",
-      "target": "final-chase-too-hard-guide",
-      "reason": "rewrite-title：title 改为 \"Shift At Midnight Last Shift: Why the Final Chase Is Hard\"；description 改为 158 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    },
-    {
-      "site": "footballlifesimulatorwiki",
-      "query": "football life simulator guide",
-      "score": 102,
-      "impressions": 133,
-      "action": "rewrite-title",
-      "target": "match-guide",
-      "reason": "rewrite-title：title 改为 \"Football Life Simulator Guide: Matches, Scenarios & Scoring\"；description 改为 155 字符；updated 2026-12-29；正文未改（正文已有对应内容）。已部署（deploy-wiki-site.sh），线上 title/H1=1/sitemap 200 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
-      "kind": "已处理"
-    }
-  ],
-  "skipped": [
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town dedicated server",
-      "score": 158,
-      "impressions": 187,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：faq 有「Does Dirt Town Have Dedicated Servers?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad max level",
-      "score": 145,
-      "impressions": 167,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Max Level in Echoes of Aincrad — What Is Actually Confirmed」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town max players",
-      "score": 93,
-      "impressions": 76,
-      "action": "add-section",
-      "target": "multiplayer-guide",
-      "reason": "已覆盖：multiplayer-guide 有「How Many Players Can Join?」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echos of aincrad mods",
-      "score": 91,
-      "impressions": 52,
-      "action": "new-page",
-      "target": "",
-      "reason": "已覆盖：pc-mods-guide 专页（Echoes of Aincrad PC Mods Guide — Nexus, UE4SS and Best Mods，含 FAQ）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "will echoes of aincrad have multiplayer",
-      "score": 78,
-      "impressions": 64,
-      "action": "add-section",
-      "target": "pvp-duel-guide",
-      "reason": "已覆盖：pvp-duel-guide「The Straight Facts」表明确写 Is there co-op? No — single-player only；另 multiplayer-coop-guide 全页专述",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "toby finch shift at midnight",
-      "score": 62,
-      "impressions": 53,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town first mission",
-      "score": 61,
-      "impressions": 50,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「What Dirt Town Is」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "can you dual wield in echoes of aincrad",
-      "score": 60,
-      "impressions": 68,
-      "action": "add-section",
-      "target": "builds-guide",
-      "reason": "已覆盖：builds-guide 有「Can you dual wield in Echoes of Aincrad?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "voidbreaker mods",
-      "score": 52,
-      "impressions": 41,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Mods: In-Game Modules vs Community Mods」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "who made dirt town",
-      "score": 50,
-      "impressions": 29,
-      "action": "new-page",
-      "target": "",
-      "reason": "已覆盖：faq「Who Makes Dirt Town?」H2（Skyturns 开发+发行）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "how to play dirt town with friends",
-      "score": 50,
-      "impressions": null,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：faq「How Do I Play Dirt Town With Friends?」H2 + multiplayer-guide",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "time displacement headaches shift at midnight",
-      "score": 48,
-      "impressions": 41,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker greed test",
-      "score": 47,
-      "impressions": 27,
-      "action": "new-page",
-      "target": "",
-      "reason": "同前（无 ≥2 独立来源）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival knife subnautica",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Subnautica 的 Survival Knife，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survivalist rifle fnv",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Fallout New Vegas 的 Survivalist Rifle，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival instinct bg3",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Baldur's Gate 3 的 Survival Instinct，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival benefit from lic online",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "builds-guide",
-      "reason": "下拉噪声：Skills & Raids 没有 LIC Online / 「survival benefit」技能（站内 skills 页指出 30 技能名单未公开），疑似别游戏词；跳过",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to remove survival tent fallout 76",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Fallout 76 的 Survival Tent，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival tent fallout 76",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Fallout 76 的 Survival Tent，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival of the fittest rocket league",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Rocket League 的 Survival of the Fittest，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival technology medieval dynasty",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Medieval Dynasty 的 Survival Technology，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival suit replica",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：别处游戏的 Survival Suit 查词，非 Skills & Raids（无 GSC 曝光）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "how to get survival certificate",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：现实世界的 survival certificate，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight norbert ending",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "norbert-the-gnome-guide",
-      "reason": "已覆盖：norbert-the-gnome-guide H2「Norbert and the True Ending」+ FAQ「Does shooting him change the ending?」",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town valley map",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide「The Valley Map: Layout, Load-Out and All 8 Contracts」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "how to play dirty town in mobile",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名/噪声：\"dirty town\" 拼写变体，非 Dirt Town；FAQ 已写无移动版；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "how many rooms can be on one breaker",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖/噪声：VOID/BREAKER 无「breaker 房数」概念（breaker 是武器名），正文无此设定",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "how many blood echoes to max level",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "覆盖相近：beginner-guide「Max Level in Echoes of Aincrad」+ progression-guide「Level Cap and Cardinal Rank Cap」说明无官方 cap；下拉词无实量",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad build planner",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "噪声：站内无 build 计算器/规划器工具，无官方/社区工具可引；下拉词无实量",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad build dagger",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：builds-guide「Dagger」「Can you dual wield…」+ beginner-guide「Best Dagger Build」",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad build calculator",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "同 build planner：无来源可写",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "witchspire elements explained",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "all-familiars-guide",
-      "reason": "已覆盖：all-familiars-guide 有「Element Coverage Strategy」H2 + 各元素表；elements-mechanics-guide 另有专页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "witchspire elements list",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "all-familiars-guide",
-      "reason": "已覆盖：all-familiars-guide「Element Coverage Strategy」有元素列表与对应家人",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "witchspire good base locations",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "all-familiars-guide",
-      "reason": "已覆盖：hearth-upgrade-guide 有「Base Location Suggestions」H2 + Base Location Decision Matrix 表",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "grainrotwiki",
-      "query": "how to fix wood that is rotting",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名噪声：现实木腐处理（中招 Grain Rot 字面），非 Grain Rot 游戏；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "grainrotwiki",
-      "query": "how does grain affect putting",
-      "score": 45,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名噪声：高尔夫「grain」与推杆（与 Grain Rot 游戏无关）；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "footballlifesimulatorwiki",
-      "query": "how to play football life 27",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "match-guide",
-      "reason": "已覆盖：match-guide 为玩法总览（The Format / What You Actually Control）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "footballlifesimulatorwiki",
-      "query": "why are the games not working",
-      "score": 45,
-      "impressions": null,
-      "action": "add-section",
-      "target": "match-guide",
-      "reason": "已覆盖：match-guide 「Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight deer man",
-      "score": 44,
-      "impressions": 34,
-      "action": "add-section",
-      "target": "antler-men-forest-folk-guide",
-      "reason": "已覆盖：antler-men-forest-folk-guide（H2「What the Antler Men and Forest Folk Are」「Where You Encounter Them」），keyword 里已有 deer man",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "frank park shift at midnight",
-      "score": 44,
-      "impressions": 36,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "troy howes shift at midnight",
-      "score": 43,
-      "impressions": 35,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town sand beach",
-      "score": 43,
-      "impressions": 48,
-      "action": "add-section",
-      "target": "money-guide",
-      "reason": "已覆盖：money-guide 有「The Valley: \"Sand beach\" Pays 21,600」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "cyberpunk noodle shop game",
-      "score": 42,
-      "impressions": 35,
-      "action": "add-section",
-      "target": "cyberpunk-cafe-restaurant-games",
-      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 专页（What Counts as a Cyberpunk Cafe or Restaurant Game?）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "will echoes of aincrad be multiplayer",
-      "score": 42,
-      "impressions": 35,
-      "action": "add-section",
-      "target": "multiplayer-coop-guide",
-      "reason": "已覆盖：multiplayer-coop-guide H2「The Straight Facts」（No — single-player only）+ FAQ",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "jin seo shift at midnight",
-      "score": 41,
-      "impressions": 33,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "raid rush skills list",
-      "score": 40,
-      "impressions": null,
-      "action": "add-section",
-      "target": "tier-list",
-      "reason": "下拉词无实量；站内 tier-list/builds-guide 已有 Debuff Rush 等编队分级，无单独「raid rush」技能表可写",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "skillsandraidswiki",
-      "query": "best raid skills palworld",
-      "score": 40,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Palworld 的 raid，非 Skills & Raids",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dragonswordwiki",
-      "query": "dragonsword awakening teams tier list",
-      "score": 40,
-      "impressions": null,
-      "action": "add-section",
-      "target": "tier-list",
-      "reason": "已覆盖：tier-list 有「DragonSword: Awakening Hero Tier List (August 2026)」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "chaos water park coupon code",
-      "score": 40,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名/噪声：Chaos Water Park 优惠码，非 Waterpark Simulator 内容；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad level cap",
-      "score": 40,
-      "impressions": 45,
-      "action": "add-section",
-      "target": "progression-guide",
-      "reason": "已覆盖：progression-guide 有「Level Cap and Cardinal Rank Cap」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "character creation list",
-      "score": 40,
-      "impressions": null,
-      "action": "add-section",
-      "target": "character-creation-guide",
-      "reason": "已覆盖：character-creation-guide 有「Character Creation Overview」及 six Coven classes",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "blinddescentwiki",
-      "query": "blind or partially blind pedestrians can be identified by",
-      "score": 40,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名噪声：交通/无障碍法规条款，非 Blind Descent 游戏；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "blinddescentwiki",
-      "query": "can you play descenders cross platform",
-      "score": 40,
-      "impressions": null,
-      "action": "new-page",
-      "target": "",
-      "reason": "撞名：Descenders 是另一款游戏（非 Blind Descent）；无 GSC 曝光",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "footballlifesimulatorwiki",
-      "query": "that's not how the game works",
-      "score": 40,
-      "impressions": null,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide「What Kind of Game This Actually Is」+ 结构说明",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "waterpark simulator coop",
-      "score": 39,
-      "impressions": 31,
-      "action": "add-section",
-      "target": "chlorine-dirty-pool-water-guide",
-      "reason": "已覆盖：co-op-multiplayer-guide 专页（1.0 四人 co-op）；氯池页只是队列启发式的错误落点",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight oswald snoot",
-      "score": 37,
-      "impressions": 29,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有 Oswald Snoot 行 + 争议段",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "is echoes of aincrad going to be multiplayer",
-      "score": 37,
-      "impressions": 30,
-      "action": "add-section",
-      "target": "update-patch-notes",
-      "reason": "已覆盖：update-patch-notes 与 multiplayer-coop-guide 均明确无多人；multiplayer 状态页为专页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town moraine",
-      "score": 36,
-      "impressions": 28,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「What Dirt Town Is」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "net pongsak",
-      "score": 35,
-      "impressions": 40,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Who Is Net Pongsak?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "youssef morad shift at midnight",
-      "score": 35,
-      "impressions": 30,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker scream trigger",
-      "score": 35,
-      "impressions": 38,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Scream Trigger (SCREAM_TRIGGER.MIC): How the Mic Fire Mode Works」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights how to take photo",
-      "score": 35,
-      "impressions": 27,
-      "action": "add-section",
-      "target": "chess-tournament-guide",
-      "reason": "已覆盖：photo-mode-snapshot-quest-guide 专页（Photo Mode: How to Open It & Finish Snapshot）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights honeycomb",
-      "score": 34,
-      "impressions": 38,
-      "action": "add-section",
-      "target": "no-customers-venue-empty-guide",
-      "reason": "已覆盖：no-customers-venue-empty-guide「Honeycomb (Hive Mall): Why the Nightclub Is Empty」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad multijoueur",
-      "score": 34,
-      "impressions": 20,
-      "action": "new-page",
-      "target": "",
-      "reason": "已覆盖：multiplayer-coop-guide / pvp-duel-guide（法语等同样在答案页）；站内已明确 single-player only",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight troy howes",
-      "score": 33,
-      "impressions": 27,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "is voidbreaker multiplayer",
-      "score": 33,
-      "impressions": 26,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：faq 有「Is VOID/BREAKER multiplayer?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "oswald snoot",
-      "score": 32,
-      "impressions": 25,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有 Oswald Snoot 行 + 「Conflicts and Blanks」H2 争议段",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker greed test room",
-      "score": 31,
-      "impressions": 18,
-      "action": "new-page",
-      "target": "",
-      "reason": "同 greed test：仅 1 条 Steam 论坛提及，无官方/社区文章可证，无 ≥2 独立来源，不编页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "trey banks shift at midnight",
-      "score": 30,
-      "impressions": 24,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "witchspirewiki",
-      "query": "site:vercel.app (intitle:base builders or inurl:base builders)",
-      "score": 30,
-      "impressions": 17,
-      "action": "new-page",
-      "target": "",
-      "reason": "噪声：GSC 里的 site: 搜索运算符查询，不是真实搜索需求",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town jump the gap",
-      "score": 28,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "demo-walkthrough-guide",
-      "reason": "已覆盖：demo-walkthrough-guide 有「Step 3: Clear the River Jump」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town split screen",
-      "score": 28,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "multiplayer-guide",
-      "reason": "已覆盖：multiplayer-guide 有「The Three-Job Split」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker trophy guide",
-      "score": 28,
-      "impressions": 32,
-      "action": "add-section",
-      "target": "achievements-guide",
-      "reason": "已覆盖：achievements-guide 有「VOID/BREAKER Trophy Guide: PS5 and Xbox」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "voidbreaker tips",
-      "score": 28,
-      "impressions": 22,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Tips and Tricks: Ten Habits That Survive 1.0」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight dave buster",
-      "score": 27,
-      "impressions": 22,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight gnome guy",
-      "score": 27,
-      "impressions": 15,
-      "action": "new-page",
-      "target": "",
-      "reason": "已覆盖：norbert-the-gnome-guide 专页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad dual wield daggers",
-      "score": 27,
-      "impressions": 30,
-      "action": "add-section",
-      "target": "builds-guide",
-      "reason": "已覆盖：builds-guide 有「Can you dual wield in Echoes of Aincrad?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "andal khan shift at midnight",
-      "score": 26,
-      "impressions": 22,
-      "action": "add-section",
-      "target": "advanced-tactics",
-      "reason": "已覆盖：advanced-tactics 有「How to Stop Thieves in Shift At Midnight」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "oswald snoot shift at midnight",
-      "score": 25,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有 Oswald Snoot 行 + 争议段",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights hltb",
-      "score": 25,
-      "impressions": 15,
-      "action": "new-page",
-      "target": "",
-      "reason": "已覆盖：how-long-to-beat-guide 专页（title「How Long to Beat Nivalis Nights」）；队列 new-page 判定是启发式误判",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "anita varma shift at midnight",
-      "score": 24,
-      "impressions": 29,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Who Is Anita Varma?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "aria romero shift at midnight",
-      "score": 24,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Which Fakes Appear on Which Shift」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight aria romero",
-      "score": 24,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Which Fakes Appear on Which Shift」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight toby finch",
-      "score": 24,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "why does the detective attack you in shift at midnight",
-      "score": 24,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：private-investigator-guide H3「Why does he attack you?」（Steam 玩家原话「Why does the PI go crazy and attack you」）；beginner-guide 亦提及",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town the gap",
-      "score": 24,
-      "impressions": 19,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「What Dirt Town Is」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight dia nuur",
-      "score": 23,
-      "impressions": 18,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight frank park",
-      "score": 23,
-      "impressions": 19,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town player limit",
-      "score": 23,
-      "impressions": 19,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：multiplayer-guide「How Many Players Can Join?」+ FAQ 多处写 4 人上限",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight trey banks",
-      "score": 22,
-      "impressions": 18,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town more than 4 players",
-      "score": 22,
-      "impressions": 25,
-      "action": "add-section",
-      "target": "multiplayer-guide",
-      "reason": "已覆盖：multiplayer-guide 有「Can More Than Four Players Join?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights manager not restocking",
-      "score": 22,
-      "impressions": 18,
-      "action": "add-section",
-      "target": "best-business-guide",
-      "reason": "已覆盖：best-business-guide「The Manager System — Your Automation Stack」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad dagger build",
-      "score": 22,
-      "impressions": 25,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Max Level in Echoes of Aincrad — What Is Actually Confirmed」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "echoes of aincrad fastest way to level up",
-      "score": 22,
-      "impressions": 25,
-      "action": "add-section",
-      "target": "leveling-guide",
-      "reason": "已覆盖：leveling-guide 有「The Fastest Way to Level Up」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "does shift at midnight have controller support",
-      "score": 21,
-      "impressions": 24,
-      "action": "add-section",
-      "target": "accessibility-options-guide",
-      "reason": "已覆盖：accessibility-options-guide 有「Does Shift At Midnight have an accessibility menu?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dragonswordwiki",
-      "query": "dragonsword awakening ryze build",
-      "score": 21,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "system-requirements",
-      "reason": "无源：DragonSword 已知英雄名单里没有 Ryze（hero-builds-guide「Builds to Avoid (Unconfirmed Claims)」专门警告这类未确认英雄 build）；无 ≥2 来源，不编",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights how to take a photo",
-      "score": 21,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "chess-tournament-guide",
-      "reason": "已覆盖：photo-mode-snapshot-quest-guide 专页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "what happens if you drink norberts lemonade in shift at midnight",
-      "score": 20,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "norbert-the-gnome-guide",
-      "reason": "已覆盖：norbert-the-gnome-guide 有 Lemonade stand 行与「The lemonade stand is the one to take seriously…poisons you」段落",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "waterpark simulator research points farm",
-      "score": 20,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "research-tree-guide",
-      "reason": "已覆盖：research-tree-guide 有「How Research Points Work」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "is dirt town split screen",
-      "score": 20,
-      "impressions": 17,
-      "action": "add-section",
-      "target": "multiplayer-guide",
-      "reason": "已覆盖：multiplayer-guide 有「The Three-Job Split」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "how to get chaos fragments in void breaker",
-      "score": 20,
-      "impressions": 24,
-      "action": "add-section",
-      "target": "achievements-guide",
-      "reason": "已覆盖：achievements-guide 有「How to Get Chaos Fragments in VOID/BREAKER」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "scream trigger void breaker",
-      "score": 20,
-      "impressions": 21,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Scream Trigger (SCREAM_TRIGGER.MIC): How the Mic Fire Mode Works」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights take photo",
-      "score": 20,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "chess-tournament-guide",
-      "reason": "已覆盖：photo-mode-snapshot-quest-guide 专页",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights stealing",
-      "score": 20,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "security-level-guide",
-      "reason": "已覆盖：security-level-guide 标题即「Lower It & Steal Safely」+ 正文 curfew stealing 段",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights wikipedia",
-      "score": 20,
-      "impressions": 15,
-      "action": "new-page",
-      "target": "",
-      "reason": "噪声：用户搜的是 Wikipedia 本身；站内已有 FAQ/信息页，无新页可写；无其余来源",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight detective attack",
-      "score": 19,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "private-investigator-guide",
-      "reason": "已覆盖：private-investigator-guide H3「Why does he attack you?」",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "how many people can play shift at midnight",
-      "score": 19,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "net-database-wrong-info-guide",
-      "reason": "已覆盖：multiplayer-faq-guide H2「How Many Players Can Play Shift At Midnight?」（3 人设计目标 / 6 人 lobby 设定）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "kelechi okafor shift at midnight",
-      "score": 19,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "norbert from shift at midnight",
-      "score": 19,
-      "impressions": 21,
-      "action": "add-section",
-      "target": "enemy-bestiary",
-      "reason": "已覆盖：norbert-the-gnome-guide 专页 + enemy-bestiary 提及",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "can you sell dirt in dirt town",
-      "score": 19,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「What Dirt Town Is」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker tips",
-      "score": 19,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Tips and Tricks: Ten Habits That Survive 1.0」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "ramona delgado shift at midnight",
-      "score": 18,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Which Fakes Appear on Which Shift」（相关小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight youssef morad",
-      "score": 18,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "new-customers-guide",
-      "reason": "已覆盖：new-customers-guide 有「Shift At Midnight New Customers Guide」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "waterparksimulatorwiki",
-      "query": "how many people can play waterpark simulator",
-      "score": 18,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：faq「Multiplayer」段明确 4 人（Steam/Xbox/PS5 各表）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "shift at midnight net pongsak",
-      "score": 17,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「Who Is Net Pongsak?」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town ironstone",
-      "score": 17,
-      "impressions": 19,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Dirt Town Ironstone and Azurite: Prices and Value」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "max level echoes of aincrad",
-      "score": 17,
-      "impressions": 20,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Max Level in Echoes of Aincrad — What Is Actually Confirmed」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights best second business",
-      "score": 16,
-      "impressions": 23,
-      "action": "add-section",
-      "target": "day-night-cycle-guide",
-      "reason": "已覆盖：day-night-cycle-guide「Best Second Business — Which Venue Fits Your Hours」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights best way to make money",
-      "score": 16,
-      "impressions": 17,
-      "action": "add-section",
-      "target": "faq",
-      "reason": "已覆盖：faq「How do I make money fast?」+ best-business-guide 全站",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights retirement party",
-      "score": 16,
-      "impressions": 21,
-      "action": "add-section",
-      "target": "quest-marker-not-showing-guide",
-      "reason": "已覆盖：quest-marker-not-showing-guide「Retirement Party Quest — What to Check」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "dirttownwiki",
-      "query": "dirt town azurite",
-      "score": 15,
-      "impressions": 17,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Dirt Town Ironstone and Azurite: Prices and Value」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker entity rifle",
-      "score": 15,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "achievements-guide",
-      "reason": "已覆盖：achievements-guide「Entity Rifle and the 1.0 Endgame Weapons」H2",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void/breaker corrupted mods",
-      "score": 15,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Corrupted Mods: The Risk-Reward Module Tier」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker chaos fragments",
-      "score": 15,
-      "impressions": 17,
-      "action": "add-section",
-      "target": "achievements-guide",
-      "reason": "已覆盖：achievements-guide 有「How to Get Chaos Fragments in VOID/BREAKER」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "nivalisnightswiki",
-      "query": "nivalis nights buffet",
-      "score": 15,
-      "impressions": 17,
-      "action": "add-section",
-      "target": "cooking-recipes-rotten-food-guide",
-      "reason": "已覆盖：cooking-recipes-rotten-food-guide 有 Kitchen Buffet 存储表（100 normal / 50 refrigerated，Update #2）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "money shift game",
-      "score": 14,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Making Money on Your First Shift」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "voidbreakerwiki",
-      "query": "void breaker tips and tricks",
-      "score": 14,
-      "impressions": 16,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「VOID/BREAKER Tips and Tricks: Ten Habits That Survive 1.0」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "aincradwiki",
-      "query": "max level in echoes of aincrad",
-      "score": 13,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "beginner-guide",
-      "reason": "已覆盖：beginner-guide 有「Max Level in Echoes of Aincrad — What Is Actually Confirmed」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    },
-    {
-      "site": "shiftatmidnightwiki",
-      "query": "night 11 shift at midnight",
-      "score": 12,
-      "impressions": 15,
-      "action": "add-section",
-      "target": "all-doppelgangers-list",
-      "reason": "已覆盖：all-doppelgangers-list 有「2. The name traps (Shift 7 and Shift 11)」（同义小节，覆盖 query 要点）",
-      "kind": "本轮首次评估：跳过"
-    }
-  ]
+ "date": "2026-12-29",
+ "round": "2026-12-29 05:12 生成（GSC 窗口 2026-11-30 → 2026-12-27，generatedAt 2026-12-28T21:12:20.604Z）— 本轮（约 05:15）执行；20 个 weak-page rewrite-title 全部处理，87 条 add-section/new-page 全部评估跳过",
+ "queue": "logs/maintenance/2026-12-29/queue.json",
+ "generatedAt": "2026-12-28T21:12:20.604Z",
+ "total": 107,
+ "processedRows": 20,
+ "processed": [
+  {
+   "site": "godzillameleewiki",
+   "query": "what are the two largest cities in godzilla destroy all monsters melee remastered",
+   "score": 6035,
+   "impressions": 8930,
+   "action": "rewrite-title",
+   "target": "stages-guide",
+   "title": "Two Largest Cities in Godzilla Melee Remastered & All Maps",
+   "description_len": 158,
+   "reason": "rewrite-title：title 改为 'Two Largest Cities in Godzilla Melee Remastered & All Maps'（58 字符）；description 改为 158 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape tips",
+   "score": 3938,
+   "impressions": 6752,
+   "action": "rewrite-title",
+   "target": "beginner-guide",
+   "title": "Tape to Tape Tips Guide — Controls & One-Timer Scoring",
+   "description_len": 143,
+   "reason": "rewrite-title：title 改为 'Tape to Tape Tips Guide — Controls & One-Timer Scoring'（54 字符）；description 改为 143 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered tournament mode",
+   "score": 624,
+   "impressions": 690,
+   "action": "rewrite-title",
+   "target": "faq-content",
+   "title": "Godzilla Melee Remastered Tournament Mode & Release FAQ",
+   "description_len": 159,
+   "reason": "rewrite-title：title 改为 'Godzilla Melee Remastered Tournament Mode & Release FAQ'（55 字符）；description 改为 159 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "booster pack heroes how to get all relics",
+   "score": 431,
+   "impressions": 604,
+   "action": "rewrite-title",
+   "target": "how-to-get-all-relics",
+   "title": "How to Get All Relics in Booster Pack Heroes (All 40 Relics)",
+   "description_len": 151,
+   "reason": "rewrite-title：title 改为 'How to Get All Relics in Booster Pack Heroes (All 40 Relics)'（60 字符）；description 改为 151 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "booster pack heroes ps5",
+   "score": 402,
+   "impressions": 488,
+   "action": "rewrite-title",
+   "target": "faq-guide",
+   "title": "Is Booster Pack Heroes on PS5? Platforms, Price & Length FAQ",
+   "description_len": 160,
+   "reason": "rewrite-title：title 改为 'Is Booster Pack Heroes on PS5? Platforms, Price & Length FAQ'（60 字符）；description 改为 160 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind ships",
+   "score": 382,
+   "impressions": 570,
+   "action": "rewrite-title",
+   "target": "beginner-guide",
+   "title": "Sailwind Ships Guide: Starter Ship & First Upgrade",
+   "description_len": 157,
+   "reason": "rewrite-title：title 改为 'Sailwind Ships Guide: Starter Ship & First Upgrade'（50 字符）；description 改为 157 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind multiplayer",
+   "score": 310,
+   "impressions": 592,
+   "action": "rewrite-title",
+   "target": "mods-coop-guide",
+   "title": "Sailwind Multiplayer Guide: Co-op Mod & BepInEx Setup",
+   "description_len": 150,
+   "reason": "rewrite-title：title 改为 'Sailwind Multiplayer Guide: Co-op Mod & BepInEx Setup'（53 字符）；description 改为 150 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "mystraliawiki",
+   "query": "mages of mystralia 2",
+   "score": 271,
+   "impressions": 419,
+   "action": "rewrite-title",
+   "target": "echoes-of-mystralia-sequel-guide",
+   "title": "Mages of Mystralia 2: Echoes of Mystralia Sequel Explained",
+   "description_len": 157,
+   "reason": "rewrite-title：title 改为 'Mages of Mystralia 2: Echoes of Mystralia Sequel Explained'（58 字符）；description 改为 157 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "the relic first guardian system requirements",
+   "score": 171,
+   "impressions": 308,
+   "action": "rewrite-title",
+   "target": "controls-settings-guide",
+   "title": "The Relic: First Guardian System Requirements & PS5",
+   "description_len": 157,
+   "reason": "rewrite-title：title 改为 'The Relic: First Guardian System Requirements & PS5'（51 字符）；description 改为 157 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium",
+   "score": 170,
+   "impressions": 266,
+   "action": "rewrite-title",
+   "target": "beginner-guide",
+   "title": "Lunarium Beginner Guide — Getting Started in Lunarium",
+   "description_len": 160,
+   "reason": "rewrite-title：title 改为 'Lunarium Beginner Guide — Getting Started in Lunarium'（53 字符）；description 改为 160 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension how long to beat",
+   "score": 149,
+   "impressions": 149,
+   "action": "rewrite-title",
+   "target": "game-length-guide",
+   "title": "Fallen Tear: The Ascension How Long to Beat — Length Guide",
+   "description_len": 159,
+   "reason": "rewrite-title：title 改为 'Fallen Tear: The Ascension How Long to Beat — Length Guide'（58 字符）；description 改为 159 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "psychosleuthwiki",
+   "query": "psycho sleuth ps5",
+   "score": 149,
+   "impressions": 149,
+   "action": "rewrite-title",
+   "target": "platforms-and-release",
+   "title": "Is Psycho-Sleuth on PS5? Release, Price, Platforms & Demo",
+   "description_len": 156,
+   "reason": "rewrite-title：title 改为 'Is Psycho-Sleuth on PS5? Release, Price, Platforms & Demo'（57 字符）；description 改为 156 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "is godzilla destroy all monsters melee remastered cross platform",
+   "score": 133,
+   "impressions": 265,
+   "action": "rewrite-title",
+   "target": "online-multiplayer-guide",
+   "title": "Is Godzilla Melee Remastered Cross Platform? Crossplay FAQ",
+   "description_len": 151,
+   "reason": "rewrite-title：title 改为 'Is Godzilla Melee Remastered Cross Platform? Crossplay FAQ'（58 字符）；description 改为 151 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium",
+   "score": 122,
+   "impressions": 122,
+   "action": "rewrite-title",
+   "target": "lune-guide",
+   "title": "Lunarium Lune Guide — Starfarer Abilities & Support Tactics",
+   "description_len": 147,
+   "reason": "rewrite-title：title 改为 'Lunarium Lune Guide — Starfarer Abilities & Support Tactics'（59 字符）；description 改为 147 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "expeditionssamuraiwiki",
+   "query": "what is cooperative samurai",
+   "score": 113,
+   "impressions": 143,
+   "action": "rewrite-title",
+   "target": "coop-multiplayer-guide",
+   "title": "What Is Cooperative Samurai? Expeditions Co-op Guide",
+   "description_len": 160,
+   "reason": "rewrite-title：title 改为 'What Is Cooperative Samurai? Expeditions Co-op Guide'（52 字符）；description 改为 160 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "the relic: first guardian + dlc",
+   "score": 112,
+   "impressions": 112,
+   "action": "rewrite-title",
+   "target": "editions-preorder-guide",
+   "title": "The Relic: First Guardian DLC & Editions Guide",
+   "description_len": 155,
+   "reason": "rewrite-title：title 改为 'The Relic: First Guardian DLC & Editions Guide'（46 字符）；description 改为 155 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "how to start relic guardian",
+   "score": 111,
+   "impressions": 111,
+   "action": "rewrite-title",
+   "target": "combat-guide",
+   "title": "How to Start The Relic: First Guardian — Parry & Combat",
+   "description_len": 153,
+   "reason": "rewrite-title：title 改为 'How to Start The Relic: First Guardian — Parry & Combat'（55 字符）；description 改为 153 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "expeditionssamuraiwiki",
+   "query": "how to sneak expedition",
+   "score": 110,
+   "impressions": 171,
+   "action": "rewrite-title",
+   "target": "stealth-guide",
+   "title": "How to Sneak in Expeditions: Samurai — Ambush & Stealth",
+   "description_len": 160,
+   "reason": "rewrite-title：title 改为 'How to Sneak in Expeditions: Samurai — Ambush & Stealth'（55 字符）；description 改为 160 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "expeditionssamuraiwiki",
+   "query": "expeditions samurai classes",
+   "score": 99,
+   "impressions": 160,
+   "action": "rewrite-title",
+   "target": "mistakes-to-avoid-guide",
+   "title": "Expeditions: Samurai Classes & Mistakes to Avoid Guide",
+   "description_len": 152,
+   "reason": "rewrite-title：title 改为 'Expeditions: Samurai Classes & Mistakes to Avoid Guide'（54 字符）；description 改为 152 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  },
+  {
+   "site": "expeditionssamuraiwiki",
+   "query": "how to expedite samurai",
+   "score": 81,
+   "impressions": 111,
+   "action": "rewrite-title",
+   "target": "tips-and-tricks",
+   "title": "How to Expedite Samurai Runs in Expeditions: Samurai — Tips",
+   "description_len": 154,
+   "reason": "rewrite-title：title 改为 'How to Expedite Samurai Runs in Expeditions: Samurai — Tips'（59 字符）；description 改为 154 字符；updated 2026-12-29；正文未改（4b：正文已有对应 H2/段落；按 docs/维护任务说明.md rewrite-title 不要求非文字元素）。已部署 deploy-wiki-site.sh，线上 200/H1=1/新 title/sitemap 含 slug 验证；seo-check --live 0 ERROR；ad-slots --live 通过。",
+   "kind": "已处理"
+  }
+ ],
+ "skipped": [
+  {
+   "site": "godzillameleewiki",
+   "query": "two largest cities in godzilla destroy all monsters melee remastered",
+   "score": 229,
+   "impressions": 177,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」+ H3「Beyond the Boundary: What 'Two Largest Cities' Means in the Rumor」；本轮 rewrite-title 已让 title/description 直接命中该词",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered tier list",
+   "score": 222,
+   "impressions": 172,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」+「Quick Answer: Tier List at a Glance」表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered two largest cities",
+   "score": 187,
+   "impressions": 146,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities in Godzilla Melee Remastered?」（Seattle Complete & San Francisco Complete）+ 5 行对照表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape tips and tricks",
+   "score": 148,
+   "impressions": 168,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「Tape to Tape Tips and Tricks」（10 条 tips 表）+ talents-tier-list H2「Tape to Tape Tips and Tricks」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "win melee matches in the two largest cities",
+   "score": 146,
+   "impressions": 113,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H3「Beyond the Boundary」含原句「win Melee matches in the two largest cities to investigate」+ 4 步 setup（Custom Battle/Melee/2 bots/Easy/Tournament off）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "win melee matches in the two largest cities to investigate",
+   "score": 98,
+   "impressions": 76,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H3「Beyond the Boundary」引用了完整 Rumor 原句与 5+5 场计数规则",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee tier list",
+   "score": 65,
+   "impressions": 53,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla damm remastered two largest cities",
+   "score": 63,
+   "impressions": 34,
+   "action": "new-page",
+   "target": "-",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities…」覆盖 DAMM 缩写变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters tier list",
+   "score": 60,
+   "impressions": 48,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered 2 largest cities",
+   "score": 57,
+   "impressions": 44,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities…」已覆盖 2 largest cities 同义变体",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "largest cities in godzilla destroy all monsters",
+   "score": 55,
+   "impressions": 43,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities…」+ 3 种 largest 口径（Rumor / 日本两大城市 / 首发物料）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered characters",
+   "score": 53,
+   "impressions": 45,
+   "action": "add-section",
+   "target": "all-characters-guide",
+   "reason": "已覆盖：all-characters-guide H2「All 12 Kaiju」+「The Four Starters」+「The Eight Unlocks」逐只介绍",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered sightings",
+   "score": 51,
+   "impressions": 40,
+   "action": "add-section",
+   "target": "sightings-guide",
+   "reason": "已覆盖：sightings-guide H2「What Are Sightings in Godzilla Melee Remastered?」「Where Gallery Coins Spawn」「How to Farm Gallery Coins Efficiently」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "how to use rage in godzilla destroy all monsters remastered",
+   "score": 46,
+   "impressions": 37,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「How to Use Rage in Godzilla Melee Remastered」+「Super Knockdown…」（line 116/135）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "what does rage do in godzilla destroy all monsters",
+   "score": 46,
+   "impressions": 39,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「How to Use Rage in Godzilla Melee Remastered」（Rage pickup / punch+fierce 输入 / 各 kaiju 不同大招）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest why should i use scout plane instead of the cheaper star shell",
+   "score": 46,
+   "impressions": 28,
+   "action": "new-page",
+   "target": "-",
+   "reason": "已覆盖：reconnaissance-guide H2「Star Shells — Your Own Eyes at Night」「Recon Planes — Topography and Coverage」+ 来源引用开发者原话 the scout plane does not trigger the counter battery timer",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium game map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "exploration-guide",
+   "reason": "已覆盖：exploration-guide H2「1. The Real Map: Four Regions, One Hub」+ H3「Reading the Lunarium Map」+ H2「Lunarium Interactive Map and the Full Collection Map」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "lunariumwiki",
+   "query": "lunarium interactive map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "exploration-guide",
+   "reason": "已覆盖：exploration-guide H2「Lunarium Interactive Map and the Full Collection Map」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "booster pack heroes best relic setup",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "how-to-get-all-relics",
+   "reason": "已覆盖：best-relic-builds H2「The Builds at a Glance」「The Warrior Build」「The Giant Build」等 6 个 build + relic-tier-list",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "what are the best pokemon booster packs to get",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：Pokémon TCG 卡包，与 Booster Pack Heroes 无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "booster pack heroes how to get more relics",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "best-relic-builds",
+   "reason": "已覆盖：how-to-get-all-relics 整页 H2「Step 1–4」四路 relic 来源 +「How to Farm Relics Efficiently」+ Museum Curator 说明",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to make tape without tape",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "achievements-guide",
+   "reason": "撞名噪声：做胶带/磁带的手工词，与 Tape to Tape 游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to do tape binding",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "撞名噪声：tape binding 手工/运动绑带，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape squad tier list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "talents-tier-list",
+   "reason": "已覆盖：squads-guide H2「What a squad changes」「The four squads named on the official store page」「Squads reported by community guides」+「How to choose your first squad」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "what is the best tape for tape in extensions",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：假发 tape-in extensions，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "how to tape kinesiology tape",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：肌内效贴布，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how to play iron nest early",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「IRON NEST Playtest, Demo and Early Access: How to Play Early」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how to play iron nest playtest",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「IRON NEST Playtest, Demo and Early Access: How to Play Early」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how to dry shell beans",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：晒豆干，与 IRON NEST 无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "how can you preserve a hornet's nest",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：保护黄蜂窝，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "how to start relic guardian wow forever",
+   "score": 45,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：WoW 语境（relic guardian wow forever），无 The Relic 来源 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "vahrins call market map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "puzzles-secrets-guide",
+   "reason": "已覆盖：puzzles-secrets-guide H3「The Vault of Vahrin (Market)」+「Where It Is」+ zones-areas-guide 有 Market 区域",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "vahrinscallwiki",
+   "query": "vahrins call forest edge map",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "skill-book-hunting-guide",
+   "reason": "已覆盖：skill-book-hunting-guide H3「Forest Edge (5 books) — the first big area」+ zones-areas-guide",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind ships list",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ships-guide",
+   "reason": "已覆盖：ships-guide H2「Sailwind Ships List: Every Ship, Price and Rating」+ 三艘 starter + 大型船逐艘 H3",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind map oasis",
+   "score": 45,
+   "impressions": null,
+   "action": "add-section",
+   "target": "sailwind-interactive-map",
+   "reason": "已覆盖：sailwind-interactive-map H2「Sailwind World Map: Regions at a Glance」+「How to Use the Interactive Map for a Voyage」；站内无 oasis 专有说法、无来源 → 不单写",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters best character",
+   "score": 42,
+   "impressions": 33,
+   "action": "add-section",
+   "target": "all-characters-guide",
+   "reason": "已覆盖：all-characters-guide H2「Choosing a Main Without Guessing」+ tier-list-guide S 档（King Ghidorah / Anguirus / Heisei Godzilla）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered tier list maker",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「…Tier List」+ 明确写明 no official tier list maker 并指向 all-characters-guide 的 12 只 kit 说明（line 63）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered character tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「The Ranking」S/A/B/C 表（12 只全列）+ all-characters-guide H2「All 12 Kaiju」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered roster tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide「Quick Answer」12 只 tier 表 + all-characters-guide「The Roster at a Glance」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "tier list godzilla monsters",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered roster list",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：all-characters-guide H2「All 12 Kaiju」+「The Roster at a Glance」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "pokemon booster pack tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：Pokémon TCG，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "pokemon pack tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：Pokémon TCG，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "cassette tape tier list",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "撞名噪声：磁带，与游戏无关 → 跳过",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest heavy turret simulator how to triangulate",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "requisition-upgrade-guide",
+   "reason": "已覆盖：requisition-upgrade-guide H2「How to Triangulate Without Buying Recon」+「How Requisition Credits Work」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest medals explained",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "glossary-guide",
+   "reason": "已覆盖：achievements-medals-guide 整页 medals 体系 + glossary-guide「Kills per shot (KPS)」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "the relic first guardian full walkthrough",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "all-bosses-list",
+   "reason": "已覆盖：all-bosses-list 整页 Boss 顺序 + walkthrough 专页存在",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "relicfirstguardianwiki",
+   "query": "can you glamour relic weapons",
+   "score": 40,
+   "impressions": null,
+   "action": "new-page",
+   "target": "-",
+   "reason": "无 ≥2 独立来源：站内 weapons-guide/upgrade-system 未提 glamour/幻化，Steam 商店与官方公告未提 → 不编页",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension full map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "ea-to-10-version-guide",
+   "reason": "已覆盖：map-regions-guide H2「All 20 Regions on the Community Map」+「Post-Launch Map Changes (1.0.1–1.0.5)」；ea-to-10-version-guide 也有 10→20 区域说明",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension lilac mire walkthrough",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "map-regions-guide",
+   "reason": "已覆盖：map-regions-guide H3「Lilac Mire: Flower Passwords and Bonds」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension purist isle walkthrough",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "map-regions-guide",
+   "reason": "已覆盖：map-regions-guide H2「Purist Isle Walkthrough: How to Reach the Lower Isle and Solve the Riddle」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension trophy guide",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "faq-content",
+   "reason": "已覆盖：faq-content H2「Achievements & Trophies」+ H3「All 61 Achievements by Category」「Patch 1.0.3 Achievement Changes」；无 PS trophy 列表（Windows/Steam only）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear the ascension golem ruins map",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "map-regions-guide",
+   "reason": "已覆盖：map-regions-guide H2「Golem Ruins / Godspire Ruins Walkthrough: Statue Puzzle and Murkmaul Barrier」+ H3「Purist Isle and Golem Ruins: Blockers and Solutions」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear purist isle walkthrough",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "map-regions-guide",
+   "reason": "已覆盖：map-regions-guide H2「Purist Isle Walkthrough…」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear golem ruins walkthrough",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "map-regions-guide",
+   "reason": "已覆盖：map-regions-guide H2「Golem Ruins / Godspire Ruins Walkthrough…」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "fallentearwiki",
+   "query": "fallen tear bonds list",
+   "score": 40,
+   "impressions": null,
+   "action": "add-section",
+   "target": "walkthrough-guide",
+   "reason": "已覆盖：fated-bonds-guide H2「The Confirmed Roster」（21 Fated Bonds 全名单）+「Bond Count Confusion: 21 or 22?」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee two largest cities",
+   "score": 39,
+   "impressions": 30,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities…」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest tutorial",
+   "score": 39,
+   "impressions": 38,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「The Operator's Loop, Step by Step」（6 步）+「The Core Loop: Six Stages, Every Target」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "best character in godzilla destroy all monsters",
+   "score": 37,
+   "impressions": 29,
+   "action": "add-section",
+   "target": "all-characters-guide",
+   "reason": "已覆盖：all-characters-guide H2「Choosing a Main Without Guessing」；tier-list-guide 直接给 S 档答案",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "can you beam clash in godzilla destroy all monsters melee remastered",
+   "score": 36,
+   "impressions": 20,
+   "action": "new-page",
+   "target": "-",
+   "reason": "已覆盖：beginner-guide H2「Energy Discipline Is the Real Skill」+「The Six Verbs」讲光束与能量；站内无 beam clash 说法、无 ≥2 独立来源 → 不编页",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters largest cities",
+   "score": 36,
+   "impressions": 28,
+   "action": "add-section",
+   "target": "stages-guide",
+   "reason": "已覆盖：stages-guide H2「What Are the Two Largest Cities…」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape benchwarmers",
+   "score": 35,
+   "impressions": 40,
+   "action": "add-section",
+   "target": "achievements-guide",
+   "reason": "已覆盖：squads-guide H2「Benchwarmers and roster size」+ achievements-guide H2「Benchwarmer quests and achievements」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "how to grab in godzilla destroy all monsters",
+   "score": 32,
+   "impressions": 25,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H3「How to Grab and Throw in Godzilla Melee Remastered」+「The Six Verbs」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters remastered tier list",
+   "score": 29,
+   "impressions": 23,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "destroy all monsters melee tier list",
+   "score": 28,
+   "impressions": 22,
+   "action": "add-section",
+   "target": "tier-list-guide",
+   "reason": "已覆盖：tier-list-guide H2「Godzilla Melee Remastered Tier List」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla damm two largest cities",
+   "score": 28,
+   "impressions": 15,
+   "action": "new-page",
+   "target": "-",
+   "reason": "已覆盖：同上（stages-guide H2）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "beyond the boundary godzilla destroy all monsters",
+   "score": 27,
+   "impressions": 22,
+   "action": "add-section",
+   "target": "unlock-all-monsters-guide",
+   "reason": "已覆盖：stages-guide H3「Beyond the Boundary…」+ unlock-all-monsters-guide line 79（Beyond the Boundary 条件：Seattle/SF 各 5 场 Melee）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape controls",
+   "score": 27,
+   "impressions": 32,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「Tape to Tape Controls (Xbox, PlayStation and Keyboard)」bindings 表",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind scurvy",
+   "score": 23,
+   "impressions": 26,
+   "action": "add-section",
+   "target": "fishing-cooking-guide",
+   "reason": "已覆盖：fishing-cooking-guide H2「Sailwind Scurvy: Causes, Symptoms and How to Cure It」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters beyond the boundary",
+   "score": 22,
+   "impressions": 18,
+   "action": "add-section",
+   "target": "unlock-all-monsters-guide",
+   "reason": "已覆盖：同上（stages-guide H3 + unlock-all-monsters-guide line 79）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "how to use rage in godzilla destroy all monsters",
+   "score": 22,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「How to Use Rage in Godzilla Melee Remastered」（同词同节）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered sightings guide",
+   "score": 21,
+   "impressions": 17,
+   "action": "add-section",
+   "target": "sightings-guide",
+   "reason": "已覆盖：sightings-guide 整页即 Sightings 指南（7 个 H2）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered super knock down",
+   "score": 21,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "achievements-guide",
+   "reason": "已覆盖：beginner-guide H2「Super Knockdown: What It Is and How to Trigger It」+ achievements-guide「Super Scales and Super Armor」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape benchwarmer boost",
+   "score": 21,
+   "impressions": 23,
+   "action": "add-section",
+   "target": "squads-guide",
+   "reason": "已覆盖：squads-guide H2「Benchwarmer Boost: How Bench Slots Develop Reserves」+ H3「Tape to Tape Bench Bonus…」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "benchwarmer boost tape to tape",
+   "score": 21,
+   "impressions": 22,
+   "action": "add-section",
+   "target": "squads-guide",
+   "reason": "已覆盖：squads-guide H2「Benchwarmer Boost: How Bench Slots Develop Reserves」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "all kaiju in godzilla destroy all monsters melee remastered",
+   "score": 20,
+   "impressions": 17,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：all-characters-guide H2「All 12 Kaiju」（12 只全名单）",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "godzillameleewiki",
+   "query": "godzilla destroy all monsters melee remastered monster list",
+   "score": 20,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：all-characters-guide H2「All 12 Kaiju」+「The Roster at a Glance」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "boosterpackheroeswiki",
+   "query": "booster pack heroes pyramid monster",
+   "score": 19,
+   "impressions": 15,
+   "action": "add-section",
+   "target": "boss-walkthrough-guide",
+   "reason": "已覆盖：boss-walkthrough-guide H3「The pyramid enemy」明确写明无权威来源并标 [Unconfirmed] → 不编内容",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind how to get gold",
+   "score": 18,
+   "impressions": 21,
+   "action": "add-section",
+   "target": "money-trading-guide",
+   "reason": "已覆盖：money-trading-guide H2「How to Get Gold Lions Fast in Sailwind」+「Currency and Gold Lions」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape difficulty",
+   "score": 17,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "beginner-guide",
+   "reason": "已覆盖：beginner-guide H2「Difficulty and the first run」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind smoker",
+   "score": 16,
+   "impressions": 18,
+   "action": "add-section",
+   "target": "fishing-cooking-guide",
+   "reason": "已覆盖：fishing-cooking-guide H2「Sailwind Smoker: How It Works, Capacity and Fuel」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind trade winds",
+   "score": 16,
+   "impressions": 19,
+   "action": "add-section",
+   "target": "money-trading-guide",
+   "reason": "已覆盖：money-trading-guide H2「Sailwind Trade Winds: Which Way the Wind Blows in Each Region」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape bench bonus",
+   "score": 14,
+   "impressions": 15,
+   "action": "add-section",
+   "target": "squads-guide",
+   "reason": "已覆盖：squads-guide H3「Tape to Tape Bench Bonus: What You Get for Sitting a Player Out」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape what does size do",
+   "score": 14,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "squads-guide",
+   "reason": "已覆盖：squads-guide H2「What Does Size Do in Tape to Tape?」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "sailwindwiki",
+   "query": "sailwind pot",
+   "score": 14,
+   "impressions": 16,
+   "action": "add-section",
+   "target": "fishing-cooking-guide",
+   "reason": "已覆盖：fishing-cooking-guide H2「Sailwind Cooking Pot: Soup, Storage and the Spoilage Rule」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "tapetotapewiki",
+   "query": "tape to tape crit chance",
+   "score": 13,
+   "impressions": 15,
+   "action": "add-section",
+   "target": "achievements-guide",
+   "reason": "已覆盖：achievements-guide H2「Tape to Tape Critical Chance: How to Reach 100% for Ricky Kirby」",
+   "kind": "本轮首次评估：跳过"
+  },
+  {
+   "site": "ironnestwiki",
+   "query": "iron nest levels",
+   "score": 13,
+   "impressions": 15,
+   "action": "add-section",
+   "target": "cat-companion-guide",
+   "reason": "已覆盖：cat-companion-guide H2「Which Levels the Cat Can Reach」（Options→Upstairs 三档表）",
+   "kind": "本轮首次评估：跳过"
+  }
+ ]
 }

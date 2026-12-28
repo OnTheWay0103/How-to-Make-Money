@@ -1,9 +1,9 @@
 ---
-title: "Sailwind Beginner Guide: Your First Ship and First Money"
-description: "A Sailwind beginner guide: which starter ship and region to pick, how to sail your first leg, how missions pay, and the mistakes that sink new captains."
+title: "Sailwind Ships Guide: Starter Ship & First Upgrade"
+description: "Sailwind ships for new captains: which starter ship and region to pick, why the Dhow is easiest, Sanbuq as best first upgrade, Brig vs Junk, and first money."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-29"
 date: "2026-12-06"
 keywords:
   - sailwind beginner guide

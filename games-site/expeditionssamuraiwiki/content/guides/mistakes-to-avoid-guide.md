@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Mistakes to Avoid"
-description: "The biggest mistakes to avoid in Expeditions: Samurai Early Access — combat, stealth, resources, companions, progression and Act One/Act Two pitfalls."
+title: "Expeditions: Samurai Classes & Mistakes to Avoid Guide"
+description: "Expeditions: Samurai classes and the mistakes to avoid in Early Access: the four classes, combat, stealth, resource, companion and progression pitfalls."
 category: "Beginner"
 version: "1.1"
-updated: "2026-11-27"
+updated: "2026-12-29"
 keywords: ["expeditions samurai mistakes", "expeditions samurai mistakes to avoid", "expeditions samurai things to know", "expeditions samurai before you play", "expeditions samurai common mistakes", "expeditions samurai beginner mistakes"]
 related:
   - beginner-guide

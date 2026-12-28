@@ -1,9 +1,9 @@
 ---
-title: "Editions & Pre-Order Guide — Bonuses, Platforms & How to Claim"
-description: "What each edition of The Relic: First Guardian includes, how pre-order bonuses work, and how to claim The Night of the Unextinguished Flame bonus pack on PS5 and Steam."
+title: "The Relic: First Guardian DLC & Editions Guide"
+description: "The Relic: First Guardian editions and DLC: what the digital Standard and Forgotten Stories editions include, the pre-order bonus pack and how to claim it."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-11"
+updated: "2026-12-29"
 keywords: ["relic first guardian pre order bonus", "relic first guardian editions", "relic first guardian night of the unextinguished flame", "relic first guardian deluxe", "relic first guardian how to claim bonus", "relic first guardian sanctuary of the forgotten light"]
 related:
   - release-date-platforms

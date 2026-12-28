@@ -1,9 +1,9 @@
 ---
-title: "Booster Pack Heroes FAQ: Price, Platforms & Length"
-description: "Booster Pack Heroes FAQ: release date, price, Steam Deck status, iOS and Android availability, cross-save, review score, and how long the campaign takes."
+title: "Is Booster Pack Heroes on PS5? Platforms, Price & Length FAQ"
+description: "Is Booster Pack Heroes on PS5, Xbox or Switch? No console version confirmed — here is what it runs on, its price, Steam Deck status, cross-save and game length."
 category: "FAQ"
 version: "1.0.35"
-updated: "2026-12-07"
+updated: "2026-12-29"
 keywords: ["booster pack heroes release date", "booster pack heroes price", "booster pack heroes steam deck", "booster pack heroes mobile", "booster pack heroes game length", "booster pack heroes review"]
 related:
   - beginner-guide

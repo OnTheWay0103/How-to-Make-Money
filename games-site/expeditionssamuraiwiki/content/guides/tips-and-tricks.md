@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Tips & Tricks — Advanced Strategies"
-description: "Advanced Expeditions: Samurai tips — stealth ambush set-ups, resource economy, dialogue skill checks, companion loyalty, co-op coordination, and the pro moves that separate captains from legends."
+title: "How to Expedite Samurai Runs in Expeditions: Samurai — Tips"
+description: "How to expedite Expeditions: Samurai runs — advanced tips on stealth ambush set-ups, resource economy, dialogue skill checks, companion loyalty and co-op."
 category: "Advanced"
 version: "1.1"
-updated: "2026-11-28"
+updated: "2026-12-29"
 keywords: ["expeditions samurai tips", "expeditions samurai tricks", "expeditions samurai advanced guide", "expeditions samurai strategies", "expeditions samurai secrets"]
 related:
   - best-builds-guide

@@ -1,9 +1,9 @@
 ---
-title: "How to Get All Relics in Booster Pack Heroes"
-description: "Get all 40 Booster Pack Heroes relics: the four skill-tree purchases, quest relic packs, shop jackpot farming, and how to finish Museum Curator."
+title: "How to Get All Relics in Booster Pack Heroes (All 40 Relics)"
+description: "How to get all 40 Booster Pack Heroes relics: the four skill-tree purchases, quest relic packs, shop jackpot farming, and how to finish Museum Curator."
 category: "Guides"
 version: "1.1"
-updated: "2026-12-26"
+updated: "2026-12-29"
 keywords: ["booster pack heroes how to get all relics", "booster pack heroes how to farm relics", "booster pack heroes unlock all relics", "booster pack heroes discover every relic", "booster pack heroes all relics", "booster pack heroes last relic", "booster pack heroes missing relic", "booster pack heroes 39/39"]
 related:
   - relic-tier-list

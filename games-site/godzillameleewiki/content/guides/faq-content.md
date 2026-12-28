@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee FAQ: Release, Platforms, Tournament Mode"
-description: "FAQ for Godzilla Melee Remastered: release, platforms, Tournament Mode, crossplay, split screen, roster size and unlock order, plus patch changes."
+title: "Godzilla Melee Remastered Tournament Mode & Release FAQ"
+description: "Godzilla Melee Remastered FAQ: what Tournament Mode does (all 12 monsters, research off), release date, platforms, crossplay, roster, unlock order and patches."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-28"
+updated: "2026-12-29"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered faq"

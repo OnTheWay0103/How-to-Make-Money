@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Stealth Guide — Ambushes, Distractions & Silent Takedowns"
-description: "Master the stealth pillar in Expeditions: Samurai — real-time sneaking, splitting your party, positioning ambushes, firecracker distractions, smoke bombs, and surprise attacks that win fights before they start."
+title: "How to Sneak in Expeditions: Samurai — Ambush & Stealth"
+description: "How to sneak in Expeditions: Samurai: real-time sneaking, splitting your party, positioning ambushes, firecracker distractions, smoke bombs and silent takedowns"
 category: "Mechanics"
 version: "1.1"
-updated: "2026-11-28"
+updated: "2026-12-29"
 keywords: ["expeditions samurai stealth", "expeditions samurai stealth guide", "expeditions samurai ambush", "expeditions samurai sneaking", "expeditions samurai takedown"]
 related:
   - combat-guide

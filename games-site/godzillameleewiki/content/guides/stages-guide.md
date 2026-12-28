@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee Remastered: Two Largest Cities & All Maps"
-description: "Two largest cities in Godzilla Melee (Seattle Complete & San Francisco Complete), plus all 8 stage maps, day/night, weather and best map picks."
+title: "Two Largest Cities in Godzilla Melee Remastered & All Maps"
+description: "What are the two largest cities in Godzilla Destroy All Monsters Melee Remastered? Seattle Complete & San Francisco Complete, plus all 8 stage maps and picks."
 category: "Guides"
 version: "1.2"
-updated: "2026-12-28"
+updated: "2026-12-29"
 date: "2026-11-11"
 keywords:
   - "godzilla destroy all monsters melee remastered stages"

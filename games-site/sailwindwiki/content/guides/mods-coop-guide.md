@@ -1,9 +1,9 @@
 ---
-title: "Sailwind Mods and Co-op Guide: Multiplayer, BepInEx, Setup"
-description: "How to play Sailwind co-op: the BepInEx SailwindCoop mod, host and guest setup, LAN and Steam P2P, version matching, and the main mod sources."
+title: "Sailwind Multiplayer Guide: Co-op Mod & BepInEx Setup"
+description: "Sailwind multiplayer is not official — how to play co-op with the BepInEx SailwindCoop mod: host and guest setup, LAN and Steam P2P, version matching."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-06"
+updated: "2026-12-29"
 date: "2026-12-06"
 keywords:
   - sailwind mods
