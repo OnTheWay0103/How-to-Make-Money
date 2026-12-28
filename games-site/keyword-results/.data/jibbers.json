@@ -16,6 +16,21 @@
       "noiseRate": 0.6667,
       "anchorRate": 0.3333,
       "newKeywords": 51
+    },
+    {
+      "at": "2026-12-28T20:20:18.676Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 236,
+      "dedup": 184,
+      "valid": 93,
+      "independent": 88,
+      "variants": 5,
+      "noise": 91,
+      "noiseRate": 0.4946,
+      "anchorRate": 0.5054,
+      "newKeywords": 50
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:define"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "http://jibbers.fun": {
@@ -56,19 +71,18 @@
         "google_suggest:二阶:free"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:fun",
         "google_suggest:后缀:money",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers and jabbers": {
@@ -78,7 +92,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ddo": {
@@ -88,7 +102,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers def": {
@@ -98,11 +112,10 @@
         "google_suggest:二阶:date",
         "google_suggest:二阶:define",
         "google_suggest:二阶:definition",
-        "google_suggest:二阶:fun",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers define": {
@@ -116,24 +129,25 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": "define jibbers"
     },
     "jibbers definition": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:controls",
         "google_suggest:二阶:date",
         "google_suggest:二阶:def",
         "google_suggest:二阶:define",
-        "google_suggest:二阶:fun",
         "google_suggest:二阶:xbox",
         "google_suggest:后缀:money",
         "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers definition slang": {
@@ -145,7 +159,7 @@
         "google_suggest:二阶:definition"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers definition urban dictionary": {
@@ -156,7 +170,7 @@
         "google_suggest:二阶:define"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers discord": {
@@ -166,7 +180,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers discord server": {
@@ -206,7 +220,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game patreon": {
@@ -224,11 +238,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:price",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game ps5": {
@@ -239,7 +252,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game reddit": {
@@ -250,7 +263,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game release date": {
@@ -263,7 +276,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game ski": {
@@ -273,7 +286,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers game xbox": {
@@ -284,7 +297,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers gameplay": {
@@ -294,7 +307,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers how to play": {
@@ -304,7 +317,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers meaning": {
@@ -316,7 +329,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers patron": {
@@ -326,7 +339,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers price": {
@@ -336,7 +349,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ps5": {
@@ -346,7 +359,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers release date": {
@@ -354,11 +367,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski": {
@@ -368,7 +380,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski discord": {
@@ -378,7 +390,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game": {
@@ -389,7 +401,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": "jibbers game ski"
     },
     "jibbers ski game demo": {
@@ -397,42 +409,42 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:ski",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game discord": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:ski"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:ski"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:ps5"
+        "google_suggest:二阶:ski",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game release date": {
@@ -441,42 +453,42 @@
       "sources": [
         "google_suggest:二阶:release",
         "google_suggest:二阶:ski",
-        "google_suggest:后缀:release date",
-        "google_suggest:品牌+game"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:ski",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski game xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:xbox",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:ski",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:ski"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski release date": {
@@ -488,7 +500,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski steam": {
@@ -498,7 +510,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers ski xbox": {
@@ -515,11 +527,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:fun",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers steam deck": {
@@ -529,7 +540,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "jibbers video game": {
@@ -549,7 +560,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "when does jibbers release": {
@@ -559,7 +570,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "when will jibbers release": {
@@ -569,11 +580,520 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "has jibbers released": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "is jibbers ski on xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers controls": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers demo release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers demo steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers discord link": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers free play": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers free steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game mac": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game music": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game snowboard": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to 360": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to equip snowboard": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to get snowboard": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to snowboard": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to spin": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers how to switch to snowboard": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers playtest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:ski",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game controls": {
+      "category": "Settings/Controls",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:controls",
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game how to play": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game soundtrack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers ski game web": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ski"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers snowboard game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:snowboard"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": "jibbers game snowboard"
+    },
+    "jibbers steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam account": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": "jibbers game steam"
+    },
+    "jibbers steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": "jibbers price steam"
+    },
+    "jibbers steam release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "jibbers steam release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "when does jibbers release on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "when is jibbers demo coming out": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-07T13:45:02.018Z"
+  "updatedAt": "2026-12-28T20:20:18.676Z"
 }

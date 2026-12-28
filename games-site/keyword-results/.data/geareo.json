@@ -1,0 +1,254 @@
+{
+  "slug": "geareo",
+  "game": "Geareo",
+  "runs": [
+    {
+      "at": "2026-12-28T20:26:05.495Z",
+      "locale": "en",
+      "requests": 32,
+      "failures": 0,
+      "raw": 211,
+      "dedup": 199,
+      "valid": 22,
+      "independent": 21,
+      "variants": 1,
+      "noise": 177,
+      "noiseRate": 0.8894,
+      "anchorRate": 0.1106,
+      "newKeywords": 22
+    }
+  ],
+  "keywords": {
+    "geareo demo": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo download android": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo download free": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo download pc": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo free demo": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo free download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": "geareo download free"
+    },
+    "geareo game": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game apk": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game free": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game free download": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game mobile": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game price": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game size": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo game steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo mobile": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo release date": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo steam": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo steam engine": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:engine",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo steam key": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "geareo tutorial": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:26:05.495Z"
+}

@@ -15,6 +15,21 @@
       "noiseRate": 0.8772,
       "anchorRate": 0.1228,
       "newKeywords": 7
+    },
+    {
+      "at": "2026-12-28T20:16:33.902Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 117,
+      "dedup": 65,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 58,
+      "noiseRate": 0.8923,
+      "anchorRate": 0.1077,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -22,6 +37,8 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cycle",
+        "google_suggest:二阶:unique",
         "google_suggest:后缀:base building",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best weapons",
@@ -43,13 +60,14 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "dustbloom humblewood": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:unique",
         "google_suggest:后缀:base building",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:best weapons",
@@ -65,13 +83,16 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "dustbloom pokemon": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cycle",
+        "google_suggest:二阶:poe2",
+        "google_suggest:二阶:unique",
         "google_suggest:后缀:base building",
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:boss",
@@ -87,7 +108,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "dustbloom spices": {
@@ -97,7 +118,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "dustbloom studded vest poe 2": {
@@ -114,24 +135,36 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:cycle",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "poe2 dustbloom": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:poe2",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "dustbloom unique": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-10-29T20:35:39.240Z"
+  "updatedAt": "2026-12-28T20:16:33.902Z"
 }

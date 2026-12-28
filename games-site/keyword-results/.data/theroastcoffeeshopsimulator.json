@@ -16,6 +16,21 @@
       "noiseRate": 0.75,
       "anchorRate": 0.25,
       "newKeywords": 17
+    },
+    {
+      "at": "2026-12-28T20:33:28.224Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 162,
+      "dedup": 64,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 49,
+      "noiseRate": 0.7656,
+      "anchorRate": 0.2344,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator download": {
@@ -38,7 +53,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator free download": {
@@ -57,10 +72,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gameplay",
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator mobile": {
@@ -71,7 +87,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator mods": {
@@ -82,7 +98,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator multiplayer": {
@@ -93,7 +109,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator nintendo switch": {
@@ -136,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator prologue": {
@@ -147,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator ps5": {
@@ -158,7 +174,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator release date": {
@@ -171,7 +187,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator steam": {
@@ -182,18 +198,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator steam deck": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "the roast coffee shop simulator xbox": {
@@ -204,11 +221,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "the roast coffee shop simulator switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "the roast coffee shop.simulator game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-06T20:34:32.569Z"
+  "updatedAt": "2026-12-28T20:33:28.224Z"
 }

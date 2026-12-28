@@ -1,0 +1,76 @@
+{
+  "slug": "edenwound",
+  "game": "Edenwound",
+  "runs": [
+    {
+      "at": "2026-12-28T20:24:14.155Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 113,
+      "dedup": 87,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.9425,
+      "anchorRate": 0.0575,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "edenwound angels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "edenwound demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "edenwound game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "edenwound guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "edenwound steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:24:14.155Z"
+}

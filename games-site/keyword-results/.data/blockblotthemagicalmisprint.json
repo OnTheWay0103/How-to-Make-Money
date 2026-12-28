@@ -1,0 +1,25 @@
+{
+  "slug": "blockblotthemagicalmisprint",
+  "game": "Block & Blot: The Magical Misprint",
+  "runs": [
+    {
+      "at": "2026-12-28T20:15:36.371Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 71,
+      "dedup": 26,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 26,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:15:36.371Z"
+}

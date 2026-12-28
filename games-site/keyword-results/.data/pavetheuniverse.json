@@ -1,0 +1,57 @@
+{
+  "slug": "pavetheuniverse",
+  "game": "Pave The Universe",
+  "runs": [
+    {
+      "at": "2026-12-28T20:23:27.428Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 70,
+      "dedup": 55,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 52,
+      "noiseRate": 0.9455,
+      "anchorRate": 0.0545,
+      "newKeywords": 3
+    }
+  ],
+  "keywords": {
+    "pave the universe game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "pave the universe steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "pave the universe steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:23:27.428Z"
+}

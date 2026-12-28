@@ -1,0 +1,451 @@
+{
+  "scannedAt": "2026-12-28T20:33:40.344Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-28",
+      "until": "2027-01-18"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-07-01"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-28"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9367,
+    "pools": {
+      "A": 1558,
+      "B": 40,
+      "C": 1061
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 24
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 4,
+      "C": 6,
+      "ttlDays": 30,
+      "slugs": [
+        "stormforge",
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "hunger",
+        "horseracingmanager",
+        "magickingdom",
+        "digup",
+        "booknook",
+        "howtohunt"
+      ]
+    },
+    "skipped": {
+      "built": 39,
+      "noDate": 1134,
+      "tooFewReviews": 5186,
+      "outOfWindow": 117
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 11,
+      "stale": 9,
+      "skipped": 18
+    },
+    "historical": 1,
+    "gate1Pass": 3,
+    "buildable": 3,
+    "serp": {
+      "applied": 2,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "dragonquestmonstersthewitheredworld",
+        "pathofexile2"
+      ]
+    },
+    "eaState": {
+      "inEa": 40,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "LYSSA: Goddess of Rage",
+      "appid": 5096020,
+      "slug": "lyssagoddessofrage",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 24,
+      "daysToRelease": -24,
+      "reviews": 295,
+      "words": 67,
+      "guideWords": 33,
+      "guideShare": 49.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-07T13:07:15.888Z",
+        "note": "12-07 SERP: official community wiki lyssa.wiki.gg (thick, covers modes/guides/7.0.0); gamebrain/weloveit/skich are databases not guide hubs; probe=1"
+      },
+      "probe": [
+        {
+          "domain": "lyssagoddessofrage.wiki",
+          "status": "200",
+          "urls": 44,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "lyssagoddessofrage.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "lyssagoddessofragewiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 24,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Massively Multiplayer",
+          "RPG",
+          "Strategy",
+          "Free To Play"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "PANORAMIK GAMES LTD"
+        ],
+        "publishers": [
+          "PANORAMIK GAMES LTD"
+        ]
+      }
+    },
+    {
+      "name": "Geareo",
+      "appid": 4411580,
+      "slug": "geareo",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-10",
+      "ageDays": 18,
+      "daysToRelease": -18,
+      "reviews": 72,
+      "words": 21,
+      "guideWords": 22,
+      "guideShare": 100,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "geareo.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "geareo.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "geareowiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 1,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Simulation",
+          "Early Access"
+        ],
+        "movies": 4,
+        "shots": 32,
+        "developers": [
+          "WITWELD"
+        ],
+        "publishers": [
+          "WITWELD"
+        ]
+      }
+    },
+    {
+      "name": "GrimKeep",
+      "appid": 3509380,
+      "slug": "grimkeep",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-11-30",
+      "ageDays": 28,
+      "daysToRelease": -28,
+      "reviews": 569,
+      "words": 47,
+      "guideWords": 17,
+      "guideShare": 36.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": {
+        "p": 1,
+        "checkedAt": "2026-12-28T13:34:37.315Z",
+        "note": "2026-12-28 21:00 WebSearch 'GrimKeep wiki' (re-confirmed same day as 04:00): grimkeepwiki.wiki (guides hub: combos/damage-formula/bosses, 51 urls, thick) + grimkeep.net (items ~235-296 + bosses/monsters, 27 urls, thick) = 2 new-cohort merged to 1; grindnstrat/prodigygamers/intoindiegames single guides not counted. P=max(probe 1, SERP 1)=1<3"
+      },
+      "probe": [
+        {
+          "domain": "grimkeep.wiki",
+          "status": "200",
+          "urls": 80,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "grimkeep.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "grimkeepwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 6,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure",
+          "Indie",
+          "RPG"
+        ],
+        "movies": 2,
+        "shots": 8,
+        "developers": [
+          "Resolution Games"
+        ],
+        "publishers": [
+          "Resolution Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Waltz and Jam",
+      "slug": "waltzandjam",
+      "eaState": null,
+      "reviews": 603,
+      "words": 66,
+      "guideWords": 13,
+      "guideShare": 18.6,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 13<15"
+    },
+    {
+      "name": "Jibbers",
+      "slug": "jibbers",
+      "eaState": null,
+      "reviews": 1123,
+      "words": 88,
+      "guideWords": 11,
+      "guideShare": 11.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 11<15"
+    },
+    {
+      "name": "Don't Fret",
+      "slug": "dontfret",
+      "eaState": null,
+      "reviews": 99,
+      "words": 97,
+      "guideWords": 9,
+      "guideShare": 8.7,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Airsoft Online",
+      "slug": "airsoftonline",
+      "eaState": null,
+      "reviews": 101,
+      "words": 55,
+      "guideWords": 4,
+      "guideShare": 7.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "The Roast - Coffee Shop Simulator",
+      "slug": "theroastcoffeeshopsimulator",
+      "eaState": null,
+      "reviews": 172,
+      "words": 15,
+      "guideWords": 2,
+      "guideShare": 13.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 15<20"
+    },
+    {
+      "name": "Debauchery & Magic",
+      "slug": "debaucherymagic",
+      "eaState": null,
+      "reviews": 261,
+      "words": 5,
+      "guideWords": 1,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    },
+    {
+      "name": "Edenwound",
+      "slug": "edenwound",
+      "eaState": null,
+      "reviews": 75,
+      "words": 5,
+      "guideWords": 1,
+      "guideShare": 20,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 5<20"
+    },
+    {
+      "name": "PW7A",
+      "slug": "pw7a",
+      "eaState": null,
+      "reviews": 93,
+      "words": 4,
+      "guideWords": 1,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 4<20"
+    },
+    {
+      "name": "DungeonBox",
+      "slug": "dungeonbox",
+      "eaState": null,
+      "reviews": 291,
+      "words": 28,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    },
+    {
+      "name": "DUSTBLOOM",
+      "slug": "dustbloom",
+      "eaState": null,
+      "reviews": 0,
+      "words": 7,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<12"
+    }
+  ]
+}

@@ -16,6 +16,21 @@
       "noiseRate": 0.1739,
       "anchorRate": 0.8261,
       "newKeywords": 76
+    },
+    {
+      "at": "2026-12-28T20:17:41.022Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 213,
+      "dedup": 85,
+      "valid": 67,
+      "independent": 67,
+      "variants": 0,
+      "noise": 18,
+      "noiseRate": 0.2118,
+      "anchorRate": 0.7882,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:promo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "games like lyssa goddess of rage": {
@@ -36,7 +51,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage": {
@@ -46,7 +61,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage ad": {
@@ -56,7 +71,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage add": {
@@ -69,7 +84,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage all characters": {
@@ -81,7 +96,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage all girls": {
@@ -91,7 +106,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage all pictures": {
@@ -101,7 +116,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage alliance": {
@@ -111,7 +126,7 @@
         "google_suggest:二阶:all"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage alliance war": {
@@ -128,13 +143,12 @@
       "category": "Guide/Beginner",
       "pageType": "2 Beginner",
       "sources": [
-        "google_suggest:二阶:best",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:tips",
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage best build": {
@@ -186,7 +200,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage best team tier list": {
@@ -197,7 +211,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage character list": {
@@ -207,7 +221,7 @@
         "google_suggest:二阶:list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage characters": {
@@ -218,7 +232,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage characters female": {
@@ -228,7 +242,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage characters list": {
@@ -239,7 +253,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage characters names": {
@@ -249,7 +263,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage characters tier list": {
@@ -260,7 +274,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage codes": {
@@ -272,7 +286,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage codes 2024": {
@@ -283,7 +297,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage codes 2025": {
@@ -306,7 +320,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage codes list": {
@@ -317,7 +331,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage commander tier list": {
@@ -329,7 +343,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage dates": {
@@ -361,18 +375,17 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage full game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:steam"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game": {
@@ -384,7 +397,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game guide": {
@@ -398,7 +411,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game review": {
@@ -408,7 +421,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game steam": {
@@ -429,7 +442,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game website": {
@@ -439,7 +452,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage game wiki": {
@@ -449,7 +462,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage gameplay": {
@@ -461,7 +474,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage gift code": {
@@ -472,7 +485,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage gift codes": {
@@ -482,7 +495,7 @@
         "google_suggest:二阶:redeem"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage guide": {
@@ -496,22 +509,23 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage official website": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:2025",
         "google_suggest:二阶:all",
         "google_suggest:二阶:list",
+        "google_suggest:二阶:release",
         "google_suggest:二阶:website",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage online": {
@@ -521,7 +535,7 @@
         "google_suggest:二阶:website"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage pc": {
@@ -541,7 +555,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage promo code": {
@@ -551,7 +565,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage promo codes": {
@@ -565,7 +579,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage promo codes 2025": {
@@ -587,22 +601,22 @@
       "sources": [
         "google_suggest:二阶:code",
         "google_suggest:二阶:promo",
-        "google_suggest:后缀:codes",
-        "google_suggest:裸词"
+        "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage reboot": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:探针:ps5",
-        "google_suggest:探针:steam"
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage reddit": {
@@ -612,28 +626,29 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage redeem": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
-        "google_suggest:二阶:redeem",
-        "google_suggest:裸词"
+        "google_suggest:二阶:redeem"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage redeem code free": {
       "category": "Codes",
       "pageType": "1 Codes",
       "sources": [
-        "google_suggest:二阶:redeem"
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:redeem",
+        "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage redeem codes": {
@@ -645,7 +660,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage referral": {
@@ -655,7 +670,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage referral code": {
@@ -672,20 +687,23 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo"
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:2025"
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage reroll": {
@@ -695,7 +713,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage steam": {
@@ -706,18 +724,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage store": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:裸词"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage tier": {
@@ -740,7 +757,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage tier list reddit": {
@@ -752,7 +769,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage tips": {
@@ -767,7 +784,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage tutorial": {
@@ -777,7 +794,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage walkthrough": {
@@ -792,7 +809,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage web": {
@@ -802,7 +819,7 @@
         "google_suggest:二阶:website"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage web shop": {
@@ -813,7 +830,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage web store": {
@@ -823,7 +840,7 @@
         "google_suggest:二阶:website"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage website": {
@@ -835,18 +852,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "lyssa goddess of rage wiki": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:wiki",
-        "google_suggest:裸词"
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "promotion code for lyssa goddess of rage": {
@@ -856,11 +872,53 @@
         "google_suggest:二阶:promo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "lyssa goddess of rage codes may 2024": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "lyssa goddess of rage demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "lyssa goddess of rage google play": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "lyssa goddess of rage update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-06T13:46:07.025Z"
+  "updatedAt": "2026-12-28T20:17:41.022Z"
 }

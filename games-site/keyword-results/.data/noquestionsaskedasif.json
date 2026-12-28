@@ -1,0 +1,25 @@
+{
+  "slug": "noquestionsaskedasif",
+  "game": "No Questions Asked? As If!",
+  "runs": [
+    {
+      "at": "2026-12-28T20:25:00.267Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 34,
+      "dedup": 24,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 24,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:25:00.267Z"
+}

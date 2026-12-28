@@ -1,0 +1,240 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：48 页 / 4800 行 / 最早 2026-11-27（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-24（已翻到窗口边界）
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3038 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3029 ms: Timeout was reached
+curl: (28) Operation timed out after 15142 milliseconds with 0 bytes received
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) Operation timed out after 15149 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15128 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Operation timed out after 15083 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3116 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3112 ms: Timeout was reached
+curl: (28) Operation timed out after 15142 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15143 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15144 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Operation timed out after 15148 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+    …池 A 已翻 20 页 / 2000 行
+curl: (28) Operation timed out after 15145 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3119 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3137 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3128 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3102 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3141 ms: Timeout was reached
+    …池 A 已翻 30 页 / 3000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3046 ms: Timeout was reached
+  A 池（未发售）：34 页 / 3400 行 / 最晚 2026-12-28（已翻到窗口边界）
+  去重后 9367 个（C 4800 / B 1785 / A 2782）
+  预筛：A 1558 / B 73 / C 1061 ｜ 已建站 39 ｜ 无日期 1134 ｜ 评测不足 5186 ｜ 窗口外 117
+    EA 状态 50/73（本批 50 个）
+    EA 状态 73/73（本批 23 个）
+  B 池 EA 判定：在营 40 ｜ 已转正 33（已剔除）｜ 不可判定 0
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3112 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3134 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+  池 A 类型闸拦掉 1 个（例：Blooming Courtyard — 非攻略型类型（Casual/Indie））
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3111 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3131 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3140 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3133 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3123 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3129 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3058 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3124 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3132 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3110 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3144 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3052 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3148 ms: Timeout was reached
+  池 C 类型闸拦掉 24 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 10 个：Stormforge / Dirty Business / Nazi Zombies / HANDS OVER / HUNGER / Horse Racing Manager / Magic Kingdom / Dig Up / Book Nook / How to Hunt（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 7 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: blockblotthemagicalmisprint.wiki
+curl: (6) Could not resolve host: blockblotthemagicalmisprintwiki.com
+curl: (6) Could not resolve host: dustbloom.wiki
+curl: (6) Could not resolve host: dustbloomwiki.com
+curl: (6) Could not resolve host: carrycrew.wiki
+curl: (6) Could not resolve host: carrycrewwiki.com
+curl: (6) Could not resolve host: countyoursheep.wiki
+curl: (6) Could not resolve host: countyoursheepwiki.com
+curl: (6) Could not resolve host: depositionalageologypuzzlesim.wiki
+curl: (6) Could not resolve host: depositionalageologypuzzlesimwiki.com
+curl: (6) Could not resolve host: doomsdayhotellivingguestspleasesignin.wiki
+curl: (6) Could not resolve host: doomsdayhotellivingguestspleasesigninwiki.com
+curl: (6) Could not resolve host: alicedefense.wiki
+curl: (6) Could not resolve host: alicedefensewiki.com
+curl: (6) Could not resolve host: drivenormal.wiki
+curl: (6) Could not resolve host: drivenormalwiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6128 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6150 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: lyssagoddessofragewiki.com
+curl: (6) Could not resolve host: asciirealms.wiki
+curl: (6) Could not resolve host: asciirealmswiki.com
+curl: (6) Could not resolve host: deepspaceobservatory.wiki
+curl: (6) Could not resolve host: deepspaceobservatorywiki.com
+curl: (6) Could not resolve host: jibberswiki.com
+curl: (6) Could not resolve host: starlitarchiveidlecollector.wiki
+curl: (6) Could not resolve host: starlitarchiveidlecollectorwiki.com
+curl: (6) Could not resolve host: heroofthekingdomechoes.wiki
+curl: (6) Could not resolve host: heroofthekingdomechoeswiki.com
+curl: (6) Could not resolve host: pw7a.wiki
+curl: (6) Could not resolve host: pw7awiki.com
+curl: (6) Could not resolve host: pavetheuniversewiki.com
+curl: (6) Could not resolve host: edenwound.wiki
+curl: (6) Could not resolve host: edenwoundwiki.com
+curl: (6) Could not resolve host: noquestionsaskedasif.wiki
+curl: (6) Could not resolve host: noquestionsaskedasifwiki.com
+curl: (6) Could not resolve host: geareowiki.com
+curl: (6) Could not resolve host: waltzandjamwiki.com
+curl: (6) Could not resolve host: dungeonboxwiki.com
+curl: (6) Could not resolve host: valdryswiki.com
+curl: (28) Failed to connect to debaucherymagic.wiki port 443 after 6135 ms: Timeout was reached
+curl: (6) Could not resolve host: debaucherymagicwiki.com
+curl: (6) Could not resolve host: airsoftonline.wiki
+curl: (6) Could not resolve host: airsoftonlinewiki.com
+curl: (6) Could not resolve host: dontfretwiki.com
+curl: (6) Could not resolve host: theroastcoffeeshopsimulator.wiki
+curl: (6) Could not resolve host: theroastcoffeeshopsimulatorwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 11 / 过期重采 9 / 5 天内已采跳过 18）：A 2 B 0 C 18
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Block & Blot: The Magical Misprint：genre=default
+  ✗ [A] Block & Blot: The Magical Misprint：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · DUSTBLOOM：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    DUSTBLOOM：genre=survival
+  ✗ [A] DUSTBLOOM：独立词 7｜攻略型 0（0%）｜词不足 7<12
+  · LYSSA: Goddess of Rage：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    LYSSA: Goddess of Rage：genre=default
+  ✓ [C] LYSSA: Goddess of Rage：独立词 67｜攻略型 33（49.3%）｜PASS
+  · ASCII Realms：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    ASCII Realms：genre=rpg
+  ✗ [C] ASCII Realms：独立词 5｜攻略型 0（0%）｜词不足 5<20
+  · Deep Space Observatory：已有 2026-12-06 报告，今天重采（窗口滚动 = 天然复采）
+    Deep Space Observatory：genre=default
+  ✗ [C] Deep Space Observatory：独立词 4｜攻略型 0（0%）｜词不足 4<20
+  · Jibbers：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    Jibbers：genre=sim
+  ✗ [C] Jibbers：独立词 88｜攻略型 11（11.8%）｜攻略型词 11<15
+    Starlit Archive: Idle Collector：genre=rpg
+  ✗ [C] Starlit Archive: Idle Collector：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    Hero of the Kingdom: Echoes：genre=rpg
+  ✗ [C] Hero of the Kingdom: Echoes：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    PW7A：genre=default
+  ✗ [C] PW7A：独立词 4｜攻略型 1（25%）｜词不足 4<20
+    Pave The Universe：genre=sim
+  ✗ [C] Pave The Universe：独立词 3｜攻略型 0（0%）｜词不足 3<20
+    Edenwound：genre=roguelite
+  ✗ [C] Edenwound：独立词 5｜攻略型 1（20%）｜词不足 5<20
+    No Questions Asked? As If!：genre=sim
+  ✗ [C] No Questions Asked? As If!：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    Geareo：genre=sim
+  ✓ [C] Geareo：独立词 21｜攻略型 22（100%）｜PASS
+  · Waltz and Jam：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    Waltz and Jam：genre=default
+  ✗ [C] Waltz and Jam：独立词 66｜攻略型 13（18.6%）｜攻略型词 13<15
+  · DungeonBox：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    DungeonBox：genre=default
+  ✗ [C] DungeonBox：独立词 28｜攻略型 0（0%）｜攻略型词 0<15
+    Valdrys：genre=default
+  ✗ [C] Valdrys：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Debauchery & Magic：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    Debauchery & Magic：genre=rpg
+  ✗ [C] Debauchery & Magic：独立词 5｜攻略型 1（20%）｜词不足 5<20
+    Airsoft Online：genre=shooter
+  ✗ [C] Airsoft Online：独立词 55｜攻略型 4（7.3%）｜攻略型词 4<15
+    Don't Fret：genre=default
+  ✗ [C] Don't Fret：独立词 97｜攻略型 9（8.7%）｜攻略型词 9<15
+  · The Roast - Coffee Shop Simulator：已有 2026-12-07 报告，今天重采（窗口滚动 = 天然复采）
+    The Roast - Coffee Shop Simulator：genre=sim
+  ✗ [C] The Roast - Coffee Shop Simulator：独立词 15｜攻略型 2（13.3%）｜词不足 15<20
+
+▶ 历史已过闸顺延 1 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：GrimKeep(17/47@6d)
+
+▶ 竞争探测 3 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] LYSSA: Goddess of Rage：P=1（老 0 / 新 1）｜lyssagoddessofrage.wiki:44?
+  ✓ [C] Geareo：P=0（老 0 / 新 0）｜无站
+curl: (6) Could not resolve host: grimkeepwiki.com
+  ✓ [C] GrimKeep：P=1（老 0 / 新 1）｜grimkeep.wiki:80?
+
+▶ SERP 结论回写：生效 2 条，其中 0 条 P_eff ≥ 3 已排除（TTL 30 天）
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+  · LYSSA: Goddess of Rage：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+  · Geareo：长期候选｜绿灯 模拟/经营/沙盒、创意工坊｜红灯 —｜未核 3 项
+  · GrimKeep：未定｜绿灯 —｜红灯 无多人/无工坊｜未核 3 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | LYSSA: Goddess of Rage | 2026-12-04（D+24） | 295 | 67 | 33 | 49.3% | 1 | 长期候选
+  2 | C | — | Geareo | 2026-12-10（D+18） | 72 | 21 | 22 | 100% | 0 | 长期候选
+  3 | C | — | GrimKeep | 2026-11-30（D+28） | 569 | 47 | 17 | 36.2% | 1 | 未定
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Waltz and Jam（评测 603，词 66，攻略型词 13<15）
+  · Jibbers（评测 1123，词 88，攻略型词 11<15）
+  · Don't Fret（评测 99，词 97，攻略型词 9<15）
+  · Airsoft Online（评测 101，词 55，攻略型词 4<15）
+  · The Roast - Coffee Shop Simulator（评测 172，词 15，词不足 15<20）
+
+已写入 logs/daily-scan-2026-12-29.json / .md
+EXIT=0

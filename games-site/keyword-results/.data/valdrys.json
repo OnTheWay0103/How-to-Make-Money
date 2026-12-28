@@ -1,0 +1,38 @@
+{
+  "slug": "valdrys",
+  "game": "Valdrys",
+  "runs": [
+    {
+      "at": "2026-12-28T20:29:06.980Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 122,
+      "dedup": 113,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 112,
+      "noiseRate": 0.9912,
+      "anchorRate": 0.0088,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "valdrys steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T20:29:06.980Z"
+}
