@@ -72,6 +72,13 @@ game-sites-money-keywords/
 - Google Trends 第 1 轮可读，第 2/3 轮页面未渲染出逐期读数表（tables=0）；不估绝对量。
 - GSC 数据窗口截至 2026-11-02；GSC 曝光不是月搜索量。
 
+## AITDK 扩展（2026-12-28 安装，ego-lite 内）
+
+- AITDK SEO Extension 3.2.0 已装进 ego-lite（「Load unpacked」方式，**解包目录在 `~/.local/share/ego-extensions/aitdk`**，不放 /tmp，重启不丢）。
+- 它是 **sidePanel 扩展**：网页里能确认它注入了 `plasmo-csui#aitdk-sidebar`，但数据要**点工具栏的 AITDK 图标打开侧栏**才渲染（CDP 点不到）。
+- 另一个已有的 **SiteData - Traffic Checker/Ads Transparency/SEO analyzer**（DR/traffic/keywords/AdSense reverse lookup）也在 ego-lite 里——查竞争对手流量可优先看它。
+- Ahrefs 免费关键词工具仍不出数（要登录）；本人尚未申请 Ahrefs 账号。
+
 ## 与 V1/V2 的关系
 
 - V1：62 站 / 1243 篇（截至 2026-11-09），Vercel + GA4 + GSC；本人评估「成果不显著」。
