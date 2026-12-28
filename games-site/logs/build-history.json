@@ -2502,6 +2502,54 @@
         "Quadrillion Carrots safe code is an in-game per-save puzzle, not a redeem code: --no-codes build, safe-code page typed codes, no codes page"
       ],
       "lessons": "2026-12-25 quadrillioncarrotswiki: 8 guides 11,247 words. Official Steam data sparse (store page names tools only); community datamining (quadcarrots.wiki) supplies costs/spawns labelled [Community]; achievement global % taken from API 2026-12-25, never from community pages (stale). Python regexes on content files do not edit .tsx with JSX braces."
+    },
+    {
+      "game": "Shift At Midnight",
+      "date": "2026-12-28",
+      "genre": "existing site",
+      "template": "shiftatmidnightwiki existing (no template change)",
+      "mode": "expand-feedback",
+      "guidesAdded": 1,
+      "guides": 91,
+      "words": 1497,
+      "deployed": true,
+      "slug": "net-database-wrong-info-guide",
+      "pipeline": "EXPAND-2026-12-28-shiftatmidnightwiki → net-database-wrong-info-guide → QA quick PASS → deploy-wiki-site.sh → seo-check --live exit 0 / ad-slots --live exit 0",
+      "qa": "QA quick PASS (logs/qa-expand-shiftatmidnightwiki-2026-12-28.md): NET Database wrong info; 1,487w, 14 sources incl. 6 official, original SVG + 10-row table; commit 084c600f",
+      "issues": [],
+      "lessons": ""
+    },
+    {
+      "game": "Godzilla: Destroy All Monsters Melee Remastered",
+      "date": "2026-12-28",
+      "genre": "existing site",
+      "template": "godzillameleewiki existing (no template change)",
+      "mode": "expand-feedback",
+      "guidesAdded": 1,
+      "guides": 22,
+      "words": 1491,
+      "deployed": true,
+      "slug": "online-pvp-balance-guide",
+      "pipeline": "EXPAND-2026-12-28-godzillameleewiki → online-pvp-balance-guide → QA quick PASS → deploy-wiki-site.sh → seo-check --live exit 0 / ad-slots --live exit 0",
+      "qa": "QA quick PASS (logs/qa-expand-godzillameleewiki-2026-12-28.md): Online PvP balance & rank status; 1,491w, 9 sources incl. 3 official, original SVG + table; commit a205e13c",
+      "issues": [],
+      "lessons": ""
+    },
+    {
+      "game": "Sephiria",
+      "date": "2026-12-28",
+      "genre": "existing site",
+      "template": "sephiriawiki existing (no template change)",
+      "mode": "expand-feedback",
+      "guidesAdded": 1,
+      "guides": 50,
+      "words": 1497,
+      "deployed": true,
+      "slug": "coop-lag-ping-hit-timing-guide",
+      "pipeline": "EXPAND-2026-12-28-sephiriawiki → coop-lag-ping-hit-timing-guide → QA quick PASS → deploy-wiki-site.sh → seo-check --live exit 0 / ad-slots --live exit 0",
+      "qa": "QA quick PASS (logs/qa-expand-sephiriawiki-2026-12-28.md): co-op lag / non-host hit timing; 1,497w, 12 sources incl. 7 official, original SVG + 2 tables; commit 9facbef5",
+      "issues": [],
+      "lessons": ""
     }
   ],
   "knownIssues": [
