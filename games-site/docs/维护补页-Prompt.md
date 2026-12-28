@@ -13,12 +13,19 @@
 按 `score` 从高到低，最多处理 **5 条**；**默认在现有页面更新/扩写（add-section）**，只有站内确实没有可承接的页面时才 `new-page`——不需要为每条任务新建完整页面。
 **当日检查完就当日处理**，不要只交报告。
 
+队列里有三种 `action`，处理顺序**照 score**（weak-page 通常分最高，先做）：
+
+- `rewrite-title`（type=weak-page）：页面排得上但 CTR < 同排名桶中位数×0.5 → 改该页 frontmatter 的 title/description，让标题命中 `query` 列的主词。**最多改 2 页 title**（每轮），不要求非文字元素、不改正文（正文已有对应内容）；改完 `updated` 改今天。
+- `add-section`：已有页缺这一节 → 原页加 H2/H3。
+- `new-page`：站内没有这个话题 → 新建页。
+
 对每条：
 
-1. **确认覆盖**：读目标站 `content/guides/*.md` 与目标页，确认队列 `coverage` 仍成立；`meta`（已有独立页）跳过。
+1. **确认覆盖**：读目标站 `content/guides/*.md` 与目标页，确认队列 `coverage` 仍成立；`meta`（已有独立页）跳过 —— 但 `rewrite-title` 的 coverage 本来就是 `meta`，它不跳过。
 2. **核实素材**：Steam 商店/更新公告、官方站、Reddit/Steam 讨论、至少两家媒体，找到 **≥2 个独立来源**。没有真实素材 → 写进 `logs/maintenance/{date}/skips.json` 并说明，**不编内容**。
 3. **补节（add-section）**：在 `targetPage` 加 H2/H3，沿用该站语气与 frontmatter 风格；不新开重复页。
 4. **补页（new-page）**：新建 `content/guides/<slug>.md`，800–1500 词，frontmatter 仿同站 guide（title / description / category / updated / keywords / related / sources），≥2 来源。
+4b. **改标题（rewrite-title）**：只改 `content/guides/<slug>.md` 的 `title`（≤60 字符）和 `description`（140–160 字符）+ `updated`；先读该页正文确认 `query` 列的词在页内有对应 H2/段落（没有就改不了标题，写进 skips.json「缺节」）；title 要含 `query` 的主词，不要堆砌。
 5. **必须带非文字内容（2026-12-08 起）**：每个被改动/新建的页面 MUST 至少包含 **1 个非文字元素**，三选一：
    - **原创 SVG 图**：路线图 / Boss 顺序流程 / 成长曲线 / 地图示意。存 `public/images/<slug>-<name>.svg`，正文用 `![描述](/images/<file>.svg)` 嵌入；图内文字用英文，必须带 `alt` 与一句图注。
    - **结构化数据表**：≥5 行、有列头、数据有来源（不是把正文句子塞进表格）。同一页已有等效表就不要再加一张空表。

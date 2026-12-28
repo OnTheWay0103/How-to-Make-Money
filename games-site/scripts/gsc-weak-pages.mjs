@@ -23,6 +23,14 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
 import { siteNameOf } from './lib/site-pages.mjs';
+import {
+  BUCKETS,
+  MIN_IMPRESSIONS,
+  MIN_BUCKET,
+  WEAK_RATIO,
+  aggregatePages,
+  weakPageRows,
+} from './lib/weak-pages.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
@@ -37,16 +45,6 @@ const opt = (name) => {
 const SITE_ARG = opt('--site');
 const REFRESH = args.includes('--refresh');
 
-// 排名桶：同一桶里的页面面对的 SERP 形态相近，CTR 才有可比性
-const BUCKETS = [
-  { label: '1-3', min: 1, max: 3 },
-  { label: '4-10', min: 4, max: 10 },
-  { label: '11-20', min: 11, max: 20 },
-  { label: '21-50', min: 21, max: 50 },
-];
-const MIN_IMPRESSIONS = 100; // 低于 100 次曝光，CTR 波动太大，不判定
-const MIN_BUCKET = 3; // 桶内不足 3 页，中位数没有意义
-const WEAK_RATIO = 0.5; // CTR < 桶内中位数的一半 → 标题/描述没吸引力
 
 /* ─── 站点清单 ──────────────────────────────────────────────────── */
 
@@ -73,112 +71,15 @@ const slugOf = (dir) => dir.replace(/wiki$/, '') || dir;
 const cell = (v) => String(v).replace(/\|/g, '\\|');
 const pct = (v) => `${(v * 100).toFixed(2)}%`;
 
-function median(values) {
-  const a = [...values].sort((x, y) => x - y);
-  const mid = Math.floor(a.length / 2);
-  return a.length % 2 ? a[mid] : (a[mid - 1] + a[mid]) / 2;
-}
-
-/** GSC 的 page 是完整 URL，报告里只留路径，和 GA4 landingPage 口径一致。 */
-function pathOf(url) {
-  try {
-    return new URL(url).pathname;
-  } catch {
-    return url;
-  }
-}
-
-/**
- * 页面级聚合键：origin + pathname，丢掉 `#锚点`。
- *
- * 实测坑（2026-11-04，aincradwiki）：GSC 的 page 维度会把页内锚点当成独立 URL
- * 返回 —— 同一个 `/guides/builds-guide` 被拆成 20 行（`#build-1-…`、`#solo-play-rankings` 等），
- * 直接按原始 URL 分桶会得出「同一页既有 6.37% 又有 0.00%」这种荒谬结论。
- * 锚点不是落地页，MUST 合并回路径再算 CTR。
- */
-function pageKey(url) {
-  try {
-    const u = new URL(url);
-    return `${u.origin}${u.pathname}`;
-  } catch {
-    return url;
-  }
-}
-
-/** 把 GSC 的原始 page 行按路径合并（点击/曝光求和，排名按曝光加权）。 */
-function aggregatePages(rows) {
-  const acc = new Map();
-  for (const r of rows) {
-    const key = pageKey(r.page);
-    const cur = acc.get(key) ?? { page: key, clicks: 0, impressions: 0, weighted: 0 };
-    cur.clicks += r.clicks;
-    cur.impressions += r.impressions;
-    cur.weighted += r.position * r.impressions;
-    acc.set(key, cur);
-  }
-  return [...acc.values()].map((p) => ({
-    page: p.page,
-    clicks: p.clicks,
-    impressions: p.impressions,
-    ctr: p.impressions ? p.clicks / p.impressions : 0,
-    position: p.impressions ? p.weighted / p.impressions : 0,
-  }));
-}
-
 /* ─── 报告 ──────────────────────────────────────────────────────── */
 
 function writeReport(dir, record, window) {
   const host = ledgerHostOfDir(dir);
   const siteName = siteNameOf(path.join(REPO, dir)) || dir;
 
-  // 每个落地页曝光最高的 query —— 改标题时至少知道这页主要靠哪条词进来。
-  // pairs 同样带锚点变体，先按 (query, 路径) 合并再取最大。
-  const pairAcc = new Map();
-  for (const p of record.pairs ?? []) {
-    const key = `${p.query}\u0000${pageKey(p.page)}`;
-    const cur = pairAcc.get(key);
-    if (cur) cur.impressions += p.impressions;
-    else pairAcc.set(key, { query: p.query, page: pageKey(p.page), impressions: p.impressions });
-  }
-  const topQueryOfPage = new Map();
-  for (const p of pairAcc.values()) {
-    const cur = topQueryOfPage.get(p.page);
-    if (!cur || p.impressions > cur.impressions) topQueryOfPage.set(p.page, p);
-  }
-
   const pages = aggregatePages(record.pages ?? []);
-  const eligible = pages.filter((p) => p.impressions >= MIN_IMPRESSIONS);
-  const overflow = eligible.filter((p) => p.position > 50).length;
-  const judged = eligible.filter((p) => p.position >= 1 && p.position <= 50);
-
-  const rows = [];
-  for (const bucket of BUCKETS) {
-    const inBucket = judged.filter((p) => p.position >= bucket.min && p.position <= bucket.max);
-    if (!inBucket.length) continue;
-    const enough = inBucket.length >= MIN_BUCKET;
-    const med = enough ? median(inBucket.map((p) => p.ctr)) : null;
-
-    for (const p of inBucket) {
-      // 倍数 < 1 = 比同桶中位数差；倍数用来让人自己判断差距有多大
-      const ratio = enough && med ? p.ctr / med : null;
-      rows.push({
-        bucket: bucket.label,
-        page: pathOf(p.page),
-        impressions: p.impressions,
-        clicks: p.clicks,
-        ctr: p.ctr,
-        position: p.position,
-        median: med,
-        ratio,
-        query: topQueryOfPage.get(p.page)?.query ?? '—',
-        action: !enough ? '样本不足' : ratio != null && ratio < WEAK_RATIO ? '改 title/description' : '—',
-      });
-    }
-  }
-
-  // 按桶遍历会产出「桶内有序、桶间无序」的表；再整体按曝光降序一次，
-  // 让人从上往下读就是「先看影响面最大的页」。桶信息仍在「同桶中位数」列。
-  rows.sort((a, b) => b.impressions - a.impressions);
+  const overflow = pages.filter((p) => p.impressions >= MIN_IMPRESSIONS && p.position > 50).length;
+  const rows = weakPageRows(record);
 
   const lines = [];
   lines.push(`# ${siteName}（${host}）弱页 — CTR 自参照`);

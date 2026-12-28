@@ -29,6 +29,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { coversTokens, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
 import { ledgerHostOfDir, resolveLedgerTable, lark, cellScalar } from './lib/month-ledger.mjs';
+import { weakPageTasks } from './lib/weak-pages.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
@@ -306,6 +307,33 @@ function analyzeSite(site, gsc, state) {
     gaps.push(task);
   }
 
+  // 弱页 → 改 title/description（2026-12-28 加）
+  // 与 gsc-weak-pages.mjs 同源判定（lib/weak-pages.mjs）：排得上但 CTR < 同桶中位数×0.5。
+  // 之前弱页报告每天生成但没有任何消费者，93 条「改 title」待办躺了 2 个月。
+  // 只看 content/guides 的页（/guides/<slug>）；静态页（/、/faq 等）不在改 title 范围。
+  const guideSlugs = new Set(fs.existsSync(path.join(siteDir, 'content', 'guides')) ? fs.readdirSync(path.join(siteDir, 'content', 'guides')).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')) : []);
+  for (const w of weakPageTasks(gsc)) {
+    const m = String(w.page || '').match(/^\/guides\/([^/]+)$/);
+    if (!m) continue;
+    const slug = m[1];
+    if (!guideSlugs.has(slug)) continue; // 本地没有这个页（旧 slug / 已删），不派改标题
+    tasks.push({
+      site,
+      host,
+      type: 'weak-page',
+      source: 'gsc',
+      query: w.query && w.query !== '—' ? w.query : '',
+      impressions: w.impressions,
+      clicks: w.clicks,
+      ctr: Number((w.ctr * 100).toFixed(2)),
+      position: Number(w.position.toFixed(2)),
+      coverage: 'meta',
+      action: 'rewrite-title',
+      targetPage: slug,
+      score: Math.round(Math.max(1, w.impressions) * (w.ratio != null ? Math.max(0.5, 1 - w.ratio) : 0.5)),
+    });
+  }
+
   // 谷歌下拉：游戏名 + 站内高曝光 query（最多 6 个种子）
   let autocompleteError = null;
   let suggestions = 0;
@@ -348,9 +376,12 @@ function analyzeSite(site, gsc, state) {
     }
   }
 
-  // 去重：同一站同一 query 只留分最高的
+  // 去重：同一站同一 query 只留分最高的。
+  // weak-page 不去重（改标题和补内容是两回事，query 撞上同一个词是常态 ——
+  // 比如 stages 页「two largest cities」既是漏点又是弱页，两个动作都要做）。
   const byQuery = new Map();
   for (const t of tasks) {
+    if (t.type === 'weak-page') { byQuery.set(`${t.site}||page||${t.targetPage}||${t.query.toLowerCase()}`, t); continue; }
     const key = `${t.site}||${t.query.toLowerCase()}`;
     const prev = byQuery.get(key);
     if (!prev || t.score > prev.score) byQuery.set(key, t);
@@ -410,6 +441,7 @@ function renderReport(result) {
   lines.push('');
   lines.push('- `new-page`：站内没有这个话题，建新页。');
   lines.push('- `add-section`：已有页但缺这一节，在原页补 H2/H3，不要新开页。');
+  lines.push('- `rewrite-title`（type=weak-page）：页面排得上但 CTR < 同排名桶中位数×0.5 → 改该页 frontmatter 的 title/description（≤60 / 140–160 字符），让标题命中 `query` 列的词；正文已有对应内容时不要改正文。');
   lines.push('- GSC 曝光只证明有人搜，不证明游戏里有这个东西；写页前按双源规则核实。');
   lines.push('- 下拉词没有绝对搜索量，只作补充线索，优先级低于 GSC 缺口。');
   lines.push('');
