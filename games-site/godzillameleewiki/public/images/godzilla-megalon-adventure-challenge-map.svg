@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered: Megalon Adventure Challenge 'Smash their toys' score gap and player-reported win plan</title>
+  <desc id="desc">Infographic of the Megalon Adventure Challenge mission Smash their toys against Mecha-King Ghidorah on Seattle. Official facts: the December 21, 2026 update cut the CPU starting score from 12k to 11k, and the mission is a Destruction match on Seattle in haze with a four minute timer. Player reports: forum posters call the mission still busted after the cut, cite 13.2k for the CPU against 10.3k for the player, and say MKG throws buildings and respawns about five seconds after a knockout. The lower part lists the player-confirmed scoring targets: a tall skinny tower worth 750 in the city centre, two red-cross hospitals worth 400 each, many grabbable buildings worth 200, and pier cylinder sections worth 50 each, plus the burrow-grab and hold-LT auto-target workarounds.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; fill: #111827; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 14px; fill: #cbd5e1; }
+      .small { font-size: 13px; fill: #94a3b8; }
+      .num { font-size: 34px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="46" text-anchor="middle" class="t h">Megalon Adventure Challenge: "Smash their toys" — score gap and win plan</text>
+  <text x="600" y="72" text-anchor="middle" class="t sub">Destruction match vs Mecha-King Ghidorah · Seattle in haze · 4-minute timer · checked December 29, 2026</text>
+
+  <!-- Legend -->
+  <rect x="40" y="92" width="150" height="30" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="54" y="112" class="t" font-size="13" font-weight="700" fill="#166534">[Official]</text>
+  <rect x="200" y="92" width="196" height="30" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="2"/>
+  <text x="214" y="112" class="t" font-size="13" font-weight="700" fill="#9a3412">[Community] player report</text>
+
+  <!-- Left: the gap -->
+  <rect x="40" y="140" width="540" height="268" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="62" y="174" class="t boxh">The point gap before and after December 21</text>
+
+  <text x="62" y="212" class="t body">CPU (Mecha-King Ghidorah) starting score</text>
+  <text x="62" y="252" class="t" font-size="16" fill="#94a3b8" font-weight="700">Before Dec 21</text>
+  <rect x="200" y="228" width="300" height="34" rx="6" fill="#7f1d1d" stroke="#ef4444" stroke-width="2"/>
+  <text x="350" y="251" text-anchor="middle" class="t num" font-size="22" fill="#fecaca">12k</text>
+  <text x="512" y="251" class="t" font-size="13" fill="#86efac" font-weight="700">[Official]</text>
+
+  <text x="62" y="306" class="t" font-size="16" fill="#94a3b8" font-weight="700">After Dec 21</text>
+  <rect x="200" y="282" width="275" height="34" rx="6" fill="#7f1d1d" stroke="#ef4444" stroke-width="2"/>
+  <text x="337" y="305" text-anchor="middle" class="t num" font-size="22" fill="#fecaca">11k</text>
+  <text x="486" y="305" class="t" font-size="13" fill="#86efac" font-weight="700">[Official]</text>
+
+  <line x1="62" y1="336" x2="560" y2="336" stroke="#334155" stroke-width="1.5"/>
+  <text x="62" y="360" class="t body">Players report the CPU still reaches about 13k while they sit near 6k,</text>
+  <text x="62" y="380" class="t body">and one says his best try was 10.3k against the CPU's 13.2k. [Community]</text>
+  <text x="62" y="400" class="t small">Killing MKG only brings him back about five seconds later. [Community]</text>
+
+  <!-- Right: why it is hard -->
+  <rect x="600" y="140" width="560" height="268" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="622" y="174" class="t boxh">Why the gap is hard to close</text>
+  <text x="622" y="210" class="t body">• Seattle is full of low-value and very durable buildings.</text>
+  <text x="622" y="236" class="t body">• MKG throws buildings at you and keeps scoring while you work.</text>
+  <text x="622" y="262" class="t body">• His large hitbox crushes clusters of small buildings for points.</text>
+  <text x="622" y="288" class="t body">• Freeze tanks interrupt you during the run.</text>
+  <text x="622" y="314" class="t body">• Megalon has "one of the poorest connecting grabs in the game."</text>
+  <text x="622" y="340" class="t body">• The 4-minute timer leaves little room for mistakes.</text>
+  <text x="622" y="376" class="t small">"[The Dec 21 cut is] a bit of a bandaid fix for sure." — Dec 27 reply [Community]</text>
+
+  <!-- Lower: win plan -->
+  <rect x="40" y="428" width="1120" height="300" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="62" y="462" class="t boxh">What a player who beat it says to do (player-reported, Dec 15 thread)</text>
+
+  <!-- Step 1 -->
+  <rect x="60" y="484" width="250" height="104" rx="10" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+  <circle cx="86" cy="510" r="14" fill="#f97316"/>
+  <text x="86" y="515" text-anchor="middle" class="t" font-size="15" font-weight="700" fill="#0f172a">1</text>
+  <text x="108" y="515" class="t" font-size="15" font-weight="700" fill="#f8fafc">Burrow-grab MKG</text>
+  <text x="74" y="540" class="t body" font-size="13">Megalon's standing grab is</text>
+  <text x="74" y="558" class="t body" font-size="13">poor — grab him by burrowing,</text>
+  <text x="74" y="576" class="t body" font-size="13">then toss him toward buildings.</text>
+
+  <line x1="310" y1="536" x2="346" y2="536" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="350" y="484" width="250" height="104" rx="10" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+  <circle cx="376" cy="510" r="14" fill="#f97316"/>
+  <text x="376" y="515" text-anchor="middle" class="t" font-size="15" font-weight="700" fill="#0f172a">2</text>
+  <text x="398" y="515" class="t" font-size="15" font-weight="700" fill="#f8fafc">Hold LT to pick up</text>
+  <text x="364" y="540" class="t body" font-size="13">MKG near you steals auto-target.</text>
+  <text x="364" y="558" class="t body" font-size="13">Keep LT held while picking</text>
+  <text x="364" y="576" class="t body" font-size="13">a building to break auto-target.</text>
+
+  <line x1="600" y1="536" x2="636" y2="536" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="640" y="484" width="250" height="104" rx="10" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+  <circle cx="666" cy="510" r="14" fill="#f97316"/>
+  <text x="666" y="515" text-anchor="middle" class="t" font-size="15" font-weight="700" fill="#0f172a">3</text>
+  <text x="688" y="515" class="t" font-size="15" font-weight="700" fill="#f8fafc">Burrow when he flies</text>
+  <text x="654" y="540" class="t body" font-size="13">When MKG takes flight, burrow:</text>
+  <text x="654" y="558" class="t body" font-size="13">he drops down to answer, so</text>
+  <text x="654" y="576" class="t body" font-size="13">grab and toss him again.</text>
+
+  <line x1="890" y1="536" x2="926" y2="536" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="930" y="484" width="210" height="104" rx="10" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+  <circle cx="956" cy="510" r="14" fill="#f97316"/>
+  <text x="956" y="515" text-anchor="middle" class="t" font-size="15" font-weight="700" fill="#0f172a">4</text>
+  <text x="978" y="515" class="t" font-size="15" font-weight="700" fill="#f8fafc">Rage on big blocks</text>
+  <text x="944" y="540" class="t body" font-size="13">Megalon's Rage is an AoE:</text>
+  <text x="944" y="558" class="t body" font-size="13">use it among the most</text>
+  <text x="944" y="576" class="t body" font-size="13">robust buildings.</text>
+
+  <!-- Targets row -->
+  <text x="62" y="620" class="t" font-size="15" font-weight="700" fill="#f8fafc">Reported building values on Seattle (player estimates, not official):</text>
+  <rect x="60" y="634" width="255" height="76" rx="10" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="76" y="658" class="t" font-size="14" font-weight="700" fill="#f8fafc">Tall skinny tower (centre)</text>
+  <text x="76" y="682" class="t num" font-size="26" fill="#fbbf24">750</text>
+  <text x="120" y="698" class="t small">the one in the city centre</text>
+
+  <rect x="328" y="634" width="255" height="76" rx="10" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="344" y="658" class="t" font-size="14" font-weight="700" fill="#f8fafc">Red-cross hospitals</text>
+  <text x="344" y="682" class="t num" font-size="26" fill="#fbbf24">400</text>
+  <text x="388" y="698" class="t small">each · at least two of them</text>
+
+  <rect x="596" y="634" width="245" height="76" rx="10" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="612" y="658" class="t" font-size="14" font-weight="700" fill="#f8fafc">Most grabbable buildings</text>
+  <text x="612" y="682" class="t num" font-size="26" fill="#fbbf24">200</text>
+  <text x="656" y="698" class="t small">grab them like crazy</text>
+
+  <rect x="854" y="634" width="286" height="76" rx="10" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="870" y="658" class="t" font-size="14" font-weight="700" fill="#f8fafc">Pier cylinders (near the river)</text>
+  <text x="870" y="682" class="t num" font-size="26" fill="#fbbf24">50</text>
+  <text x="906" y="698" class="t small">per piece — run through them</text>
+
+  <text x="600" y="742" text-anchor="middle" class="t small">Diagram by Godzilla Melee Wiki · sources: Steam patch notes (Dec 21, 2026) + Steam community threads (Nov 4, Dec 27, 2026) · not game footage</text>
+</svg>
