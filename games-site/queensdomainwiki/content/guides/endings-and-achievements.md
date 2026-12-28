@@ -1,9 +1,9 @@
 ---
-title: "Queen's Domain All Endings (1-4): How to Get Each"
-description: "How to get every Queen's Domain ending: ending 2 with Akunra, ending 3 with Okbujo's Judgement and Banish, ending 4 with all 69 skulls, plus 53 achievements."
+title: "All Endings (1-4): How to Get Each — Queen's Domain"
+description: "Queen's Domain endings explained: all four endings, ending 2 with Akunra, ending 3 with Okbujo Judgement, ending 4 with 69 skulls, plus 53 achievements."
 category: "Endings"
 version: "1.2"
-updated: "2026-12-26"
+updated: "2026-12-28"
 date: "2026-11-25"
 keywords:
   - "queen's domain all endings"

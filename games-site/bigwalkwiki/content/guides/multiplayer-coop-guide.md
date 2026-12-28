@@ -1,9 +1,9 @@
 ---
-title: "Multiplayer & Co-op Guide — 2-12 Players — Big Walk Wiki"
-description: "How Big Walk multiplayer works: player counts, invites, PS Plus crossplay, proximity voice chat, walkie-talkies, and how to set up the perfect group for your first walk."
+title: "Big Walk Multiplayer: Can You Play With 2 Players?"
+description: "Can you play Big Walk with 2 players? Yes: Big Walk multiplayer supports 2-12 players with crossplay, invites, PS Plus access and proximity voice chat."
 category: "Multiplayer"
 version: "1.0"
-updated: "2026-12-20"
+updated: "2026-12-28"
 keywords:
   - "big walk multiplayer"
   - "big walk co-op"
