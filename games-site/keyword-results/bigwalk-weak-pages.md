@@ -9,15 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hidden-secrets-guide | 2813 | 40 | 1.42% | 8.7 | 1.00% | 1.42 | big walk what happens if you lose a gourd | — |
-| /guides/controls-guide | 2802 | 28 | 1.00% | 7.3 | 1.00% | 1.00 | big walk controls | — |
-| /guides/puzzles-guide | 923 | 6 | 0.65% | 24.8 | 0.00% | — | big walk puzzles | — |
-| /guides/beginner-guide | 760 | 1 | 0.13% | 19.3 | 0.36% | 0.37 | how to play big walk | 改 title/description |
-| / | 382 | 3 | 0.79% | 12.7 | 0.36% | 2.21 | big walk wiki | — |
-| /guides/island-exploration-guide | 288 | 1 | 0.35% | 15.9 | 0.36% | 0.98 | big walk island | — |
-| /guides/tools-guide | 281 | 1 | 0.36% | 14.1 | 0.36% | 1.00 | laser pointer vs walkie talkie | — |
-| /guides/how-long-to-beat | 254 | 0 | 0.00% | 8.1 | 1.00% | 0.00 | give an estimation | 改 title/description |
-| /faq | 159 | 0 | 0.00% | 32.4 | 0.00% | — | big walk faq | — |
-| /guides/walkthrough-guide | 134 | 0 | 0.00% | 25.2 | 0.00% | — | — | — |
-| /tier-list | 101 | 1 | 0.99% | 11.4 | 0.36% | 2.78 | big walk puzzle tier list | — |
+| /guides/multiplayer-coop-guide | 5868 | 6 | 0.10% | 9.8 | 0.52% | 0.20 | can you play big walk with 2 players | 改 title/description |
+| /guides/controls-guide | 2979 | 28 | 0.94% | 7.2 | 0.52% | 1.80 | big walk controls | — |
+| /guides/hidden-secrets-guide | 2922 | 43 | 1.47% | 8.5 | 0.52% | 2.82 | big walk what happens if you lose a gourd | — |
+| /guides/puzzles-guide | 927 | 6 | 0.65% | 24.6 | 0.00% | — | big walk puzzles | — |
+| /guides/beginner-guide | 781 | 1 | 0.13% | 18.8 | 0.51% | 0.25 | how to play big walk | 改 title/description |
+| / | 392 | 2 | 0.51% | 12.6 | 0.51% | 1.00 | big walk wiki | — |
+| /guides/island-exploration-guide | 297 | 2 | 0.67% | 15.6 | 0.51% | 1.32 | big walk island | — |
+| /guides/tools-guide | 283 | 1 | 0.35% | 14.2 | 0.51% | 0.69 | laser pointer vs walkie talkie | — |
+| /guides/how-long-to-beat | 266 | 0 | 0.00% | 8.2 | 0.52% | 0.00 | give an estimation | 改 title/description |
+| /faq | 166 | 0 | 0.00% | 29.8 | 0.00% | — | big walk faq | — |
+| /guides/walkthrough-guide | 137 | 0 | 0.00% | 24.9 | 0.00% | — | — | — |
+| /tier-list | 108 | 2 | 1.85% | 11.0 | 0.51% | 3.63 | big walk puzzle tier list | — |
 

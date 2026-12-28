@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tears of metal classes | 10 | 25.8 | battalion-companion-guide |
+| tears of metal classes | 12 | 23.3 | battalion-companion-guide |
 

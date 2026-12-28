@@ -9,6 +9,7 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hunters-guide | 776 | 57 | 7.35% | 7.0 | — | — | carnival hunt killers | 样本不足 |
-| / | 268 | 15 | 5.60% | 8.6 | — | — | carnival hunt wiki | 样本不足 |
+| /guides/hunters-guide | 794 | 60 | 7.56% | 6.9 | — | — | carnival hunt killers | 样本不足 |
+| / | 267 | 15 | 5.62% | 8.6 | — | — | carnival hunt wiki | 样本不足 |
+| /guides/beginner-guide | 102 | 0 | 0.00% | 19.5 | — | — | carnival hunt killers wiki | 样本不足 |
 

@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| bubblzexe (shift at night - day 5 or shift at night - day 1 or shift at night - day 2) | 22 | 0 | 0.00% | 9.6 | 核心机制 | faq | 观察 |
-| bubblzexe (shift at night - day 4 or shift at night - day 3 or spit roasting spider twink) | 19 | 0 | 0.00% | 10.7 | 核心机制 | faq | 观察 |
+| bubblzexe (shift at night - day 5 or shift at night - day 1 or shift at night - day 2) | 22 | 0 | 0.00% | 9.6 | 核心机制 | net-database-wrong-info-guide | 观察 |
+| bubblzexe (shift at night - day 4 or shift at night - day 3 or spit roasting spider twink) | 19 | 0 | 0.00% | 10.7 | 核心机制 | net-database-wrong-info-guide | 观察 |
 | shift at midnight gnome guy | 16 | 0 | 0.00% | 5.1 | 核心机制 | enemy-bestiary | 观察 |
 | shift at midnight net monk | 14 | 0 | 0.00% | 7.6 | 核心机制 | beginner-guide | 观察 |
 | misaki ono shift at midnight | 13 | 0 | 0.00% | 10.3 | 核心机制 | accessibility-options-guide | 观察 |

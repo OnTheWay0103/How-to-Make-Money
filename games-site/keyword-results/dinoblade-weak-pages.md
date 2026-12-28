@@ -9,7 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 584 | 19 | 3.25% | 16.5 | — | — | dinoblade | 样本不足 |
-| /guides | 280 | 0 | 0.00% | 17.3 | — | — | dinoblade | 样本不足 |
-| /tier-list | 128 | 4 | 3.13% | 7.9 | — | — | dinoblade wiki | 样本不足 |
+| / | 634 | 17 | 2.68% | 15.6 | — | — | dinoblade | 样本不足 |
+| /guides | 250 | 0 | 0.00% | 18.9 | — | — | dinoblade | 样本不足 |
+| /tier-list | 152 | 4 | 2.63% | 8.5 | — | — | dinoblade weapons | 样本不足 |
+| /guides/soul-arts-guide | 121 | 6 | 4.96% | 7.1 | — | — | dinoblade beginner guide | 样本不足 |
 
