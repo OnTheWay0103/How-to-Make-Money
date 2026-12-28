@@ -1,9 +1,9 @@
 ---
-title: "Moonlight Peaks Lucky Dust & Potions Guide"
-description: "How to brew potions in Moonlight Peaks, get Lucky Dust from Rabbicula, and use the cauldron, Love Potion recipe and the full ingredient sources."
+title: "Moonlight Peaks Potions Guide: Sunscreen, Love Potion & Dust"
+description: "Moonlight Peaks potions and recipes: the Sunscreen Potion that blocks the sun, Love Potion, Lucky Dust from Rabbicula, the cauldron and full ingredient sources."
 category: "Guides"
 version: "1.0"
-updated: "2026-11-24"
+updated: "2026-12-29"
 keywords: ["moonlight peaks potions", "moonlight peaks cauldron", "moonlight peaks love potion", "moonlight peaks luck dust"]
 related:
   - farming-guide

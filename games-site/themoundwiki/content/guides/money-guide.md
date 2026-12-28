@@ -1,9 +1,9 @@
 ---
-title: "The Mound Money Guide — Coins, Tokens and the Occult Shop"
-description: "How money actually works in The Mound: Omen of Cthulhu — coins, tokens and the occult shop, verified against all 40 official announcements. What you can and cannot buy, why gear never carries over, and the honest farming loop."
+title: "How to Shop in The Mound: Coins, Tokens & Occult Shop Guide"
+description: "How to shop in The Mound: Omen of Cthulhu — the occult shop, coins and tokens, which gear sells, spending priority and the money routine that pays off."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
+updated: "2026-12-29"
 keywords: ["The Mound money guide", "The Mound how to make money", "The Mound coins", "The Mound tokens", "The Mound occult shop", "The Mound upgrade tokens", "The Mound best farm"]
 related:
   - progression-system-guide

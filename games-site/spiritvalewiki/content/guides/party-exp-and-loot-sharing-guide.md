@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Party EXP Sharing: Each Take vs Even Share"
-description: "SpiritVale party EXP after 0.34.0: Each Take vs Even Share, the official per-member bonuses, whole-map sharing, and which mode to run for farming or carries."
+title: "SpiritVale Party EXP Guide: Each Take vs Even Share"
+description: "How SpiritVale party EXP works after 0.34.0: the Each Take vs Even Share modes, per-member bonuses, whole-map sharing, and which mode to run for farming."
 category: "Guides"
 version: "EA"
-updated: "2026-10-27"
+updated: "2026-12-29"
 keywords: ["SpiritVale party exp", "SpiritVale even share", "SpiritVale each take", "SpiritVale party bonus", "SpiritVale exp share range", "SpiritVale party loot", "SpiritVale party size", "SpiritVale leveling party"]
 related:
   - party-composition

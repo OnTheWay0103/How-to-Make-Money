@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-22
+# SEO 修复清单 — 2026-12-28
 
 站点：gotownwiki　模式：本地 + 线上
-ERROR 0 / WARN 56
+ERROR 0 / WARN 53
 
 ## ERROR（必须修）
 
@@ -33,7 +33,6 @@ ERROR 0 / WARN 56
 | P-TITLE-LEN | gotownwiki/content/guides/money-making-guide.md | title 36 字符（口径 40–60） |
 | P-WORDS | gotownwiki/content/guides/money-making-guide.md | 707 词，低于项目口径 1200 |
 | P-INTERNAL | gotownwiki/content/guides/money-making-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-DESC-LEN | gotownwiki/content/guides/one-point-zero-update-guide.md | description 266 字符（口径 140–160） |
 | P-WORDS | gotownwiki/content/guides/one-point-zero-update-guide.md | 528 词，低于项目口径 1200 |
 | P-TITLE-LEN | gotownwiki/content/guides/photo-mode-guide.md | title 73 字符（口径 40–60） |
 | P-DESC-LEN | gotownwiki/content/guides/photo-mode-guide.md | description 169 字符（口径 140–160） |
@@ -51,8 +50,6 @@ ERROR 0 / WARN 56
 | P-WORDS | gotownwiki/content/guides/tourist-attraction-guide.md | 554 词，低于项目口径 1200 |
 | P-INTERNAL | gotownwiki/content/guides/tourist-attraction-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-DESC-LEN | gotownwiki/content/guides/townie-guide.md | description 178 字符（口径 140–160） |
-| P-TITLE-LEN | gotownwiki/content/guides/treasure-hunting-guide.md | title 36 字符（口径 40–60） |
-| P-DESC-LEN | gotownwiki/content/guides/treasure-hunting-guide.md | description 165 字符（口径 140–160） |
 | P-WORDS | gotownwiki/content/guides/treasure-hunting-guide.md | 591 词，低于项目口径 1200 |
 | P-INTERNAL | gotownwiki/content/guides/treasure-hunting-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | L-TITLE-LEN | gotownwiki.vercel.app/ | title 16 字符（口径 40–60） |

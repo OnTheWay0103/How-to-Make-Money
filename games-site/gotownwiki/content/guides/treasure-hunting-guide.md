@@ -1,9 +1,9 @@
 ---
-title: 'Treasure Hunting Guide — Go-Go Town!'
-description: 'Find every treasure in Go-Go Town! — fossils, artifacts, gems, relics, rare fish, and bugs. Best hidden areas, required tools, and how to display or sell your finds.'
+title: "Go-Go Town! Treasure Hunting Guide: Locations & Finds"
+description: "How treasure hunting works in Go-Go Town! — what you find, the best hidden spots, required tools, printing and selling finds, and efficiency tips."
 category: 'Collections'
 version: '1.0'
-updated: '2026-08-01'
+updated: "2026-12-29"
 keywords: ['Go-Go Town treasure hunting', 'Go-Go Town fossils', 'Go-Go Town artifacts', 'Go-Go Town hidden relics', 'Go-Go Town collections']
 related:
   - tips-and-tricks

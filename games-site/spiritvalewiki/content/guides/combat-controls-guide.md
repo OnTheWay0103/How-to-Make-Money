@@ -1,10 +1,10 @@
 ---
-title: 'Combat & Controls Guide — Auto Attack, Stance & Dual Wield in SpiritVale'
-description: 'Complete SpiritVale combat controls guide. How to auto attack with the C key, change stances, dual wield weapons, and fight effectively in real-time combat.'
+title: "SpiritVale Combat Controls: Auto Attack, Stance & Dual Wield"
+description: "SpiritVale combat controls: how to auto attack, change stance, dual wield weapons, use the basic keybinds and reset stats, with tips for new players."
 keywords: ['how to auto attack in spiritvale', 'how to change stance spiritvale', 'spiritvale how to dual wield', 'spiritvale combat controls', 'spiritvale controls guide']
 category: Beginner
 version: 'EA'
-updated: '2026-08-01'
+updated: "2026-12-29"
 related:
   - beginner-guide
   - job-change-reset

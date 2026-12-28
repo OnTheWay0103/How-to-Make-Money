@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Dungeon Guide — All Dungeons, Entrances, Bosses & Loot"
-description: "Complete dungeon guide for SpiritVale. Every dungeon with entrance location, level range, boss, and notable loot — plus heroic difficulty, lockouts, raid dungeons, and which dungeon to farm for what."
+title: "SpiritVale Dungeon Walkthrough: Bosses, Loot & Entrances"
+description: "A SpiritVale dungeon walkthrough for every dungeon: entrance, level range, boss and loot, plus heroic difficulty, lockouts, raids and which dungeon to farm."
 category: "Guides"
 version: "EA"
-updated: "2026-08-04"
+updated: "2026-12-29"
 keywords: ["SpiritVale dungeons", "SpiritVale dungeon guide", "SpiritVale dungeon list", "SpiritVale best dungeon to farm", "SpiritVale heroic dungeon"]
 related:
   - boss-guide

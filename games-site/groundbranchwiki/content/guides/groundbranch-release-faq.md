@@ -1,9 +1,9 @@
 ---
-title: "GROUND BRANCH Release FAQ: 1.0, V1.1.0 and Platforms"
-description: "GROUND BRANCH release FAQ: the 16 July 2026 1.0 launch, platforms, pricing, the scheduled V1.1.0 Chapter 1 update, the UE5 plan, mods, and open questions."
+title: "Is GROUND BRANCH Coming to Console? PS5, Xbox & Release FAQ"
+description: "Is GROUND BRANCH coming to console? No PS5 or Xbox version has been announced in official material — plus release date, V1.1.0 update, UE5 plan and mods."
 category: "FAQ"
 version: "1.0"
-updated: "2026-11-12"
+updated: "2026-12-29"
 date: "2026-11-12"
 keywords:
   - "ground branch release date"

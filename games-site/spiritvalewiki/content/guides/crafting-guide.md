@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Crafting Guide — Gear Crafting, Refining & Materials"
-description: "Full SpiritVale crafting system guide. Learn about all crafting stations, key material farming routes, equipment crafting, and the gear refinement system in Early Access."
+title: "SpiritVale Crafting Guide — Stations, Materials & Refinement"
+description: "SpiritVale crafting guide: every crafting station, how to gather ores, wood and plants, weapon and armor recipes, gear refinement and material routes."
 category: "Guides"
 version: "EA"
-updated: "2026-08-28"
+updated: "2026-12-29"
 keywords: ["SpiritVale crafting", "SpiritVale crafting stations", "SpiritVale material farming", "SpiritVale gear refinement", "SpiritVale equipment crafting"]
 related:
   - beginner-guide

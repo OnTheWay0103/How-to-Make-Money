@@ -1,9 +1,9 @@
 ---
-title: "GONE Fishing Horror Game Beginner Guide: Week One"
-description: "A GONE Fishing horror game beginner guide for the first week: the daily altar loop, hook-set timing, bait score, early upgrades, and the mistakes that end runs."
+title: "GONE Fishing Game Beginner Guide: Week One Tips and Tricks"
+description: "A GONE Fishing game beginner guide: the daily altar loop, hook-set timing, bait score, beer bonus, early upgrades and the mistakes that end runs."
 category: "Beginner"
 version: "1.0"
-updated: "2026-12-25"
+updated: "2026-12-29"
 keywords: ["gone fishing beginner guide", "gone fishing horror game tips", "gone fishing tips and tricks", "gone fishing how to play", "gone fishing first day", "gone fishing survival guide", "gone fishing difficulty levels", "gone fishing beer bonus", "how to gamble in gone fishing", "what does the heart do in gone fishing"]
 related:
   - gone-fishing-sacrifice-quota

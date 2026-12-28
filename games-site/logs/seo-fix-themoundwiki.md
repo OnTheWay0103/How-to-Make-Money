@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-22
+# SEO 修复清单 — 2026-12-28
 
 站点：themoundwiki　模式：本地 + 线上
-ERROR 0 / WARN 94
+ERROR 0 / WARN 91
 
 ## ERROR（必须修）
 
@@ -26,7 +26,6 @@ ERROR 0 / WARN 94
 | P-DESC-LEN | themoundwiki/content/guides/contracts-guide.md | description 322 字符（口径 140–160） |
 | P-DESC-LEN | themoundwiki/content/guides/controls-settings-guide.md | description 170 字符（口径 140–160） |
 | P-WORDS | themoundwiki/content/guides/controls-settings-guide.md | 951 词，低于项目口径 1200 |
-| P-DESC-LEN | themoundwiki/content/guides/coop-strategy-guide.md | description 279 字符（口径 140–160） |
 | P-DESC-LEN | themoundwiki/content/guides/crafting-recipes.md | description 219 字符（口径 140–160） |
 | P-WORDS | themoundwiki/content/guides/crafting-recipes.md | 1074 词，低于项目口径 1200 |
 | P-DESC-LEN | themoundwiki/content/guides/daily-challenges.md | description 197 字符（口径 140–160） |
@@ -48,12 +47,10 @@ ERROR 0 / WARN 94
 | P-TITLE-LEN | themoundwiki/content/guides/lost-survivors-rescue-guide.md | title 79 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/lost-survivors-rescue-guide.md | description 263 字符（口径 140–160） |
 | P-DESC-LEN | themoundwiki/content/guides/maps-locations-guide.md | description 336 字符（口径 140–160） |
-| P-DESC-LEN | themoundwiki/content/guides/money-guide.md | description 226 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/motion-sickness-camera-fix-guide.md | title 68 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/motion-sickness-camera-fix-guide.md | description 389 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/multiplayer-connection-fix-guide.md | title 106 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/multiplayer-connection-fix-guide.md | description 315 字符（口径 140–160） |
-| P-DESC-LEN | themoundwiki/content/guides/nightmare-mode.md | description 223 字符（口径 140–160） |
 | P-WORDS | themoundwiki/content/guides/nightmare-mode.md | 1043 词，低于项目口径 1200 |
 | P-TITLE-LEN | themoundwiki/content/guides/ox-cart-guide.md | title 71 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/ox-cart-guide.md | description 284 字符（口径 140–160） |
@@ -104,4 +101,4 @@ ERROR 0 / WARN 94
 | L-TITLE-LEN | themoundwiki.vercel.app/tier-list | title 33 字符（口径 40–60） |
 | L-DESC-LEN | themoundwiki.vercel.app/tier-list | description 171 字符（口径 140–160） |
 | L-CANONICAL | themoundwiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | themoundwiki.vercel.app/guides/beginner-guide | title 64 字符（口径 40–60） |
+| L-TITLE-LEN | themoundwiki.vercel.app/guides/beginner-guide | title 72 字符（口径 40–60） |

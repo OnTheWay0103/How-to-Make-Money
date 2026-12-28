@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-24
+# SEO 修复清单 — 2026-12-28
 
 站点：gonefishingwiki　模式：本地 + 线上
 ERROR 0 / WARN 17
@@ -27,4 +27,4 @@ ERROR 0 / WARN 17
 | L-CANONICAL | gonefishingwiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | gonefishingwiki.vercel.app/tier-list | title 73 字符（口径 40–60） |
 | L-CANONICAL | gonefishingwiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | gonefishingwiki.vercel.app/guides/gone-fishing-beginner-guide | title 81 字符（口径 40–60） |
+| L-TITLE-LEN | gonefishingwiki.vercel.app/guides/gone-fishing-beginner-guide | title 90 字符（口径 40–60） |

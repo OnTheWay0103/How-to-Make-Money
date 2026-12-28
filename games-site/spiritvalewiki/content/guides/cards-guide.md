@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Cards Guide: Farm, Slot & Combine Cards"
-description: "SpiritVale card system guide: how to farm, slot and combine cards, stat priorities, forge vs exchange math, and what the 0.31.0 patch changed."
+title: "SpiritVale Cards Guide: Rarities, Slots & Best Setups"
+description: "SpiritVale cards: card rarities, slot anatomy, stat priority by class, how to obtain cards from drops, exchange and forge, best combos and farming routes."
 category: "Guides"
 version: "EA 0.31.0"
-updated: "2026-12-01"
+updated: "2026-12-29"
 keywords: ["SpiritVale cards", "SpiritVale card farming", "SpiritVale card combinations", "SpiritVale card forge", "SpiritVale rare cards", "SpiritVale card system"]
 related:
   - builds-guide

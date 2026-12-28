@@ -1,9 +1,9 @@
 ---
-title: "Warhammer Survivors Demo: Is It Still Available?"
+title: "Warhammer Survivors Demo: Is It Available, What Is In It?"
 description: "Yes, the Warhammer Survivors demo is still on Steam as of 11 November 2026. What the build contains, its six champions, and why demo progress does not carry."
 category: "faq"
 version: "1.0"
-updated: "2026-11-11"
+updated: "2026-12-29"
 date: "2026-11-11"
 keywords:
   - "warhammer survivors demo"

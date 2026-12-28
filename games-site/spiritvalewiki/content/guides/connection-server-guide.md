@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Connection & Server Guide — Lag, Disconnects, Rollbacks & Best Server"
-description: "Fix SpiritVale lag, jitter, disconnects and server issues. The launch-week stability problems, the no-wipe promise, which server to pick, character transfer rules, and what the devs are doing about it."
+title: "SpiritVale Packet Loss & Server Guide: Fix Lag, Disconnects"
+description: "SpiritVale packet loss and lag guide: the launch-week server problems, what works right now, rollbacks, which server to pick, and client-side workarounds."
 category: "Guides"
 version: "EA"
-updated: "2026-11-04"
+updated: "2026-12-29"
 keywords: ["spiritvale lag fix", "spiritvale disconnect", "spiritvale server down", "spiritvale jitter", "spiritvale best server", "spiritvale rollback", "spiritvale stable connection"]
 related:
   - beginner-guide

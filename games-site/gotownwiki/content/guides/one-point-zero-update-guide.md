@@ -1,9 +1,9 @@
 ---
-title: '1.0 Update Guide — What Changed in Go-Go Town!'
-description: 'Everything the Go-Go Town! 1.0 update (July 16, 2026) added and changed — Creative Mode, Treasure Hunting, Garbirds, Twitch integration, the Rebuy system, imports, offroad driving, Lost and Found, the vehicle garage, 30 new achievements, and the post-launch roadmap.'
+title: "Go-Go Town! 1.0 Update Guide: What Changed in July 2026"
+description: "What the Go-Go Town! 1.0 update changed: Creative Mode, Treasure Hunting, Garbirds, Twitch integration, the Rebuy system and early access saves."
 category: 'Updates'
 version: '1.0'
-updated: '2026-08-08'
+updated: "2026-12-29"
 keywords: ['Go-Go Town 1.0 update', 'Go-Go Town update guide', 'Go-Go Town what changed', 'Go-Go Town Garbirds', 'Go-Go Town Twitch', 'Go-Go Town Rebuy system', 'Go-Go Town imports', 'Go-Go Town full release']
 related:
   - creative-mode-guide

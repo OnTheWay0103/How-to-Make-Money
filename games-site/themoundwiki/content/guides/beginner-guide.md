@@ -1,9 +1,9 @@
 ---
-title: "The Mound Beginner's Guide — First 5 Hours"
-description: "Essential beginner tips for The Mound: Omen of Cthulhu. Learn the core loop, starting loadout priority, and common mistakes to avoid in extraction."
+title: "How to Play The Mound: Omen of Cthulhu — Beginner Guide"
+description: "How to play The Mound: Omen of Cthulhu in your first five hours: the Galleon hub, Contract board and extraction loop, loadout pick order, and mistakes to avoid."
 category: "Guides"
 version: "1.0"
-updated: "2026-07-14"
+updated: "2026-12-29"
 keywords: ["the mound beginner guide", "getting started themound", "the mound omen of cthulhu tips", "themound extraction guide"]
 related:
   - weapons-guide

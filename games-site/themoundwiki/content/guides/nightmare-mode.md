@@ -1,9 +1,9 @@
 ---
-title: "The Mound Difficulty Guide — Is There a Nightmare Mode?"
-description: "The Mound: Omen of Cthulhu has no Nightmare Mode and no modifier pool. What difficulty actually looks like — contract tiers, the Forest Awakens escalation, and squad scaling — verified against all 40 official announcements."
+title: "The Mound Difficulty Guide: Is There a Nightmare Mode?"
+description: "Is The Mound difficult? How difficulty scales without a modifier pool: contract tiers, the Forest Awakens clock, squad scaling, and how to make runs harder."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
+updated: "2026-12-29"
 keywords: ["themound nightmare mode", "themound difficulty", "themound hard mode", "themound forest awakens", "themound contract tiers", "themound endgame"]
 related:
   - contracts-guide

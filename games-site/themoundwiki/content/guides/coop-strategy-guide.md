@@ -1,9 +1,9 @@
 ---
-title: "The Mound Co-op Strategy Guide — Team Play and Communication"
-description: "Complete co-op guide for The Mound: Omen of Cthulhu. How to play with friends, crossplay status and lobby codes, squad roles (Point Man, Support, Rearguard, Pack Mule), loadout allocation, proximity voice chat, callouts, hallucination trust, sanity rescue, and revival mechanics."
+title: "The Mound Co-op Guide: Is There Local Co-op, Roles & Tips"
+description: "The Mound: Omen of Cthulhu co-op guide: no local or couch co-op, online lobby codes, crossplay status, squad roles, loadouts, callouts and revival tactics."
 category: "Guides"
 version: "1.0"
-updated: "2026-08-10"
+updated: "2026-12-29"
 keywords: ["themound coop guide", "themound squad roles", "themound team strategy", "themound voice chat", "themound revival", "themound crossplay", "themound how to play with friends"]
 related:
   - weapons-guide

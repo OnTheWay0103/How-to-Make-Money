@@ -1,9 +1,9 @@
 ---
-title: "Mycopunk Missions and Modes: Ouroboros, Incursion, Threats"
-description: "Every Mycopunk mission type and mode confirmed by official notes: Incursion, Ouroboros, Blitz, special assignments, threat levels and the regions they run in."
+title: "Mycopunk Ouroboros Guide: Mode Rules, Blitz & Mission Types"
+description: "Mycopunk Ouroboros explained: the roguelike mode rules, Ouroboros Blitz, how extraction and continuing work, reward tokens, plus every other mission type."
 category: "Missions"
 version: "2.0.5"
-updated: "2026-12-16"
+updated: "2026-12-29"
 keywords: ["mycopunk missions", "mycopunk game modes", "mycopunk maps", "mycopunk secret mission", "mycopunk ouroboros", "mycopunk ouroboros extract", "mycopunk how to leave ouroboros", "mycopunk incursion", "mycopunk golden bruce", "golden bruce mycopunk", "mycopunk unstable recursion", "unstable recursion mycopunk"]
 related:
   - beginner-guide
