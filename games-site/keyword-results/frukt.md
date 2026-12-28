@@ -1,8 +1,8 @@
 # FRUKT — Google Suggest 关键词
 
-> 采集日期: 2026-12-22 | 原始建议: 325 | 去重: 302 | 有效词条数: 83 | 独立词数: 78（近重复变体 5） | 噪声率: 72.5% | 品牌锚定率: 27.5%
+> 采集日期: 2026-12-28 | 原始建议: 331 | 去重: 310 | 有效词条数: 81 | 独立词数: 77（近重复变体 4） | 噪声率: 73.9% | 品牌锚定率: 26.1%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `FRUKT`，--resolve suggestqueries.google.com:443:172.253.118.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（34 次请求，失败 0；locale=en，锚定词 `FRUKT`，--resolve suggestqueries.google.com:443:74.125.200.138）
 > 别名: — | 品类: sim
 
 ## 采集覆盖（证据链）
@@ -31,20 +31,20 @@
 | 探针:ps5 | `FRUKT ps5` | 200 | 5 |
 | 探针:characters | `FRUKT characters` | 200 | 15 |
 | 探针:skills | `FRUKT skills` | 200 | 15 |
-| 二阶:download | `FRUKT download` | 200 | 14 |
 | 二阶:coffee | `FRUKT coffee` | 200 | 11 |
+| 二阶:download | `FRUKT download` | 200 | 12 |
 | 二阶:first | `FRUKT first` | 200 | 15 |
 | 二阶:discord | `FRUKT discord` | 200 | 10 |
-| 二阶:free | `FRUKT free` | 200 | 14 |
 | 二阶:mobile | `FRUKT mobile` | 200 | 7 |
 | 二阶:brus | `FRUKT brus` | 200 | 7 |
 | 二阶:controls | `FRUKT controls` | 200 | 5 |
-| 二阶:gameplay | `FRUKT gameplay` | 200 | 0 |
+| 二阶:gameplay | `FRUKT gameplay` | 200 | 5 |
 | 二阶:musli | `FRUKT musli` | 200 | 15 |
-| 二阶:müsli | `FRUKT müsli` | 200 | 9 |
+| 二阶:müsli | `FRUKT müsli` | 200 | 11 |
 | 二阶:riot | `FRUKT riot` | 200 | 15 |
+| 二阶:wikipedia | `FRUKT wikipedia` | 200 | 15 |
 
-## 有效关键词（83 条，其中近重复变体 5 条）
+## 有效关键词（81 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -77,7 +77,7 @@
 | coop frukt brus | google_suggest:二阶:brus | 待定 |  |
 | frukt musli coop | google_suggest:二阶:musli | 待定 |  |
 
-### Info/发售平台（37）
+### Info/发售平台（33）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -85,7 +85,6 @@
 | first price frukt brus | google_suggest:后缀:price | 5 FAQ |  |
 | first price frukt musli | google_suggest:后缀:price | 5 FAQ |  |
 | first price frukt müsli | google_suggest:后缀:price | 5 FAQ |  |
-| freeze frukt | google_suggest:二阶:free | 待定 |  |
 | frukt brus first price | google_suggest:二阶:brus | 5 FAQ | 近重复于「first price frukt brus」 |
 | frukt coffee reddit | google_suggest:二阶:coffee<br>google_suggest:后缀:reddit | 待定 |  |
 | frukt coffee reviews | google_suggest:二阶:coffee | 5 FAQ |  |
@@ -98,34 +97,32 @@
 | frukt download android apk | google_suggest:二阶:download | 待定 |  |
 | frukt download free | google_suggest:二阶:download | 待定 |  |
 | frukt download mobile | google_suggest:二阶:download | 待定 |  |
-| frukt download pc | google_suggest:二阶:download | 待定 |  |
 | frukt font download | google_suggest:二阶:download | 待定 |  |
-| frukt font free download | google_suggest:二阶:download<br>google_suggest:二阶:free | 待定 |  |
-| frukt free download | google_suggest:二阶:free<br>google_suggest:裸词 | 待定 | 近重复于「frukt download free」 |
-| frukt free download android | google_suggest:二阶:download<br>google_suggest:二阶:free | 待定 |  |
+| frukt font free download | google_suggest:二阶:download | 待定 |  |
+| frukt free download android | google_suggest:二阶:download | 待定 |  |
 | frukt game demo | google_suggest:后缀:demo | 5 FAQ |  |
 | frukt game download | google_suggest:二阶:download<br>google_suggest:品牌+game | 待定 |  |
-| frukt game free download | google_suggest:二阶:download<br>google_suggest:二阶:free<br>google_suggest:品牌+game | 待定 |  |
+| frukt game free download | google_suggest:二阶:download<br>google_suggest:品牌+game | 待定 |  |
 | frukt game price | google_suggest:后缀:price<br>google_suggest:品牌+game | 5 FAQ |  |
 | frukt game reddit | google_suggest:后缀:reddit<br>google_suggest:品牌+game | 待定 |  |
 | frukt game steam | google_suggest:品牌+game | 5 FAQ |  |
 | frukt mobile download | google_suggest:二阶:mobile | 待定 | 近重复于「frukt download mobile」 |
-| frukt mobile free download | google_suggest:二阶:download<br>google_suggest:二阶:free<br>google_suggest:二阶:mobile | 待定 |  |
+| frukt mobile free download | google_suggest:二阶:download<br>google_suggest:二阶:mobile | 待定 |  |
 | frukt musli first price | google_suggest:二阶:musli | 5 FAQ | 近重复于「first price frukt musli」 |
-| frukt no download | google_suggest:二阶:download | 待定 |  |
 | frukt sandbox mobile download | google_suggest:二阶:download<br>google_suggest:二阶:mobile | 待定 |  |
 | frukt steam | google_suggest:裸词 | 5 FAQ |  |
 | frukt steam game | google_suggest:探针:steam | 5 FAQ | 近重复于「frukt game steam」 |
 | frukt steam key | google_suggest:探针:steam | 5 FAQ |  |
 | frukt wikipedia | google_suggest:后缀:wiki | 待定 |  |
 
-### Other（37）
+### Other（39）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | axa frukt müsli | google_suggest:二阶:müsli | 待定 |  |
 | axa frukt müsli sunt | google_suggest:二阶:müsli | 待定 |  |
 | axa müsli frukt och bär | google_suggest:二阶:müsli | 待定 |  |
+| frebaco frukt müsli utgått | google_suggest:二阶:müsli | 待定 |  |
 | frukt bruspulver | google_suggest:二阶:brus | 待定 |  |
 | frukt cereal | google_suggest:二阶:müsli | 待定 |  |
 | frukt coffee | google_suggest:裸词 | 待定 |  |
@@ -140,7 +137,7 @@
 | frukt coffee shop turku | google_suggest:二阶:coffee | 待定 |  |
 | frukt discord | google_suggest:裸词 | 待定 |  |
 | frukt discord server | google_suggest:二阶:discord | 待定 |  |
-| frukt game | google_suggest:裸词 | 待定 |  |
+| frukt game | google_suggest:二阶:gameplay<br>google_suggest:裸词 | 待定 |  |
 | frukt game android | google_suggest:品牌+game | 待定 |  |
 | frukt game discord | google_suggest:二阶:discord<br>google_suggest:品牌+game | 待定 |  |
 | frukt game engine | google_suggest:品牌+game | 待定 |  |
@@ -154,6 +151,7 @@
 | frukt mobile port | google_suggest:二阶:mobile | 待定 |  |
 | frukt musli axa | google_suggest:二阶:musli | 待定 |  |
 | frukt musli ica | google_suggest:二阶:musli | 待定 |  |
+| frukt och müslibröd recept | google_suggest:二阶:müsli | 待定 |  |
 | frukt riot | google_suggest:后缀:release date | 待定 |  |
 | frukt sandbox mobile | google_suggest:二阶:mobile | 待定 |  |
 | musli frukt | google_suggest:二阶:müsli | 待定 |  |
@@ -165,6 +163,8 @@
 
 | 关键词 | 原因 |
 |---|---|
+| app lab game list | 近音回退/无关 |
+| apple fruit wikipedia | 近音回退/无关 |
 | best pal fruit skills | 近音回退/无关 |
 | blox fruit characters | 近音回退/无关 |
 | blox fruit guide | 近音回退/无关 |
@@ -175,27 +175,32 @@
 | blox fruit wiki race | 近音回退/无关 |
 | blox fruit wiki stock | 近音回退/无关 |
 | blox fruit wikipedia | 近音回退/无关 |
+| blox fruit wikipedia codes | 近音回退/无关 |
 | control fruit skills | 近音回退/无关 |
 | controller controls fruit battlegrounds | 近音回退/无关 |
 | cute fruit characters | 近音回退/无关 |
 | dancing fruit characters | 近音回退/无关 |
+| dates fruit wikipedia | 近音回退/无关 |
 | define discord app | 近音回退/无关 |
 | devil fruit characters | 近音回退/无关 |
 | devil fruit guide | 近音回退/无关 |
+| devil fruit wikipedia | 近音回退/无关 |
 | difference between a mod and b mod | 近音回退/无关 |
 | discord launch date | 近音回退/无关 |
 | does steam work on linux | 近音回退/无关 |
 | dough fruit skills | 近音回退/无关 |
 | dragon fruit release date | 近音回退/无关 |
+| dragon fruit wikipedia | 近音回退/无关 |
 | first price fruktsmak | 近音回退/无关 |
 | forbidden fruit characters | 近音回退/无关 |
-| free fructose | 近音回退/无关 |
-| free fruitz | 近音回退/无关 |
 | fru best start | 近音回退/无关 |
+| fru game | 近音回退/无关 |
+| fru game xbox | 近音回退/无关 |
 | fru multiplayer | 近音回退/无关 |
 | fru multiplayer minecraft | 近音回退/无关 |
 | fru multiplayer survival | 近音回退/无关 |
 | fru release | 近音回退/无关 |
+| fru video game | 近音回退/无关 |
 | frucht brot recipe | 近音回退/无关 |
 | fructan reddit | 近音回退/无关 |
 | frugal money app | 近音回退/无关 |
@@ -237,17 +242,14 @@
 | fruit first letter e | 近音回退/无关 |
 | fruit first letter h | 近音回退/无关 |
 | fruit first letter i | 近音回退/无关 |
-| fruit first letter t | 近音回退/无关 |
+| fruit first letter n | 近音回退/无关 |
 | fruit first letter u | 近音回退/无关 |
+| fruit first letter y | 近音回退/无关 |
 | fruit first or food first | 近音回退/无关 |
 | fruit first or meal first | 近音回退/无关 |
-| fruit first tart cherry juice | 近音回退/无关 |
 | fruit first thing in the morning | 近音回退/无关 |
 | fruit first thing in the morning benefits | 近音回退/无关 |
 | fruit first waffles | 近音回退/无关 |
-| fruit free | 近音回退/无关 |
-| fruit free market | 近音回退/无关 |
-| fruit free radicals | 近音回退/无关 |
 | fruit game free | 近音回退/无关 |
 | fruit game ps5 | 近音回退/无关 |
 | fruit guide | 近音回退/无关 |
@@ -294,8 +296,8 @@
 | fruit riot singapore | 近音回退/无关 |
 | fruit riot sour cherries | 近音回退/无关 |
 | fruit riot sour grapes | 近音回退/无关 |
-| fruit riot spicy mango | 近音回退/无关 |
 | fruit riot spooky grapes | 近音回退/无关 |
+| fruit riot target | 近音回退/无关 |
 | fruit riot walmart | 近音回退/无关 |
 | fruit skills | 近音回退/无关 |
 | fruit skills anime | 近音回退/无关 |
@@ -306,20 +308,21 @@
 | fruit steamers | 近音回退/无关 |
 | fruit tier list | 近音回退/无关 |
 | fruit tier list anime dimensions | 近音回退/无关 |
-| fruit tier list aopg | 近音回退/无关 |
 | fruit tier list blox fruits | 近音回退/无关 |
-| fruit tier list blox fruits 2026 | 近音回退/无关 |
 | fruit tier list for health | 近音回退/无关 |
 | fruit tier list fruit battlegrounds | 近音回退/无关 |
 | fruit tier list gpo | 近音回退/无关 |
 | fruit tier list grand blue | 近音回退/无关 |
 | fruit tier list haze seas | 近音回退/无关 |
 | fruit tier list king legacy | 近音回退/无关 |
+| fruit tier list king legacy 2026 | 近音回退/无关 |
 | fruit tier list legacy piece | 近音回退/无关 |
 | fruit tier list maker | 近音回退/无关 |
 | fruit tier list nutrition | 近音回退/无关 |
+| fruit tier list re aopg | 近音回退/无关 |
 | fruit tier list vox seas | 近音回退/无关 |
 | fruit tips | 近音回退/无关 |
+| fruit tips adambakkam | 近音回退/无关 |
 | fruit tips blackcurrant candy | 近音回退/无关 |
 | fruit tips candy | 近音回退/无关 |
 | fruit tips candy ingredients | 近音回退/无关 |
@@ -329,7 +332,6 @@
 | fruit tips ice cream | 近音回退/无关 |
 | fruit tips popsicle | 近音回退/无关 |
 | fruit tips puzhuthivakkam | 近音回退/无关 |
-| fruit tips shop | 近音回退/无关 |
 | fruit tips singapore | 近音回退/无关 |
 | fruit tips velachery | 近音回退/无关 |
 | fruit type sweet | 近音回退/无关 |
@@ -346,13 +348,14 @@
 | fruits brush | 近音回退/无关 |
 | fruits update 20 release date | 近音回退/无关 |
 | fruity steam | 近音回退/无关 |
-| frukti ice cream | 近音回退/无关 |
 | fruktkombi | 近音回退/无关 |
 | fruktmusli bröd | 近音回退/无关 |
 | fruktorum | 近音回退/无关 |
 | fruktosa | 近音回退/无关 |
+| fruktskog | 近音回退/无关 |
 | fruktskog candle | 近音回退/无关 |
 | fruktsoppa | 近音回退/无关 |
+| fruktsuppe | 近音回退/无关 |
 | fruktur | 近音回退/无关 |
 | fruktur font | 近音回退/无关 |
 | frutal reddit | 近音回退/无关 |
@@ -360,9 +363,8 @@
 | gravity fruit skills | 近音回退/无关 |
 | how much is $6.99 | 近音回退/无关 |
 | how to use fruity peak controller | 近音回退/无关 |
-| is freebee free | 近音回退/无关 |
 | is there a discord app | 近音回退/无关 |
-| is voxguru app free | 近音回退/无关 |
+| kiwi fruit wikipedia | 近音回退/无关 |
 | latest anime release date | 近音回退/无关 |
 | latest ps5 games | 近音回退/无关 |
 | latest version of steam | 近音回退/无关 |
@@ -370,18 +372,24 @@
 | lidl fruit muesli | 近音回退/无关 |
 | light fruit skills | 近音回退/无关 |
 | lightning fruit skills | 近音回退/无关 |
+| mango fruit wikipedia | 近音回退/无关 |
+| monk fruit wikipedia | 近音回退/无关 |
 | muslim fruit | 近音回退/无关 |
 | no devil fruit characters | 近音回退/无关 |
 | one fruit wiki | 近音回退/无关 |
+| orange fruit wikipedia | 近音回退/无关 |
 | pain fruit skills | 近音回退/无关 |
 | palworld all fruit skills | 近音回退/无关 |
 | palworld best fruit skills | 近音回退/无关 |
+| passion fruit wikipedia | 近音回退/无关 |
 | portal fruit skills | 近音回退/无关 |
 | ps5 fruit ninja | 近音回退/无关 |
 | ps5 fruit punch | 近音回退/无关 |
 | seasonal fruit guide | 近音回退/无关 |
+| sharmaine fruit wikipedia | 近音回退/无关 |
 | steam happy hour | 近音回退/无关 |
 | steam launch date | 近音回退/无关 |
+| strange fruit wikipedia | 近音回退/无关 |
 | what are the best mods | 近音回退/无关 |
 | when was that'll be the day released | 近音回退/无关 |
 

@@ -1,0 +1,157 @@
+{
+  "slug": "unknownpassenger47",
+  "game": "UNKNOWN PASSENGER 47",
+  "runs": [
+    {
+      "at": "2026-12-28T13:26:48.789Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 88,
+      "dedup": 28,
+      "valid": 13,
+      "independent": 13,
+      "variants": 0,
+      "noise": 15,
+      "noiseRate": 0.5357,
+      "anchorRate": 0.4643,
+      "newKeywords": 13
+    }
+  ],
+  "keywords": {
+    "unknown passenger 47 b015": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 itch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 itch io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:itch",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 한글": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 スマホ": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 中文": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 最後": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 感想": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 攻略": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 答え": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 結局": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "unknown passenger 47 结局": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-28T13:26:48.789Z"
+}

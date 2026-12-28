@@ -76,6 +76,21 @@
       "noiseRate": 0.7363,
       "anchorRate": 0.2637,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-28T13:21:09.570Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 256,
+      "dedup": 127,
+      "valid": 40,
+      "independent": 39,
+      "variants": 1,
+      "noise": 87,
+      "noiseRate": 0.685,
+      "anchorRate": 0.315,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -96,7 +111,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together ai": {
@@ -106,7 +121,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together all monsters": {
@@ -116,7 +131,7 @@
         "google_suggest:二阶:monsters"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together cards": {
@@ -127,7 +142,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together crossplay": {
@@ -138,7 +153,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo": {
@@ -148,7 +163,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo download": {
@@ -158,7 +173,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo how many players": {
@@ -168,18 +183,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo steamdb": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:steamdb",
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo เล่น ได้ กี่ คน": {
@@ -189,7 +203,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together demo 攻略": {
@@ -199,7 +213,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together discord": {
@@ -210,7 +224,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together enemies": {
@@ -232,7 +246,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together guide": {
@@ -242,7 +256,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together how many": {
@@ -262,7 +276,7 @@
         "google_suggest:二阶:players"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together mod more players": {
@@ -272,17 +286,19 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together mods": {
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:后缀:mods",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together monsters": {
@@ -293,7 +309,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together monsters wiki": {
@@ -303,7 +319,7 @@
         "google_suggest:二阶:monsters"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together more players": {
@@ -313,7 +329,7 @@
         "google_suggest:二阶:more"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together more players mod": {
@@ -324,7 +340,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "last pirates die together mod more players"
     },
     "last pirates die together multiplayer": {
@@ -334,7 +350,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together price": {
@@ -344,17 +360,18 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together reddit": {
@@ -364,19 +381,18 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together review": {
@@ -387,17 +403,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together steam charts": {
@@ -407,7 +424,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together steam key": {
@@ -417,7 +434,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together steam price": {
@@ -427,7 +444,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together wiki": {
@@ -438,18 +455,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:xbox",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "play last pirates die together demo": {
@@ -470,7 +486,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together epic games": {
@@ -481,7 +497,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together game engine": {
@@ -491,7 +507,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together gameplay": {
@@ -502,7 +518,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together instant gaming": {
@@ -513,7 +529,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together max players": {
@@ -523,7 +539,7 @@
         "google_suggest:二阶:players"
       ],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "last pirates die together steamdb": {
@@ -536,9 +552,19 @@
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
       "variantOf": null
+    },
+    "last pirates die together update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T20:43:38.287Z"
+  "updatedAt": "2026-12-28T13:21:09.570Z"
 }

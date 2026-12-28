@@ -76,6 +76,21 @@
       "noiseRate": 0.7917,
       "anchorRate": 0.2083,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-28T13:28:00.282Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 173,
+      "dedup": 73,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 57,
+      "noiseRate": 0.7808,
+      "anchorRate": 0.2192,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -86,7 +101,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia": {
@@ -116,7 +131,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia charts": {
@@ -137,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia discord": {
@@ -147,7 +162,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia early access": {
@@ -159,7 +174,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia gameplay": {
@@ -170,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia player count": {
@@ -181,7 +196,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia pvp": {
@@ -191,7 +206,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia reddit": {
@@ -201,7 +216,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia requisitos": {
@@ -211,7 +226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia review": {
@@ -221,7 +236,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia steam": {
@@ -231,17 +246,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:charts"
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia twitch": {
@@ -251,7 +267,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia web": {
@@ -261,7 +277,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "battle for embolia wiki": {
@@ -291,11 +307,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T20:28:06.760Z"
+  "updatedAt": "2026-12-28T13:28:00.282Z"
 }

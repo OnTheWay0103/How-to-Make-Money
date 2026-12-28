@@ -16,6 +16,21 @@
       "noiseRate": 0.8981,
       "anchorRate": 0.1019,
       "newKeywords": 11
+    },
+    {
+      "at": "2026-12-28T13:22:11.614Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 186,
+      "dedup": 133,
+      "valid": 19,
+      "independent": 19,
+      "variants": 0,
+      "noise": 114,
+      "noiseRate": 0.8571,
+      "anchorRate": 0.1429,
+      "newKeywords": 8
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways discord": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways game": {
@@ -46,7 +61,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways gameplay": {
@@ -57,7 +72,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways mods": {
@@ -67,7 +82,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways price": {
@@ -77,7 +92,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways ps5": {
@@ -87,7 +102,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways release": {
@@ -97,7 +112,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways release date": {
@@ -109,7 +124,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways steam": {
@@ -119,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "mayday airways xbox": {
@@ -129,11 +144,94 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways demo download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways demo steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "mayday airways wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-05T20:23:44.936Z"
+  "updatedAt": "2026-12-28T13:22:11.614Z"
 }

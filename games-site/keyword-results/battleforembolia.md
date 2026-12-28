@@ -1,17 +1,17 @@
 # Battle For Embolia — Google Suggest 关键词
 
-> 采集日期: 2026-12-22 | 原始建议: 171 | 去重: 72 | 有效词条数: 15 | 独立词数: 15（近重复变体 0） | 噪声率: 79.2% | 品牌锚定率: 20.8%
+> 采集日期: 2026-12-28 | 原始建议: 173 | 去重: 73 | 有效词条数: 16 | 独立词数: 16（近重复变体 0） | 噪声率: 78.1% | 品牌锚定率: 21.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Battle For Embolia`，--resolve suggestqueries.google.com:443:172.253.118.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Battle For Embolia`，--resolve suggestqueries.google.com:443:172.253.118.100）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 15 < 20（有效词条数 15）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 16 < 20（有效词条数 16）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Battle For Embolia` | 200 | 14 |
+| 裸词 | `Battle For Embolia` | 200 | 15 |
 | 品牌+game | `Battle For Embolia game` | 200 | 6 |
 | 后缀:release date | `Battle For Embolia release date` | 200 | 5 |
 | 后缀:codes | `Battle For Embolia codes` | 200 | 5 |
@@ -29,7 +29,7 @@
 | 后缀:characters | `Battle For Embolia characters` | 200 | 5 |
 | 后缀:update | `Battle For Embolia update` | 200 | 5 |
 | 后缀:reddit | `Battle For Embolia reddit` | 200 | 5 |
-| 探针:steam | `Battle For Embolia steam` | 200 | 6 |
+| 探针:steam | `Battle For Embolia steam` | 200 | 7 |
 | 探针:ps5 | `Battle For Embolia ps5` | 200 | 5 |
 | 探针:skills | `Battle For Embolia skills` | 200 | 4 |
 | 二阶:clases | `Battle For Embolia clases` | 200 | 7 |
@@ -45,7 +45,7 @@
 | 二阶:web | `Battle For Embolia web` | 200 | 5 |
 | 二阶:access | `Battle For Embolia access` | 200 | 6 |
 
-## 有效关键词（15 条，其中近重复变体 0 条）
+## 有效关键词（16 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -61,7 +61,7 @@
 |---|---|---|---|
 | battle for embolia pvp | google_suggest:裸词 | 待定 |  |
 
-### Info/发售平台（4）
+### Info/发售平台（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -69,6 +69,7 @@
 | battle for embolia reddit | google_suggest:裸词 | 待定 |  |
 | battle for embolia review | google_suggest:裸词 | 5 FAQ |  |
 | battle for embolia steam | google_suggest:裸词 | 5 FAQ |  |
+| battle for embolia steam charts | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
 
 ### Other（9）
 

@@ -91,6 +91,21 @@
       "noiseRate": 0.7252,
       "anchorRate": 0.2748,
       "newKeywords": 10
+    },
+    {
+      "at": "2026-12-28T13:18:45.755Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 331,
+      "dedup": 310,
+      "valid": 81,
+      "independent": 77,
+      "variants": 4,
+      "noise": 229,
+      "noiseRate": 0.7387,
+      "anchorRate": 0.2613,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -101,7 +116,7 @@
         "google_suggest:二阶:brus"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "first price frukt": {
@@ -111,7 +126,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "first price frukt brus": {
@@ -121,7 +136,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "first price frukt musli": {
@@ -131,7 +146,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "first price frukt m�sli": {
@@ -161,7 +176,7 @@
         "google_suggest:二阶:brus"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee": {
@@ -171,7 +186,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee finland": {
@@ -181,7 +196,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee helsinki": {
@@ -191,7 +206,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee kahvila": {
@@ -201,7 +216,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee menu": {
@@ -211,7 +226,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee recipe": {
@@ -221,7 +236,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee reddit": {
@@ -232,7 +247,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee reviews": {
@@ -242,7 +257,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee roasters": {
@@ -252,7 +267,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee roasters oy": {
@@ -272,7 +287,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee shop turku": {
@@ -282,7 +297,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt coffee subscription": {
@@ -302,7 +317,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt demo controls": {
@@ -324,7 +339,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt demo steam": {
@@ -335,7 +350,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt demo скачать": {
@@ -345,7 +360,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt demo скачать на андроид": {
@@ -355,7 +370,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt discord": {
@@ -365,7 +380,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt discord server": {
@@ -375,7 +390,7 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt download android": {
@@ -385,7 +400,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "frukt android download"
     },
     "frukt download android apk": {
@@ -395,7 +410,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt download free": {
@@ -405,7 +420,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt download mobile": {
@@ -415,7 +430,7 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt download pc": {
@@ -435,39 +450,38 @@
         "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt font free download": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:download",
-        "google_suggest:二阶:free"
+        "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt free download android": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:download",
-        "google_suggest:二阶:free"
+        "google_suggest:二阶:download"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game android": {
@@ -477,7 +491,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game controls": {
@@ -488,7 +502,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game demo": {
@@ -498,7 +512,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game discord": {
@@ -509,7 +523,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game download android": {
@@ -539,7 +553,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game mobile": {
@@ -550,7 +564,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game mods": {
@@ -561,7 +575,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game price": {
@@ -572,7 +586,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game reddit": {
@@ -583,7 +597,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game sandbox": {
@@ -593,7 +607,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game steam": {
@@ -603,7 +617,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game.official": {
@@ -613,7 +627,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt gameplay": {
@@ -623,7 +637,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt how to download": {
@@ -633,7 +647,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt how to spawn": {
@@ -643,7 +657,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mobile": {
@@ -653,7 +667,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mobile download": {
@@ -663,7 +677,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "frukt download mobile"
     },
     "frukt mobile free download": {
@@ -671,11 +685,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:download",
-        "google_suggest:二阶:free",
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mobile ios": {
@@ -685,7 +698,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mods": {
@@ -695,7 +708,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt musli axa": {
@@ -705,7 +718,7 @@
         "google_suggest:二阶:musli"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt musli coop": {
@@ -715,7 +728,7 @@
         "google_suggest:二阶:musli"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt musli first price": {
@@ -725,7 +738,7 @@
         "google_suggest:二阶:musli"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "first price frukt musli"
     },
     "frukt musli garant": {
@@ -745,7 +758,7 @@
         "google_suggest:二阶:musli"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt musli urkraft": {
@@ -775,7 +788,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt sandbox download android": {
@@ -795,7 +808,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt sandbox mobile download": {
@@ -806,7 +819,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt steam": {
@@ -816,7 +829,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt steam game": {
@@ -826,7 +839,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "frukt game steam"
     },
     "frukt wikipedia": {
@@ -836,7 +849,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "lotus frukt wikipedia": {
@@ -878,7 +891,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "axa frukt müsli": {
@@ -888,7 +901,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "axa frukt müsli sunt": {
@@ -898,7 +911,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "axa müsli frukt och bär": {
@@ -908,7 +921,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "first price frukt müsli": {
@@ -918,7 +931,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frebaco frukt müsli utgått": {
@@ -928,7 +941,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt cereal": {
@@ -938,7 +951,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt och müslibröd recept": {
@@ -948,7 +961,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "ica müsli frukt och nötter": {
@@ -968,7 +981,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "müsli frukt ica": {
@@ -978,7 +991,7 @@
         "google_suggest:二阶:müsli"
       ],
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "freeze frukt": {
@@ -1020,7 +1033,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt brus first price": {
@@ -1030,7 +1043,7 @@
         "google_suggest:二阶:brus"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": "first price frukt brus"
     },
     "frukt coffee roastery": {
@@ -1040,7 +1053,7 @@
         "google_suggest:二阶:coffee"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt demo download": {
@@ -1051,7 +1064,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game download": {
@@ -1062,7 +1075,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt game free download": {
@@ -1070,11 +1083,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:download",
-        "google_suggest:二阶:free",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mil brus": {
@@ -1084,7 +1096,7 @@
         "google_suggest:二阶:brus"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt mobile port": {
@@ -1094,7 +1106,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "frukt steam key": {
@@ -1104,7 +1116,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "musli frukt och bär": {
@@ -1114,11 +1126,11 @@
         "google_suggest:二阶:musli"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T20:31:31.912Z"
+  "updatedAt": "2026-12-28T13:18:45.755Z"
 }

@@ -106,6 +106,21 @@
       "noiseRate": 0.8235,
       "anchorRate": 0.1765,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-12-28T13:19:55.693Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 175,
+      "dedup": 100,
+      "valid": 18,
+      "independent": 18,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.82,
+      "anchorRate": 0.18,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -116,7 +131,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival cena": {
@@ -148,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival gameplay": {
@@ -160,30 +175,28 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival how many players": {
       "category": "How-to",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:player",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival map": {
       "category": "Maps",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:map",
         "google_suggest:后缀:maps",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival price": {
@@ -195,7 +208,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival ps5": {
@@ -206,7 +219,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival reddit": {
@@ -217,19 +230,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival review": {
@@ -240,7 +254,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival steam": {
@@ -251,7 +265,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival steamdb": {
@@ -262,7 +276,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival trainer": {
@@ -273,7 +287,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-11-26",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival цена": {
@@ -305,7 +319,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival xbox": {
@@ -338,7 +352,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival download": {
@@ -359,7 +373,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival pc steam": {
@@ -369,7 +383,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     },
     "the dead we knew open world survival youtube": {
@@ -380,11 +394,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-21T20:33:57.298Z"
+  "updatedAt": "2026-12-28T13:19:55.693Z"
 }

@@ -1,8 +1,8 @@
 # OFFBEAT — Google Suggest 关键词
 
-> 采集日期: 2026-12-22 | 原始建议: 286 | 去重: 247 | 有效词条数: 199 | 独立词数: 195（近重复变体 4） | 噪声率: 19.4% | 品牌锚定率: 80.6%
+> 采集日期: 2026-12-28 | 原始建议: 286 | 去重: 248 | 有效词条数: 200 | 独立词数: 196（近重复变体 4） | 噪声率: 19.4% | 品牌锚定率: 80.7%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:172.253.118.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `OFFBEAT`，--resolve suggestqueries.google.com:443:74.125.200.138）
 > 别名: — | 品类: default
 
 ## 采集覆盖（证据链）
@@ -30,8 +30,8 @@
 | 探针:steam | `OFFBEAT steam` | 200 | 9 |
 | 探针:ps5 | `OFFBEAT ps5` | 200 | 8 |
 | 探针:skills | `OFFBEAT skills` | 200 | 0 |
-| 二阶:meaning | `OFFBEAT meaning` | 200 | 14 |
 | 二阶:coffee | `OFFBEAT coffee` | 200 | 15 |
+| 二阶:meaning | `OFFBEAT meaning` | 200 | 14 |
 | 二阶:garba | `OFFBEAT garba` | 200 | 15 |
 | 二阶:music | `OFFBEAT music` | 200 | 15 |
 | 二阶:news | `OFFBEAT news` | 200 | 15 |
@@ -43,7 +43,7 @@
 | 二阶:achievement | `OFFBEAT achievement` | 200 | 9 |
 | 二阶:bar | `OFFBEAT bar` | 200 | 15 |
 
-## 有效关键词（199 条，其中近重复变体 4 条）
+## 有效关键词（200 条，其中近重复变体 4 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -123,7 +123,7 @@
 | offbeat wikipedia | google_suggest:后缀:wiki | 待定 |  |
 | reddit offbeat news | google_suggest:后缀:reddit | 待定 | 近重复于「offbeat news reddit」 |
 
-### Other（148）
+### Other（149）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
@@ -139,15 +139,16 @@
 | offbeat awards 2024 | google_suggest:二阶:2024<br>google_suggest:二阶:achievement | 待定 |  |
 | offbeat bar | google_suggest:裸词 | 待定 |  |
 | offbeat bar instagram | google_suggest:二阶:bar | 待定 |  |
+| offbeat bar los angeles | google_suggest:二阶:bar | 待定 |  |
 | offbeat bar on york | google_suggest:二阶:bar | 待定 |  |
 | offbeat bar valletta | google_suggest:二阶:bar | 待定 |  |
 | offbeat barber | google_suggest:二阶:bar | 待定 |  |
 | offbeat barcelona | google_suggest:二阶:bar | 待定 |  |
 | offbeat blog | google_suggest:后缀:tips | 待定 |  |
 | offbeat books | google_suggest:裸词 | 待定 |  |
+| offbeat bride | google_suggest:裸词 | 待定 |  |
 | offbeat christmas movies | google_suggest:裸词 | 待定 |  |
-| offbeat coffee | google_suggest:后缀:co op<br>google_suggest:裸词 | 待定 |  |
-| offbeat coffee bar | google_suggest:二阶:bar | 待定 |  |
+| offbeat coffee | google_suggest:后缀:co op | 待定 |  |
 | offbeat coffee co | google_suggest:后缀:co op | 待定 |  |
 | offbeat coffee food | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee gift card | google_suggest:二阶:coffee | 待定 |  |
@@ -155,7 +156,7 @@
 | offbeat coffee menu | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee phone number | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee photos | google_suggest:二阶:coffee | 待定 |  |
-| offbeat coffee sacramento | google_suggest:二阶:coffee | 待定 |  |
+| offbeat coffee sacramento | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee salem | google_suggest:二阶:coffee<br>google_suggest:裸词 | 待定 |  |
 | offbeat coffee salem menu | google_suggest:二阶:coffee | 待定 |  |
 | offbeat coffee salem photos | google_suggest:二阶:coffee | 待定 |  |
@@ -166,7 +167,7 @@
 | offbeat deals | google_suggest:二阶:prices<br>google_suggest:后缀:price | 待定 |  |
 | offbeat def | google_suggest:后缀:demo | 待定 |  |
 | offbeat define | google_suggest:后缀:demo | 待定 |  |
-| offbeat definition | google_suggest:二阶:2024<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki<br>google_suggest:裸词 | 待定 |  |
+| offbeat definition | google_suggest:二阶:2024<br>google_suggest:后缀:demo<br>google_suggest:后缀:reddit<br>google_suggest:后缀:wiki | 待定 |  |
 | offbeat denver | google_suggest:后缀:demo | 待定 |  |
 | offbeat derivation | google_suggest:后缀:demo | 待定 |  |
 | offbeat description | google_suggest:后缀:demo | 待定 |  |
@@ -231,8 +232,8 @@
 | offbeat music listings | google_suggest:二阶:music | 待定 |  |
 | offbeat music meaning | google_suggest:二阶:music | 待定 |  |
 | offbeat music reno | google_suggest:二阶:music | 待定 |  |
+| offbeat music space surat | google_suggest:二阶:music | 待定 |  |
 | offbeat music ventures | google_suggest:二阶:music | 待定 |  |
-| offbeat music ventures photos | google_suggest:二阶:music | 待定 |  |
 | offbeat news bangla | google_suggest:二阶:news | 待定 |  |
 | offbeat news gujarati | google_suggest:二阶:news | 待定 |  |
 | offbeat news in hindi | google_suggest:二阶:news | 待定 |  |

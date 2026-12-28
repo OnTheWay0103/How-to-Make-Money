@@ -31,6 +31,21 @@
       "noiseRate": 0.9677,
       "anchorRate": 0.0323,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-28T13:28:44.631Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 69,
+      "dedup": 34,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 31,
+      "noiseRate": 0.9118,
+      "anchorRate": 0.0882,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -41,11 +56,31 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "daimyo reign demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "variantOf": null
+    },
+    "daimyo reign game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-05T20:19:46.359Z"
+  "updatedAt": "2026-12-28T13:28:44.631Z"
 }
