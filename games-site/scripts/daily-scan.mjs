@@ -401,11 +401,39 @@ const builtNames = (() => {
   }
 })();
 
+/* 第三道已建站判定：读每个站 `lib/seo-config.ts` 的站点名（= 官方游戏名 + " Wiki"），归一化后
+   与 slug 比较。2026-12-29 实测：LYSSA: Goddess of Rage 的 slug 是 `lyssagoddessofrage`，站目录是
+   `lyssawiki`、看板名 `lyssawiki.vercel.app` —— builtSlugs 没有、builtNames 前缀匹配
+   `lyssawiki` 也不以 `lyssagoddessofrage` 开头 → 已建 22 天的站仍进了队列。标题归一化后去掉 wiki
+   尾巴 = `lyssagoddessofrage`，精确命中。 */
+const builtTitles = (() => {
+  const out = [];
+  let dirs = [];
+  try {
+    dirs = fs.readdirSync(ROOT, { withFileTypes: true }).filter((d) => d.isDirectory() && /wiki$/.test(d.name)).map((d) => d.name);
+  } catch {
+    return out;
+  }
+  for (const dir of dirs) {
+    try {
+      const src = fs.readFileSync(path.join(ROOT, dir, 'lib/seo-config.ts'), 'utf8');
+      const m = src.match(/\bname:\s*["']([^"']+)["']/);
+      if (!m) continue;
+      const t = slugify(m[1].replace(/\s*wiki\s*$/i, ''));
+      if (t.length >= 4) out.push(t);
+    } catch {
+      /* 该站没有 seo-config 或读不到 → 跳过 */
+    }
+  }
+  return out;
+})();
+
 const isBuilt = (slug) => {
   if (builtSlugs.has(slug)) return true;
   if (fs.existsSync(path.join(ROOT, `${slug}wiki`))) return true;
   const n = slugify(slug);
-  return n.length >= 4 && builtNames.some((b) => b.startsWith(n));
+  if (n.length >= 4 && builtNames.some((b) => b.startsWith(n))) return true;
+  return n.length >= 4 && builtTitles.includes(n);
 };
 
 /* ─── ① 拉三个池 ────────────────────────────────────────────────────────── */

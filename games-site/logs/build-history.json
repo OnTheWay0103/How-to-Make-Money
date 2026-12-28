@@ -2592,6 +2592,28 @@
         "public/icon.png is template icon (replace)"
       ],
       "lessons": ""
+    },
+    {
+      "game": "GrimKeep",
+      "date": "2026-12-29",
+      "genre": "roguelite dice-builder (Resolution Games; Steam appid 3509380, released 2026-11-30, 569 reviews 79% Mostly Positive, 47 indep / 17 guide keywords, $14.99, Windows/macOS/PS5)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2026-12-29 04:00 queue #3 after #1 LYSSA already built (lyssawiki 12-07, slug prefix miss) + #2 Geareo gate-1 artifact (game name matches /gear/ -> real guide words 1); appid 3509380; C pool; D+28; 569 reviews; 47 indep / 17 guide; P_eff=1; lifecycle 长期候选 (manual: build depth yes, active patches); --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11284,
+      "deployed": true,
+      "url": "https://grimkeepwiki.vercel.app",
+      "pipeline": "daily-scan 2026-12-29 04:00 queue: #1 LYSSA skip (already built) -> #2 Geareo skip (gate1 artifact) -> #3 GrimKeep buildable (P_eff=1) -> 8 guides 11,284 words -> QA quick PASS -> deploy 04:58/05:00 -> seo-check --live exit 0 -> live 16 routes 200",
+      "qa": "QA quick PASS (logs/qa-build-grimkeepwiki-2026-12-29.md): 8 guides 1,245-1,580 words, tables per page, lint 0E/0W, residue clean, seo-check --live 0 ERROR / 10 WARN deferred",
+      "ga4": "G-M6QJ4GLCGL",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected)",
+        "GSC property pending (verification file deployed; create + verify, zhaoq8278@gmail.com profile 7)",
+        "public/icon.png is template icon (replace)",
+        "P1 candidates not built (the-ritual-guide / hero-skills / unlocks-and-progression) — add before D+30 by data"
+      ],
+      "lessons": "slug is shortened (GrimKeep -> grimkeepwiki) vs title slug (grimkeep); built-filter still found nothing because it hadn't been built. Manual check still needed: LYSSA's slug lyssagoddessofrage did not match lyssawiki -> isBuilt now also reads site seo-config name (title based exact match) added 2026-12-29."
     }
   ],
   "knownIssues": [

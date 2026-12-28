@@ -70,6 +70,8 @@ MUST 确认素材 ≥2 个独立来源且 ≥1 个官方（Steam 商店页 / 官
 
 锚定率 < 30% → 先查官方写法 / 别名 / 通用词撞名，MUST NOT 直接判需求低
 锚定率 ≥ 50% 也 MUST 扫一眼词表：2026-11-10 实测 BULWARK 脚本 208 词、锚定率 98.1%，人工复核有效词 **0**
+**游戏名本身含分类关键词 → 攻略型计数是假的（2026-12-29 实测）**：`harvest-keywords.mjs` 的 `categoryOf()` 对整串词做正则匹配，游戏名 **Geareo** 含 `gear` → 22 个 `geareo …` 词全被归 `Weapons/Gear` 攻略型（独立词 21、攻略型 22、占比 100%）；去掉游戏名后按同一分类表重分 = 攻略型 **1**（17 Info / 4 Other / 1 Guide）→ 闸 1 不过。主 Agent 复核队列时 MUST 对每个过闸候选做一次「去游戏名重分」抽检（脚本：把词里游戏名去掉再跑同一 CATEGORIES 正则）；游戏名≠分类词的候选（如 GrimKeep 去名后 19 仍 ≥15）结论不变。同类风险词：gear / code / boss / map / mode / build / item / skill / guide / tip / demo / mod
+**已建站漏判（2026-12-29 实测）**：LYSSA: Goddess of Rage 的 slug 是 `lyssagoddessofrage`，站目录是 `lyssawiki`、看板名 `lyssawiki.vercel.app` → `isBuilt()` 的前缀匹配 `lyssawiki.startsWith('lyssagoddessofrage')` 为假，12-07 已建的站仍进了队列。主 Agent 复核队列时 MUST 对每个候选再到 `dashboard/lib/sites.ts` 的站点名 + 站目录 + `build-history.json` 的 game 名做一次「游戏名前缀」人工比对；命中即跳过并在记录里写明
 
 ## 产能闸与排序
 

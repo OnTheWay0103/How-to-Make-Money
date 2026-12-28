@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-29",
+  "rows": [
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "megalon-adventure-challenge-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/megalon-adventure-challenge-guide",
+      "verify": "200",
+      "commit": "09ec0937",
+      "words": 1381
+    },
+    {
+      "site": "sephiriawiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "skip-cutscene-dialogue-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sephiriawiki.vercel.app/guides/skip-cutscene-dialogue-guide",
+      "verify": "200",
+      "commit": "f14ca451",
+      "words": 1574
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "translation-errors-wrong-clues-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/translation-errors-wrong-clues-guide",
+      "verify": "200",
+      "commit": "87747e9f",
+      "words": 1492
+    },
+    {
+      "site": "grimkeepwiki",
+      "types": [
+        "新建站"
+      ],
+      "guides": [
+        "grimkeep-beginner-guide",
+        "grimkeep-crucible-guide",
+        "grimkeep-dice-and-combos",
+        "grimkeep-best-build-and-items",
+        "grimkeep-all-characters",
+        "grimkeep-roadmap-and-patch-notes",
+        "grimkeep-bosses-and-final-boss",
+        "grimkeep-release-date-price-and-platforms-faq"
+      ],
+      "qa": "PASS",
+      "url": "https://grimkeepwiki.vercel.app",
+      "verify": "200",
+      "commit": "18d4aed2",
+      "words": 11284
+    }
+  ]
+}
