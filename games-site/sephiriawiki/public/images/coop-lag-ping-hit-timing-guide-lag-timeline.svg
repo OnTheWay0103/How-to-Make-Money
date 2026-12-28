@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria co-op lag: why a non-host gets hit early and dodges late</title>
+  <desc id="desc">Diagram of why Sephiria co-op players who are not the host feel attacks land early and dodges fail late. Top lane, the host: the enemy attack warning appears, the attack lands at the same moment the host dodges, and the host's hit lands on time. Middle lane, the non-host player: the same enemy warning appears on screen later, the player presses dodge at the visually correct moment, but the dodge arrives after the hit because the action has to travel to the host and back. Bottom lane, what players report: attacks that should not connect, hits that land before the visual indicator touches the character, and dodge pressed when the attack is about to land that still gets hit. This is a community description of delay-based co-op timing, not an official TEAM HORAY diagram. Official statements quoted on the page: the 2025-05-12 Future Updates Preview says Sephiria uses Steam's built-in multiplayer communication and that late-game bandwidth can cause ping spikes up to 2000ms; the 0.11.7 Update (16 April 2026) says the team prioritized P2P communication to alleviate latency issues but latencies are not definitively resolved; the 0.5.0 Update (17 February 2025) recommends playing with friends or players in nearby regions.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#60a5fa"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="640" fill="#0f1020"/>
+
+  <text x="450" y="32" text-anchor="middle" class="t h" font-size="18">Sephiria co-op lag: host timing vs. non-host timing</text>
+  <text x="450" y="54" text-anchor="middle" class="t muted" font-size="12.5">Checked 28 December 2026 · Newest build 1.1.5 (4 December 2026) · Community model of delay-based co-op timing, not an official diagram</text>
+
+  <!-- Lanes -->
+  <rect x="24" y="74" width="852" height="148" rx="12" class="box-ok"/>
+  <text x="44" y="102" class="t h accent" font-size="14">HOST — what you see</text>
+  <text x="44" y="122" class="t muted" font-size="12">Warning telegraph</text>
+  <line x1="150" y1="168" x2="820" y2="168" stroke="#475569" stroke-width="2"/>
+  <line x1="190" y1="160" x2="190" y2="176" stroke="#34d399" stroke-width="3"/>
+  <text x="190" y="148" text-anchor="middle" class="t" font-size="11">T1 telegraph</text>
+  <line x1="450" y1="160" x2="450" y2="176" stroke="#34d399" stroke-width="3"/>
+  <text x="450" y="148" text-anchor="middle" class="t" font-size="11">T2 attack lands</text>
+  <line x1="520" y1="160" x2="520" y2="176" stroke="#34d399" stroke-width="3"/>
+  <text x="520" y="148" text-anchor="middle" class="t" font-size="11">T2 dodge</text>
+  <text x="680" y="148" text-anchor="middle" class="t muted" font-size="11">Host dodges "when it would hit" — lands as expected</text>
+  <circle cx="450" cy="168" r="5" fill="#34d399"/>
+  <text x="44" y="202" class="t" font-size="12">Your input is applied on the machine that runs the session, so the timing on your screen is the timing that counts.</text>
+
+  <!-- Non-host lane -->
+  <rect x="24" y="236" width="852" height="176" rx="12" class="box-warn"/>
+  <text x="44" y="264" class="t h accent" font-size="14">NON-HOST (client) — what you see</text>
+  <line x1="150" y1="330" x2="820" y2="330" stroke="#475569" stroke-width="2"/>
+  <line x1="250" y1="322" x2="250" y2="338" stroke="#f59e0b" stroke-width="3"/>
+  <text x="250" y="310" text-anchor="middle" class="t" font-size="11">Telegraph arrives later</text>
+  <line x1="510" y1="322" x2="510" y2="338" stroke="#f59e0b" stroke-width="3"/>
+  <text x="510" y="310" text-anchor="middle" class="t" font-size="11">You dodge here (looks right)</text>
+  <line x1="600" y1="322" x2="600" y2="338" stroke="#60a5fa" stroke-width="3"/>
+  <text x="600" y="310" text-anchor="middle" class="t muted" font-size="11">Dodge reaches session — too late</text>
+  <path d="M 510 330 C 540 370, 570 370, 600 330" fill="none" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <text x="44" y="378" class="t" font-size="12">Your dodge has to travel to the session and back. Pressed at the visually correct frame, it can still arrive after the hit.</text>
+  <text x="44" y="398" class="t muted" font-size="12">Players report hits landing before the animation touches them and dodges failing at normal timing. [Community]</text>
+
+  <!-- What players report -->
+  <rect x="24" y="426" width="852" height="190" rx="12" class="box"/>
+  <text x="44" y="454" class="t h accent" font-size="14">What players report (Steam reviews + discussions)</text>
+  <text x="44" y="480" class="t" font-size="12">• "hit me way earlier than the visuals are indicating" — Ping or hitboxes?, 9 Sep 2026</text>
+  <text x="44" y="502" class="t" font-size="12">• "you have to dodge well before the attack would hit you" — negative review, 5 Aug 2026</text>
+  <text x="44" y="524" class="t" font-size="12">• "attacking/blocking and enemy attack hitboxes are all server-sided" — negative review, 6 Sep 2026</text>
+  <text x="44" y="546" class="t" font-size="12">• "Ping is the cause in multiplayer ... I always take a weapon that can block when I'm not the host" — 9 Sep 2026</text>
+  <text x="44" y="568" class="t muted" font-size="12">These are player descriptions, not official netcode documentation. Root cause (delay-based sync) is a community read [Unconfirmed].</text>
+  <text x="44" y="590" class="t muted" font-size="12">Official history: 0.5.0 (17 Feb 2025) play nearby regions · 0.11.7 (16 Apr 2026) prioritized P2P · 0.12.3 (1 Jul 2026) reconnect in development</text>
+</svg>
