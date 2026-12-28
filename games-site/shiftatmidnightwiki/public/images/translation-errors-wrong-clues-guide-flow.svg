@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="780" viewBox="0 0 900 780" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight translation errors: when translated dialogue disagrees with the NET Database or the English line</title>
+  <desc id="desc">Decision diagram for Shift At Midnight players running a non-English client, checked 29 December 2026. Four reported shapes: a German birthday that says 21.06 while the database says 22.06 (26 July 2026, developer-badge reply), a German line where the character Isaac says 21 while English says 22 (19 October 2026), a non-English line where a blind customer says "I cant see on the left eye" where English says he is not blind (18 October 2026), and a Polish translation request (23 December 2026). The diagram then shows the safe response: switch the client to English, compare the dialogue with the NET Database, and stack a second contradiction before acting.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="780" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: the translated line disagrees with the database</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 29 December 2026 · Steam Discussions (July–December 2026) · non-English clients</text>
+
+  <rect x="60" y="66" width="780" height="54" rx="12" class="box-warn"/>
+  <text x="450" y="88" text-anchor="middle" class="t h" font-size="13.5">A translated line disagrees with the database — and the customer was human</text>
+  <text x="450" y="107" text-anchor="middle" class="t muted" font-size="11.5">4 player threads about translated dialogue or a missing language · 1 developer-badge reply, 27 July 2026 [Official]</text>
+
+  <line x1="450" y1="120" x2="450" y2="148" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="120" y="175" text-anchor="middle" class="t h" font-size="12.5">1. Birthday mismatch</text>
+  <text x="120" y="200" text-anchor="middle" class="t muted" font-size="10.5">German client: a priest says</text>
+  <text x="120" y="215" text-anchor="middle" class="t muted" font-size="10.5">21.06; database says</text>
+  <text x="120" y="230" text-anchor="middle" class="t muted" font-size="10.5">22.06 — we killed him</text>
+  <text x="120" y="252" text-anchor="middle" class="t" font-size="10.5">"the game said that he was</text>
+  <text x="120" y="267" text-anchor="middle" class="t" font-size="10.5">a human after the shift"</text>
+  <text x="120" y="282" text-anchor="middle" class="t muted" font-size="10.5">(26 Jul 2026, Bugs sub-forum)</text>
+  <text x="120" y="304" text-anchor="middle" class="t accent" font-size="10.5">Dev-badge reply (27 Jul):</text>
+  <text x="120" y="319" text-anchor="middle" class="t accent" font-size="10.5">"if you can list any other</text>
+  <text x="120" y="334" text-anchor="middle" class="t accent" font-size="10.5">differences you notice"</text>
+  <text x="120" y="358" text-anchor="middle" class="t muted" font-size="10.5">[Official] + [Community]</text>
+  <text x="120" y="373" text-anchor="middle" class="t muted" font-size="10.5">Details: NET Database guide</text>
+
+  <rect x="232" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="334" y="175" text-anchor="middle" class="t h" font-size="12.5">2. Age mismatch</text>
+  <text x="334" y="200" text-anchor="middle" class="t muted" font-size="10.5">"the game has a wrong</text>
+  <text x="334" y="215" text-anchor="middle" class="t muted" font-size="10.5">translation with the</text>
+  <text x="334" y="230" text-anchor="middle" class="t muted" font-size="10.5">character Isaac"</text>
+  <text x="334" y="252" text-anchor="middle" class="t" font-size="10.5">"he sais in german hes 21</text>
+  <text x="334" y="267" text-anchor="middle" class="t" font-size="10.5">but in english he sais 22"</text>
+  <text x="334" y="282" text-anchor="middle" class="t muted" font-size="10.5">(19 Oct 2026, German client)</text>
+  <text x="334" y="304" text-anchor="middle" class="t" font-size="10.5">Group split: one German,</text>
+  <text x="334" y="319" text-anchor="middle" class="t" font-size="10.5">the rest English — the</text>
+  <text x="334" y="334" text-anchor="middle" class="t" font-size="10.5">German player was misled</text>
+  <text x="334" y="358" text-anchor="middle" class="t muted" font-size="10.5">0 replies, no dev badge</text>
+  <text x="334" y="373" text-anchor="middle" class="t muted" font-size="10.5">[Community]</text>
+
+  <rect x="446" y="152" width="205" height="230" rx="12" class="box-step"/>
+  <text x="547" y="175" text-anchor="middle" class="t h" font-size="12.5">3. Wrong line</text>
+  <text x="547" y="200" text-anchor="middle" class="t muted" font-size="10.5">A blind customer says in</text>
+  <text x="547" y="215" text-anchor="middle" class="t muted" font-size="10.5">another language: "I cant</text>
+  <text x="547" y="230" text-anchor="middle" class="t muted" font-size="10.5">see on the left eye"</text>
+  <text x="547" y="252" text-anchor="middle" class="t" font-size="10.5">"...he should say "I am not</text>
+  <text x="547" y="267" text-anchor="middle" class="t" font-size="10.5">blind". ... For my friend, who</text>
+  <text x="547" y="282" text-anchor="middle" class="t" font-size="10.5">plays in english, he said the</text>
+  <text x="547" y="297" text-anchor="middle" class="t" font-size="10.5">correct sentence"</text>
+  <text x="547" y="312" text-anchor="middle" class="t muted" font-size="10.5">(18 Oct 2026, "Its not the first</text>
+  <text x="547" y="327" text-anchor="middle" class="t muted" font-size="10.5">time, that this happened")</text>
+  <text x="547" y="352" text-anchor="middle" class="t muted" font-size="10.5">0 replies, no dev badge</text>
+  <text x="547" y="368" text-anchor="middle" class="t muted" font-size="10.5">[Community]</text>
+
+  <rect x="660" y="152" width="222" height="230" rx="12" class="box-warn"/>
+  <text x="771" y="175" text-anchor="middle" class="t h" font-size="12.5">4. Do this first</text>
+  <text x="771" y="200" text-anchor="middle" class="t" font-size="10.5">Switch the client to English</text>
+  <text x="771" y="215" text-anchor="middle" class="t" font-size="10.5">for a screening shift, or</text>
+  <text x="771" y="230" text-anchor="middle" class="t" font-size="10.5">ask an English-client friend</text>
+  <text x="771" y="245" text-anchor="middle" class="t" font-size="10.5">to read the line back</text>
+  <text x="771" y="270" text-anchor="middle" class="t muted" font-size="10.5">Compare the line to the NET</text>
+  <text x="771" y="285" text-anchor="middle" class="t muted" font-size="10.5">Database and the ID you hold</text>
+  <text x="771" y="308" text-anchor="middle" class="t" font-size="10.5">Two or three stacked clues</text>
+  <text x="771" y="323" text-anchor="middle" class="t" font-size="10.5">confirm a fake; one odd</text>
+  <text x="771" y="338" text-anchor="middle" class="t" font-size="10.5">translated line is not proof</text>
+  <text x="771" y="360" text-anchor="middle" class="t accent" font-size="10.5">Do not shoot on the line alone</text>
+  <text x="771" y="375" text-anchor="middle" class="t muted" font-size="10.5">[Editorial]</text>
+
+  <line x1="450" y1="386" x2="450" y2="414" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="150" y="418" width="600" height="44" rx="12" class="box"/>
+  <text x="450" y="436" text-anchor="middle" class="t h" font-size="12.5">Stack a second clue: physical ID, photo, Emotiscope reading, Anomaly Lens or a dead relative</text>
+  <text x="450" y="453" text-anchor="middle" class="t muted" font-size="10.5">A translated mismatch with nothing else is a wording error, not a doppelganger. [Editorial]</text>
+
+  <line x1="300" y1="466" x2="300" y2="492" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="600" y1="466" x2="600" y2="492" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="496" width="360" height="86" rx="12" class="box-ok"/>
+  <text x="250" y="518" text-anchor="middle" class="t h" font-size="12.5">Second contradiction found → fake confirmed</text>
+  <text x="250" y="538" text-anchor="middle" class="t muted" font-size="10.5">Kill before the sale completes (except Blood Moon)</text>
+  <text x="250" y="554" text-anchor="middle" class="t muted" font-size="10.5">Doppelganger tells: wrong-side tattoo, dead</text>
+  <text x="250" y="570" text-anchor="middle" class="t muted" font-size="10.5">relative alive, impossible facts, Lens reading</text>
+
+  <rect x="470" y="496" width="360" height="86" rx="12" class="box-warn"/>
+  <text x="650" y="518" text-anchor="middle" class="t h" font-size="12.5">Only the translated line disagrees → don't shoot</text>
+  <text x="650" y="538" text-anchor="middle" class="t muted" font-size="10.5">Finish or refuse the sale; killing a human is penalised</text>
+  <text x="650" y="554" text-anchor="middle" class="t muted" font-size="10.5">and the reports above say the German lines disagreed</text>
+  <text x="650" y="570" text-anchor="middle" class="t muted" font-size="10.5">with the English sentence and the database</text>
+
+  <text x="450" y="612" text-anchor="middle" class="t h" font-size="12">Status of the translation reports</text>
+  <text x="450" y="632" text-anchor="middle" class="t muted" font-size="10.5">• Developer-badge reply (hermionekw, 27 Jul 2026): "if you can list any other differences you notice we would appreciate it!" [Official]</text>
+  <text x="450" y="650" text-anchor="middle" class="t muted" font-size="10.5">• 20 Aug 2026 "15 CUSTOMERS + BUG FIXES": "Fixed certain UI and world issues in other languages" [Official]</text>
+  <text x="450" y="668" text-anchor="middle" class="t muted" font-size="10.5">• All 39 Steam announcements scanned 29 Dec 2026: no later translation fix; 1.2 (15 Dec) says only "Many bug fixes and optimizations" [Official]</text>
+
+  <text x="450" y="710" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam Discussions "In german language some birthdays are wrongs." (26 Jul 2026), "The translation is really bad..." (18 Oct 2026),</text>
+  <text x="450" y="726" text-anchor="middle" class="t muted" font-size="10.5">"German Translations has issues" (19 Oct 2026), "Polish language" (23 Dec 2026) · Steam News API "UPDATED DEMO THIS STEAM NEXT FEST" (23 Feb 2026),</text>
+  <text x="450" y="742" text-anchor="middle" class="t muted" font-size="10.5">"15 CUSTOMERS + BUG FIXES" (20 Aug 2026), "MAJOR UPDATE 1.2" (15 Dec 2026).</text>
+  <text x="450" y="762" text-anchor="middle" class="t muted" font-size="10.5">Tags: [Official] / [Community] / [Unconfirmed] · Player reports are not developer statements · shiftatmidnightwiki</text>
+</svg>
