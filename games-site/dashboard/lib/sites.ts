@@ -786,4 +786,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571858095',
     gaId: 'G-QPMLYXZ0VS',
   },
+  {
+    name: 'grimkeepwiki.vercel.app',
+    propertyId: '571853052',
+    gaId: 'G-M6QJ4GLCGL',
+  },
 ];
