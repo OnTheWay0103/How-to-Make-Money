@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">FreeStyle Football 2 first-week path for a new player</title>
+<desc id="d">Step 1 Tutorial and Beginner Missions. Step 2 Rookie Match with AI. Step 3 Casual Match, 20 completions to unlock League. Step 4 League Match Solo or Duo. Every online match needs Teamwork Rating B or higher since December 22 2026 to earn Reyal.</desc>
+<rect width="900" height="300" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">The first-week path: AI practice → 20 Casual matches → League</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="80" width="182" height="86" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="40" y="110" fill="#e6edf3">1. Tutorial + Missions</text><text x="40" y="132" fill="#8b949e">Training Sessions in</text><text x="40" y="150" fill="#8b949e">order Basic → Advanced</text>
+  <rect x="236" y="80" width="182" height="86" rx="10" fill="#161b22" stroke="#58a6ff"/><text x="252" y="110" fill="#e6edf3">2. Rookie Match</text><text x="252" y="132" fill="#8b949e">AI only since Dec 17</text><text x="252" y="150" fill="#8b949e">on-screen controls</text>
+  <rect x="448" y="80" width="182" height="86" rx="10" fill="#161b22" stroke="#3fb950"/><text x="464" y="110" fill="#e6edf3">3. Casual Match x20</text><text x="464" y="132" fill="#8b949e">real players only</text><text x="464" y="150" fill="#8b949e">no early quitting</text>
+  <rect x="660" y="80" width="216" height="86" rx="10" fill="#161b22" stroke="#d29922"/><text x="676" y="110" fill="#e6edf3">4. League Match</text><text x="676" y="132" fill="#8b949e">Solo or Duo queue</text><text x="676" y="150" fill="#8b949e">100 Reyal per win</text>
+  <path d="M206 123 L236 123 M418 123 L448 123 M630 123 L660 123" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="150" y="210" width="600" height="56" rx="10" fill="#161b22" stroke="#d29922"/><text x="172" y="234" fill="#e6edf3">Teamwork Rating B or higher since Dec 22: earns Reyal + counts toward Missions</text><text x="172" y="252" fill="#8b949e">Below B = no Reyal from that match, no mission progress</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#8b949e"/></marker></defs>
+</svg>

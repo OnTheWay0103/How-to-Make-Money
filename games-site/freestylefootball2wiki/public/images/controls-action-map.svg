@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+<title id="t">FreeStyle Football 2 control actions named in official patch notes</title>
+<desc id="d">Three layers: attack actions (pass, through pass, lob pass, shoot, mid-range shot, header, direct kick, Freestyle Moves, Dash Dribble, sprint), defense actions (tackle, slide tackle, intercept, block shot, heading contest, goalkeeper), and system actions (shield, press, tactical sign, team order, emote, ESC to leave). Bindings for these are not officially published.</desc>
+<rect width="900" height="320" fill="#0d1117"/>
+<text x="24" y="34" fill="#e6edf3" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700">Control actions named in official notes (bindings not published)</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="13">
+  <rect x="24" y="64" width="270" height="200" rx="10" fill="#161b22" stroke="#3fb950"/>
+  <text x="40" y="90" fill="#3fb950" font-size="16" font-weight="700">Attack</text>
+  <text x="40" y="116" fill="#e6edf3">Pass · through pass · lob pass</text>
+  <text x="40" y="140" fill="#e6edf3">Shoot · mid-range shot · header</text>
+  <text x="40" y="164" fill="#e6edf3">Direct kick</text>
+  <text x="40" y="188" fill="#e6edf3">Freestyle Moves (0.3 s window)</text>
+  <text x="40" y="212" fill="#e6edf3">Dash Dribble · sprint</text>
+  <rect x="314" y="64" width="270" height="200" rx="10" fill="#161b22" stroke="#58a6ff"/>
+  <text x="330" y="90" fill="#58a6ff" font-size="16" font-weight="700">Defense</text>
+  <text x="330" y="116" fill="#e6edf3">Tackle · slide tackle</text>
+  <text x="330" y="140" fill="#e6edf3">Intercept pass</text>
+  <text x="330" y="164" fill="#e6edf3">Block shot</text>
+  <text x="330" y="188" fill="#e6edf3">Heading contest</text>
+  <text x="330" y="212" fill="#e6edf3">Goalkeeper (AI)</text>
+  <rect x="604" y="64" width="272" height="200" rx="10" fill="#161b22" stroke="#d29922"/>
+  <text x="620" y="90" fill="#d29922" font-size="16" font-weight="700">System</text>
+  <text x="620" y="116" fill="#e6edf3">Shield · press (rebindable)</text>
+  <text x="620" y="140" fill="#e6edf3">Tactical Sign · Team Order</text>
+  <text x="620" y="164" fill="#e6edf3">Emote (repeat = locked out)</text>
+  <text x="620" y="188" fill="#e6edf3">ESC = leave match after end</text>
+  <text x="620" y="212" fill="#8b949e">OVR removed, 6-stat radar</text>
+</g>
+<text x="24" y="296" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="12">Source: Steam News Dec 22, Dec 15, Dec 8, 2026 and Steam store categories. Key bindings are [Unconfirmed].</text>
+</svg>

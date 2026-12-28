@@ -776,4 +776,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '571598217',
     gaId: 'G-2YGSJ2MRXB',
   },
+  {
+    name: 'FreeStyle Football 2 Wiki',
+    propertyId: '571749826',
+    gaId: 'G-F0KB9CYLTR',
+  },
 ];
