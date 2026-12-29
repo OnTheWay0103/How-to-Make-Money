@@ -1,6 +1,6 @@
 # MONOMOON Wiki（monomoonwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-11-30 → 2026-12-27（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-01 → 2026-12-28（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/golden-feathers-locations | 10761 | 172 | 1.60% | 7.6 | 1.53% | 1.04 | monomoon golden feathers | — |
-| /guides/elevator-codes-guide | 3196 | 117 | 3.66% | 7.1 | 1.53% | 2.39 | monomoon elevator | — |
-| /guides/beginner-guide | 3043 | 51 | 1.68% | 8.4 | 1.53% | 1.09 | monomoon wiki | — |
-| /guides/map-coordinates-guide | 2387 | 35 | 1.47% | 7.9 | 1.53% | 0.96 | monomoon map | — |
-| /guides/faq | 1693 | 4 | 0.24% | 7.1 | 1.53% | 0.15 | monomoon ps5 | 改 title/description |
-| /guides/red-temple-puzzle-solutions | 1474 | 11 | 0.75% | 7.9 | 1.53% | 0.49 | monomoon red temple | 改 title/description |
-| / | 802 | 19 | 2.37% | 8.1 | 1.53% | 1.55 | monomoon wiki | — |
-| /guides/runes-translation-guide | 469 | 3 | 0.64% | 7.8 | 1.53% | 0.42 | monomoon golden feathers translation | 改 title/description |
-| /tier-list | 109 | 2 | 1.83% | 11.5 | — | — | monomoon wiki | 样本不足 |
+| /guides/golden-feathers-locations | 11797 | 176 | 1.49% | 7.6 | 1.48% | 1.01 | monomoon golden feathers | — |
+| /guides/elevator-codes-guide | 3647 | 126 | 3.45% | 7.0 | 1.48% | 2.34 | monomoon elevator | — |
+| /guides/beginner-guide | 3138 | 51 | 1.63% | 8.4 | 1.48% | 1.10 | monomoon wiki | — |
+| /guides/map-coordinates-guide | 2799 | 41 | 1.46% | 7.8 | 1.48% | 0.99 | monomoon map | — |
+| /guides/faq | 1798 | 4 | 0.22% | 7.2 | 1.48% | 0.15 | monomoon ps5 | 改 title/description |
+| /guides/red-temple-puzzle-solutions | 1561 | 13 | 0.83% | 7.9 | 1.48% | 0.56 | monomoon red temple | — |
+| / | 831 | 20 | 2.41% | 8.0 | 1.48% | 1.63 | monomoon wiki | — |
+| /guides/runes-translation-guide | 495 | 3 | 0.61% | 7.7 | 1.48% | 0.41 | monomoon golden feathers translation | 改 title/description |
+| /tier-list | 116 | 2 | 1.72% | 12.0 | — | — | monomoon wiki | 样本不足 |
 
