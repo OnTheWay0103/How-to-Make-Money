@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-28T20:35:27.962Z",
+  "updatedAt": "2026-12-29T13:50:07.979Z",
   "verdicts": {
     "tyr": {
       "name": "Tyr",
@@ -515,10 +515,16 @@
       "p": 0
     },
     "geareo": {
-      "name": "geareo",
-      "note": "2026-12-29 04:00 WebSearch 'Geareo wiki': geareo.org 专属攻略站(parts wiki + guides hub circuits/tutorials, 32 urls, thick 1); P=max(probe 0, SERP 1)=1<3. 但撞名：harvest-keywords categoryOf() 整串匹配 /gear/ 命中游戏名 Geareo，22 词全被归 Weapons/Gear = 假攻略型 22；去游戏名重分 = 攻略型 1<15 → 闸 1 不过，跳过",
-      "checkedAt": "2026-12-28T20:35:27.961Z",
+      "name": "Geareo",
+      "note": "2026-12-29 21:00 WebSearch 'Geareo wiki': geareo.org 专属攻略站（parts wiki 23 parts + guides hub）, thick 1, probe 0 → P=1<3; 但闸门3 不通过：22 有效词全是 'geareo download/demo/apk/steam engine/steam key/release date' 这类事务词，品类被 /gear/ 误归 Weapons/Gear = 攻略型 22 为假（04:00 轮已判），去游戏名重分攻略型 1<15 → 不建",
+      "checkedAt": "2026-12-29T13:50:07.914Z",
       "p": 1
+    },
+    "checkplease": {
+      "name": "Check Please!",
+      "note": "2026-12-29 21:00 WebSearch 'Check Please! game wiki': 结果全是 Papers Please（请出示证件）中译、无本作专属 hub；域名探测 geareo 类站无 → P=0。但闸门3 不通过：173 独立词几乎全属同名异指——OMG Check Please! 网络漫画 (ngozi ukazu/book/webcomic/comic characters)、Cardi B 歌曲 'Check Please' (lyrics/cardi b)、KQED 'Check, Please! Bay Area' 美食节目 (restaurant map/episodes/host)、Check Please Cafe Grafton OH、Check Please Mind Games 等，仅 check please steam/steamdb/game download/cafe game 等个位数指向本作 → 不建",
+      "checkedAt": "2026-12-29T13:50:07.978Z",
+      "p": 0
     }
   }
 }

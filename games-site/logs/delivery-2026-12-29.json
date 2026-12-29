@@ -63,6 +63,48 @@
       "verify": "200",
       "commit": "18d4aed2",
       "words": 11284
+    },
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "rage-attack-locked-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/rage-attack-locked-guide",
+      "verify": "200",
+      "commit": "cd940f92",
+      "words": 1495
+    },
+    {
+      "site": "sephiriawiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "mid-run-save-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sephiriawiki.vercel.app/guides/mid-run-save-guide",
+      "verify": "200",
+      "commit": "808fb8d3",
+      "words": 1563
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "pulse-scanner-heartbeat-doppelganger-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/pulse-scanner-heartbeat-doppelganger-guide",
+      "verify": "200",
+      "commit": "586f62a0",
+      "words": 1483
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-28T13:34:54.149Z",
+  "updatedAt": "2026-12-29T13:50:08.009Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -246,6 +246,16 @@
       "name": "Drain The Pool!",
       "reason": "2026-12-28 21:00 闸门3 复核：38 个独立词（21 条 how-to）几乎全是 'how to drain the pool <其他游戏>' —— blue prince（blueprints/pump room/fully/why cant i）、silent hill 2、resident evil requiem（re9）、crime scene cleaner、hello neighbor act 2、with a hose/without a pump 等，锚定 appid 5770790 的专属词条 ≈0；撞名与其他游戏同名动词短语，攻略型占比 55.3% 为虚高，与 11-17 Auto Immune/Catacomb 同类 → 闸门 3 不通过",
       "rejectedAt": "2026-12-28T13:34:54.148Z"
+    },
+    "geareo": {
+      "name": "Geareo",
+      "reason": "2026-12-29 21:00 复核（04:00 轮同判但未落盘，21:00 又进队列）：22 有效词/gre 全为事务词（demo/download/apk/free/mobile/steam engine/steam key/price/size/release date/tutorial），harvest 品类 sim 收到 32 次请求几乎零攻略后缀（guide/tips/best layout/unlock/tier list/how to 只命中事务词），攻略型 22 是 categoryOf /gear/ 误命中游戏名 Geareo 的假分类；指向本作的攻略型 ≈1（tutorial），独立实词 ≤约 12，闸 1 不过；geareo.org 外另无专属 hub → 闸门 3 不通过",
+      "rejectedAt": "2026-12-29T13:50:07.946Z"
+    },
+    "checkplease": {
+      "name": "Check Please!",
+      "reason": "2026-12-29 21:00 撞名：173 独立词几乎全为同名异指——OMG Check Please! 漫画（book 1-5/#hockey/ngozi ukazu/webcomic/comic characters）、Cardi B 'Check Please' 歌词（lyrics/cardi b 约 15 条）、Check, Please! Bay Area 美食节目（bay area restaurant map/episodes/season 21 约 20 条）、Check Please Cafe Grafton OH（cafe menu/reviews）、check please mind games、perfume price、movie 等；指向 Steam appid 5011450 的仅 check please steam / steamdb / game download / cafe game 等个位数；攻略型 17 为漫画角色表/歌词/餐厅地图等假攻略；WebSearch 'Check Please! game wiki' 只见 Papers Please → 闸门 3 不通过",
+      "rejectedAt": "2026-12-29T13:50:08.008Z"
     }
   }
 }
