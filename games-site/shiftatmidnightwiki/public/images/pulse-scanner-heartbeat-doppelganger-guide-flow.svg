@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight Pulse Scanner and heartbeat: what happens when the scanner is not available in Relaxed Endless</title>
+  <desc id="desc">Decision diagram for Shift At Midnight players after Update 1.2, checked 29 December 2026. Step 1: a customer passes every check but may still be a doppelganger (reported 18 December 2026). Step 2: the post-mission briefing said the heartbeat was abnormally low, but the Pulse Scanner was not available that shift. Step 3: a second player (25 December 2026) said they did not have the Pulse Scanner either, and a third player (28 December 2026) said a fresh Relaxed Endless save gave a heartbeat detector that the POST-STORY MODE save lacked. Step 4: the fallback routine when no Pulse Scanner is in the shift: use the NET Database and ID check, the EmotiScope, the Anomaly Lens, questions, and the notice board, and do not shoot on one clue.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="820" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: the doppelganger that passed every check</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 29 December 2026 · Steam Discussions (18–28 December 2026) · Update 1.2 Pulse Scanner</text>
+
+  <rect x="60" y="66" width="780" height="58" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">"While everything checked out, they turned out to be a doppelganger anyway"</text>
+  <text x="450" y="111" text-anchor="middle" class="t muted" font-size="11.5">Soveia, Relaxed Endless, 18 December 2026 · the post-mission briefing showed an abnormal heartbeat</text>
+
+  <line x1="450" y1="124" x2="450" y2="152" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="156" width="205" height="196" rx="12" class="box-step"/>
+  <text x="120" y="180" text-anchor="middle" class="t h" font-size="12.5">1. Check the shift</text>
+  <text x="120" y="204" text-anchor="middle" class="t muted" font-size="10.5">Was the Pulse Scanner</text>
+  <text x="120" y="219" text-anchor="middle" class="t muted" font-size="10.5">available this shift?</text>
+  <text x="120" y="243" text-anchor="middle" class="t" font-size="10.5">"the scanner was not</text>
+  <text x="120" y="258" text-anchor="middle" class="t" font-size="10.5">available this shift"</text>
+  <text x="120" y="281" text-anchor="middle" class="t muted" font-size="10.5">1.2 lists it only as</text>
+  <text x="120" y="296" text-anchor="middle" class="t muted" font-size="10.5">"New doppel-detection</text>
+  <text x="120" y="311" text-anchor="middle" class="t muted" font-size="10.5">hardware" — no rule</text>
+  <text x="120" y="335" text-anchor="middle" class="t muted" font-size="10.5">on when it appears [Official]</text>
+
+  <rect x="232" y="156" width="205" height="196" rx="12" class="box-step"/>
+  <text x="334" y="180" text-anchor="middle" class="t h" font-size="12.5">2. Read the briefing</text>
+  <text x="334" y="204" text-anchor="middle" class="t muted" font-size="10.5">After the miss, the</text>
+  <text x="334" y="219" text-anchor="middle" class="t muted" font-size="10.5">post-mission briefing</text>
+  <text x="334" y="234" text-anchor="middle" class="t muted" font-size="10.5">gave the tell:</text>
+  <text x="334" y="256" text-anchor="middle" class="t" font-size="10.5">"revealed their heartbeat</text>
+  <text x="334" y="271" text-anchor="middle" class="t" font-size="10.5">abnormally low"</text>
+  <text x="334" y="294" text-anchor="middle" class="t muted" font-size="10.5">That is a post-shift</text>
+  <text x="334" y="309" text-anchor="middle" class="t muted" font-size="10.5">report, not a live read</text>
+  <text x="334" y="335" text-anchor="middle" class="t muted" font-size="10.5">[Community]</text>
+
+  <rect x="446" y="156" width="205" height="196" rx="12" class="box-step"/>
+  <text x="548" y="180" text-anchor="middle" class="t h" font-size="12.5">3. Same report twice</text>
+  <text x="548" y="204" text-anchor="middle" class="t muted" font-size="10.5">Same problem, 25 Dec:</text>
+  <text x="548" y="226" text-anchor="middle" class="t" font-size="10.5">"I'm having the same</text>
+  <text x="548" y="241" text-anchor="middle" class="t" font-size="10.5">problem, like what?"</text>
+  <text x="548" y="263" text-anchor="middle" class="t" font-size="10.5">"I didn't even have</text>
+  <text x="548" y="278" text-anchor="middle" class="t" font-size="10.5">the pulse scanner???"</text>
+  <text x="548" y="302" text-anchor="middle" class="t muted" font-size="10.5">0 replies after that;</text>
+  <text x="548" y="317" text-anchor="middle" class="t muted" font-size="10.5">no developer reply</text>
+  <text x="548" y="335" text-anchor="middle" class="t muted" font-size="10.5">[Community]</text>
+
+  <rect x="660" y="156" width="222" height="196" rx="12" class="box-step"/>
+  <text x="771" y="180" text-anchor="middle" class="t h" font-size="12.5">4. Fresh save vs old</text>
+  <text x="771" y="202" text-anchor="middle" class="t muted" font-size="10.5">28 Dec: a fresh RELAXED</text>
+  <text x="771" y="217" text-anchor="middle" class="t muted" font-size="10.5">ENDLESS save "gave me</text>
+  <text x="771" y="232" text-anchor="middle" class="t muted" font-size="10.5">some heartbeat detector"</text>
+  <text x="771" y="254" text-anchor="middle" class="t muted" font-size="10.5">but it is not there on</text>
+  <text x="771" y="269" text-anchor="middle" class="t muted" font-size="10.5">the POST-STORY MODE save</text>
+  <text x="771" y="293" text-anchor="middle" class="t muted" font-size="10.5">Whether this is the Pulse</text>
+  <text x="771" y="308" text-anchor="middle" class="t muted" font-size="10.5">Scanner is [Unconfirmed]</text>
+  <text x="771" y="335" text-anchor="middle" class="t muted" font-size="10.5">[Community]</text>
+
+  <line x1="450" y1="352" x2="450" y2="380" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="384" width="780" height="52" rx="12" class="box-ok"/>
+  <text x="450" y="406" text-anchor="middle" class="t h" font-size="13.5">No Pulse Scanner in the shift? Use the checks that do not depend on it</text>
+  <text x="450" y="426" text-anchor="middle" class="t muted" font-size="11.5">Official 1.2: "Anomaly Lens and Emotiscope now disappear when you drop them" — do not drop them</text>
+
+  <line x1="450" y1="436" x2="450" y2="464" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="468" width="205" height="210" rx="12" class="box-ok"/>
+  <text x="120" y="492" text-anchor="middle" class="t h" font-size="12.5">A. NET Database first</text>
+  <text x="120" y="516" text-anchor="middle" class="t muted" font-size="10.5">Read the second record:</text>
+  <text x="120" y="531" text-anchor="middle" class="t muted" font-size="10.5">spouse, sibling, employer,</text>
+  <text x="120" y="546" text-anchor="middle" class="t muted" font-size="10.5">alive/dead flags</text>
+  <text x="120" y="570" text-anchor="middle" class="t" font-size="10.5">The database does not</text>
+  <text x="120" y="585" text-anchor="middle" class="t" font-size="10.5">need a scanner</text>
+  <text x="120" y="608" text-anchor="middle" class="t muted" font-size="10.5">Ask up to five checkable</text>
+  <text x="120" y="623" text-anchor="middle" class="t muted" font-size="10.5">questions on top</text>
+  <text x="120" y="650" text-anchor="middle" class="t muted" font-size="10.5">[Editorial]</text>
+
+  <rect x="232" y="468" width="205" height="210" rx="12" class="box-ok"/>
+  <text x="334" y="492" text-anchor="middle" class="t h" font-size="12.5">B. EmotiScope</text>
+  <text x="334" y="516" text-anchor="middle" class="t muted" font-size="10.5">Reads emotion, not a verdict.</text>
+  <text x="334" y="531" text-anchor="middle" class="t muted" font-size="10.5">Some fakes replicate human</text>
+  <text x="334" y="546" text-anchor="middle" class="t muted" font-size="10.5">emotions, so a clean read</text>
+  <text x="334" y="561" text-anchor="middle" class="t muted" font-size="10.5">clears nobody</text>
+  <text x="334" y="585" text-anchor="middle" class="t" font-size="10.5">Keep it in your inventory:</text>
+  <text x="334" y="600" text-anchor="middle" class="t" font-size="10.5">dropping it destroys it (1.2)</text>
+  <text x="334" y="623" text-anchor="middle" class="t muted" font-size="10.5">Still missing after its intro</text>
+  <text x="334" y="638" text-anchor="middle" class="t muted" font-size="10.5">night? See Emotion Scanner</text>
+  <text x="334" y="653" text-anchor="middle" class="t muted" font-size="10.5">Missing guide [Community]</text>
+
+  <rect x="446" y="468" width="205" height="210" rx="12" class="box-ok"/>
+  <text x="548" y="492" text-anchor="middle" class="t h" font-size="12.5">C. Anomaly Lens</text>
+  <text x="548" y="516" text-anchor="middle" class="t muted" font-size="10.5">Reads appearance for</text>
+  <text x="548" y="531" text-anchor="middle" class="t muted" font-size="10.5">abnormalities. A visible</text>
+  <text x="548" y="546" text-anchor="middle" class="t muted" font-size="10.5">flaw is strong evidence;</text>
+  <text x="548" y="561" text-anchor="middle" class="t muted" font-size="10.5">no flaw proves nothing</text>
+  <text x="548" y="585" text-anchor="middle" class="t" font-size="10.5">Scan anyone who passed</text>
+  <text x="548" y="600" text-anchor="middle" class="t" font-size="10.5">the file before the call</text>
+  <text x="548" y="623" text-anchor="middle" class="t muted" font-size="10.5">Use it last, after records</text>
+  <text x="548" y="638" text-anchor="middle" class="t muted" font-size="10.5">and questions</text>
+  <text x="548" y="653" text-anchor="middle" class="t muted" font-size="10.5">[Editorial]</text>
+
+  <rect x="660" y="468" width="222" height="210" rx="12" class="box-warn"/>
+  <text x="771" y="492" text-anchor="middle" class="t h" font-size="12.5">D. Before you decide</text>
+  <text x="771" y="516" text-anchor="middle" class="t muted" font-size="10.5">One clue is not a verdict.</text>
+  <text x="771" y="531" text-anchor="middle" class="t muted" font-size="10.5">Stack two or three</text>
+  <text x="771" y="546" text-anchor="middle" class="t muted" font-size="10.5">independent contradictions</text>
+  <text x="771" y="570" text-anchor="middle" class="t accent" font-size="10.5">Shooting a human is</text>
+  <text x="771" y="585" text-anchor="middle" class="t accent" font-size="10.5">penalised — do not fire</text>
+  <text x="771" y="600" text-anchor="middle" class="t accent" font-size="10.5">on a line alone</text>
+  <text x="771" y="623" text-anchor="middle" class="t muted" font-size="10.5">Report the shift and the</text>
+  <text x="771" y="638" text-anchor="middle" class="t muted" font-size="10.5">two exact dates to the</text>
+  <text x="771" y="653" text-anchor="middle" class="t muted" font-size="10.5">Bugs sub-forum [Editorial]</text>
+
+  <rect x="60" y="694" width="780" height="52" rx="12" class="box"/>
+  <text x="450" y="716" text-anchor="middle" class="t h" font-size="13">What the official record says on 29 December 2026</text>
+  <text x="450" y="736" text-anchor="middle" class="t muted" font-size="11.5">39 Steam announcements scanned · one Pulse Scanner line (1.2, 15 Dec) · no post names when it appears or a fix</text>
+
+  <text x="450" y="772" text-anchor="middle" class="t muted" font-size="10.5">Sources: Steam announcement "MAJOR UPDATE 1.2" (15 Dec 2026) · Steam Discussions threads 743820496266769617 and 743821458048908586</text>
+  <text x="450" y="790" text-anchor="middle" class="t muted" font-size="10.5">Diagram: original editorial artwork for shiftatmidnightwiki.vercel.app · [Official] / [Community] / [Editorial] follow the site's source labels</text>
+  <text x="450" y="808" text-anchor="middle" class="t muted" font-size="10.5">Pulse Scanner details such as price, unlock condition and output are [Unconfirmed]</text>
+</svg>
