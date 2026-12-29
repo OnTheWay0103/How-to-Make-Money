@@ -16,6 +16,21 @@
       "noiseRate": 0.7984,
       "anchorRate": 0.2016,
       "newKeywords": 25
+    },
+    {
+      "at": "2026-12-29T13:40:57.425Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 172,
+      "dedup": 118,
+      "valid": 21,
+      "independent": 20,
+      "variants": 1,
+      "noise": 97,
+      "noiseRate": 0.822,
+      "anchorRate": 0.178,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -33,12 +48,10 @@
       "category": "Best/Ranking",
       "pageType": "3 Tier List",
       "sources": [
-        "google_suggest:二阶:best",
-        "google_suggest:二阶:hero",
-        "google_suggest:裸词"
+        "google_suggest:二阶:hero"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine best perks": {
@@ -68,7 +81,7 @@
         "google_suggest:二阶:cg5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine cg5 lyrics": {
@@ -79,7 +92,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine cheat engine": {
@@ -91,7 +104,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine cheats": {
@@ -101,7 +114,7 @@
         "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine game": {
@@ -112,7 +125,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine game ps5": {
@@ -124,7 +137,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine game wiki": {
@@ -136,7 +149,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine hero tier list": {
@@ -147,7 +160,7 @@
         "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine heroes": {
@@ -157,7 +170,7 @@
         "google_suggest:二阶:hero"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine lyrics": {
@@ -167,7 +180,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine lyrics cg5": {
@@ -177,7 +190,7 @@
         "google_suggest:二阶:lyrics"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": "hold the mine cg5 lyrics"
     },
     "hold the mine metacritic": {
@@ -187,7 +200,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine minecraft song": {
@@ -197,7 +210,7 @@
         "google_suggest:二阶:song"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine song": {
@@ -207,7 +220,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine steam": {
@@ -217,7 +230,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine steam charts": {
@@ -228,7 +241,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine steam deck": {
@@ -239,7 +252,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "hold the mine steamdb": {
@@ -250,7 +263,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "instant gaming hold the mine": {
@@ -258,10 +271,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:gaming",
+        "google_suggest:二阶:instant",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "minecraft hold the mine": {
@@ -284,9 +298,19 @@
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-15",
       "variantOf": null
+    },
+    "hold the mine reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:38:43.553Z"
+  "updatedAt": "2026-12-29T13:40:57.425Z"
 }

@@ -1,17 +1,17 @@
 # Hold The Mine — Google Suggest 关键词
 
-> 采集日期: 2026-12-15 | 原始建议: 180 | 去重: 124 | 有效词条数: 25 | 独立词数: 24（近重复变体 1） | 噪声率: 79.8% | 品牌锚定率: 20.2%
+> 采集日期: 2026-12-29 | 原始建议: 172 | 去重: 118 | 有效词条数: 21 | 独立词数: 20（近重复变体 1） | 噪声率: 82.2% | 品牌锚定率: 17.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Hold The Mine`，--resolve suggestqueries.google.com:443:142.251.175.113）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Hold The Mine`，--resolve suggestqueries.google.com:443:74.125.200.102）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Hold The Mine` | 200 | 15 |
+| 裸词 | `Hold The Mine` | 200 | 14 |
 | 品牌+game | `Hold The Mine game` | 200 | 11 |
-| 后缀:release date | `Hold The Mine release date` | 200 | 6 |
+| 后缀:release date | `Hold The Mine release date` | 200 | 5 |
 | 后缀:tier list | `Hold The Mine tier list` | 200 | 7 |
 | 后缀:best build | `Hold The Mine best build` | 200 | 5 |
 | 后缀:unlock | `Hold The Mine unlock` | 200 | 0 |
@@ -24,14 +24,13 @@
 | 后缀:demo | `Hold The Mine demo` | 200 | 5 |
 | 后缀:price | `Hold The Mine price` | 200 | 0 |
 | 后缀:update | `Hold The Mine update` | 200 | 5 |
-| 后缀:reddit | `Hold The Mine reddit` | 200 | 6 |
+| 后缀:reddit | `Hold The Mine reddit` | 200 | 5 |
 | 后缀:meta | `Hold The Mine meta` | 200 | 8 |
 | 后缀:secrets | `Hold The Mine secrets` | 200 | 0 |
 | 探针:steam | `Hold The Mine steam` | 200 | 9 |
-| 探针:ps5 | `Hold The Mine ps5` | 200 | 8 |
+| 探针:ps5 | `Hold The Mine ps5` | 200 | 7 |
 | 探针:skills | `Hold The Mine skills` | 200 | 0 |
 | 二阶:lyrics | `Hold The Mine lyrics` | 200 | 12 |
-| 二阶:best | `Hold The Mine best` | 200 | 9 |
 | 二阶:cg5 | `Hold The Mine cg5` | 200 | 7 |
 | 二阶:cheat | `Hold The Mine cheat` | 200 | 7 |
 | 二阶:hero | `Hold The Mine hero` | 200 | 6 |
@@ -42,8 +41,9 @@
 | 二阶:deck | `Hold The Mine deck` | 200 | 5 |
 | 二阶:engine | `Hold The Mine engine` | 200 | 5 |
 | 二阶:gaming | `Hold The Mine gaming` | 200 | 11 |
+| 二阶:instant | `Hold The Mine instant` | 200 | 5 |
 
-## 有效关键词（25 条，其中近重复变体 1 条）
+## 有效关键词（21 条，其中近重复变体 1 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -53,21 +53,17 @@
 |---|---|---|---|
 | hold the mine hero tier list | google_suggest:二阶:hero<br>google_suggest:后缀:tier list | 3 Tier List |  |
 
-### Best/Ranking（4）
+### Best/Ranking（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| hold the mine best build | google_suggest:二阶:best | 3 Tier List |  |
-| hold the mine best heroes | google_suggest:二阶:best<br>google_suggest:二阶:hero<br>google_suggest:裸词 | 3 Tier List |  |
-| hold the mine best perks | google_suggest:二阶:best | 3 Tier List |  |
-| hold the mine best team | google_suggest:二阶:best | 3 Tier List |  |
+| hold the mine best heroes | google_suggest:二阶:hero | 3 Tier List |  |
 
-### Weapons/Gear（2）
+### Weapons/Gear（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | hold the mine minecraft song | google_suggest:二阶:song | 4 核心机制/Boss |  |
-| minecraft hold the mine | google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Info/发售平台（7）
 
@@ -75,11 +71,11 @@
 |---|---|---|---|
 | hold the mine game ps5 | google_suggest:二阶:gaming<br>google_suggest:品牌+game<br>google_suggest:探针:ps5 | 5 FAQ |  |
 | hold the mine game wiki | google_suggest:二阶:gaming<br>google_suggest:后缀:wiki<br>google_suggest:品牌+game | 待定 |  |
+| hold the mine reddit | google_suggest:裸词 | 待定 |  |
 | hold the mine steam | google_suggest:裸词 | 5 FAQ |  |
 | hold the mine steam charts | google_suggest:二阶:charts<br>google_suggest:探针:steam | 5 FAQ |  |
 | hold the mine steam deck | google_suggest:二阶:deck<br>google_suggest:探针:steam | 5 FAQ |  |
 | hold the mine steamdb | google_suggest:探针:steam<br>google_suggest:裸词 | 5 FAQ |  |
-| reddit hold the mine | google_suggest:后缀:reddit<br>google_suggest:裸词 | 待定 |  |
 
 ### Other（11）
 
@@ -95,7 +91,7 @@
 | hold the mine lyrics cg5 | google_suggest:二阶:lyrics | 待定 | 近重复于「hold the mine cg5 lyrics」 |
 | hold the mine metacritic | google_suggest:后缀:meta | 待定 |  |
 | hold the mine song | google_suggest:裸词 | 待定 |  |
-| instant gaming hold the mine | google_suggest:二阶:gaming<br>google_suggest:品牌+game | 待定 |  |
+| instant gaming hold the mine | google_suggest:二阶:gaming<br>google_suggest:二阶:instant<br>google_suggest:品牌+game | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -128,9 +124,7 @@
 | hold my own lyrics | 同名/系列混淆 |
 | hold my own lyrics hadestown | 同名/系列混淆 |
 | hold my own lyrics nora blu | 同名/系列混淆 |
-| hold on the best of me lyrics | 同名/系列混淆 |
 | hold ps5 power button | 同名/系列混淆 |
-| hold the belt lyrics | 同名/系列混淆 |
 | hold the cold one | 同名/系列混淆 |
 | hold the cone mini cones | 同名/系列混淆 |
 | hold the dark metal song | 同名/系列混淆 |
@@ -144,6 +138,7 @@
 | hold the game | 同名/系列混淆 |
 | hold the game meaning | 同名/系列混淆 |
 | hold the hero | 同名/系列混淆 |
+| hold the inside of my pocket | 同名/系列混淆 |
 | hold the line chart | 同名/系列混淆 |
 | hold the line decklist | 同名/系列混淆 |
 | hold the line gameplay | 同名/系列混淆 |
@@ -151,14 +146,14 @@
 | hold the line metal version | 同名/系列混淆 |
 | hold the line misheard lyrics | 同名/系列混淆 |
 | hold the line ps5 | 同名/系列混淆 |
-| hold the line release date | 同名/系列混淆 |
 | hold the line review | 同名/系列混淆 |
 | hold the line steam key | 同名/系列混淆 |
 | hold the line tier list | 同名/系列混淆 |
 | hold the money lyrics | 同名/系列混淆 |
 | hold the reins movie | 同名/系列混淆 |
+| hold them down instrumental | 同名/系列混淆 |
 | hold them lyrics | 同名/系列混淆 |
-| hold this best part | 同名/系列混淆 |
+| hold to mine the forge | 同名/系列混淆 |
 | hold your body close to mine lyrics | 同名/系列混淆 |
 | holding mine song | 同名/系列混淆 |
 | holding the heart of mine lyrics | 同名/系列混淆 |
@@ -196,7 +191,6 @@
 | when is the mining update coming out | 同名/系列混淆 |
 | when was hold on released | 同名/系列混淆 |
 | when was the last mine collapse | 同名/系列混淆 |
-| where has the most gold been mined | 同名/系列混淆 |
 | who hold the minecraft speedrun world record | 同名/系列混淆 |
 | wiki the mine | 同名/系列混淆 |
 | your mines still lyrics | 近音回退/无关 |

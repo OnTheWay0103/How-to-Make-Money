@@ -16,6 +16,21 @@
       "noiseRate": 0.4776,
       "anchorRate": 0.5224,
       "newKeywords": 35
+    },
+    {
+      "at": "2026-12-29T13:39:47.728Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 208,
+      "dedup": 93,
+      "valid": 55,
+      "independent": 53,
+      "variants": 2,
+      "noise": 38,
+      "noiseRate": 0.4086,
+      "anchorRate": 0.5914,
+      "newKeywords": 30
     }
   ],
   "keywords": {
@@ -53,33 +68,33 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cost",
+        "google_suggest:二阶:auf",
+        "google_suggest:二阶:cloud",
+        "google_suggest:二阶:coop",
         "google_suggest:二阶:date",
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:epic",
         "google_suggest:二阶:für",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:mac",
-        "google_suggest:二阶:nintendo",
-        "google_suggest:二阶:playstation",
-        "google_suggest:二阶:ps4",
         "google_suggest:二阶:release",
         "google_suggest:二阶:review",
-        "google_suggest:二阶:trailer",
-        "google_suggest:二阶:xbox",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:money",
+        "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tier list",
         "google_suggest:后缀:unlock",
+        "google_suggest:后缀:wiki",
         "google_suggest:品牌+game",
         "google_suggest:探针:characters",
-        "google_suggest:探针:ps5",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 cost": {
@@ -110,7 +125,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 für ps5": {
@@ -121,7 +136,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 gameplay": {
@@ -132,7 +147,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 mac": {
@@ -149,11 +164,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:nintendo",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 nintendo switch 2": {
@@ -184,7 +198,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 ps5": {
@@ -204,7 +218,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 ps5 preis": {
@@ -214,7 +228,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 ps5 prezzo": {
@@ -224,18 +238,19 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 ps5 price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:后缀:price",
         "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 ps5 vorbestellen": {
@@ -245,7 +260,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 reddit": {
@@ -255,7 +270,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 release date": {
@@ -266,7 +281,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 release date ps5": {
@@ -275,22 +290,23 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
-        "google_suggest:探针:ps5"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
-      "variantOf": null
+      "lastSeen": "2026-12-29",
+      "variantOf": "winter resort simulator 3 ps5 release date"
     },
     "winter resort simulator 3 release date xbox": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 release datum": {
@@ -300,7 +316,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 review": {
@@ -310,7 +326,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 trailer": {
@@ -320,7 +336,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox": {
@@ -337,10 +353,12 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:xbox"
+        "google_suggest:二阶:xbox",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox one": {
@@ -350,7 +368,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox preis": {
@@ -360,31 +378,29 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cost",
         "google_suggest:二阶:xbox",
         "google_suggest:后缀:price",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:xbox",
-        "google_suggest:裸词"
+        "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": "winter resort simulator 3 release date xbox"
     },
     "winter resort simulator 3 xbox series x": {
@@ -394,7 +410,7 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "winter resort simulator 3 xbox series x and series s store": {
@@ -404,11 +420,317 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "wie viel kostet der winter resort simulator 3 auf steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:auf",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "wie viel kostet winter resort simulator 3 auf steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:auf",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 cloud gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cloud",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 crossplay": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 epic games": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:epic",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 für pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:für"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 für ps4": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:für"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 für xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:für"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 game pass": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 instant gaming": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:coop"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 on ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 amazon": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 disc": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 prijs": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 prix": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 release uhrzeit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 steam preis": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 xbox prix": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "winter resort simulator 3 xbox series s": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:xbox"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:45:03.000Z"
+  "updatedAt": "2026-12-29T13:39:47.728Z"
 }

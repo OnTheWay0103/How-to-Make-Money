@@ -1,0 +1,68 @@
+{
+  "slug": "pathofdamned",
+  "game": "Path of Damned",
+  "runs": [
+    {
+      "at": "2026-12-29T13:37:40.991Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 117,
+      "dedup": 45,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 41,
+      "noiseRate": 0.9111,
+      "anchorRate": 0.0889,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "path of damned avowed": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "path of damned game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "path of damned grim dawn": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:dawn",
+        "google_suggest:二阶:grim",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    },
+    "path of damned steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-29T13:37:40.991Z"
+}

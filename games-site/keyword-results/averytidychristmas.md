@@ -1,8 +1,8 @@
 # A Very Tidy Christmas — Google Suggest 关键词
 
-> 采集日期: 2026-12-07 | 原始建议: 35 | 去重: 19 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2026-12-29 | 原始建议: 36 | 去重: 20 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `A Very Tidy Christmas`，--resolve suggestqueries.google.com:443:172.217.194.139）
+> 采集方式: script `scripts/harvest-keywords.mjs`（22 次请求，失败 0；locale=en，锚定词 `A Very Tidy Christmas`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: sim
 
 > ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
@@ -11,7 +11,7 @@
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `A Very Tidy Christmas` | 200 | 5 |
+| 裸词 | `A Very Tidy Christmas` | 200 | 6 |
 | 品牌+game | `A Very Tidy Christmas game` | 200 | 0 |
 | 后缀:release date | `A Very Tidy Christmas release date` | 200 | 0 |
 | 后缀:guide | `A Very Tidy Christmas guide` | 200 | 0 |
@@ -63,6 +63,7 @@
 | a very trashy christmas | 同名/系列混淆 |
 | a very veggie christmas countdown | 同名/系列混淆 |
 | a very very decent christmas | 同名/系列混淆 |
+| christmas cleaning quotes | 同名/系列混淆 |
 
 ## 历史采集
 

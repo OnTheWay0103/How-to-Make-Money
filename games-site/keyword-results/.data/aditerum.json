@@ -31,6 +31,21 @@
       "noiseRate": 0.9326,
       "anchorRate": 0.0674,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-29T13:35:38.556Z",
+      "locale": "en",
+      "requests": 24,
+      "failures": 0,
+      "raw": 123,
+      "dedup": 88,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 82,
+      "noiseRate": 0.9318,
+      "anchorRate": 0.0682,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "ad iterum game": {
@@ -66,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "ad iterum meaning": {
@@ -90,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "ad iterum steam": {
@@ -100,7 +115,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "reductio ad iterum": {
@@ -111,7 +126,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     },
     "usque ad iterum": {
@@ -122,11 +137,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-29",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-07T13:38:04.235Z"
+  "updatedAt": "2026-12-29T13:35:38.556Z"
 }
