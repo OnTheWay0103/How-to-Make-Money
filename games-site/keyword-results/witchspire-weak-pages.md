@@ -9,17 +9,16 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hearth-upgrade-guide | 921 | 24 | 2.61% | 6.0 | 4.20% | 0.62 | witchspire best base location | — |
-| /guides/crafting-guide | 556 | 8 | 1.44% | 12.9 | 0.60% | 2.40 | witchspire metal scrap | — |
-| /guides/spell-gems-guide | 492 | 24 | 4.88% | 5.2 | 4.20% | 1.16 | witchspire spell gems | — |
-| / | 318 | 34 | 10.69% | 12.4 | 0.60% | 17.81 | witchspire wiki | — |
-| /guides | 300 | 2 | 0.67% | 27.2 | — | — | witchspire wiki | 样本不足 |
-| /guides/main-quest-walkthrough | 292 | 2 | 0.68% | 12.9 | 0.60% | 1.14 | activate the bridge witchspire | — |
-| /guides/elements-mechanics-guide | 251 | 14 | 5.58% | 6.9 | 4.20% | 1.33 | witchspire elements | — |
-| /guides/timberline-basin-guide | 227 | 8 | 3.52% | 6.0 | 4.20% | 0.84 | timberline basin witchspire | — |
-| /guides/beginner-guide | 227 | 1 | 0.44% | 17.6 | 0.60% | 0.73 | witchspire wiki | — |
-| /guides/best-coven-guide | 194 | 1 | 0.52% | 11.3 | 0.60% | 0.86 | witchspire best class | — |
-| /guides/coop-troubleshooting-guide | 179 | 0 | 0.00% | 6.7 | 4.20% | 0.00 | witchspire servers | 改 title/description |
-| /faq | 146 | 0 | 0.00% | 11.3 | 0.60% | 0.00 | witchspire wiki | 改 title/description |
-| /guides/tier-list | 137 | 10 | 7.30% | 6.6 | 4.20% | 1.74 | witchspire familiars tier list | — |
+| /guides/hearth-upgrade-guide | 979 | 26 | 2.66% | 6.0 | 4.54% | 0.59 | witchspire best base location | — |
+| /guides/crafting-guide | 586 | 7 | 1.19% | 12.3 | 0.60% | 1.98 | witchspire metal scrap | — |
+| /guides/spell-gems-guide | 531 | 30 | 5.65% | 5.3 | 4.54% | 1.25 | witchspire spell gems | — |
+| /guides/main-quest-walkthrough | 332 | 2 | 0.60% | 12.3 | 0.60% | 1.00 | activate the bridge witchspire | — |
+| / | 322 | 36 | 11.18% | 11.9 | 0.60% | 18.56 | witchspire wiki | — |
+| /guides | 292 | 2 | 0.68% | 26.3 | — | — | witchspire wiki | 样本不足 |
+| /guides/elements-mechanics-guide | 258 | 14 | 5.43% | 7.1 | 4.54% | 1.20 | witchspire elements | — |
+| /guides/timberline-basin-guide | 247 | 9 | 3.64% | 5.8 | 4.54% | 0.80 | timberline basin witchspire | — |
+| /guides/beginner-guide | 228 | 1 | 0.44% | 17.1 | 0.60% | 0.73 | witchspire wiki | — |
+| /guides/coop-troubleshooting-guide | 191 | 0 | 0.00% | 6.5 | 4.54% | 0.00 | witchspire servers | 改 title/description |
+| /guides/tier-list | 157 | 11 | 7.01% | 6.9 | 4.54% | 1.54 | witchspire familiars tier list | — |
+| /faq | 143 | 0 | 0.00% | 11.3 | 0.60% | 0.00 | witchspire wiki | 改 title/description |
 

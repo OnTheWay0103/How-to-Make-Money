@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 6258 | 77 | 1.23% | 5.9 | 1.63% | 0.75 | voidbreaker tips | — |
-| / | 1963 | 56 | 2.85% | 7.8 | 1.63% | 1.75 | void breaker wiki | — |
-| /guides/bosses-guide | 1042 | 17 | 1.63% | 5.1 | 1.63% | 1.00 | gravaxis | — |
-| /guides/achievements-guide | 747 | 18 | 2.41% | 6.6 | 1.63% | 1.48 | void breaker trophy guide | — |
-| /guides/faq | 677 | 0 | 0.00% | 6.5 | 1.63% | 0.00 | is void breaker multiplayer | 改 title/description |
+| /guides/beginner-guide | 6262 | 78 | 1.25% | 5.9 | 1.50% | 0.83 | voidbreaker tips | — |
+| / | 1952 | 52 | 2.66% | 7.7 | 1.50% | 1.78 | void breaker wiki | — |
+| /guides/bosses-guide | 1070 | 16 | 1.50% | 5.1 | 1.50% | 1.00 | gravaxis | — |
+| /guides/achievements-guide | 763 | 18 | 2.36% | 6.6 | 1.50% | 1.58 | void breaker trophy guide | — |
+| /guides/faq | 656 | 0 | 0.00% | 6.5 | 1.50% | 0.00 | is void breaker multiplayer | 改 title/description |
 

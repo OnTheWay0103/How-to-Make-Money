@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 476 | 21 | 4.41% | 4.7 | 3.21% | 1.38 | football life simulator guide | — |
-| /guides/city-guide | 143 | 10 | 6.99% | 4.3 | 3.21% | 2.18 | football life simulator guide | — |
-| /guides/match-guide | 133 | 1 | 0.75% | 5.3 | 3.21% | 0.23 | football life simulator guide | 改 title/description |
-| /guides/money-guide | 100 | 2 | 2.00% | 6.9 | 3.21% | 0.62 | a oplaca sie | — |
+| /guides/beginner-guide | 496 | 23 | 4.64% | 4.6 | 3.27% | 1.42 | football life simulator guide | — |
+| /guides/city-guide | 150 | 11 | 7.33% | 4.3 | 3.27% | 2.24 | football life simulator guide | — |
+| /guides/match-guide | 137 | 1 | 0.73% | 5.1 | 3.27% | 0.22 | football life simulator guide | 改 title/description |
+| /guides/money-guide | 105 | 2 | 1.90% | 7.1 | 3.27% | 0.58 | a oplaca sie | — |
 

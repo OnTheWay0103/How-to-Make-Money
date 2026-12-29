@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/multiplayer-and-coop-guide | 6374 | 18 | 0.28% | 8.0 | 0.36% | 0.79 | casualties unknown multiplayer | — |
-| /guides/console-commands-and-cheats | 2233 | 9 | 0.40% | 8.7 | 0.36% | 1.12 | casualties unknown commands | — |
-| /guides/characters-and-unlock-guide | 2228 | 8 | 0.36% | 7.6 | 0.36% | 1.00 | casualties unknown characters | — |
-| /guides/medical-and-injury-guide | 1083 | 4 | 0.37% | 8.6 | 0.36% | 1.03 | casualties unknown medicine | — |
-| / | 706 | 2 | 0.28% | 8.9 | 0.36% | 0.79 | casualties unknown wiki | — |
-| /guides/layers-and-endings-guide | 321 | 1 | 0.31% | 7.8 | 0.36% | 0.87 | layer 11 casualties unknown | — |
-| /tier-list | 311 | 12 | 3.86% | 5.6 | 0.36% | 10.75 | casualties unknown tier list | — |
+| /guides/multiplayer-and-coop-guide | 5882 | 17 | 0.29% | 8.0 | 0.34% | 0.84 | casualties unknown multiplayer | — |
+| /guides/characters-and-unlock-guide | 2029 | 7 | 0.34% | 7.7 | 0.34% | 1.00 | casualties unknown characters | — |
+| /guides/console-commands-and-cheats | 1988 | 9 | 0.45% | 8.6 | 0.34% | 1.31 | casualties unknown commands | — |
+| /guides/medical-and-injury-guide | 975 | 4 | 0.41% | 8.7 | 0.34% | 1.19 | casualties unknown medicine | — |
+| / | 601 | 1 | 0.17% | 9.0 | 0.34% | 0.48 | casualties unknown wiki | 改 title/description |
+| /tier-list | 294 | 11 | 3.74% | 5.7 | 0.34% | 10.84 | casualties unknown tier list | — |
+| /guides/layers-and-endings-guide | 292 | 1 | 0.34% | 7.9 | 0.34% | 0.99 | layer 11 casualties unknown | — |
 

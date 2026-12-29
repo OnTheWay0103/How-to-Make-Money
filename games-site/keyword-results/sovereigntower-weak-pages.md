@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides | 718 | 2 | 0.28% | 34.0 | 0.00% | — | sovereign tower trainer | — |
-| /guides/romance-guide | 457 | 8 | 1.75% | 16.9 | 1.86% | 0.94 | sovereign tower romance options | — |
-| / | 440 | 3 | 0.68% | 17.5 | 1.86% | 0.37 | sovereign tower wiki | 改 title/description |
-| /guides/tier-list | 378 | 8 | 2.12% | 9.9 | — | — | sovereign tower knights tier list | 样本不足 |
-| /guides/dragon-knight-guide | 323 | 6 | 1.86% | 12.2 | 1.86% | 1.00 | how to beat the dragon knight in sovereign tower | — |
-| /tier-list | 218 | 10 | 4.59% | 11.1 | 1.86% | 2.47 | sovereign tower knights tier list | — |
-| /guides/recruit-brunhilda | 209 | 6 | 2.87% | 15.0 | 1.86% | 1.55 | how to recruit brunhilda | — |
-| /guides/beginner-guide | 153 | 0 | 0.00% | 35.7 | 0.00% | — | sovereign tower wiki | — |
-| /guides/tower-upgrades | 112 | 0 | 0.00% | 23.2 | 0.00% | — | sovereign tower mods | — |
+| /guides | 696 | 2 | 0.29% | 34.3 | 0.00% | — | sovereign tower trainer | — |
+| /guides/romance-guide | 428 | 6 | 1.40% | 17.3 | 1.80% | 0.78 | sovereign tower romance options | — |
+| / | 427 | 3 | 0.70% | 17.6 | 1.80% | 0.39 | sovereign tower wiki | 改 title/description |
+| /guides/tier-list | 388 | 8 | 2.06% | 9.9 | — | — | sovereign tower knights tier list | 样本不足 |
+| /guides/dragon-knight-guide | 334 | 6 | 1.80% | 12.1 | 1.80% | 1.00 | how to beat the dragon knight in sovereign tower | — |
+| /guides/recruit-brunhilda | 203 | 5 | 2.46% | 15.3 | 1.80% | 1.37 | how to recruit brunhilda | — |
+| /tier-list | 189 | 8 | 4.23% | 11.8 | 1.80% | 2.36 | sovereign tower knights tier list | — |
+| /guides/beginner-guide | 149 | 0 | 0.00% | 35.9 | 0.00% | — | sovereign tower wiki | — |
+| /guides/tower-upgrades | 110 | 0 | 0.00% | 23.4 | 0.00% | — | sovereign tower mods | — |
 

@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | void breaker greed test | 27 | 0 | 0.00% | 8.2 | 核心机制 | achievements-guide | 观察 |
-| void breaker greed test room | 18 | 0 | 0.00% | 8.3 | 核心机制 | achievements-guide | 观察 |
+| void breaker greed test room | 19 | 0 | 0.00% | 7.9 | 核心机制 | achievements-guide | 观察 |
 | voidbreaker greed test | 13 | 0 | 0.00% | 5.8 | 核心机制 | — | 观察 |
 
 共 3 条候选，其中「该写」0 条。
