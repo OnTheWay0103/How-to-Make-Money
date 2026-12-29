@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria mid-run saves: quit vs Forfeit, and what the game brings back</title>
+  <desc id="desc">Decision chart for leaving a Sephiria run partway. Step one: quit the game or choose Forfeit. Quitting and reloading puts a solo player back at the start of the latest area, which community reports describe as the floor; choosing Forfeit ends the run. Step two: what the mid-run save file holds. It keeps the run and what the player is carrying, but the patch notes list fixes for items that were not saved: expanded slots after an inventory expansion room in 0.8.7, items after a subspace shop in 0.8.9, extra potion slots from the Alchemy combo in 1.1.1. Step three: the 1.0 save boundary, where mid-run save data from Early Access could not be continued in the official version. A footer states that co-op recovery is community-reported, the host's save is the source of truth, and the 1.1.5 notes say a mid-run save that fails to load now shows a notice and returns the player to the village. Community synthesis of Steam patch notes and Steam discussions, not an official TEAM HORAY diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .tiny { font-size: 11.5px; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-bad { fill: #2b1a22; stroke: #f87171; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="580" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="18">Sephiria mid-run saves: quit vs Forfeit, and what comes back</text>
+  <text x="450" y="52" text-anchor="middle" class="t muted" font-size="12.5">Checked 29 December 2026 · Newest build 1.1.5 (4 December 2026) · Community + patch-note synthesis, not an official diagram</text>
+
+  <rect x="320" y="70" width="260" height="38" rx="10" class="box"/>
+  <text x="450" y="94" text-anchor="middle" class="t h" font-size="14">You need to leave a run partway</text>
+
+  <path d="M 450 108 L 450 122 L 215 122 L 215 138" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 108 L 450 122 L 685 122 L 685 138" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="140" width="290" height="40" rx="10" class="box"/>
+  <text x="215" y="158" text-anchor="middle" class="t h" font-size="13.5">Quit the game, then reload</text>
+  <text x="215" y="173" text-anchor="middle" class="t muted tiny">No "Save and Quit" button was found in the notes</text>
+
+  <path d="M 215 180 L 215 196" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="70" y="198" width="290" height="66" rx="10" class="box-ok"/>
+  <text x="215" y="219" text-anchor="middle" class="t h" font-size="13">Back at the start of the latest area</text>
+  <text x="215" y="236" text-anchor="middle" class="t muted tiny">Steam thread reply, 4 Apr 2025; replies in Oct 2026</text>
+  <text x="215" y="251" text-anchor="middle" class="t muted tiny">put it at "the start of the floor". Solo only.</text>
+
+  <rect x="540" y="140" width="290" height="40" rx="10" class="box-bad"/>
+  <text x="685" y="158" text-anchor="middle" class="t h" font-size="13.5">Forfeit</text>
+  <text x="685" y="173" text-anchor="middle" class="t muted tiny">Community: the run ends and you go back to town</text>
+
+  <path d="M 685 180 L 685 198" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="540" y="198" width="290" height="66" rx="10" class="box-bad"/>
+  <text x="685" y="222" text-anchor="middle" class="t h" font-size="13">This run is over</text>
+  <text x="685" y="240" text-anchor="middle" class="t muted tiny">Progress in the run is not kept.</text>
+  <text x="685" y="255" text-anchor="middle" class="t muted tiny">"It's only 'Forfeit' that kills the run." (23 Oct 2026)</text>
+
+  <text x="70" y="292" class="t h" font-size="13.5">What the mid-run save has not kept (official fix list)</text>
+
+  <rect x="70" y="304" width="760" height="30" rx="8" class="box-warn"/>
+  <text x="84" y="323" class="t tiny">0.8.7 · items in expanded slots vanished when a mid-save loaded after an inventory expansion room</text>
+  <rect x="70" y="340" width="760" height="30" rx="8" class="box-warn"/>
+  <text x="84" y="359" class="t tiny">0.8.9 · some items were not saved in a mid-save after visiting a subspace shop</text>
+  <rect x="70" y="376" width="760" height="30" rx="8" class="box-warn"/>
+  <text x="84" y="395" class="t tiny">1.1.1 · potions in the extra slots from the Alchemy combo were not saved in mid-run saves</text>
+
+  <rect x="70" y="424" width="760" height="40" rx="8" class="box"/>
+  <text x="84" y="441" class="t h tiny">1.0 boundary (31 Jul 2026): "Mid-run save data from the Early Access version cannot be continued"</text>
+  <text x="84" y="456" class="t muted tiny">in the official version; the run ends and you return to town. Each update can change the mid-save rules.</text>
+
+  <rect x="70" y="480" width="760" height="34" rx="8" class="box-ok"/>
+  <text x="84" y="501" class="t tiny">1.1.5: a mid-run save that failed to load used to show a blank screen — now a notice appears and you return to the village</text>
+
+  <text x="450" y="540" text-anchor="middle" class="t h" font-size="13">Co-op: community-reported only</text>
+  <text x="450" y="558" text-anchor="middle" class="t muted tiny">The host's save is the source of truth. A client who quits during a run is reported to lose that run. Quit ≠ Forfeit.</text>
+</svg>
