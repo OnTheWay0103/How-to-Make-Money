@@ -1,9 +1,9 @@
 ---
-title: "Neon Abyss 2 1.0 Update: Everything Added on October 8"
-description: "Neon Abyss 2's 1.0 update in full: seven headline additions, six reworked sets, quality-of-life changes, and what the October hotfixes changed."
+title: "Neon Abyss 2 Update: 1.0 Launch Notes & October Hotfixes"
+description: "Neon Abyss 2 update in full: the October 8 1.0 launch, seven headline additions, six reworked sets, quality-of-life fixes and the October hotfixes."
 category: "Updates"
 version: "1.0"
-updated: "2026-10-26"
+updated: "2026-12-30"
 keywords: ["neon abyss 2 patch notes", "neon abyss 2 1.0 update", "neon abyss 2 update", "neon abyss 2 patch energy", "neon abyss 2 archenemy returns"]
 related:
   - neon-abyss-2-boss-list

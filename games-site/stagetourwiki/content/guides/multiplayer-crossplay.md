@@ -1,9 +1,9 @@
 ---
-title: "STAGE TOUR Multiplayer and Crossplay Explained"
-description: "STAGE TOUR supports local and online co-op for up to four players in Quickplay and Karaoke, plus crossplay. See how every mode handles players."
+title: "STAGE TOUR Max Players: How Many Can Play? (Up to 4)"
+description: "STAGE TOUR max players: up to 4 players in Quickplay and Karaoke, both local and online with crossplay. Tour Mode is single-player. See every mode."
 category: "FAQ"
 version: "1.0"
-updated: "2026-12-14"
+updated: "2026-12-30"
 date: "2026-12-14"
 keywords:
   - does stage tour have multiplayer
