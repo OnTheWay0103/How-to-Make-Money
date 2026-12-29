@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="860" viewBox="0 0 900 860" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight: why Steam asks you to pay again — demo versus full game ownership flow</title>
+  <desc id="desc">Flow diagram checked 30 December 2026. Start: Steam says you need to pay for Shift At Midnight again. Step 1: check which entry is in your Steam library. The full game is app 3722330 (paid; $9.99 at launch; 10% Winter Sale ends 4 January 2027). The Shift At Midnight Multiplayer Demo is a separate free app 4050060 released 29 September 2025, limited to three pre-scripted shifts. Playing only the demo does not give you the full game. Step 2: check you are signed in to the account that bought the full game, and that Library filters are not hiding it. Step 3: check Purchase History — was the purchase completed or refunded. Step 4: check whether the game was previously removed from the account; Steam Support's restore flow is 'It's not in my library'. Step 5: if you never bought the full game, the store page shows Buy and the 10% discount until 4 January.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="860" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: why Steam asks you to pay again</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 30 December 2026 · Steam store + demo appdetails · Steam Support FAQs · Steam Discussions (26–28 December 2026)</text>
+
+  <rect x="60" y="66" width="780" height="58" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">"i go to play it today and it says i need to pay for it again"</text>
+  <text x="450" y="111" text-anchor="middle" class="t muted" font-size="11.5">KodaBear8T, Steam Discussions, 26 December 2026 · cross-posted to General and Bugs</text>
+
+  <line x1="450" y1="124" x2="450" y2="152" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="156" width="210" height="230" rx="12" class="box-step"/>
+  <text x="123" y="180" text-anchor="middle" class="t h" font-size="12.5">1. Which entry do you own?</text>
+  <text x="123" y="204" text-anchor="middle" class="t muted" font-size="10.5">Full game: app 3722330</text>
+  <text x="123" y="219" text-anchor="middle" class="t muted" font-size="10.5">— paid (is_free: false)</text>
+  <text x="123" y="240" text-anchor="middle" class="t muted" font-size="10.5">Demo: app 4050060</text>
+  <text x="123" y="255" text-anchor="middle" class="t muted" font-size="10.5">— "Free Demo"</text>
+  <text x="123" y="276" text-anchor="middle" class="t" font-size="10.5">"three pre-scripted</text>
+  <text x="123" y="291" text-anchor="middle" class="t" font-size="10.5">shifts" only, not the</text>
+  <text x="123" y="306" text-anchor="middle" class="t" font-size="10.5">13-shift full game</text>
+  <text x="123" y="327" text-anchor="middle" class="t muted" font-size="10.5">Demos are a "separate</text>
+  <text x="123" y="342" text-anchor="middle" class="t muted" font-size="10.5">App ID" [Official]</text>
+
+  <line x1="228" y1="270" x2="256" y2="270" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="260" y="156" width="230" height="130" rx="12" class="box"/>
+  <text x="375" y="180" text-anchor="middle" class="t h" font-size="12.5">2. Right account?</text>
+  <text x="375" y="202" text-anchor="middle" class="t muted" font-size="10.5">Most common cause:</text>
+  <text x="375" y="217" text-anchor="middle" class="t muted" font-size="10.5">"logged into the wrong</text>
+  <text x="375" y="232" text-anchor="middle" class="t muted" font-size="10.5">Steam account" [Official]</text>
+  <text x="375" y="253" text-anchor="middle" class="t muted" font-size="10.5">Also: Library filter or</text>
+  <text x="375" y="268" text-anchor="middle" class="t muted" font-size="10.5">Hidden Games list</text>
+
+  <line x1="490" y1="221" x2="518" y2="221" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="522" y="156" width="360" height="130" rx="12" class="box"/>
+  <text x="702" y="180" text-anchor="middle" class="t h" font-size="12.5">3. Purchase History</text>
+  <text x="702" y="202" text-anchor="middle" class="t muted" font-size="10.5">No receipt or a pending order?</text>
+  <text x="702" y="217" text-anchor="middle" class="t muted" font-size="10.5">Payment may have been declined</text>
+  <text x="702" y="232" text-anchor="middle" class="t muted" font-size="10.5">→ Steam removes the game from Library</text>
+  <text x="702" y="253" text-anchor="middle" class="t muted" font-size="10.5">A refunded purchase also shows</text>
+  <text x="702" y="268" text-anchor="middle" class="t muted" font-size="10.5">Buy again [Official]</text>
+
+  <line x1="702" y1="286" x2="702" y2="314" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="522" y="318" width="360" height="130" rx="12" class="box"/>
+  <text x="702" y="342" text-anchor="middle" class="t h" font-size="12.5">4. Removed from the account?</text>
+  <text x="702" y="364" text-anchor="middle" class="t muted" font-size="10.5">Steam Support → it's not in my library</text>
+  <text x="702" y="379" text-anchor="middle" class="t muted" font-size="10.5">→ restore the previously removed</text>
+  <text x="702" y="394" text-anchor="middle" class="t muted" font-size="10.5">package; do not buy it a second time</text>
+  <text x="702" y="415" text-anchor="middle" class="t muted" font-size="10.5">One community reply lists this as</text>
+  <text x="702" y="430" text-anchor="middle" class="t muted" font-size="10.5">"deleted game permanently</text>
+  <text x="702" y="445" text-anchor="middle" class="t muted" font-size="10.5">from your collection" [Community]</text>
+
+  <line x1="123" y1="386" x2="123" y2="414" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="418" width="210" height="190" rx="12" class="box-warn"/>
+  <text x="123" y="442" text-anchor="middle" class="t h" font-size="12.5">5. Only played the demo?</text>
+  <text x="123" y="466" text-anchor="middle" class="t muted" font-size="10.5">The demo is free; the full</text>
+  <text x="123" y="481" text-anchor="middle" class="t muted" font-size="10.5">game is not. Buying is</text>
+  <text x="123" y="496" text-anchor="middle" class="t muted" font-size="10.5">expected on the store page.</text>
+  <text x="123" y="518" text-anchor="middle" class="t" font-size="10.5">"$9.99 USD with a</text>
+  <text x="123" y="533" text-anchor="middle" class="t" font-size="10.5">Launch Discount"</text>
+  <text x="123" y="554" text-anchor="middle" class="t muted" font-size="10.5">Now: 10% off until</text>
+  <text x="123" y="569" text-anchor="middle" class="t muted" font-size="10.5">4 January 2027</text>
+  <text x="123" y="590" text-anchor="middle" class="t muted" font-size="10.5">[Official]</text>
+
+  <line x1="228" y1="513" x2="256" y2="513" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="260" y="478" width="622" height="150" rx="12" class="box-ok"/>
+  <text x="571" y="502" text-anchor="middle" class="t h" font-size="12.5">What the 26–28 December report says</text>
+  <text x="571" y="526" text-anchor="middle" class="t muted" font-size="10.5">Two threads by the same player, "Confusion on payment" (General) and "cant find game" (Bugs), 26 December 2026.</text>
+  <text x="571" y="545" text-anchor="middle" class="t muted" font-size="10.5">One reply, Mursa, 28 December 2026, lists four causes: different account, refunded, removed from collection,</text>
+  <text x="571" y="564" text-anchor="middle" class="t muted" font-size="10.5">or "played demo/playtest". No developer reply. No game bug is documented in any of the 39 Steam announcements.</text>
+  <text x="571" y="588" text-anchor="middle" class="t muted" font-size="10.5">If none of the checks above explains it, ask Steam Support; the developer only collects bugs via Discord.</text>
+  <text x="571" y="609" text-anchor="middle" class="t muted" font-size="10.5">Do not rebuy before checking steps 2–4 — a repeat purchase is not needed for an ownership mix-up. [Editorial]</text>
+
+  <text x="450" y="668" text-anchor="middle" class="t h" font-size="13">App IDs at a glance</text>
+
+  <rect x="40" y="684" width="400" height="150" rx="12" class="box"/>
+  <text x="240" y="708" text-anchor="middle" class="t h" font-size="12.5">Shift At Midnight — app 3722330</text>
+  <text x="240" y="730" text-anchor="middle" class="t muted" font-size="11">Paid game · released 22 July 2026</text>
+  <text x="240" y="748" text-anchor="middle" class="t muted" font-size="11">$9.99 USD at launch · 10% off until 4 Jan 2027</text>
+  <text x="240" y="766" text-anchor="middle" class="t muted" font-size="11">"13 randomly generated shifts" (demo page)</text>
+  <text x="240" y="784" text-anchor="middle" class="t muted" font-size="11">Steam reviews: 94% of 6,619 (all), 87% of 907 (recent)</text>
+  <text x="240" y="808" text-anchor="middle" class="t muted" font-size="10.5">[Official] Steam store page + appdetails, 30 Dec 2026</text>
+
+  <rect x="460" y="684" width="400" height="150" rx="12" class="box-ok"/>
+  <text x="660" y="708" text-anchor="middle" class="t h" font-size="12.5">Multiplayer Demo — app 4050060</text>
+  <text x="660" y="730" text-anchor="middle" class="t muted" font-size="11">Type: demo · is_free: true · "Free Demo"</text>
+  <text x="660" y="748" text-anchor="middle" class="t muted" font-size="11">Released 29 September 2025</text>
+  <text x="660" y="766" text-anchor="middle" class="t muted" font-size="11">"three pre-scripted shifts" only</text>
+  <text x="660" y="784" text-anchor="middle" class="t muted" font-size="11">Steam reviews: 99% of 4,894 (demo)</text>
+  <text x="660" y="808" text-anchor="middle" class="t muted" font-size="10.5">[Official] demo store page + appdetails, 30 Dec 2026</text>
+</svg>
