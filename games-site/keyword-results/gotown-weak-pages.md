@@ -9,15 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/coop-multiplayer-guide | 2972 | 50 | 1.68% | 4.1 | 1.09% | 1.54 | go go town multiplayer | — |
-| /guides/beginner-guide | 2588 | 37 | 1.43% | 7.7 | 1.09% | 1.31 | go go town wiki | — |
-| /guides/automation-guide | 2016 | 44 | 2.18% | 5.3 | 1.09% | 2.00 | go go town courier | — |
-| /guides/best-layout-guide | 1673 | 122 | 7.29% | 5.9 | 1.09% | 6.69 | go go town layout ideas | — |
-| /guides/crafting-production-guide | 1297 | 9 | 0.69% | 6.5 | 1.09% | 0.64 | go go town paper ream | — |
-| /guides/building-unlock-guide | 933 | 11 | 1.18% | 8.6 | 1.09% | 1.08 | bottle of purple go go town | — |
-| / | 537 | 10 | 1.86% | 12.4 | — | — | go go town wiki | 样本不足 |
-| /guides/one-point-zero-update-guide | 521 | 2 | 0.38% | 7.5 | 1.09% | 0.35 | go go town update | 改 title/description |
-| /guides/faq-guide | 444 | 3 | 0.68% | 7.0 | 1.09% | 0.62 | go-go town playstation 5 store | — |
-| /guides/treasure-hunting-guide | 153 | 0 | 0.00% | 6.9 | 1.09% | 0.00 | — | 改 title/description |
-| /guides/photo-mode-guide | 100 | 1 | 1.00% | 6.4 | 1.09% | 0.92 | controll | — |
+| /guides/beginner-guide | 2615 | 37 | 1.41% | 7.6 | 1.12% | 1.26 | go go town wiki | — |
+| /guides/automation-guide | 2106 | 45 | 2.14% | 5.2 | 1.12% | 1.91 | go go town courier | — |
+| /guides/best-layout-guide | 1691 | 127 | 7.51% | 5.7 | 1.12% | 6.71 | gogo town layout | — |
+| /guides/crafting-production-guide | 1366 | 9 | 0.66% | 6.6 | 1.12% | 0.59 | go go town paper ream | — |
+| /guides/building-unlock-guide | 983 | 11 | 1.12% | 8.4 | 1.12% | 1.00 | bottle of purple go go town | — |
+| / | 544 | 11 | 2.02% | 12.1 | — | — | go go town wiki | 样本不足 |
+| /guides/faq-guide | 523 | 3 | 0.57% | 6.9 | 1.12% | 0.51 | go-go town playstation 5 store | — |
+| /guides/one-point-zero-update-guide | 522 | 2 | 0.38% | 7.4 | 1.12% | 0.34 | go go town update | 改 title/description |
+| /guides/treasure-hunting-guide | 153 | 0 | 0.00% | 6.9 | 1.12% | 0.00 | — | 改 title/description |
+| /guides/progression-guide | 133 | 3 | 2.26% | 5.6 | 1.12% | 2.02 | go go town wiki | — |
 

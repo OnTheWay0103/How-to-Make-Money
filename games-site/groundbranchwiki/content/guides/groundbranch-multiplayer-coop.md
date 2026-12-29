@@ -1,9 +1,9 @@
 ---
-title: "GROUND BRANCH Multiplayer and Co-op: Documented Facts"
-description: "Does GROUND BRANCH have co-op multiplayer? What the official notes document about Operations, solo play, Extraction, VOIP, mods and known session bugs."
+title: "GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes"
+description: "GROUND BRANCH multiplayer explained: how co-op Operations work, how many players can join a session, solo play, VOIP, mods and known official issues."
 category: "Co-op"
 version: "1.0"
-updated: "2026-11-12"
+updated: "2026-12-30"
 date: "2026-11-12"
 keywords:
   - "ground branch multiplayer"

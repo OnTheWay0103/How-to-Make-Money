@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| spirit valley walkthrough | 14 | 0 | 0.00% | 7.3 | 核心机制 | dungeon-guide | 观察 |
+| spirit valley walkthrough | 13 | 0 | 0.00% | 7.4 | 核心机制 | dungeon-guide | 观察 |
 | spirit valley guide | 11 | 0 | 0.00% | 6.5 | 核心机制 | account-ban-appeal-guide | 观察 |
 | spirit valley wiki | 11 | 0 | 0.00% | 12.4 | wiki | account-ban-appeal-guide | 观察 |
 

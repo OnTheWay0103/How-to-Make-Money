@@ -9,15 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-weapons | 1254 | 18 | 1.44% | 7.0 | 1.01% | 1.43 | ground branch weapons | — |
-| /guides/groundbranch-multiplayer-coop | 950 | 5 | 0.53% | 6.3 | 1.01% | 0.52 | ground branch multiplayer | — |
-| /guides/groundbranch-maps | 908 | 45 | 4.96% | 4.5 | 1.01% | 4.93 | ground branch maps | — |
-| /guides/groundbranch-settings-controls | 877 | 15 | 1.71% | 6.2 | 1.01% | 1.70 | ground branch console commands | — |
-| /guides/groundbranch-beginner-guide | 641 | 5 | 0.78% | 7.7 | 1.01% | 0.78 | ground branch walkthrough | — |
-| /guides/groundbranch-mods | 549 | 6 | 1.09% | 7.0 | 1.01% | 1.09 | ground branch mods | — |
-| /guides/groundbranch-release-faq | 400 | 0 | 0.00% | 8.3 | 1.01% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 353 | 13 | 3.68% | 6.9 | 1.01% | 3.66 | ground branch wiki | — |
-| /guides/ground-branch-vs-operator | 269 | 2 | 0.74% | 5.2 | 1.01% | 0.74 | ground branch vs operator | — |
-| /guides/groundbranch-game-modes | 218 | 2 | 0.92% | 8.6 | 1.01% | 0.91 | — | — |
-| /guides | 118 | 2 | 1.69% | 13.3 | — | — | ground branch wiki | 样本不足 |
+| /guides/groundbranch-weapons | 1307 | 20 | 1.53% | 6.9 | 1.11% | 1.38 | ground branch weapons | — |
+| /guides/groundbranch-multiplayer-coop | 1011 | 5 | 0.49% | 6.2 | 1.11% | 0.45 | ground branch multiplayer | 改 title/description |
+| /guides/groundbranch-maps | 927 | 44 | 4.75% | 4.5 | 1.11% | 4.29 | ground branch maps | — |
+| /guides/groundbranch-settings-controls | 874 | 16 | 1.83% | 6.1 | 1.11% | 1.65 | ground branch console commands | — |
+| /guides/groundbranch-beginner-guide | 650 | 4 | 0.62% | 7.5 | 1.11% | 0.56 | ground branch walkthrough | — |
+| /guides/groundbranch-mods | 540 | 7 | 1.30% | 7.0 | 1.11% | 1.17 | ground branch mods | — |
+| /guides/groundbranch-release-faq | 405 | 0 | 0.00% | 8.3 | 1.11% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 358 | 14 | 3.91% | 6.7 | 1.11% | 3.53 | ground branch wiki | — |
+| /guides/ground-branch-vs-operator | 352 | 3 | 0.85% | 5.3 | 1.11% | 0.77 | ground branch vs operator | — |
+| /guides/groundbranch-game-modes | 218 | 2 | 0.92% | 8.3 | 1.11% | 0.83 | — | — |
+| /guides | 119 | 2 | 1.68% | 13.2 | — | — | ground branch wiki | 样本不足 |
 

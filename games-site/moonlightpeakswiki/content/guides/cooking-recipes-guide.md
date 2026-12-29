@@ -1,9 +1,9 @@
 ---
-title: "Moonlight Peaks Cooking & Recipes Guide — Best Dishes for Stamina, Mana & Money"
-description: "How cooking works in Moonlight Peaks — the Cooking Station, star-quality system, cookbooks from Coffee and Coffins, the Keg for wines, and the best recipes for stamina, mana and profit, with full ingredient lists."
+title: "Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide"
+description: "Moonlight Peaks gazpacho soup is the best early-game dish: 2x Blood Tomato, 1x Onion, 40 Coins sell price, Starter Cookbook and the cooking guide."
 category: "Guides"
 version: "1.2"
-updated: "2026-12-24"
+updated: "2026-12-30"
 keywords: ["moonlight peaks cooking", "moonlight peaks recipes", "moonlight peaks best recipes", "moonlight peaks cookbook", "moonlight peaks mana recipes", "moonlight peaks keg", "moonlight peaks food guide", "moonlight peaks red velvet cupcake", "red velvet cupcake moonlight peaks", "moonlight peaks mastersoup", "orbis moonlight peaks", "moonlight peaks orbis"]
 related:
   - potions-guide

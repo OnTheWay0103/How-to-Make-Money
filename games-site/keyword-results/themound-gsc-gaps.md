@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-01 → 2026-12-28（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 47 条、已有专门小节 1 条、只在正文提过 2 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 6 条、已有独立页 45 条、已有专门小节 2 条、只在正文提过 6 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -11,8 +11,10 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | site:vercel.app (intitle:the one rewards or inurl:the one rewards) | 13 | 0 | 0.00% | 9.2 | 核心机制 | ending-guide | 观察 |
+| how to mislead mound | 10 | 0 | 0.00% | 5.6 | guide | beginner-guide | 观察 |
+| what is obtainable mound | 10 | 0 | 0.00% | 7.0 | FAQ | beginner-guide | 观察 |
 
-共 1 条候选，其中「该写」0 条。
+共 3 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -21,5 +23,9 @@
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
 | how to navigate mound | 16 | 3.0 | beginner-guide |
-| complete mound online | 11 | 5.0 | game-length-guide |
+| complete mound online | 13 | 5.2 | game-length-guide |
+| how to continue mound | 10 | 7.7 | multiplayer-connection-fix-guide |
+| how to discover mound | 10 | 7.6 | characters-classes |
+| how to fetch mound | 10 | 3.4 | boss-weakness-drops-chart |
+| how to spare mound | 10 | 7.6 | characters-classes |
 

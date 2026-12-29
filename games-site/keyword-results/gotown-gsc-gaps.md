@@ -11,7 +11,7 @@
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
 | gogo town crossplay | 16 | 1 | 6.25% | 2.6 | 核心机制 | coop-multiplayer-guide | 观察 |
-| gogo town layout ideas | 12 | 2 | 16.67% | 2.1 | 核心机制 | best-layout-guide | 观察 |
+| gogo town layout ideas | 15 | 4 | 26.67% | 3.3 | 核心机制 | best-layout-guide | 观察 |
 
 共 2 条候选，其中「该写」0 条。
 
@@ -21,13 +21,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 45 | 9.1 | crafting-production-guide |
-| gogo town layout | 36 | 2.1 | crafting-production-guide |
-| gogo town multiplayer | 23 | 3.5 | photo-mode-guide |
-| gogo town wiki | 19 | 3.0 | crafting-production-guide |
+| gogo town | 40 | 9.3 | crafting-production-guide |
+| gogo town layout | 37 | 2.2 | crafting-production-guide |
+| gogo town multiplayer | 23 | 3.6 | photo-mode-guide |
+| gogo town wiki | 20 | 3.1 | crafting-production-guide |
+| gogo town local coop | 19 | 1.3 | photo-mode-guide |
 | gogotown wiki | 18 | 5.8 | crafting-production-guide |
-| gogo town local coop | 18 | 1.3 | photo-mode-guide |
-| gogo town map | 13 | 4.4 | photo-mode-guide |
-| gogo town coop | 13 | 4.1 | photo-mode-guide |
+| gogo town map | 14 | 4.5 | photo-mode-guide |
+| gogo town coop | 14 | 3.9 | photo-mode-guide |
 | gogo town courier | 10 | 6.2 | crafting-production-guide |
 

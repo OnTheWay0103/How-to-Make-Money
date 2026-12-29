@@ -9,8 +9,8 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/cpm2-coins-money-guide | 14792 | 214 | 1.45% | 5.1 | 2.61% | 0.55 | how to get coins in car parking multiplayer 2 | — |
-| /guides/cpm2-faq | 3041 | 3 | 0.10% | 8.4 | 2.61% | 0.04 | is cpm2 on ps5 | 改 title/description |
-| / | 638 | 64 | 10.03% | 6.5 | 2.61% | 3.84 | cpm2 wiki | — |
-| /guides | 106 | 4 | 3.77% | 8.2 | 2.61% | 1.45 | cpm 2 wiki | — |
+| /guides/cpm2-coins-money-guide | 15391 | 218 | 1.42% | 5.1 | 2.45% | 0.58 | how to get coins in car parking multiplayer 2 | — |
+| /guides/cpm2-faq | 3133 | 3 | 0.10% | 8.4 | 2.45% | 0.04 | is cpm2 on ps5 | 改 title/description |
+| / | 649 | 66 | 10.17% | 6.5 | 2.45% | 4.16 | cpm2 wiki | — |
+| /guides | 115 | 4 | 3.48% | 9.3 | 2.45% | 1.42 | cpm 2 wiki | — |
 

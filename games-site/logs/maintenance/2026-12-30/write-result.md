@@ -1,46 +1,57 @@
-# 旧站维护补页执行结果 2026-12-30
+# 旧站维护补页执行结果 2026-12-30（03:12 轮，queue 03:11 生成）
 
-队列：`logs/maintenance/2026-12-30/queue.json`（261 条 / 12 站；PV(30d) > 100 且 状态 ∈ 加码/维持；GSC 窗口 2026-12-01 → 2026-12-28；generatedAt 2026-12-29T17:12:34.526Z）
+队列：`logs/maintenance/2026-12-30/queue.json`（123 条 / 12 站；PV(30d) > 100 且 状态 ∈ 加码/维持；GSC 窗口 2026-12-01 → 2026-12-28；generatedAt 2026-12-29T19:12:24Z）
 
-**本轮结论：改 2 个页面的 title/description（rewrite-title），0 个补节、0 个新页。** 261 条全部有判定：2 处理 + 259 跳过（213 沿用前轮 + 46 本轮首次评估）。
+> 今日 01:12 轮（261 条 / 另 12 站：stagetourwiki、neonabyss2wiki …）的判定已存档在 `round-0112/skips-0112.json` + `round-0112/write-result-0112.md`；本文件是 **03:11 版 123 条的判定**（批站不同，无沿用）。
 
-> 说明：本批 12 站含 9 站 12-28 批次（sephiria / queensdomain / monomoon / tearsofmetal / restory / laceysflashgames / bigwalk / stagetour / neonabyss2）。GSC 窗口 12-01→12-28 没滚动，weak-page 段又把这批页带出来了。其中 18 页 12-28 已改过 title（commit `571f3dd0` / `e7481c98`，`updated: 2026-12-28`），本轮**不重复改**（同一窗口内重改没有新信息）；只有 3 页 12-28 没动过，本轮处理其中 2 页，1 页缺节跳过。
+**本轮结论：改 2 个页面的 title/description（rewrite-title），0 个补节、0 个新页。** 123 条全部有判定：2 处理 + 121 跳过（全部本轮首次评估）。
 
 ## 已处理（2，均为 weak-page / rewrite-title）
 
 | # | 站点 | GSC query | 曝光 | 排名 | 目标页 | 新 title（字符） | 线上 URL |
-|---:|---|---:|---:|---:|---|---|---|
-| 1 | stagetourwiki | stage tour max players | 286 | 9.65 | `multiplayer-crossplay` | STAGE TOUR Max Players: How Many Can Play? (Up to 4) (52) | https://stagetourwiki.vercel.app/guides/multiplayer-crossplay |
-| 2 | neonabyss2wiki | neon abyss 2 update | 269 | 9.46 | `neon-abyss-2-1-0-update` | Neon Abyss 2 Update: 1.0 Launch Notes & October Hotfixes (56) | https://neonabyss2wiki.vercel.app/guides/neon-abyss-2-1-0-update |
+|---:|---|---|---:|---:|---|---|---|
+| 1 | moonlightpeakswiki | moonlight peaks sunscreen → (本页 query: gazpacho moonlight peaks) | 175 | 6.47 | `cooking-recipes-guide` | Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide (52) | https://moonlightpeakswiki.vercel.app/guides/cooking-recipes-guide |
+| 2 | groundbranchwiki | ground branch multiplayer | 1,011 | 6.23 | `groundbranch-multiplayer-coop` | GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes (55) | https://groundbranchwiki.vercel.app/guides/groundbranch-multiplayer-coop |
 
-- **STAGE TOUR max players** → 原标题「STAGE TOUR Multiplayer and Crossplay Explained」不含 max players；新 title 直接命中 query 主词，description 147 字符。正文已有 H2「Mode-by-Mode Player Support」（各模式玩家数表：Quickplay 1–4 / Karaoke 1–4 / Tour 1）+ H2「Quick Multiplayer FAQ」的「How many players can play STAGE TOUR locally?」。正文未改。
-- **neon abyss 2 update** → 原标题「Neon Abyss 2 1.0 Update: Everything Added on October 8」含 “1.0 Update” 但 query 原词「neon abyss 2 update」不连续；新 title 以 query 原词开头，描述补 「October hotfixes」。正文整页即 1.0 launch + October hotfixes 内容。正文未改。
-- 两页均 **rewrite-title 不要求非文字元素**（按 `docs/维护补页-Prompt.md` 4b / `docs/维护任务说明.md`；12-28、12-29 同口径）——页面已有数据表，未新增。
-- `updated` 全部 2026-12-30；title ≤60、description 140–160；无站内 title 重复（已比对两站全部 guide 标题）。
+说明：
+- **gazpacho moonlight peaks**（175 曝光 @ 6.47）→ title 改为 "Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide"，description 改为 146 字符（命中 gazpacho + `2x Blood Tomato, 1x Onion` 配方 + 40 Coins + Starter Cookbook）。正文未改（4b 已核：line 68 表有 Gazpacho Soup 行「40 | 2x Blood Tomato, 1x Onion | Starter — best early dish」，line 93 Cookbook Priority 也提到它）。原 title 79 字符 / description 213 字符超长，本次一并回到 ≤60 / 140–160。
+- **ground branch multiplayer**（1,011 曝光 @ 6.23）→ title 改为 "GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes"，description 改为 149 字符（命中 multiplayer + co-op Operations + how many players + solo/VOIP/mods）。正文未改（4b 已核：整页讲 multiplayer/co-op，H2「How many players can join」「Playing solo, offline or online」）。`updated` 2026-11-12 → 2026-12-30。
+- 两页 `updated` 均改为 2026-12-30。
 
-## QA / 部署 / 线上验证
-
-- `node scripts/lint-guides.mjs <site>`：2 站 **0 ERROR**（stagetour 1 WARN 字数超 1600、neonabyss2 11 WARN 无 markdown H1，均为改前既有）。
-- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：2 站 **ERROR 0**（stagetour WARN 11 / neonabyss2 WARN 11，均为改前既有口径项，与本次无关）。
-- `node scripts/check-ad-slots.mjs <site> --live`：2 站通过（1/1）。
-- `pnpm install && pnpm build`：2 站 exit 0；`.next/server/app/guides/<slug>.html` 的 `<title>` 已是新标题（2/2 核对）。
-- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh <site>`，2 站 ok（deploy-log.jsonl 01:2x）。`vercel inspect` 取不到别名（已知），故用 dig@1.1.1.1 + `curl --resolve` 线上复验。
-- 线上验证：2 个 URL 全部 HTTP 200、H1=1、`<title>` 与新值一致、sitemap.xml 含该 slug（2/2 全验）。
-
-## 跳过（259 条）
+## 跳过（121 条，全部本轮首次评估）
 
 写入 `logs/maintenance/2026-12-30/skips.json`（逐条 reason 有证据）。要点：
 
-- **18 个 weak-page 已在 12-28 改过 → 不重改**（`updated: 2026-12-28`，commit `571f3dd0` / `e7481c98`）：queensdomain endings / bigwalk 2 players（e7481c98）+ monomoon faq、laceys faq、bigwalk beginner、queensdomain castle、restory cleaning、queensdomain shop key、sephiria artifacts、monomoon golden feathers、bigwalk how-long-to-beat、tearsofmetal boss、sephiria coop、tearsofmetal beginner、sephiria full-release、sephiria game-length、restory save-file、restory faq-content（571f3dd0）。GSC 窗口 12-01→12-28 未滚动，CTR 仍低是同一窗口的旧数据，重改无新信息。
-- **1 个 weak-page 缺节 → 跳过**：`sephiria true damage`（sephiriawiki / patch-1-0-31-build-changes-guide）。队列 target 是 patch 页，但该页正文只有 1 行提到 True Damage（Midday Whetstone 的 stat 行「True Damage +1/1/2/2/2」），没有对应 H2/段落。真正讲 True Damage 的是 `stats-explained-guide`（H2「True Damage — flat damage that skips the armor check」），GSC 中该 query 的实际落地页也是 patch 页（24 曝光）。按 4b 不改 title；如要改应改 stats 页的 title 或另派任务。
-- **1 个 weak-page 词序变体已覆盖**：`big walk how to play` → bigwalk beginner-guide title 已是「How to Play Big Walk: Beginner Guide & First Walk」（12-28 已改），不重改。
-- **本轮首次评估的 add-section/new-page（27 条）**：
-  - 已覆盖（19 条）：stagetour turn on/off guitar（controllers-compatibility H2「How to Turn a Guitar Controller On and Off in STAGE TOUR」×3 下拉）、neonabyss2 wonder room（wonder-room 页）、queensdomain silver skulls tracker / last skull / skull door / silver skull rewards / farm money、laceys magic potions ×2（all-minigames-list H3「11. Maisie's Magic Potions」）、tearsofmetal arena（healing-guide H2「Boss Arenas Have No Healing」）、monomoon 24 13 / 14 18（map-coordinates-guide / runes-translation-guide / golden-feathers-locations）、hopo notes（controllers-compatibility H3「HOPO notes and the strumming bug」）、wonder room cat（wonder-room H2「5. Tino…」）、restory after midnight（cleaning-guide H2「Night Grinding」）、join big walk mid game（join-code-guide）、big walk holster（inventory-carrying-guide）、big walk how to play（词序变体）。
-  - 撞名噪声 / 无来源（8 条）：stagetour fortnite concerts ×2 / hamilton stage show / lefty ×3、restory restore your island（另一款游戏）、big walk friend pass（站内无来源，join-code-guide 讲的是 join code/session password 不是 friend pass）。
-- **沿用前轮判定 213 条**：12-28 / 12-29 skips 已有判定的（GSC 窗口滚动重复出现）。
+- **16 条 weak-page 已在 2026-12-29 01:15 轮改过 title**（commit `4425c1d9`，`updated: 2026-12-29`）：themoundwiki ×4（beginner-guide / coop-strategy-guide / money-guide / nightmare-mode）、spiritvalewiki ×5（crafting-guide / combat-controls-guide / connection-server-guide / dungeon-guide / party-exp-and-loot-sharing-guide）、cpm2wiki cpm2-faq、gotownwiki ×2（one-point-zero-update-guide / treasure-hunting-guide）、moonlightpeakswiki potions-guide、gonefishingwiki gone-fishing-beginner-guide、groundbranchwiki groundbranch-release-faq、warhammersurvivorswiki warhammer-survivors-demo。本批 GSC 窗口仍为 12-01→12-28 未滚动 → 同窗口重改无新信息，不重复改。
+- **add-section 83 条**：逐条核目标页正文，全部已覆盖（大多有对应 H2/H3）或噪声：
+  - cpm2wiki 金币系列（how to get coins / make money / drag race rewards / gold coins ×2 / more coins / fast / collect / 2026 / money / gold / free money / car parking 2 coins / money method / make money in cpm 2）→ cpm2-beginner-guide H2「The money loop you should start on day one」+ cpm2-coins-money-guide H2「The short answer」「The one-time money: drag racing, class by class」（6 行分级表）+「What does not pay」；`how to make glitch car` → cars-buy-sell-guide「Duplicating cars」；`how to get gg` → 下拉噪声（无 gg 系统）。
+  - warhammersurvivorswiki tier list 系列 12 条 → weapon-evolutions H2「Warhammer Survivors Weapon Tier List (Community)」「...After Free Update 1」、characters 页 hero tier list、unlock-guide H2「Warhammer Survivors Enhancements Tier List」；imperial shipyard → stages-guide H2；5 followers → followers-squad；walkthrough → stages-guide H2；solo → characters 页。
+  - zedzonewiki（boil water / map size / full map / interactive map / map / best counters / dedicated server / best traits / tips）→ zed-zone-survival-guide、zed-zone-base-building H2「ZED ZONE Map Size, Full Map and Interactive Map」、zed-zone-best-build、zed-zone-multiplayer、zed-zone-beginner-guide H2「ZED ZONE Tips and Tricks」；`ez pass zone map` / `z time zone map` / `z zone map` → 撞名（E-ZPass、时区）。
+  - groundbranchwiki（vs operator ×4 / maps list / map editor / map size / console ×2）→ ground-branch-vs-operator 整页、groundbranch-maps 专页、groundbranch-mods H2「Ground Branch Map Editor vs Mission Editor」、groundbranch-settings-controls console 段、groundbranch-release-faq；`head branch vs base branch`、`branch vs company` → 撞名（git / 组织词）。
+  - moonlightpeakswiki（dating multiple / most profitable items / alter ego elixir / heart events / vampire spouse / best food to sell / diamond / fish and bug）→ 各页对应 H2/H3（romance-guide H2「Can You Date Multiple People at Once?」、potions-guide H3「Alter Ego Elixir」、advanced-guide H2「Heart Events」「Where to Get Diamonds」、cooking-recipes-guide「Best Money Recipes」等）；`dracula crest` → 19 分低分、无 ≥2 源；`fish and bug` → 低分无曝光、站内无 bug 系统源。
+  - gotownwiki（gogo town / map / map size / farm layout / best layout / map ideas）→ best-layout-guide 整页 + photo-mode-guide H3「A high shot as your town map」+ crafting-production-guide「### Farming」；`gogo town` 为游戏名泛词（首页覆盖）。
+  - spiritvalewiki（fps drop ×2 / leveling scout / acolyte）→ connection-server-guide H2「FPS Drops, Packet Loss and "FPS Boost"」、class-leveling-guide H3「Scout → Gunslinger」「Acolyte → Priest」。
+  - gonefishingwiki（best starting perks / guide service / ending）→ best-perks「Available from the first run」、lake-entity-boss H2「What Is the GONE Fishing Ending?」；`guide service` 为现实钓鱼导游噪声。
+  - dinobladewiki `dinoblade characters` → beginner-guide H2「Dinoblade Characters — Who You Play」；phantomtowerwiki `phantom skin tier list` → 撞名（Phantom Tower 无 skin 系统）；themoundwiki `can you play mount and blade solo` → 撞名；mycopunkwiki（best character 2026 / boundary incursion / sector id token）→ 三页对应段落。
+- **new-page 22 条**：
+  - **撞名噪声 12 条**：phantomtower 的 line tower wars best maze / naruto blazing phantom castle tier list ×2；themound 的 how far is the mound from home plate ×2 / can the pitcher be on the mound without the ball；gonefishing 的 guide service richland chambers / texoma；zedzone 的 is the zenith the best weapon in terraria / zone by zip code；groundbranch 的 operators vs functions / operator vs operative。
+  - **已覆盖 4 条**（实为正文已有，非新页）：moonlight peaks glückspulver（德语 = Lucky Dust → potions-guide H2「Moonlight Peaks Lucky Dust — How to Get Luck Dust」）；spiritvale how to prevent fps drop（connection-server-guide H2）；cpm2 how to get 1000 coins / 10000 coins（coins-money-guide 一表）；gonefishing how to summon boss（lake-entity-boss）。
+  - **无 ≥2 独立来源 4 条**：cpm2 coin injection（trainer/modded APK 类，mods guide 已表态不助作弊）；how to get lamborghini（站内无 Lamborghini、community 车单只到 LaFerrari）；groundbranch vs operator vs ready or not ×2（仅下拉无曝光，三方对比无源）。
+
+## QA / 部署 / 线上验证
+
+- `node scripts/lint-guides.mjs moonlightpeakswiki`：0 ERROR / 1 WARN（cooking-recipes-guide 正文 1724 字，改前已有）；`lint-guides.mjs groundbranchwiki`：0 ERROR / 1 WARN（1947 字，改前已有）。
+- `node scripts/seo-check.mjs --site <site>`（本地）：两站 ERROR 0。
+- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：两站 **ERROR 0**（moonlight 53 WARN / groundbranch 14 WARN，均为既有口径项；部署后再跑一次仍 ERROR 0）。
+- `node scripts/check-ad-slots.mjs <site> --live`：两站通过（1/1）。
+- `pnpm install && pnpm build`：两站 exit 0；构建产物 `<title>` 已是新标题（核对通过）。
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh <site>`，两站 `✅ 部署完成 … (HTTP 200)`。`vercel inspect` 别名取不到（已知限制）→ 用 dig@1.1.1.1 + curl --resolve 线上复验。
+- 线上验证（dig @1.1.1.1 + `curl --resolve`）：
+  - moonlightpeakswiki `/guides/cooking-recipes-guide` HTTP 200、`<title>Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide · Moonlight Peaks Wiki`、meta description 新值、H1=1、sitemap.xml 含 `cooking-recipes-guide`
+  - groundbranchwiki `/guides/groundbranch-multiplayer-coop` HTTP 200、`<title>GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes · GROUND BRANCH Wiki`、meta description 新值、H1=1、sitemap.xml 含 `groundbranch-multiplayer-coop`
+- 提交：见 `git log`（本轮 commit）。
 
 ## 剩余队列
 
-261 条：2 处理（rewrite-title）+ 259 跳过（213 沿用前轮 + 46 本轮首次评估）；**0 条未判定**。
-
-下轮优先：weak-page 段 18 个 12-28 已改页——等 GSC 窗口滚动（12-29 之后的数据）后若仍判弱页再改；`sephiria true damage` 若要跟踪应改 stats-explained-guide 的 title（该页当前不在队列，建议下轮 queue 让 gsc-weak-pages 的 query→页映射能指向 stats 页）。
+123 条：2 处理（rewrite-title）+ 121 跳过；**0 条未判定**。
+下轮优先：队列重启后新一批 12 站的 weak-page（若仍在弱页判定）与 GSC 有新曝光的 gap。01:12 轮结果在 `round-0112/`。

@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/missions-guide | 2254 | 12 | 0.53% | 6.0 | 1.21% | 0.44 | mycopunk ouroboros | 改 title/description |
-| /guides/coop-guide | 1779 | 18 | 1.01% | 6.5 | 1.21% | 0.83 | mycopunk crossplay | — |
-| /guides/progression-guide | 1730 | 21 | 1.21% | 6.6 | 1.21% | 1.00 | mycopunk best way to level up | — |
-| /guides/builds-guide | 1718 | 36 | 2.10% | 7.7 | 1.21% | 1.73 | mycopunk builds | — |
-| /guides/characters-guide | 1080 | 24 | 2.22% | 6.3 | 1.21% | 1.83 | mycopunk characters | — |
-| /guides | 668 | 5 | 0.75% | 11.1 | — | — | mycopunk wiki | 样本不足 |
-| / | 494 | 4 | 0.81% | 11.1 | — | — | mycopunk wiki | 样本不足 |
-| /guides/mycopunk-computer-codes | 391 | 4 | 1.02% | 7.3 | 1.21% | 0.84 | mycopunk computer code | — |
-| /tier-list | 208 | 3 | 1.44% | 9.3 | 1.21% | 1.19 | mycopunk tier list | — |
+| /guides/missions-guide | 2339 | 14 | 0.60% | 6.0 | 1.19% | 0.50 | mycopunk ouroboros | — |
+| /guides/coop-guide | 1833 | 17 | 0.93% | 6.5 | 1.19% | 0.78 | mycopunk crossplay | — |
+| /guides/progression-guide | 1768 | 21 | 1.19% | 6.6 | 1.19% | 1.00 | mycopunk best way to level up | — |
+| /guides/builds-guide | 1693 | 35 | 2.07% | 7.8 | 1.19% | 1.74 | mycopunk builds | — |
+| /guides/characters-guide | 1102 | 24 | 2.18% | 6.4 | 1.19% | 1.83 | mycopunk characters | — |
+| /guides | 661 | 6 | 0.91% | 11.2 | — | — | mycopunk wiki | 样本不足 |
+| / | 427 | 3 | 0.70% | 11.6 | — | — | mycopunk wiki | 样本不足 |
+| /guides/mycopunk-computer-codes | 393 | 4 | 1.02% | 7.3 | 1.19% | 0.86 | mycopunk computer code | — |
+| /tier-list | 214 | 3 | 1.40% | 9.4 | 1.19% | 1.18 | mycopunk tier list | — |
 

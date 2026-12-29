@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/warhammer-survivors-unlock-guide | 946 | 8 | 0.85% | 8.3 | 1.09% | 0.77 | warhammer survivors mephiston not unlocking | — |
-| /guides/warhammer-survivors-beginner-guide | 940 | 13 | 1.38% | 7.2 | 1.09% | 1.26 | warhammer survivors walkthrough | — |
-| /guides/warhammer-survivors-stages-guide | 548 | 6 | 1.09% | 6.6 | 1.09% | 1.00 | warhammer survivors maps | — |
-| /guides/warhammer-survivors-followers-squad | 488 | 9 | 1.84% | 7.1 | 1.09% | 1.68 | warhammer survivors 5 followers not working | — |
-| /tier-list | 361 | 8 | 2.22% | 8.4 | 1.09% | 2.02 | warhammer survivors tier list | — |
-| / | 349 | 3 | 0.86% | 9.6 | 1.09% | 0.79 | warhammer survivors wiki | — |
-| /guides/warhammer-survivors-demo | 105 | 0 | 0.00% | 6.8 | 1.09% | 0.00 | warhammer survivors demo | 改 title/description |
+| /guides/warhammer-survivors-unlock-guide | 876 | 8 | 0.91% | 8.3 | 1.19% | 0.77 | warhammer survivors wiki | — |
+| /guides/warhammer-survivors-beginner-guide | 814 | 13 | 1.60% | 7.1 | 1.19% | 1.35 | warhammer survivors how to play | — |
+| /guides/warhammer-survivors-stages-guide | 590 | 7 | 1.19% | 6.7 | 1.19% | 1.00 | warhammer survivors eavy metal | — |
+| /guides/warhammer-survivors-followers-squad | 441 | 8 | 1.81% | 7.1 | 1.19% | 1.53 | warhammer survivors 5 followers not working | — |
+| /tier-list | 341 | 7 | 2.05% | 8.4 | 1.19% | 1.73 | warhammer survivors tier list | — |
+| / | 341 | 3 | 0.88% | 9.6 | 1.19% | 0.74 | warhammer survivors wiki | — |
+| /guides/warhammer-survivors-demo | 100 | 0 | 0.00% | 6.9 | 1.19% | 0.00 | warhammer survivors demo | 改 title/description |
 

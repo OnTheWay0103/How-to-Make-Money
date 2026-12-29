@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-29
 
 站点：moonlightpeakswiki　模式：本地 + 线上
-ERROR 0 / WARN 55
+ERROR 0 / WARN 53
 
 ## ERROR（必须修）
 
@@ -20,8 +20,6 @@ ERROR 0 / WARN 55
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/characters-guide.md | title 64 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/characters-guide.md | description 181 字符（口径 140–160） |
 | P-INTERNAL | moonlightpeakswiki/content/guides/characters-guide.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-TITLE-LEN | moonlightpeakswiki/content/guides/cooking-recipes-guide.md | title 79 字符（口径 40–60） |
-| P-DESC-LEN | moonlightpeakswiki/content/guides/cooking-recipes-guide.md | description 213 字符（口径 140–160） |
 | P-TITLE-LEN | moonlightpeakswiki/content/guides/farm-animals-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | moonlightpeakswiki/content/guides/farm-animals-guide.md | description 198 字符（口径 140–160） |
 | P-WORDS | moonlightpeakswiki/content/guides/farm-animals-guide.md | 659 词，低于项目口径 1200 |
