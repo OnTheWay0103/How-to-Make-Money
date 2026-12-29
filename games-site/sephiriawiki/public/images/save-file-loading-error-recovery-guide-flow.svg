@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria save file loading error: answer No, then email the two folders to the developers</title>
+  <desc id="desc">Flow chart for the Sephiria save file loading error. When a message says there was an error in your save file and it could not be loaded, the developer reply on the Steam Bug Reports thread says to choose No, because the save is only replaced if you choose Yes. Then zip two folders, AppData LocalLow TEAMHORAY Sephiria and Documents Saved Games Sephiria, and email them to team.horay.game@gmail.com. The developers say they will try to repair the save, and if they cannot they can make a save that matches your progress. An alternate path shows the Technical Support FAQ backup file route: rename a backup_date.sav file to SLOT1.sav. The 1.1.5 patch notes say a corrupted save that blocked the whole slot was improved, and a mid-run save that failed to load now shows a notice and returns you to the village. Community and official synthesis, not an official TEAM HORAY diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .tiny { font-size: 11.5px; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-bad { fill: #2b1a22; stroke: #f87171; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="620" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="18">Sephiria "save file loading error": answer No, then email the two folders</text>
+  <text x="450" y="52" text-anchor="middle" class="t muted" font-size="12.5">Checked 30 December 2026 · Newest build 1.1.5 (4 December 2026) · Developer reply + FAQ + patch-note synthesis, not an official diagram</text>
+
+  <rect x="250" y="70" width="400" height="40" rx="10" class="box-warn"/>
+  <text x="450" y="88" text-anchor="middle" class="t h" font-size="13.5">The game says there was an error in your save file</text>
+  <text x="450" y="103" text-anchor="middle" class="t muted tiny">"and could not be loaded … the existing save file will be deleted"</text>
+
+  <path d="M 450 110 L 450 126 L 225 126 L 225 142" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 450 110 L 450 126 L 675 126 L 675 142" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="144" width="330" height="46" rx="10" class="box-ok"/>
+  <text x="225" y="163" text-anchor="middle" class="t h" font-size="13.5">Choose No</text>
+  <text x="225" y="179" text-anchor="middle" class="t muted tiny">"[developer] MegurinE": "your save is only replaced if you choose Yes"</text>
+
+  <rect x="510" y="144" width="330" height="46" rx="10" class="box-bad"/>
+  <text x="675" y="163" text-anchor="middle" class="t h" font-size="13.5">Choose Yes</text>
+  <text x="675" y="179" text-anchor="middle" class="t muted tiny">The existing save file is replaced with a new one</text>
+
+  <path d="M 225 190 L 225 208" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 675 190 L 675 208" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="210" width="330" height="84" rx="10" class="box"/>
+  <text x="225" y="229" text-anchor="middle" class="t h" font-size="13">Zip these two folders and email them</text>
+  <text x="225" y="247" text-anchor="middle" class="t tiny">1. %USERPROFILE%\AppData\LocalLow\TEAMHORAY\Sephiria</text>
+  <text x="225" y="263" text-anchor="middle" class="t tiny">2. %USERPROFILE%\Documents\Saved Games\Sephiria</text>
+  <text x="225" y="281" text-anchor="middle" class="t accent tiny">team.horay.game@gmail.com</text>
+
+  <rect x="510" y="210" width="330" height="84" rx="10" class="box-warn"/>
+  <text x="675" y="232" text-anchor="middle" class="t h" font-size="13">FAQ route: "When Progress Disappears"</text>
+  <text x="675" y="250" text-anchor="middle" class="t muted tiny">%USERPROFILE%\Saved Games\Sephiria\</text>
+  <text x="675" y="266" text-anchor="middle" class="t muted tiny">find backup_date.sav (example SLOT1backup_20250822_184201.sav)</text>
+  <text x="675" y="282" text-anchor="middle" class="t muted tiny">rename it to SLOT1.sav</text>
+
+  <path d="M 225 294 L 225 312" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="314" width="330" height="52" rx="10" class="box-ok"/>
+  <text x="225" y="334" text-anchor="middle" class="t h" font-size="13">Developers try to repair the save</text>
+  <text x="225" y="349" text-anchor="middle" class="t muted tiny">"If we can't, we can make a save that matches</text>
+  <text x="225" y="362" text-anchor="middle" class="t muted tiny">your progress and send it to you."</text>
+
+  <text x="70" y="400" class="t h" font-size="13.5">What the patch notes changed (official)</text>
+
+  <rect x="60" y="412" width="780" height="34" rx="8" class="box"/>
+  <text x="74" y="433" class="t tiny">1.0.24 (7 Aug 2026) · "Fixed a bug where backup saves could occasionally fail to load properly when save data was corrupted"</text>
+
+  <rect x="60" y="452" width="780" height="34" rx="8" class="box-ok"/>
+  <text x="74" y="473" class="t tiny">1.1.5 (4 Dec 2026) · "Improved an issue where the entire save slot could not be loaded if part of the save data was corrupted"</text>
+
+  <rect x="60" y="492" width="780" height="34" rx="8" class="box-ok"/>
+  <text x="74" y="513" class="t tiny">1.1.5 (4 Dec 2026) · a mid-run save that failed to load: a notice is now displayed and you are returned to the village</text>
+
+  <rect x="60" y="532" width="780" height="34" rx="8" class="box"/>
+  <text x="74" y="553" class="t tiny">1.1.5 (4 Dec 2026) · "Fixed an issue where the save file path could be set incorrectly in certain environments"</text>
+
+  <text x="450" y="590" text-anchor="middle" class="t h" font-size="13">Every official save fix names the same two places to look</text>
+  <text x="450" y="607" text-anchor="middle" class="t muted tiny">Log and crash files: AppData\LocalLow\TEAMHORAY\Sephiria · Save files: Documents\Saved Games\Sephiria</text>
+</svg>
