@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-30
 
 站点：aincradwiki　模式：本地 + 线上
-ERROR 0 / WARN 110
+ERROR 0 / WARN 109
 
 ## ERROR（必须修）
 
@@ -87,7 +87,6 @@ ERROR 0 / WARN 110
 | P-DESC-LEN | aincradwiki/content/guides/shield-build.md | description 175 字符（口径 140–160） |
 | P-WORDS | aincradwiki/content/guides/shield-build.md | 679 词，低于项目口径 1200 |
 | P-INTERNAL | aincradwiki/content/guides/shield-build.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-DESC-LEN | aincradwiki/content/guides/solo-play-guide.md | description 164 字符（口径 140–160） |
 | P-WORDS | aincradwiki/content/guides/solo-play-guide.md | 774 词，低于项目口径 1200 |
 | P-INTERNAL | aincradwiki/content/guides/solo-play-guide.md | 站内攻略链接 0 条（建议 ≥3） |
 | P-DESC-LEN | aincradwiki/content/guides/speedrun-tips.md | description 198 字符（口径 140–160） |

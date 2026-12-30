@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-30
 
 站点：dragonswordwiki　模式：本地 + 线上
-ERROR 0 / WARN 65
+ERROR 0 / WARN 64
 
 ## ERROR（必须修）
 
@@ -35,8 +35,7 @@ ERROR 0 / WARN 65
 | P-LEAD-LEN | dragonswordwiki/content/guides/familiars-guide.md | 首段 11 词（口径 40–60） |
 | P-LEAD-LEN | dragonswordwiki/content/guides/faq.md | 首段 22 词（口径 40–60） |
 | P-DESC-LEN | dragonswordwiki/content/guides/hero-builds-guide.md | description 249 字符（口径 140–160） |
-| P-DESC-LEN | dragonswordwiki/content/guides/hero-unlock-guide.md | description 186 字符（口径 140–160） |
-| P-WORDS | dragonswordwiki/content/guides/hero-unlock-guide.md | 674 词，低于项目口径 1200 |
+| P-WORDS | dragonswordwiki/content/guides/hero-unlock-guide.md | 1071 词，低于项目口径 1200 |
 | P-DESC-LEN | dragonswordwiki/content/guides/kalsion-guide.md | description 212 字符（口径 140–160） |
 | P-WORDS | dragonswordwiki/content/guides/kalsion-guide.md | 659 词，低于项目口径 1200 |
 | P-TITLE-LEN | dragonswordwiki/content/guides/leveling-guide.md | title 65 字符（口径 40–60） |

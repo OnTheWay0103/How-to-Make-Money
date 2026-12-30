@@ -1,10 +1,10 @@
 ---
-title: 'Solo Play Guide — How to Play Alone in Echoes of Aincrad'
-description: 'Complete solo play guide for Echoes of Aincrad. Best builds for solo players, boss strategies, farming routes, survival tips, and how to progress without a partner.'
-keywords: ['solo play', 'solo guide', 'solo build', 'solo farming', 'playing alone']
+title: 'Is Echoes of Aincrad Single Player? Solo Play Guide'
+description: 'Echoes of Aincrad is single-player only. This solo play guide covers the best solo builds, boss strategies, farming routes and survival tips for playing alone.'
+keywords: ['echoes of aincrad single player', 'echoes of aincrad', 'solo play', 'solo guide', 'solo build', 'solo farming', 'playing alone']
 category: Guides
 version: '1.0'
-updated: '2026-08-10'
+updated: '2026-12-30'
 related:
   - builds-guide
   - bosses-guide

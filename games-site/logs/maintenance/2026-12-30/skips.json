@@ -1,1246 +1,1406 @@
 {
- "date": "2026-12-30",
- "round": "queue 2026-12-30 03:11 生成（GSC 窗口 2026-12-01 → 2026-12-28，generatedAt 2026-12-29T19:12:24Z）— 本轮（约 03:12）执行；2 个 weak-page rewrite-title 处理（16 个 12-29 01:15 已改过不重改），105 条 add-section/new-page 全部评估跳过。01:12 轮的 skips 已存档在 round-0112/。",
- "queue": "logs/maintenance/2026-12-30/queue.json",
- "generatedAt": "2026-12-29T19:12:24.098Z",
- "total": 123,
- "processedRows": 2,
- "processed": [
-  {
-   "site": "moonlightpeakswiki",
-   "query": "gazpacho moonlight peaks",
-   "score": 175,
-   "impressions": 175,
-   "action": "rewrite-title",
-   "target": "cooking-recipes-guide",
-   "title": "Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide",
-   "description_len": 146,
-   "reason": "rewrite-title：title 改为 \"Moonlight Peaks Gazpacho Soup Recipe & Cooking Guide\"（52 字符）；description 改为 146 字符（命中 gazpacho + Blood Tomato/Onion 配方 + 40 Coins + Starter Cookbook）；updated 2026-12-30；正文未改（4b：cooking-recipes-guide line 68 有 Gazpacho Soup 行「40 | 2x Blood Tomato, 1x Onion | Starter — best early dish」+ line 93 Cookbook Priority 提它）。已在 12-29 轮外（非 4425c1d9 改动），本轮改。",
-   "kind": "已处理"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch multiplayer",
-   "score": 559,
-   "impressions": 1011,
-   "action": "rewrite-title",
-   "target": "groundbranch-multiplayer-coop",
-   "title": "GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes",
-   "description_len": 149,
-   "reason": "rewrite-title：title 改为 \"GROUND BRANCH Multiplayer Guide: Co-op, Players & Modes\"（55 字符）；description 改为 149 字符（命中 multiplayer + co-op Operations + how many players + solo/VOIP/mods）；updated 2026-12-30；正文未改（4b：groundbranch-multiplayer-coop 页整页讲 multiplayer/co-op，H2「How many players can join」「Playing solo, offline or online」）。12-29 轮未改过此页（不在 4425c1d9）。",
-   "kind": "已处理"
-  }
- ],
- "skipped": [
-  {
-   "site": "dinobladewiki",
-   "query": "dinoblade characters",
-   "score": 19,
-   "impressions": 32,
-   "action": "add-section",
-   "target": "beginner-guide",
-   "reason": "已覆盖：beginner-guide H2「Dinoblade Characters — Who You Play」列出 Spinosaurus（主角）与 Raptor（第二可玩角色，2026-10 更新加入）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "phantomtowerwiki",
-   "query": "line tower wars best maze",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：Line Tower Wars（Warcraft 3 自定义图 / 其他游戏），非 Phantom Tower。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "phantomtowerwiki",
-   "query": "naruto blazing phantom castle tier list",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：Naruto Blazing（手游）的 Phantom Castle 活动，非 Phantom Tower。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "phantomtowerwiki",
-   "query": "naruto blazing revival phantom castle tier list",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：同 Naruto Blazing。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "phantomtowerwiki",
-   "query": "phantom skin tier list",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "review-and-community-guide",
-   "reason": "撞名噪声：Phantom Tower（Horien Studio 塔防 roguelite）无 skin/皮肤系统，站内所有 guide 无 skin 内容；该词更可能指其他游戏的皮肤/幻影皮肤。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "the mound tips",
-   "score": 4483,
-   "impressions": 5893,
-   "action": "rewrite-title",
-   "target": "beginner-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "the mound omen of cthulhu local co op",
-   "score": 1769,
-   "impressions": 2591,
-   "action": "rewrite-title",
-   "target": "coop-strategy-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "how to shop mound",
-   "score": 1436,
-   "impressions": 2141,
-   "action": "rewrite-title",
-   "target": "money-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "difficult mound",
-   "score": 329,
-   "impressions": 446,
-   "action": "rewrite-title",
-   "target": "nightmare-mode",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "how far is the mound from home plate",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：棒球投手丘 (pitcher's mound) home plate 距离，非 The Mound。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "how far is the mound from home plate in mlb",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：MLB 棒球，非 The Mound。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "can you play mount and blade solo",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "patron-saints-guide",
-   "reason": "撞名噪声：Mount & Blade 是另一款游戏，The Mound 站内无对应内容。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "themoundwiki",
-   "query": "can the pitcher be on the mound without the ball",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：棒球规则，非 The Mound。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spirit vale wiki",
-   "score": 315,
-   "impressions": 439,
-   "action": "rewrite-title",
-   "target": "crafting-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "wie mache ich das ?",
-   "score": 246,
-   "impressions": 332,
-   "action": "rewrite-title",
-   "target": "combat-controls-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spiritvale jitter",
-   "score": 193,
-   "impressions": 236,
-   "action": "rewrite-title",
-   "target": "connection-server-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spirit valley walkthrough",
-   "score": 105,
-   "impressions": 105,
-   "action": "rewrite-title",
-   "target": "dungeon-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "party exp",
-   "score": 68,
-   "impressions": 111,
-   "action": "rewrite-title",
-   "target": "party-exp-and-loot-sharing-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "how to prevent fps drop",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖：connection-server-guide H2「FPS Drops, Packet Loss and \"FPS Boost\"」——属已覆盖，非新页。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "how to stop fps drops",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "connection-server-guide",
-   "reason": "已覆盖：connection-server-guide H2「FPS Drops, Packet Loss and \"FPS Boost\": Fix the Right Problem」+ FAQ「How do I boost FPS in SpiritVale?」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spirit vale leveling guide scout",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "class-leveling-guide",
-   "reason": "已覆盖：class-leveling-guide「Class-Specific Leveling Strategies」H3「Scout → Gunslinger (B-Tier)」含 Level 30-50 Barrage 等。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spirit vale acolyte leveling guide",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "class-leveling-guide",
-   "reason": "已覆盖：class-leveling-guide H3「Acolyte → Priest (C-Tier)」含 party strategy。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "spiritvalewiki",
-   "query": "spiritvale fps boost",
-   "score": 20,
-   "impressions": 22,
-   "action": "add-section",
-   "target": "connection-server-guide",
-   "reason": "已覆盖：同上 H2 + FAQ。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "is cpm2 on ps5",
-   "score": 3010,
-   "impressions": 3133,
-   "action": "rewrite-title",
-   "target": "cpm2-faq",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get coins in car parking multiplayer 2",
-   "score": 117,
-   "impressions": 95,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：cpm2-beginner-guide H2「The money loop you should start on day one」（daily tasks 300 / Rally 3,500 / drag 11,700 → ~15,200 coins，含 source）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to make money in cpm2",
-   "score": 96,
-   "impressions": 79,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide H2「The short answer」+ 一表列出所有收入来源。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "cpm2 coin injection",
-   "score": 56,
-   "impressions": 33,
-   "action": "new-page",
-   "target": "",
-   "reason": "无 ≥2 独立来源：coin injection 属作弊/trainer 类；cpm2-coins-money-guide「What does not pay」已说明 modded APK/trainer 有风险（mods guide 也写「Nothing on this site will help you cheat」），不新写。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "cpm2 drag race rewards",
-   "score": 48,
-   "impressions": 38,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide H2「The one-time money: drag racing, class by class」含 6 行分级表（Unlimited…S13）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get gold coins in car parking multiplayer 2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：cpm2-beginner-guide「The money loop…」+ gold coins 小节。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get more coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide H2「The short answer」表 + 每日 routine。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to make coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get coins in cpm2 fast",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide 一表按 frequency/evidence 列出快速方法。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to collect coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get gold coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide「How the daily tasks and login rewards are worth (gold coins)」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get 1000 coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖：cpm2-coins-money-guide（~15,200 一次性 + 每日 1,800+，根本不需要特定 1000 词）；无独立新页。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get 10000 coins in cpm2",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖：同上（one-time total 15,200 coins 覆盖 10k）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get coins in car parking multiplayer 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：cpm2-beginner-guide「The money loop…」+ 2026 build 数据。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get money in car parking multiplayer 2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：同上 + cpm2-coins-money-guide。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get gold in car parking multiplayer 2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get lamborghini in car parking multiplayer 2",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "无 ≥2 独立来源：站内 cars-guide 无 Lamborghini 内容（community 车单只到 LaFerrari 等），无法核实。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get gg in car parking multiplayer 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "噪声：下拉词「gg」无对应游戏概念（疑似 good game 缩写），站内无 gg 货币/系统。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to get free money in car parking multiplayer 2",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：cpm2-beginner-guide「Common mistakes」第 7 条 + FAQ（无 working promo code）；cpm2-coins-money-guide「What does not pay」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to make glitch car in car parking multiplayer 2025",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖/无源：cpm2-cars-buy-sell-guide「Duplicating cars」已有；2025 是旧版年份变体。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to make glitch car in car parking multiplayer 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "cpm2-cars-buy-sell-guide",
-   "reason": "已覆盖：cpm2-cars-buy-sell-guide「Duplicating cars: what is real and what is not」（community duplication claims [Unconfirmed]）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "car parking 2 coins",
-   "score": 29,
-   "impressions": 23,
-   "action": "add-section",
-   "target": "cpm2-beginner-guide",
-   "reason": "已覆盖：cpm2-beginner-guide「The money loop…」；与「how to get coins」同义变体。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "cpm2 money method",
-   "score": 26,
-   "impressions": 21,
-   "action": "add-section",
-   "target": "cpm2-cars-buy-sell-guide",
-   "reason": "已覆盖：cpm2-cars-buy-sell-guide + cpm2-coins-money-guide「The short answer」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "cpm2wiki",
-   "query": "how to make money in cpm 2",
-   "score": 20,
-   "impressions": 17,
-   "action": "add-section",
-   "target": "cpm2-coins-money-guide",
-   "reason": "已覆盖：cpm2-coins-money-guide 整页。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "go go town update",
-   "score": 343,
-   "impressions": 522,
-   "action": "rewrite-title",
-   "target": "one-point-zero-update-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "",
-   "score": 153,
-   "impressions": 153,
-   "action": "rewrite-title",
-   "target": "treasure-hunting-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "gogo town",
-   "score": 47,
-   "impressions": 40,
-   "action": "add-section",
-   "target": "crafting-production-guide",
-   "reason": "游戏名泛词：首页/FAQ 即覆盖（队列 target 为 coverage 启发式误判）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "gogo town map",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "photo-mode-guide",
-   "reason": "已覆盖：photo-mode-guide H3「A high shot as your town map and layout audit」+ best-layout-guide（map 布局段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "gogo town map size",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "photo-mode-guide",
-   "reason": "已覆盖：best-layout-guide「Build and Bustle 之后地图更大」段；photo-mode-guide 同段。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "gogo town farm layout",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "crafting-production-guide",
-   "reason": "已覆盖：crafting-production-guide「### Farming」+ best-layout-guide 布局建议。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "gogo town best layout",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "crafting-production-guide",
-   "reason": "已覆盖：best-layout-guide 整页。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gotownwiki",
-   "query": "go go town map ideas",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "best-layout-guide",
-   "reason": "已覆盖：best-layout-guide（布局建议、单条主路 / 分区 storage 等）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks sunscreen",
-   "score": 2671,
-   "impressions": 3847,
-   "action": "rewrite-title",
-   "target": "potions-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks glückspulver",
-   "score": 67,
-   "impressions": 37,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖（德语词）：glückspulver = Lucky Dust（幸运粉尘）；potions-guide H2「Moonlight Peaks Lucky Dust — How to Get Luck Dust」+ 来源表已完整覆盖（Rabbicula 2800 Coins → 喂食 → 螺旋 mound → Luck Dust）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "can you date multiple people in moonlight peaks",
-   "score": 48,
-   "impressions": 56,
-   "action": "add-section",
-   "target": "romance-guide",
-   "reason": "已覆盖：romance-guide H2「Can You Date Multiple People at Once?」+ FAQ。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks fish and bug guide",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "money-guide",
-   "reason": "低分（45）无曝光下拉词；站点已有 fishing-guide（fish 专页），money-guide 只谈 fish 经济；bug（soul blob）仅在 beginner-guide/museum-guide 零散提及，无 ≥2 独立来源支撑独立页 → 不写。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks dating multiple characters",
-   "score": 30,
-   "impressions": 35,
-   "action": "add-section",
-   "target": "advanced-guide",
-   "reason": "已覆盖：romance-guide H2「Can You Date Multiple People at Once?」（同义变体）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks most profitable items",
-   "score": 25,
-   "impressions": 19,
-   "action": "add-section",
-   "target": "advanced-guide",
-   "reason": "已覆盖：advanced-guide + money-guide（最赚钱物品/作物排名）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks alter ego elixir",
-   "score": 21,
-   "impressions": 24,
-   "action": "add-section",
-   "target": "potions-guide",
-   "reason": "已覆盖：potions-guide H3「Alter Ego Elixir」+ H3「Viktor and the Alter Ego Elixir」+ selling 表。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks heart events",
-   "score": 20,
-   "impressions": 22,
-   "action": "add-section",
-   "target": "advanced-guide",
-   "reason": "已覆盖：advanced-guide H2「Heart Events: When They Trigger and What They Unlock」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks vampire spouse",
-   "score": 19,
-   "impressions": 15,
-   "action": "add-section",
-   "target": "beginner-guide",
-   "reason": "已覆盖：romance-guide（marriage/spouse 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks best food to sell",
-   "score": 19,
-   "impressions": 15,
-   "action": "add-section",
-   "target": "cooking-recipes-guide",
-   "reason": "已覆盖：cooking-recipes-guide「Best Money Recipes」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks dracula crest",
-   "score": 19,
-   "impressions": 16,
-   "action": "add-section",
-   "target": "characters-guide",
-   "reason": "低分 add-section（19）；beginner-guide 只在 story 表里提到「Dracula's Crest」是后续 story（community-reported），无 ≥2 独立来源、无可写细节 → 不编。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "moonlightpeakswiki",
-   "query": "moonlight peaks diamond",
-   "score": 13,
-   "impressions": 16,
-   "action": "add-section",
-   "target": "advanced-guide",
-   "reason": "已覆盖：advanced-guide H2「Where to Get Diamonds (and Whether to Sell Them)」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "gone fishing game",
-   "score": 2892,
-   "impressions": 4192,
-   "action": "rewrite-title",
-   "target": "gone-fishing-beginner-guide",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "how to summon boss gone fishing",
-   "score": 50,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖：gone-fishing-lake-entity-boss（boss 出现触发点 FAQ，community reports tie 到 Lake Entity storyline，未核实触发）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "gone fishing best starting perks",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "gone-fishing-beginner-guide",
-   "reason": "已覆盖：gone-fishing-best-perks「Available from the first run」（Sticky Hook, Bigger Tacklebox, Midas Touch）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "gone fishing guide service",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "gone-fishing-co-op-guide",
-   "reason": "噪声：「guide service」是现实钓鱼导游服务（非游戏内容），站内无对应系统。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "gone fishing guide service richland chambers",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：现实 Texas Richland Chambers Lake 的钓鱼导游服务，非游戏。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "gone fishing guide service texoma",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：现实 Lake Texoma 钓鱼导游服务，非游戏。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "gonefishingwiki",
-   "query": "does gone fishing have an ending",
-   "score": 18,
-   "impressions": 15,
-   "action": "add-section",
-   "target": "gone-fishing-lake-entity-boss",
-   "reason": "已覆盖：gone-fishing-lake-entity-boss H2「What Is the GONE Fishing Ending?」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone how to boil water",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-survival-guide",
-   "reason": "已覆盖：zed-zone-survival-guide（water 系统段 + 官方 1.0.13 note：recipes 用 Water；community boil report 已在 source 第 65 行）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone map size",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "已覆盖：zed-zone-base-building H2「ZED ZONE Map Size, Full Map and Interactive Map」（SMALL/MEDIUM/LARGE chunk 表）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone full map",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "已覆盖：同上 H2。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone interactive map",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "已覆盖：同上 H2（wikily.gg interactive map 引用）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "is the zenith the best weapon in terraria",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：Terraria 的 Zenith，非 ZED ZONE。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zone by zip code",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：美国 ZIP code 地区划分，非 ZED ZONE。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "z zone map",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "噪声/撞名（Z time zone map 等含 z 的地图词），站内无对应。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "ez pass zone map",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "撞名：E-ZPass（美国收费公路）时间/区域地图，非 ZED ZONE。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "z time zone map",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "撞名：时区地图，非 ZED ZONE。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed best counters",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "zed-zone-best-build",
-   "reason": "已覆盖：zed-zone-best-build（traits/counters 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone dedicated server",
-   "score": 26,
-   "impressions": 20,
-   "action": "add-section",
-   "target": "zed-zone-multiplayer",
-   "reason": "已覆盖：zed-zone-multiplayer「Dedicated servers — not mentioned in official material」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone best traits",
-   "score": 19,
-   "impressions": 20,
-   "action": "add-section",
-   "target": "zed-zone-best-build",
-   "reason": "已覆盖：zed-zone-best-build（best traits 段 + 1.0.21 traits）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone tips",
-   "score": 19,
-   "impressions": 21,
-   "action": "add-section",
-   "target": "zed-zone-beginner-guide",
-   "reason": "已覆盖：zed-zone-beginner-guide H2「ZED ZONE Tips and Tricks: Ten Rules That Keep Runs Alive」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "zedzonewiki",
-   "query": "zed zone map",
-   "score": 19,
-   "impressions": 22,
-   "action": "add-section",
-   "target": "zed-zone-base-building",
-   "reason": "已覆盖：zed-zone-base-building H2「ZED ZONE Map Size, Full Map and Interactive Map」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "is ground branch coming to console",
-   "score": 405,
-   "impressions": 405,
-   "action": "rewrite-title",
-   "target": "groundbranch-release-faq",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch vs operator vs ready or not",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "已覆盖：ground-branch-vs-operator 整页（Ready or Not 不在该页主对比，但无 ≥2 独立来源做三方页 → 不新写；且只有下拉无曝光）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch vs operator 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：ground-branch-vs-operator（整页，含 Quick Comparison Table）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch vs operator game",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "operator vs ground branch 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：同上（同义变体）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "operator vs ground branch game",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "operator vs ground branch vs ready or not",
-   "score": 45,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "同义变体：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch maps list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：groundbranch-maps（专页，queue target 指错了页）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch map editor",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "groundbranch-mods",
-   "reason": "已覆盖：groundbranch-mods H2「Ground Branch Map Editor vs Mission Editor」+ 「Mission meshes are not a map editor replacement」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch map size",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "ground-branch-vs-operator",
-   "reason": "已覆盖：ground-branch-vs-operator（map size 来源段）+ groundbranch-maps 整页。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "head branch vs base branch",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "groundbranch-maps",
-   "reason": "撞名：git head branch vs base branch，非游戏。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "branch vs company",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "groundbranch-beginner-guide",
-   "reason": "低分（40）噪声：组织架构词边，无游戏义。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "operators vs functions",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：编程术语，非游戏。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "operator vs operative",
-   "score": 40,
-   "impressions": null,
-   "action": "new-page",
-   "target": "",
-   "reason": "撞名：英文词义，非游戏。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "will ground branch come to console",
-   "score": 30,
-   "impressions": 25,
-   "action": "add-section",
-   "target": "groundbranch-release-faq",
-   "reason": "已覆盖：groundbranch-release-faq（整页 + FAQ + 平台表）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "groundbranchwiki",
-   "query": "ground branch console commands",
-   "score": 18,
-   "impressions": 20,
-   "action": "add-section",
-   "target": "groundbranch-settings-controls",
-   "reason": "已覆盖：groundbranch-settings-controls（console 段含 addbots 等 + admin commands 表）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "mycopunkwiki",
-   "query": "mycopunk best character 2026",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "characters-guide",
-   "reason": "已覆盖：characters-guide（5 employees 段 + tier list；2026 数据即 1.0）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "mycopunkwiki",
-   "query": "mycopunk boundary incursion",
-   "score": 27,
-   "impressions": 21,
-   "action": "add-section",
-   "target": "progression-guide",
-   "reason": "已覆盖：progression-guide「weapon level 32 reward includes Boundary Incursion upgrade」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "mycopunkwiki",
-   "query": "mycopunk sector id token",
-   "score": 23,
-   "impressions": 19,
-   "action": "add-section",
-   "target": "mycopunk-computer-codes",
-   "reason": "已覆盖：mycopunk-computer-codes（sector ID token 段 + server access codes 区分）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors demo",
-   "score": 100,
-   "impressions": 100,
-   "action": "rewrite-title",
-   "target": "warhammer-survivors-demo",
-   "reason": "已在 2026-12-29 01:15 轮改过该页 title/description 并部署（commit 4425c1d9，updated 2026-12-29）；本批 GSC 窗口仍为 12-01→12-28（未滚动），同一窗口重改无新信息 → 本轮不重复改。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors tier list",
-   "score": 75,
-   "impressions": 89,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：weapon-evolutions H2「Warhammer Survivors Weapon Tier List (Community)」+ H2「...After Free Update 1」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors tier list characters",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-characters",
-   "reason": "已覆盖：warhammer-survivors-characters（tier list 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors tier list weapons",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：weapon-evolutions H2「Warhammer Survivors Weapon Tier List (Community)」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors evolutions tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：同上（evolutions tier list 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors 40k tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：同上。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors hero tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-characters",
-   "reason": "已覆盖：warhammer-survivors-characters（hero tier list 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors aos tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：weapon-evolutions（Age of Sigmar 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors enhancements tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-unlock-guide",
-   "reason": "已覆盖：warhammer-survivors-unlock-guide H2「Warhammer Survivors Enhancements Tier List: Best Permanent Upgrades to Buy First」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors 40k weapon tier list",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-weapon-evolutions",
-   "reason": "已覆盖：weapon-evolutions H2「Warhammer Survivors Weapon Tier List (Community)」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors imperial shipyard walkthrough",
-   "score": 45,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-stages-guide",
-   "reason": "已覆盖：warhammer-survivors-stages-guide H2「Imperial Shipyard Walkthrough: Boss Schedule, Relics and Saint Celestine」。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "can you play warhammer solo",
-   "score": 40,
-   "impressions": null,
-   "action": "add-section",
-   "target": "warhammer-survivors-characters",
-   "reason": "已覆盖：warhammer-survivors-characters（solo 段）。",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors 5 followers not working",
-   "score": 21,
-   "impressions": 24,
-   "action": "add-section",
-   "target": "warhammer-survivors-followers-squad",
-   "reason": "已覆盖：warhammer-survivors-followers-squad（5 followers 段）",
-   "kind": "本轮首次评估：跳过"
-  },
-  {
-   "site": "warhammersurvivorswiki",
-   "query": "warhammer survivors walkthrough",
-   "score": 20,
-   "impressions": 22,
-   "action": "add-section",
-   "target": "warhammer-survivors-stages-guide",
-   "reason": "已覆盖：warhammer-survivors-stages-guide H2「Warhammer Survivors Walkthrough: First Run to Both Finales」。",
-   "kind": "本轮首次评估：跳过"
-  }
- ]
+  "date": "2026-12-30",
+  "round": "queue 2026-12-30 05:12 生成（GSC 窗口 2026-12-01 → 2026-12-28，generatedAt 2026-12-29T21:12:29Z）— 本轮（约 09:35 执行）；16 个 weak-page 沿用 12-29 已改、3 个 weak-page 处理 2 个跳过 1 个（缺节）；其余 120 条 add-section/new-page 全部评估跳过。01:12 轮存档在 round-0112/，03:12 轮存档在 round-0312/。",
+  "queue": "logs/maintenance/2026-12-30/queue.json",
+  "generatedAt": "2026-12-29T21:12:29.827Z",
+  "total": 139,
+  "processedRows": 2,
+  "processed": [
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad",
+      "score": 177,
+      "impressions": 236,
+      "action": "rewrite-title",
+      "target": "solo-play-guide",
+      "title": "Is Echoes of Aincrad Single Player? Solo Play Guide",
+      "description_len": 159,
+      "reason": "rewrite-title：title 改为 \"Is Echoes of Aincrad Single Player? Solo Play Guide\"（51 字符），以 query 原词开头并把单机问题摆到前面；description 改为 159 字符（140–160 内，原 164 超长）；keywords 补 'echoes of aincrad single player' / 'echoes of aincrad'；updated 2026-12-30；正文未改（4b：第 17 行原文 'since Echoes of Aincrad is single-player only, \"solo\" is simply the game'）。",
+      "kind": "已处理"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening how to unlock ryza",
+      "score": 81,
+      "impressions": 130,
+      "action": "rewrite-title",
+      "target": "hero-unlock-guide",
+      "title": "How to Unlock Ryza in DragonSword: Awakening (1.1.0)",
+      "description_len": 155,
+      "reason": "rewrite-title+补节：页内原本没有 Ryza 解锁方式（4b 缺节），先用官方 Update 1.1.0 / 1.1.0 Known Issues / 1.2.0 三篇 Steam 公告补 H2「How to Unlock Ryza (Update 1.1.0)」「Hero unlock paths at a glance」6 行表，并把 4 个 post-launch 英雄状态从 'announced' 更新为已上线（Ryza 1.1.0 / Jerome·Veronica·Logan 1.2.0）；title 改为 \"How to Unlock Ryza in DragonSword: Awakening (1.1.0)\"（52 字符）+ description 155 字符（原 186 超长）；补 related 5 条；updated 2026-12-30。",
+      "kind": "已处理"
+    }
+  ],
+  "skipped": [
+    {
+      "site": "casualtiesunknownwiki",
+      "query": "can you play casualties unknown multiplayer",
+      "score": 24,
+      "impressions": 20,
+      "action": "add-section",
+      "target": "multiplayer-and-coop-guide",
+      "reason": "已覆盖：multiplayer-and-coop-guide 整页讲 multiplayer。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "sovereign tower characters tier list",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "knight-recruitment-guide",
+      "reason": "已覆盖：tier-list 页（Knight Tier List）+ knight-recruitment-guide 有角色列表。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "tier list tower heroes",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：Tower Heroes（Roblox 游戏）不是 Sovereign Tower。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "tower defense tier list",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：通用塔防类型词，不是 Sovereign Tower 专属意图。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "sovereigntowerwiki",
+      "query": "soul knight tier list",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：Soul Knight（独立游戏，凉屋）不是 Sovereign Tower 内容。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight",
+      "score": 1314,
+      "impressions": 1798,
+      "action": "rewrite-title",
+      "target": "faq-content",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "is shift at midnight 4 players",
+      "score": 1205,
+      "impressions": 1326,
+      "action": "rewrite-title",
+      "target": "multiplayer-faq-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight stuck stocking shelf",
+      "score": 357,
+      "impressions": 357,
+      "action": "rewrite-title",
+      "target": "customer-stuck-duplicate-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight forest",
+      "score": 124,
+      "impressions": 124,
+      "action": "rewrite-title",
+      "target": "outdoor-tasks-forest-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "toby finch shift at midnight",
+      "score": 67,
+      "impressions": 57,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "time displacement headaches shift at midnight",
+      "score": 50,
+      "impressions": 43,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight norbert ending",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "norbert-the-gnome-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "frank park shift at midnight",
+      "score": 44,
+      "impressions": 36,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight deer man",
+      "score": 40,
+      "impressions": 31,
+      "action": "add-section",
+      "target": "antler-men-forest-folk-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "jin seo shift at midnight",
+      "score": 40,
+      "impressions": 32,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "troy howes shift at midnight",
+      "score": 39,
+      "impressions": 32,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "net pongsak",
+      "score": 38,
+      "impressions": 44,
+      "action": "add-section",
+      "target": "all-doppelgangers-list",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "trey banks shift at midnight",
+      "score": 38,
+      "impressions": 31,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight oswald snoot",
+      "score": 37,
+      "impressions": 29,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "oswald snoot",
+      "score": 36,
+      "impressions": 28,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "youssef morad shift at midnight",
+      "score": 36,
+      "impressions": 31,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight troy howes",
+      "score": 33,
+      "impressions": 27,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "oswald snoot shift at midnight",
+      "score": 30,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight dave buster",
+      "score": 29,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight toby finch",
+      "score": 28,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "andal khan shift at midnight",
+      "score": 25,
+      "impressions": 21,
+      "action": "add-section",
+      "target": "advanced-tactics",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "aria romero shift at midnight",
+      "score": 25,
+      "impressions": 21,
+      "action": "add-section",
+      "target": "all-doppelgangers-list",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight aria romero",
+      "score": 25,
+      "impressions": 21,
+      "action": "add-section",
+      "target": "all-doppelgangers-list",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight dia nuur",
+      "score": 25,
+      "impressions": 20,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight frank park",
+      "score": 23,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight trey banks",
+      "score": 23,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "anita varma shift at midnight",
+      "score": 22,
+      "impressions": 26,
+      "action": "add-section",
+      "target": "all-doppelgangers-list",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "does shift at midnight have controller support",
+      "score": 22,
+      "impressions": 25,
+      "action": "add-section",
+      "target": "accessibility-options-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight youssef morad",
+      "score": 22,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "why does the detective attack you in shift at midnight",
+      "score": 21,
+      "impressions": 18,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight detective attack",
+      "score": 20,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "private-investigator-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "how many people can play shift at midnight",
+      "score": 20,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "net-database-wrong-info-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "what happens if you drink norberts lemonade in shift at midnight",
+      "score": 20,
+      "impressions": 15,
+      "action": "add-section",
+      "target": "norbert-the-gnome-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "kelechi okafor shift at midnight",
+      "score": 19,
+      "impressions": 15,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "norbert from shift at midnight",
+      "score": 19,
+      "impressions": 21,
+      "action": "add-section",
+      "target": "enemy-bestiary",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight mateo benitez",
+      "score": 18,
+      "impressions": 15,
+      "action": "add-section",
+      "target": "new-customers-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight net pongsak",
+      "score": 17,
+      "impressions": 20,
+      "action": "add-section",
+      "target": "all-doppelgangers-list",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "money shift game",
+      "score": 14,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：new-customers-guide 顾客表覆盖 Toby Finch / Frank Park / Jin Seo / Troy Howes / Trey Banks / Oswald Snoot / Youssef Morad / Dave Buster / Dia Nuur / Kelechi Okafor / Mateo Benitez 等条目；norbert-the-gnome-guide 有 lemonade 段；accessibility-options-guide 有 controller support 段；private-investigator-guide 有侦探攻击段；all-doppelgangers-list 有 NET Pongsak / Aria Romero / Anita Varma 条目；enemy-bestiary 有 Norbert 条目。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening system requirements",
+      "score": 623,
+      "impressions": 722,
+      "action": "rewrite-title",
+      "target": "system-requirements",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword : awakening wiki",
+      "score": 191,
+      "impressions": 191,
+      "action": "rewrite-title",
+      "target": "faq",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening teams tier list",
+      "score": 40,
+      "impressions": null,
+      "action": "add-section",
+      "target": "tier-list",
+      "reason": "已覆盖：tier-list 讲 team tier building；system-requirements 不是 ryze build 的落点但 equipment-guide「Building Ryza」+ hero-builds-guide 已覆盖 ryze build（queue 的落点页 system-requirements 只是 gsc-gaps 聚合）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dragonswordwiki",
+      "query": "dragonsword awakening ryze build",
+      "score": 21,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "system-requirements",
+      "reason": "已覆盖：tier-list 讲 team tier building；system-requirements 不是 ryze build 的落点但 equipment-guide「Building Ryza」+ hero-builds-guide 已覆盖 ryze build（queue 的落点页 system-requirements 只是 gsc-gaps 聚合）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "royal hammer waterpark simulator",
+      "score": 1332,
+      "impressions": 2283,
+      "action": "rewrite-title",
+      "target": "repair-breakdown-golden-hammer-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator multiplayer",
+      "score": 965,
+      "impressions": 1559,
+      "action": "rewrite-title",
+      "target": "co-op-multiplayer-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "chaos water park coupon code",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：'Chaos Water Park' 是另一款游戏（非 Waterpark Simulator），站内无 'coupon code' 概念、无任何来源。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator coop",
+      "score": 39,
+      "impressions": 31,
+      "action": "add-section",
+      "target": "chlorine-dirty-pool-water-guide",
+      "reason": "已覆盖：chlorine-dirty-pool-water-guide 讲 coop 场景；faq「How many people can play」写 online co-op 4 人；research-tree-guide「Research Point Farming」讲刷研究点。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "how many people can play waterpark simulator",
+      "score": 21,
+      "impressions": 17,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：chlorine-dirty-pool-water-guide 讲 coop 场景；faq「How many people can play」写 online co-op 4 人；research-tree-guide「Research Point Farming」讲刷研究点。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "waterparksimulatorwiki",
+      "query": "waterpark simulator research points farm",
+      "score": 20,
+      "impressions": 23,
+      "action": "add-section",
+      "target": "research-tree-guide",
+      "reason": "已覆盖：chlorine-dirty-pool-water-guide 讲 coop 场景；faq「How many people can play」写 online co-op 4 人；research-tree-guide「Research Point Farming」讲刷研究点。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town dedicated server",
+      "score": 169,
+      "impressions": 199,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town max players",
+      "score": 104,
+      "impressions": 86,
+      "action": "add-section",
+      "target": "multiplayer-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town first mission",
+      "score": 79,
+      "impressions": 64,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "who made dirt town",
+      "score": 50,
+      "impressions": 29,
+      "action": "new-page",
+      "target": "",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "how to play dirt town with friends",
+      "score": 50,
+      "impressions": null,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town valley map",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "how to play dirty town in mobile",
+      "score": 45,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：'Dirty Town' 不是 Dirt Town（Skyturns）；Dirt Town 只有 Windows/macOS（faq.md 'Is There a Mobile Version?' 明确写 No）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town sand beach",
+      "score": 43,
+      "impressions": 48,
+      "action": "add-section",
+      "target": "money-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town moraine",
+      "score": 40,
+      "impressions": 31,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town more than 4 players",
+      "score": 29,
+      "impressions": 33,
+      "action": "add-section",
+      "target": "multiplayer-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town split screen",
+      "score": 29,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "multiplayer-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town jump the gap",
+      "score": 28,
+      "impressions": 23,
+      "action": "add-section",
+      "target": "demo-walkthrough-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town player limit",
+      "score": 24,
+      "impressions": 20,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town the gap",
+      "score": 24,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "is dirt town split screen",
+      "score": 22,
+      "impressions": 18,
+      "action": "add-section",
+      "target": "multiplayer-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "can you sell dirt in dirt town",
+      "score": 20,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town ironstone",
+      "score": 17,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "dirttownwiki",
+      "query": "dirt town azurite",
+      "score": 15,
+      "impressions": 17,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应 H2/段落（faq「Does Dirt Town Have Dedicated Servers?」「How Many Players Can Play Co-op?」「How Do I Play Dirt Town With Friends?」「Who Makes Dirt Town?」；multiplayer-guide 玩家数/co-op 角色；beginner-guide 首合同与地图条目）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "cyberpunk restaurant game",
+      "score": 2478,
+      "impressions": 3576,
+      "action": "rewrite-title",
+      "target": "beginner-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights rotten food",
+      "score": 487,
+      "impressions": 874,
+      "action": "rewrite-title",
+      "target": "cooking-recipes-rotten-food-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights character creation",
+      "score": 394,
+      "impressions": 652,
+      "action": "rewrite-title",
+      "target": "character-customization-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "cyberpunk noodle shop game",
+      "score": 46,
+      "impressions": 38,
+      "action": "add-section",
+      "target": "cyberpunk-cafe-restaurant-games",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights honeycomb",
+      "score": 36,
+      "impressions": 40,
+      "action": "add-section",
+      "target": "no-customers-venue-empty-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights how to take photo",
+      "score": 35,
+      "impressions": 27,
+      "action": "add-section",
+      "target": "chess-tournament-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights hltb",
+      "score": 26,
+      "impressions": 16,
+      "action": "new-page",
+      "target": "",
+      "reason": "无 ≥2 独立来源：howlongtobeat 聚合数据站外可得但站内无引用；GSC 曝光 0（仅下拉）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights take photo",
+      "score": 24,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "chess-tournament-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights how to take a photo",
+      "score": 21,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "chess-tournament-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights manager not restocking",
+      "score": 19,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "best-business-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights stealing",
+      "score": 19,
+      "impressions": 22,
+      "action": "add-section",
+      "target": "security-level-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights best way to make money",
+      "score": 17,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights retirement party",
+      "score": 17,
+      "impressions": 23,
+      "action": "add-section",
+      "target": "quest-marker-not-showing-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights best second business",
+      "score": 15,
+      "impressions": 22,
+      "action": "add-section",
+      "target": "day-night-cycle-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "does nivalis nights have character creation",
+      "score": 15,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "cloudpunk-comparison-guide",
+      "reason": "已覆盖：character-customization-guide 专页 + cloudpunk-comparison-guide 正文已提 char creation。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "nivalisnightswiki",
+      "query": "nivalis nights buffet",
+      "score": 14,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "cooking-recipes-rotten-food-guide",
+      "reason": "已覆盖：cyberpunk-cafe-restaurant-games 讲 noodle shop；no-customers-venue-empty-guide 提 honeycomb；photo-mode-snapshot-quest-guide 专讲拍照；best-business-guide 讲经理/补货；security-level-guide 讲偷窃；faq 讲赚钱；thaddeus-retirement-quest-guide 讲退休派对；day-night-cycle-guide / best-business-guide 讲第二家店；character-customization-guide + cloudpunk-comparison-guide 讲 char creation；cooking-recipes-rotten-food-guide 讲 buffet。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "is void breaker multiplayer",
+      "score": 656,
+      "impressions": 656,
+      "action": "rewrite-title",
+      "target": "faq",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "voidbreaker mods",
+      "score": 49,
+      "impressions": 39,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker greed test",
+      "score": 47,
+      "impressions": 27,
+      "action": "new-page",
+      "target": "",
+      "reason": "观察/无来源：greed test 是 VOID/BREAKER 的成就名（'Greed Test' / 房间挑战），站内 achievements-guide 有成就表但无独立小节的验证来源；gsc-gaps 报告本身判 '观察'。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "how many rooms can be on one breaker",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker greed test room",
+      "score": 33,
+      "impressions": 19,
+      "action": "new-page",
+      "target": "",
+      "reason": "观察/无来源：同 greed test，gsc-gaps 报告判 '观察'。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "is voidbreaker multiplayer",
+      "score": 31,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "faq",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "voidbreaker tips",
+      "score": 31,
+      "impressions": 24,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker trophy guide",
+      "score": 29,
+      "impressions": 33,
+      "action": "add-section",
+      "target": "achievements-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "how to get chaos fragments in void breaker",
+      "score": 21,
+      "impressions": 25,
+      "action": "add-section",
+      "target": "achievements-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "scream trigger void breaker",
+      "score": 21,
+      "impressions": 22,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker tips",
+      "score": 16,
+      "impressions": 19,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void/breaker corrupted mods",
+      "score": 15,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker entity rifle",
+      "score": 15,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "achievements-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "voidbreakerwiki",
+      "query": "void breaker tips and tricks",
+      "score": 14,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：beginner-guide 有 mods / rooms / tips / scream trigger 段；faq 有 multiplayer 段；achievements-guide 有 trophy / chaos fragments / entity rifle 段；weapons-and-unlocks 讲 repeater 等。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "witchspire servers",
+      "score": 191,
+      "impressions": 191,
+      "action": "rewrite-title",
+      "target": "coop-troubleshooting-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "witchspire elements explained",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-familiars-guide",
+      "reason": "已覆盖：all-familiars-guide（元素覆盖策略）+ elements-mechanics-guide「The Six Elements」讲元素；hearth-upgrade-guide「Base Location Suggestions」「Base Location Decision Matrix」讲好基地位置。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "witchspire elements list",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-familiars-guide",
+      "reason": "已覆盖：all-familiars-guide（元素覆盖策略）+ elements-mechanics-guide「The Six Elements」讲元素；hearth-upgrade-guide「Base Location Suggestions」「Base Location Decision Matrix」讲好基地位置。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "witchspire good base locations",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-familiars-guide",
+      "reason": "已覆盖：all-familiars-guide（元素覆盖策略）+ elements-mechanics-guide「The Six Elements」讲元素；hearth-upgrade-guide「Base Location Suggestions」「Base Location Decision Matrix」讲好基地位置。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "build base near me",
+      "score": 40,
+      "impressions": null,
+      "action": "add-section",
+      "target": "all-familiars-guide",
+      "reason": "已覆盖：all-familiars-guide（元素覆盖策略）+ elements-mechanics-guide「The Six Elements」讲元素；hearth-upgrade-guide「Base Location Suggestions」「Base Location Decision Matrix」讲好基地位置。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "malphon best build",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：Malphon 是 Hades 的拳套武器（Aspect of Demeter 等），不是 Witchspire 内容。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "witchspirewiki",
+      "query": "site:vercel.app (intitle:base builders or inurl:base builders)",
+      "score": 34,
+      "impressions": 19,
+      "action": "new-page",
+      "target": "",
+      "reason": "搜索运算符噪声（Google Suggest 回显的 site: 查询，不是游戏词）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad multiplayer",
+      "score": 2857,
+      "impressions": 3446,
+      "action": "rewrite-title",
+      "target": "multiplayer-coop-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad max level",
+      "score": 148,
+      "impressions": 171,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad coop mod",
+      "score": 99,
+      "impressions": 83,
+      "action": "add-section",
+      "target": "game-modes-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echos of aincrad mods",
+      "score": 89,
+      "impressions": 51,
+      "action": "new-page",
+      "target": "",
+      "reason": "已覆盖：pc-mods-guide（Nexus / UE4SS / best mods）+ ex-mod-guide 专页；拼写变体（echos）同一意图，不另开页。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "will echoes of aincrad have multiplayer",
+      "score": 85,
+      "impressions": 69,
+      "action": "add-section",
+      "target": "pvp-duel-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "can you dual wield in echoes of aincrad",
+      "score": 60,
+      "impressions": 67,
+      "action": "add-section",
+      "target": "builds-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "how many blood echoes to max level",
+      "score": 45,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：'blood echoes' 是 Bloodborne 的货币名，不是 Echoes of Aincrad。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad build planner",
+      "score": 45,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "无 ≥2 独立来源：站内没有官方/社区的 build planner 工具，只有 builds-guide 的静态攻略；下拉词无曝光。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad build dagger",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad build calculator",
+      "score": 45,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "无 ≥2 独立来源：无官方/社区 build calculator 工具来源。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad level cap",
+      "score": 43,
+      "impressions": 49,
+      "action": "add-section",
+      "target": "progression-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "will echoes of aincrad be multiplayer",
+      "score": 42,
+      "impressions": 35,
+      "action": "add-section",
+      "target": "pvp-duel-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "is echoes of aincrad going to be multiplayer",
+      "score": 37,
+      "impressions": 30,
+      "action": "add-section",
+      "target": "update-patch-notes",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad multijoueur",
+      "score": 30,
+      "impressions": 18,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名/噪声：法语搜索，站内已有 multiplayer-coop-guide 专页（单机确认），无需另页。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad dual wield daggers",
+      "score": 26,
+      "impressions": 29,
+      "action": "add-section",
+      "target": "builds-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad dagger build",
+      "score": 23,
+      "impressions": 26,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad fastest way to level up",
+      "score": 23,
+      "impressions": 26,
+      "action": "add-section",
+      "target": "leveling-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "max level echoes of aincrad",
+      "score": 17,
+      "impressions": 21,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "can we dual wield in echoes of aincrad",
+      "score": 16,
+      "impressions": 18,
+      "action": "add-section",
+      "target": "builds-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "echoes of aincrad kirito build",
+      "score": 15,
+      "impressions": 16,
+      "action": "add-section",
+      "target": "hidden-mechanics",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "aincradwiki",
+      "query": "max level in echoes of aincrad",
+      "score": 14,
+      "impressions": 17,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "已覆盖：目标页已有对应小节（beginner-guide「Max Level in Echoes of Aincrad — What Is Actually Confirmed」/「Best Dagger Build for Beginners」；builds-guide「Can you dual wield in Echoes of Aincrad?」「Dual-Wield Daggers — What Actually Unlocks」；progression-guide「Level Cap and Cardinal Rank Cap」；leveling-guide「The Fastest Way to Level Up」；hidden-mechanics「The Kirito Build」；pvp-duel-guide / update-patch-notes 明确写单机 only；game-modes-guide 各模式均单机）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "football life simulator guide",
+      "score": 106,
+      "impressions": 137,
+      "action": "rewrite-title",
+      "target": "match-guide",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "how to play football life 27",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "match-guide",
+      "reason": "撞名噪声：Football Life 27 / SP Football Life 2027 是另一款社区 PES 2021 mod，不是 Football Life Simulator（match-guide.md 第 166 行已明确区分）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "why are the games not working",
+      "score": 45,
+      "impressions": null,
+      "action": "add-section",
+      "target": "match-guide",
+      "reason": "撞名：通用故障词，非游戏专属；Football Life Simulator 已有 match-guide H2「Matches Not Working? Schedule and Match Fixes (v1.1–v1.3.1)」。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "footballlifesimulatorwiki",
+      "query": "that's not how the game works",
+      "score": 40,
+      "impressions": null,
+      "action": "add-section",
+      "target": "beginner-guide",
+      "reason": "下拉噪声：口语化短语，不是游戏搜索意图。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind descent steam deck",
+      "score": 245,
+      "impressions": 273,
+      "action": "rewrite-title",
+      "target": "blind-descent-platforms-system-requirements",
+      "reason": "已在 2026-12-29 的维护轮改过 title（updated 2026-12-29，同一 GSC 窗口 2026-12-01→12-28 未滚动，无可新增信息），不重复改。",
+      "kind": "沿用前轮：12-29 已改"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "blind or partially blind pedestrians can be identified by",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：无障碍行人识别是交通/辅具类搜索，不是 Blind Descent 游戏内容。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "blinddescentwiki",
+      "query": "can you play descenders cross platform",
+      "score": 40,
+      "impressions": null,
+      "action": "new-page",
+      "target": "",
+      "reason": "撞名噪声：Descenders 是另一款游戏（Rage Squid），不是 Blind Descent。Blind Descent 的 crossplay 已由 blind-descent-coop-multiplayer-guide 覆盖（Steam/GOG/Epic）。",
+      "kind": "本轮首次评估：跳过"
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "query": "shift at midnight stuck stocking",
+      "score": 100,
+      "impressions": 100,
+      "action": "rewrite-title",
+      "target": "traps-disappearing-guide",
+      "reason": "缺节：traps-disappearing-guide 正文只讲 traps disappearing，全文没有 stocking/shelf 内容（唯一一次 'restock' 是 142 行对照表里指向 /guides/restocking-stuck-guide 的外链）。给这页改 title 写 'stuck stocking' 会让标题与正文不符。同一 query 更好的落点（GSC pair 实测）：customer-stuck-duplicate-guide（12-29 已改为 'Stuck Stocking Shelf' 标题）、bug-fixes-stuck-items-softlocks（pos 7.6）、restocking-stuck-guide。→ 不改标题，保留原样。",
+      "kind": "跳过：缺节"
+    }
+  ]
 }
