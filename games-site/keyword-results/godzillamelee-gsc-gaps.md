@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 72 条、已有专门小节 5 条、只在正文提过 8 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 73 条、已有专门小节 5 条、只在正文提过 8 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -13,10 +13,9 @@
 | what are the two biggest cities in godzilla destroy all monsters melee remastered | 38 | 0 | 0.00% | 3.2 | FAQ | stages-guide | 观察 |
 | godzilla damm remastered two largest cities | 31 | 0 | 0.00% | 4.1 | 核心机制 | stages-guide | 观察 |
 | godzilla destroy all monsters melee remastered biggest cities | 31 | 0 | 0.00% | 2.4 | 核心机制 | stages-guide | 观察 |
-| can you beam clash in godzilla destroy all monsters melee remastered | 22 | 0 | 0.00% | 5.7 | FAQ | custom-battle-settings-guide | 观察 |
 | godzilla damm two largest cities | 16 | 0 | 0.00% | 4.4 | 核心机制 | stages-guide | 观察 |
 
-共 5 条候选，其中「该写」0 条。
+共 4 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 

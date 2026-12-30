@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| neon abyss 2 wonder room goose | 13 | 0 | 0.00% | 6.9 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
+| neon abyss 2 wonder room goose | 13 | 0 | 0.00% | 7.2 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
 | neon abyss 2 teddy bear room | 11 | 0 | 0.00% | 9.4 | 核心机制 | neon-abyss-2-wonder-room | 观察 |
 
 共 2 条候选，其中「该写」0 条。

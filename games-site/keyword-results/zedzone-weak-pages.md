@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/zed-zone-base-building | 2851 | 69 | 2.42% | 5.4 | 2.42% | 1.00 | zed zone base building | — |
-| /guides/zed-zone-best-build | 2144 | 56 | 2.61% | 6.9 | 2.42% | 1.08 | zed zone best weapon | — |
-| /guides/zed-zone-beginner-guide | 1602 | 20 | 1.25% | 6.5 | 2.42% | 0.52 | zed zone does loot respawn | — |
-| / | 938 | 25 | 2.67% | 9.1 | 2.42% | 1.10 | zed zone wiki | — |
-| /guides/zed-zone-multiplayer | 733 | 11 | 1.50% | 6.4 | 2.42% | 0.62 | zed zone dedicated server | — |
+| /guides/zed-zone-base-building | 2944 | 67 | 2.28% | 5.3 | 2.28% | 1.00 | zed zone base building | — |
+| /guides/zed-zone-best-build | 2132 | 52 | 2.44% | 7.0 | 2.28% | 1.07 | zed zone best weapon | — |
+| /guides/zed-zone-beginner-guide | 1743 | 22 | 1.26% | 6.4 | 2.28% | 0.55 | zed zone tips and tricks | — |
+| / | 936 | 23 | 2.46% | 9.1 | 2.28% | 1.08 | zed zone wiki | — |
+| /guides/zed-zone-multiplayer | 722 | 10 | 1.39% | 6.2 | 2.28% | 0.61 | zed zone dedicated server | — |
 

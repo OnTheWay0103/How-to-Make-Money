@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 19 条、已有专门小节 1 条、只在正文提过 9 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 18 条、已有专门小节 1 条、只在正文提过 9 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,10 +10,11 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| gogo town crossplay | 16 | 1 | 6.25% | 2.6 | 核心机制 | coop-multiplayer-guide | 观察 |
-| gogo town layout ideas | 15 | 4 | 26.67% | 3.3 | 核心机制 | best-layout-guide | 观察 |
+| gogo town layout ideas | 15 | 4 | 26.67% | 3.2 | 核心机制 | best-layout-guide | 观察 |
+| gogo town crossplay | 15 | 1 | 6.67% | 2.5 | 核心机制 | coop-multiplayer-guide | 观察 |
+| gogo town ideas | 10 | 1 | 10.00% | 4.3 | 核心机制 | best-layout-guide | 观察 |
 
-共 2 条候选，其中「该写」0 条。
+共 3 条候选，其中「该写」0 条。
 
 ## 只缺小节（已有页在排名，别新开页）
 
@@ -21,13 +22,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| gogo town | 40 | 9.3 | crafting-production-guide |
+| gogo town | 38 | 9.1 | crafting-production-guide |
 | gogo town layout | 37 | 2.2 | crafting-production-guide |
-| gogo town multiplayer | 23 | 3.6 | photo-mode-guide |
-| gogo town wiki | 20 | 3.1 | crafting-production-guide |
+| gogo town multiplayer | 23 | 3.4 | photo-mode-guide |
+| gogo town wiki | 21 | 3.0 | crafting-production-guide |
 | gogo town local coop | 19 | 1.3 | photo-mode-guide |
 | gogotown wiki | 18 | 5.8 | crafting-production-guide |
-| gogo town map | 14 | 4.5 | photo-mode-guide |
-| gogo town coop | 14 | 3.9 | photo-mode-guide |
-| gogo town courier | 10 | 6.2 | crafting-production-guide |
+| gogo town map | 16 | 4.6 | photo-mode-guide |
+| gogo town coop | 13 | 4.1 | photo-mode-guide |
+| gogo town courier | 12 | 6.3 | crafting-production-guide |
 

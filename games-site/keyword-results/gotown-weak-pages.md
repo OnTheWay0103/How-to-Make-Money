@@ -9,14 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 2615 | 37 | 1.41% | 7.6 | 1.12% | 1.26 | go go town wiki | — |
-| /guides/automation-guide | 2106 | 45 | 2.14% | 5.2 | 1.12% | 1.91 | go go town courier | — |
-| /guides/best-layout-guide | 1691 | 127 | 7.51% | 5.7 | 1.12% | 6.71 | gogo town layout | — |
-| /guides/crafting-production-guide | 1366 | 9 | 0.66% | 6.6 | 1.12% | 0.59 | go go town paper ream | — |
-| /guides/building-unlock-guide | 983 | 11 | 1.12% | 8.4 | 1.12% | 1.00 | bottle of purple go go town | — |
-| / | 544 | 11 | 2.02% | 12.1 | — | — | go go town wiki | 样本不足 |
-| /guides/faq-guide | 523 | 3 | 0.57% | 6.9 | 1.12% | 0.51 | go-go town playstation 5 store | — |
-| /guides/one-point-zero-update-guide | 522 | 2 | 0.38% | 7.4 | 1.12% | 0.34 | go go town update | 改 title/description |
-| /guides/treasure-hunting-guide | 153 | 0 | 0.00% | 6.9 | 1.12% | 0.00 | — | 改 title/description |
-| /guides/progression-guide | 133 | 3 | 2.26% | 5.6 | 1.12% | 2.02 | go go town wiki | — |
+| /guides/beginner-guide | 2652 | 37 | 1.40% | 7.6 | 1.04% | 1.34 | go go town wiki | — |
+| /guides/automation-guide | 2189 | 45 | 2.06% | 5.2 | 1.04% | 1.98 | go go town courier | — |
+| /guides/best-layout-guide | 1728 | 129 | 7.47% | 5.7 | 1.04% | 7.18 | go go town layout ideas | — |
+| /guides/crafting-production-guide | 1398 | 8 | 0.57% | 6.6 | 1.04% | 0.55 | go go town paper ream | — |
+| /guides/building-unlock-guide | 1011 | 11 | 1.09% | 8.4 | 1.04% | 1.05 | bottle of purple go go town | — |
+| /guides/faq-guide | 589 | 3 | 0.51% | 7.0 | 1.04% | 0.49 | go go town cross play | 改 title/description |
+| / | 548 | 11 | 2.01% | 11.8 | — | — | go go town wiki | 样本不足 |
+| /guides/one-point-zero-update-guide | 531 | 2 | 0.38% | 7.4 | 1.04% | 0.36 | go go town update | 改 title/description |
+| /guides/progression-guide | 176 | 3 | 1.70% | 5.7 | 1.04% | 1.64 | go go town wiki | — |
+| /guides/treasure-hunting-guide | 153 | 0 | 0.00% | 6.9 | 1.04% | 0.00 | — | 改 title/description |
+| /guides/photo-mode-guide | 101 | 1 | 0.99% | 6.3 | 1.04% | 0.95 | controll | — |
 

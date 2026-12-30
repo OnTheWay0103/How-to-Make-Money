@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 130 条、已有专门小节 12 条、只在正文提过 50 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 130 条、已有专门小节 13 条、只在正文提过 49 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -71,7 +71,6 @@
 | shift at midnight ray rowland | 11 | 9.6 | all-doppelgangers-list |
 | dave buster shift at midnight | 10 | 9.2 | new-customers-guide |
 | dia nuur shift at midnight | 10 | 8.6 | new-customers-guide |
-| how to catch thieves in shift at midnight game | 10 | 8.6 | advanced-tactics |
 | police hummer shift at midnight | 10 | 21.4 | driver-flamez-guide |
 | shift at midnight animals | 10 | 3.3 | after-night-13-guide |
 | shift at midnight glitches | 10 | 13.1 | achievements-not-unlocking-guide |
