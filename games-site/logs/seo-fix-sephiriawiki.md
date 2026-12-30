@@ -113,4 +113,4 @@ ERROR 0 / WARN 103
 | L-CANONICAL | sephiriawiki.vercel.app/faq | 没有 rel=canonical（已知缺口，暂不处理） |
 | L-TITLE-LEN | sephiriawiki.vercel.app/tier-list | title 65 字符（口径 40–60） |
 | L-CANONICAL | sephiriawiki.vercel.app/tier-list | 没有 rel=canonical（已知缺口，暂不处理） |
-| L-TITLE-LEN | sephiriawiki.vercel.app/guides/artifact-evolution-guide | title 68 字符（口径 40–60） |
+| L-TITLE-LEN | sephiriawiki.vercel.app/guides/anvil-weapon-upgrade-guide | title 72 字符（口径 40–60） |

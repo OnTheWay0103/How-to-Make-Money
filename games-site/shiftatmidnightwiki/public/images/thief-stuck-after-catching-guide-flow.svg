@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="880" viewBox="0 0 900 880" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight: thief stuck after you catch one — what to do next</title>
+  <desc id="desc">Decision flow checked 31 December 2026. Start: you caught a thief in Shift At Midnight and the interaction stuck. Shape 1: caught the thief during the catch cutscene and clicked a lot — the interface locks and the NPC stands doing nothing (List of bugs (PC), 25 July 2026; developer-badge reply says passed to the QA team). Shape 2: chasing a thief, the dialogue opened with no choice buttons — one player fixed it by opening and closing the dialogue history with the T key, then picking an option (26 July 2026; developer-badge reply logged). Shape 3: the caught thief says they have nothing, you cannot talk to them again, hitting them makes them run away limping — one reply says killing them pays +$10 (20 December 2026). Shape 4: co-op only — a thief dialogue and a customer dialogue overlap and the screen freezes (answered in the separate thieves guide). What is official: two counter options, You may leave and Give items back; no changelog defines a thief; 39 Steam announcements scanned, one mention of a new thief in Update 1.2.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="880" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: thief stuck after you catch one</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 31 December 2026 · Steam Discussions threads (23 Jul – 20 Dec 2026) · Steam News hub ×37 · developer-badge replies</text>
+
+  <rect x="60" y="66" width="780" height="58" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">"if I hit them they just run away limping. Am I supposed to just kill them or something?"</text>
+  <text x="450" y="111" text-anchor="middle" class="t muted" font-size="11.5">Happy-Quokka, Steam Discussions "Thieves", 20 December 2026 · 1 reply</text>
+
+  <line x1="450" y1="124" x2="450" y2="150" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="154" width="210" height="252" rx="12" class="box-step"/>
+  <text x="123" y="178" text-anchor="middle" class="t h" font-size="12.5">Which shape?</text>
+  <text x="123" y="204" text-anchor="middle" class="t" font-size="10.5">1  Catch cutscene lock</text>
+  <text x="123" y="220" text-anchor="middle" class="t muted" font-size="10">  (button-mash, solo or co-op)</text>
+  <text x="123" y="248" text-anchor="middle" class="t" font-size="10.5">2  Dialogue opens, no choices</text>
+  <text x="123" y="264" text-anchor="middle" class="t muted" font-size="10">  (chasing a thief)</text>
+  <text x="123" y="292" text-anchor="middle" class="t" font-size="10.5">3  Thief says "nothing", gone limp</text>
+  <text x="123" y="308" text-anchor="middle" class="t muted" font-size="10">  (can't talk again)</text>
+  <text x="123" y="336" text-anchor="middle" class="t" font-size="10.5">4  Frozen in co-op overlap</text>
+  <text x="123" y="352" text-anchor="middle" class="t muted" font-size="10">  (thief + customer at once)</text>
+  <text x="123" y="384" text-anchor="middle" class="t muted" font-size="10.5">Identified by symptom;</text>
+  <text x="123" y="398" text-anchor="middle" class="t muted" font-size="10.5">all are reported, not fixed</text>
+
+  <line x1="228" y1="278" x2="258" y2="278" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="262" y="154" width="310" height="120" rx="12" class="box"/>
+  <text x="417" y="178" text-anchor="middle" class="t h" font-size="12.5">1 · Catch cutscene lock</text>
+  <text x="417" y="200" text-anchor="middle" class="t muted" font-size="10.5">"if you button mash while the catch cutscene</text>
+  <text x="417" y="215" text-anchor="middle" class="t muted" font-size="10.5">plays, you can sometimes get locked in the</text>
+  <text x="417" y="230" text-anchor="middle" class="t muted" font-size="10.5">interface ... the NPC ... become uninteractable"</text>
+  <text x="417" y="251" text-anchor="middle" class="t accent" font-size="10.5">25 Jul 2026 — developer reply: "passed onto</text>
+  <text x="417" y="265" text-anchor="middle" class="t accent" font-size="10.5">the QA team to look into" [Official]</text>
+
+  <rect x="580" y="154" width="310" height="120" rx="12" class="box"/>
+  <text x="735" y="178" text-anchor="middle" class="t h" font-size="12.5">2 · Dialogue open, no choice</text>
+  <text x="735" y="200" text-anchor="middle" class="t muted" font-size="10.5">Chasing a thief: "the dialogue interface opened</text>
+  <text x="735" y="215" text-anchor="middle" class="t muted" font-size="10.5">and stayed on the screen without an opportunity</text>
+  <text x="735" y="230" text-anchor="middle" class="t muted" font-size="10.5">to make a choice."</text>
+  <text x="735" y="251" text-anchor="middle" class="t accent" font-size="10.5">Fix reported by the player: toggle dialogue</text>
+  <text x="735" y="265" text-anchor="middle" class="t accent" font-size="10.5">history with T, then pick an option [Community]</text>
+
+  <rect x="262" y="288" width="310" height="120" rx="12" class="box"/>
+  <text x="417" y="312" text-anchor="middle" class="t h" font-size="12.5">3 · Thief says they have nothing</text>
+  <text x="417" y="334" text-anchor="middle" class="t muted" font-size="10.5">"caught thieves say they don't have anything?</text>
+  <text x="417" y="349" text-anchor="middle" class="t muted" font-size="10.5">I can't talk to them again ... hit them they</text>
+  <text x="417" y="364" text-anchor="middle" class="t muted" font-size="10.5">just run away limping."</text>
+  <text x="417" y="385" text-anchor="middle" class="t accent" font-size="10.5">One reply: "you have to kill them and get +$10</text>
+  <text x="417" y="399" text-anchor="middle" class="t accent" font-size="10.5">of cash in the game" [Community]</text>
+
+  <rect x="580" y="288" width="310" height="120" rx="12" class="box-warn"/>
+  <text x="735" y="312" text-anchor="middle" class="t h" font-size="12.5">4 · Co-op overlap freeze</text>
+  <text x="735" y="334" text-anchor="middle" class="t muted" font-size="10.5">Thief dialogue and customer dialogue at the</text>
+  <text x="735" y="349" text-anchor="middle" class="t muted" font-size="10.5">same time freezes both players.</text>
+  <text x="735" y="370" text-anchor="middle" class="t muted" font-size="10.5">One player owns the thief, one the register.</text>
+  <text x="735" y="391" text-anchor="middle" class="t muted" font-size="10.5">Full workaround: the Thieves guide.</text>
+
+  <text x="450" y="440" text-anchor="middle" class="t h" font-size="13">What the game officially says about thieves</text>
+
+  <rect x="18" y="456" width="282" height="150" rx="12" class="box-ok"/>
+  <text x="159" y="479" text-anchor="middle" class="t h" font-size="12">Two counter options</text>
+  <text x="159" y="501" text-anchor="middle" class="t muted" font-size="10.5">"You may leave"</text>
+  <text x="159" y="517" text-anchor="middle" class="t muted" font-size="10.5">"Give items back"</text>
+  <text x="159" y="540" text-anchor="middle" class="t muted" font-size="10.5">Steam thread "Stealing",</text>
+  <text x="159" y="555" text-anchor="middle" class="t muted" font-size="10.5">23 July 2026 [Community]</text>
+  <text x="159" y="583" text-anchor="middle" class="t accent" font-size="10.5">No official rule set</text>
+
+  <rect x="309" y="456" width="282" height="150" rx="12" class="box-ok"/>
+  <text x="450" y="479" text-anchor="middle" class="t h" font-size="12">What changelogs say</text>
+  <text x="450" y="501" text-anchor="middle" class="t muted" font-size="10.5">37 Steam News hub events</text>
+  <text x="450" y="517" text-anchor="middle" class="t muted" font-size="10.5">scanned 31 Dec 2026:</text>
+  <text x="450" y="533" text-anchor="middle" class="t muted" font-size="10.5">one thief mention — Update 1.2</text>
+  <text x="450" y="555" text-anchor="middle" class="t muted" font-size="10.5">"1 New Thief" · 15 Dec 2026</text>
+  <text x="450" y="583" text-anchor="middle" class="t accent" font-size="10.5">No thief rules anywhere</text>
+
+  <rect x="600" y="456" width="282" height="150" rx="12" class="box-ok"/>
+  <text x="741" y="479" text-anchor="middle" class="t h" font-size="12">No fix announced</text>
+  <text x="741" y="501" text-anchor="middle" class="t muted" font-size="10.5">Replies: hermionekw [dev]</text>
+  <text x="741" y="517" text-anchor="middle" class="t muted" font-size="10.5">"I have logged this" (27 Jul)</text>
+  <text x="741" y="533" text-anchor="middle" class="t muted" font-size="10.5">SarahM [dev] "passed onto the</text>
+  <text x="741" y="545" text-anchor="middle" class="t muted" font-size="10.5">QA team" (26 Jul)</text>
+  <text x="741" y="567" text-anchor="middle" class="t muted" font-size="10.5">Update 1.2 ends: "Many bug</text>
+  <text x="741" y="580" text-anchor="middle" class="t muted" font-size="10.5">fixes and optimizations"</text>
+
+  <rect x="18" y="622" width="864" height="112" rx="12" class="box"/>
+  <text x="450" y="646" text-anchor="middle" class="t h" font-size="12.5">Order to try, by shape</text>
+  <text x="450" y="670" text-anchor="middle" class="t muted" font-size="10.5">1  Stop clicking. Let the catch cutscene finish (button-mash lock is the only reported cause).</text>
+  <text x="450" y="688" text-anchor="middle" class="t muted" font-size="10.5">2  Press T to open and close the dialogue history, then choose an option — worked for one player.</text>
+  <text x="450" y="706" text-anchor="middle" class="t muted" font-size="10.5">3  If the thief says they have nothing: stop hitting them, back off, and decide whether to let them go.</text>
+  <text x="450" y="724" text-anchor="middle" class="t muted" font-size="10.5">4  Report in the Steam Bugs sub-forum with mode, shift, solo/co-op and what you clicked. [Editorial]</text>
+
+  <text x="450" y="764" text-anchor="middle" class="t muted" font-size="10.5">Legend: [Official] = developer-badge reply or Steam announcement · [Community] = player report, dated and quoted · [Editorial] = this site's advice</text>
+  <text x="450" y="790" text-anchor="middle" class="t muted" font-size="10.5">Quotes verified against the Steam Discussion pages fetched 31 December 2026.</text>
+  <text x="450" y="820" text-anchor="middle" class="t muted" font-size="10.5">Not covered here: what a thief's items are worth, the exact shift thefts start, or whether killing a thief is punished — see the Thieves guide.</text>
+</svg>
