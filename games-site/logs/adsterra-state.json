@@ -1298,5 +1298,25 @@
       "hash": "797de353a1ef",
       "deployedAt": "2026-12-30T14:36:41.938Z"
     }
+  },
+  "defiladewiki": {
+    "global": {
+      "hash": "d0515dcb02f9",
+      "deployedAt": "2026-12-30T23:49:44.558Z"
+    },
+    "guide": {
+      "hash": "3288ab320992",
+      "deployedAt": "2026-12-30T23:49:44.558Z"
+    }
+  },
+  "professorlaytonandthenewworldofsteamwiki": {
+    "global": {
+      "hash": "9636e8d001d9",
+      "deployedAt": "2026-12-30T23:50:30.053Z"
+    },
+    "guide": {
+      "hash": "ff15cccffca7",
+      "deployedAt": "2026-12-30T23:50:30.053Z"
+    }
   }
 }
