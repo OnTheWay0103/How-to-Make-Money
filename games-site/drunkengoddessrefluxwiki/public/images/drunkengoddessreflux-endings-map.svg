@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 640" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="640" fill="#0b1620"/>
+  <text x="24" y="34" fill="#ffffff" font-size="20" font-weight="bold">Drunken Goddess Reflux endings: where each one branches off</text>
+  <text x="24" y="56" fill="#8fa6b8" font-size="13">11 endings: red = bad ends, amber = the "true end?" door, green = true and good ends. Community-compiled, 2026-12-30.</text>
+
+  <!-- spine -->
+  <g fill="#111f2c" stroke="#1f3c4d" stroke-width="1.5">
+    <rect x="24" y="80" width="170" height="54" rx="8"/>
+    <rect x="214" y="80" width="170" height="54" rx="8"/>
+    <rect x="404" y="80" width="170" height="54" rx="8"/>
+    <rect x="594" y="80" width="170" height="54" rx="8"/>
+    <rect x="784" y="80" width="170" height="54" rx="8"/>
+  </g>
+  <g fill="#e6eef4" font-size="13" font-weight="bold" text-anchor="middle">
+    <text x="109" y="103">Level 1: 3 wins</text>
+    <text x="299" y="103">Level 2: 3 wins</text>
+    <text x="489" y="103">Level 3: 3 wins</text>
+    <text x="679" y="103">Level 4: 3 wins</text>
+    <text x="869" y="103">Final glass</text>
+  </g>
+  <g fill="#9db3c4" font-size="11" text-anchor="middle">
+    <text x="109" y="123">mirror: Silver Soul</text>
+    <text x="299" y="123">mirror: Golden Soul</text>
+    <text x="489" y="123">Femme takes both keys</text>
+    <text x="679" y="123">needs the Fragment</text>
+    <text x="869" y="123">Close Hell / Keep Toasting</text>
+  </g>
+  <g stroke="#38b6d6" stroke-width="2" fill="none" marker-end="url(#b)">
+    <path d="M196 107 H210"/>
+    <path d="M386 107 H400"/>
+    <path d="M576 107 H590"/>
+    <path d="M766 107 H780"/>
+  </g>
+  <defs><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#38b6d6"/></marker></defs>
+
+  <!-- Lane A: lose a match (3 cards) -->
+  <text x="24" y="172" fill="#e05d5d" font-size="14" font-weight="bold">A. You lose a match</text>
+  <g fill="#2a1418" stroke="#5a2a2e">
+    <rect x="24" y="182" width="300" height="66" rx="6"/>
+    <rect x="340" y="182" width="300" height="66" rx="6"/>
+    <rect x="656" y="182" width="300" height="66" rx="6"/>
+  </g>
+  <g fill="#f3d6d8" font-size="12">
+    <text x="38" y="204" font-weight="bold">PERDITION (bad)</text>
+    <text x="38" y="222">Lose with no candle left.</text>
+    <text x="38" y="238">First loss before player LEVEL 3.</text>
+    <text x="354" y="204" font-weight="bold">SELF-POLLUTION (bad)</text>
+    <text x="354" y="222">Cool Off until max intoxication hits 0,</text>
+    <text x="354" y="238">then pick a glass.</text>
+    <text x="670" y="204" font-weight="bold">DARLING DIED (bad)</text>
+    <text x="670" y="222">Throw an Overkill on yourself with a candle</text>
+    <text x="670" y="238">left, then take the restroom stairs (50%, then 5%).</text>
+  </g>
+
+  <!-- Lane B: Level 3 choices (3 cards) -->
+  <text x="24" y="278" fill="#f5a623" font-size="14" font-weight="bold">B. Level 3: the choice at the stool</text>
+  <g fill="#1d1a10" stroke="#5a4a1e">
+    <rect x="24" y="288" width="300" height="74" rx="6"/>
+    <rect x="340" y="288" width="300" height="74" rx="6"/>
+    <rect x="656" y="288" width="300" height="74" rx="6"/>
+  </g>
+  <g fill="#f5ecd2" font-size="12">
+    <text x="38" y="310" font-weight="bold">RIVEDER LE STELLE (true end?)</text>
+    <text x="38" y="328">"I want to open the door" with fewer</text>
+    <text x="38" y="344">than 3 Cursed Souls collected.</text>
+    <text x="38" y="358" font-size="11" fill="#b9a97a">Do this before taking a 3rd Cursed Soul.</text>
+    <text x="354" y="310" font-weight="bold">I'm In / COCYTUS (bad)</text>
+    <text x="354" y="328">"I want to open the door" holding all</text>
+    <text x="354" y="344">3 Cursed Souls from the restroom mirror.</text>
+    <text x="354" y="358" font-size="11" fill="#b9a97a">Steam achievement name is "I'm In"; COCYTUS is separate.</text>
+    <text x="670" y="310" font-weight="bold">BEHOLD, HELL IS WITHIN YOU (bad)</text>
+    <text x="670" y="328">"I want to close Hell" without the Goddess</text>
+    <text x="670" y="344">Fragment, or pick "Fear the pain of reality".</text>
+  </g>
+  <g fill="#1d1a10" stroke="#5a4a1e">
+    <rect x="24" y="370" width="300" height="52" rx="6"/>
+    <rect x="340" y="370" width="300" height="52" rx="6"/>
+  </g>
+  <g fill="#f5ecd2" font-size="12">
+    <text x="38" y="392" font-weight="bold">PANDORA'S BOX (bad)</text>
+    <text x="38" y="410">View 3 paintings in order: Femme's room, restroom, armor.</text>
+    <text x="354" y="392" font-weight="bold">LUSSURIA (bad)</text>
+    <text x="354" y="410">Enter Femme's room a 3rd time at Level 3+.</text>
+  </g>
+
+  <!-- Lane C: true / good -->
+  <text x="24" y="458" fill="#7fd18b" font-size="14" font-weight="bold">C. Hold the Goddess Fragment and clear Level 4 (108 / 138 / 168 on Normal)</text>
+  <g fill="#122016" stroke="#2a5a35">
+    <rect x="24" y="468" width="300" height="66" rx="6"/>
+    <rect x="340" y="468" width="300" height="66" rx="6"/>
+    <rect x="656" y="468" width="300" height="66" rx="6"/>
+  </g>
+  <g fill="#d7f0db" font-size="12">
+    <text x="38" y="490" font-weight="bold">GODDESS REGAINED (true end)</text>
+    <text x="38" y="508">Final glass: choose Close Hell and confirm.</text>
+    <text x="38" y="524">Achievement: "Bye-bye."</text>
+    <text x="354" y="490" font-weight="bold">PARADISE LOST (good)</text>
+    <text x="354" y="508">Final glass: choose Keep Toasting and confirm.</text>
+    <text x="354" y="524">Unlocks the 99 Showdowns in Hell mode.</text>
+    <text x="670" y="490" font-weight="bold">A TOAST TO HELL (good)</text>
+    <text x="670" y="508">Win all the way through round 99 of</text>
+    <text x="670" y="524">99 Showdowns in Hell (post-game mode).</text>
+  </g>
+  <text x="24" y="568" fill="#8fa6b8" font-size="12">After Goddess Regained, Continue usually returns you to the final glass, so Paradise Lost can be taken on the same save.</text>
+  <text x="24" y="588" fill="#8fa6b8" font-size="12">A game over drops story progress and keys on that save; coins, player LEVEL and achievements stay.</text>
+  <text x="24" y="616" fill="#6f8798" font-size="11">Source: Steam achievements (PERDITION, LUSSURIA, RIVEDER LE STELLE, I'm In, DARLING DIED, SELF-POLLUTION, PANDORA'S BOX, GODDESS REGAINED, PARADISE LOST, COCYTUS, DELIRIUM) + community ending guides cross-checked.</text>
+</svg>

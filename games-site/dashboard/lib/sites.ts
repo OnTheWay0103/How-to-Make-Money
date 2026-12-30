@@ -791,4 +791,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '571853052',
     gaId: 'G-M6QJ4GLCGL',
   },
+  {
+    name: 'Abyssal Lapidary Wiki',
+    propertyId: '571984810',
+    gaId: 'G-LDGE1XRZZF',
+  },
+  {
+    name: 'Drunken Goddess Reflux Wiki',
+    propertyId: '571951810',
+    gaId: 'G-1KE20D7K5Z',
+  },
 ];

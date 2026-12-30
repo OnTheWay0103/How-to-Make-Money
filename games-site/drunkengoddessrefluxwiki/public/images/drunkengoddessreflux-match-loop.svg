@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="470" fill="#0b1620"/>
+  <text x="24" y="36" fill="#ffffff" font-size="20" font-weight="bold">One Drunken Goddess Reflux turn, step by step</text>
+  <text x="24" y="58" fill="#8fa6b8" font-size="13">Community-compiled summary of the turn loop (rules retold from several independent English guides, 2026-12-30)</text>
+  <g fill="#111f2c" stroke="#1f3c4d" stroke-width="1.5">
+    <rect x="24" y="84" width="200" height="66" rx="8"/>
+    <rect x="256" y="84" width="200" height="66" rx="8"/>
+    <rect x="488" y="84" width="200" height="66" rx="8"/>
+    <rect x="720" y="84" width="236" height="66" rx="8"/>
+    <rect x="720" y="190" width="236" height="66" rx="8"/>
+    <rect x="488" y="190" width="200" height="66" rx="8"/>
+    <rect x="256" y="190" width="200" height="66" rx="8"/>
+    <rect x="24" y="190" width="200" height="66" rx="8"/>
+  </g>
+  <g fill="#e6eef4" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="124" y="108">1. Inspect the rack</text>
+    <text x="356" y="108">2. Lock In / Change</text>
+    <text x="588" y="108">3. Shuffle</text>
+    <text x="838" y="108">4. Play cards</text>
+    <text x="838" y="214">5. Pick a glass</text>
+    <text x="588" y="214">6. Femme drinks</text>
+    <text x="356" y="214">7. Resolve ABV</text>
+    <text x="124" y="214">8. Win / lose / draw</text>
+  </g>
+  <g fill="#9db3c4" font-size="11" text-anchor="middle">
+    <text x="124" y="130">3 glasses, 3 ABV values</text>
+    <text x="356" y="130">first Change is free</text>
+    <text x="588" y="130">glass positions hidden</text>
+    <text x="838" y="130">Drunken Deception cards</text>
+    <text x="838" y="236">Femme takes one of the rest</text>
+    <text x="588" y="236">(unless a card forces more)</text>
+    <text x="356" y="236">safe gain = max - current - 1</text>
+    <text x="124" y="236">Femme hits her max first = win</text>
+  </g>
+  <g stroke="#38b6d6" stroke-width="2" fill="none" marker-end="url(#a)">
+    <path d="M226 117 H252"/>
+    <path d="M458 117 H484"/>
+    <path d="M690 117 H716"/>
+    <path d="M838 152 V186"/>
+    <path d="M718 223 H692"/>
+    <path d="M486 223 H460"/>
+    <path d="M254 223 H228"/>
+  </g>
+  <defs>
+    <marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#38b6d6"/></marker>
+  </defs>
+  <rect x="24" y="290" width="460" height="150" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="42" y="316" fill="#38b6d6" font-size="14" font-weight="bold">Safe gain worked example</text>
+  <text x="42" y="342" fill="#e6eef4" font-size="13">You sit at 5 / 15 intoxication.</text>
+  <text x="42" y="366" fill="#e6eef4" font-size="13">Safe gain = 15 - 5 - 1 = 9 points.</text>
+  <text x="42" y="390" fill="#8fa6b8" font-size="12">A +9 glass is safe. A +10 glass reaches the max</text>
+  <text x="42" y="408" fill="#8fa6b8" font-size="12">and loses: hitting your limit exactly still loses.</text>
+  <text x="42" y="428" fill="#8fa6b8" font-size="12">Both hit max on the same turn = draw, replay.</text>
+  <rect x="500" y="290" width="456" height="150" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="518" y="316" fill="#f5a623" font-size="14" font-weight="bold">Overkill (Lv3+ gates the room and the Goddess Fragment)</text>
+  <text x="518" y="342" fill="#e6eef4" font-size="13">Overkill = Femme finishes at her max + 10 or more.</text>
+  <text x="518" y="366" fill="#8fa6b8" font-size="12">From story Level 3, an Overkill makes Femme retreat to the room</text>
+  <text x="518" y="384" fill="#8fa6b8" font-size="12">behind the counter: the first step toward Lustful Soul I.</text>
+  <text x="518" y="408" fill="#8fa6b8" font-size="12">Normal max values: L3 66 / 72 / 78, L4 108 / 138 / 168.</text>
+  <text x="518" y="428" fill="#8fa6b8" font-size="12">Your own 10+ overshoot with a candle alive feeds the Darling Died path.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 400" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="400" fill="#0b1620"/>
+  <text x="24" y="34" fill="#ffffff" font-size="20" font-weight="bold">The three keys and the Goddess Fragment route</text>
+  <text x="24" y="56" fill="#8fa6b8" font-size="13">Community-compiled route (Dec 2026). The Steam achievements list all three key names: Silver Key, Golden Key, Goddess Fragment.</text>
+  <g fill="#111f2c" stroke="#1f3c4d" stroke-width="1.5">
+    <rect x="24" y="80" width="220" height="120" rx="8"/>
+    <rect x="268" y="80" width="220" height="120" rx="8"/>
+    <rect x="512" y="80" width="200" height="120" rx="8"/>
+    <rect x="736" y="80" width="218" height="120" rx="8"/>
+  </g>
+  <g fill="#e6eef4" font-size="13" font-weight="bold">
+    <text x="38" y="104">Silver Key (Lv1)</text>
+    <text x="282" y="104">Golden Key (Lv2)</text>
+    <text x="526" y="104">Goddess Fragment (Lv3+)</text>
+    <text x="750" y="104">With all three keys</text>
+  </g>
+  <g fill="#9db3c4" font-size="11">
+    <text x="38" y="126">Win 3 matches on Level 1,</text>
+    <text x="38" y="142">then swallow the Silver Soul</text>
+    <text x="38" y="158">at the wall mirror behind</text>
+    <text x="38" y="174">your stool. +1 hand size.</text>
+    <text x="38" y="190">Femme takes it at Lv3.</text>
+    <text x="282" y="126">Win 3 matches on Level 2,</text>
+    <text x="282" y="142">then swallow the Golden Soul</text>
+    <text x="282" y="158">at the same mirror.</text>
+    <text x="282" y="174">+1 hand size. Femme takes</text>
+    <text x="282" y="190">both keys when Lv3 starts.</text>
+    <text x="526" y="126">1. Overkill win on Lv3+</text>
+    <text x="526" y="142">2. Enter Femme's room</text>
+    <text x="526" y="158">3. Lustful Soul I (50)</text>
+    <text x="526" y="174">4. Drink Asmoretto</text>
+    <text x="526" y="190">5. Win after Pukey Kiss</text>
+    <text x="750" y="126">Lv3 stool: "I want to close</text>
+    <text x="750" y="142">Hell" -> "Swallow the pain</text>
+    <text x="750" y="158">of reality" -> DELIRIUM,</text>
+    <text x="750" y="174">Level 4 (108/138/168).</text>
+    <text x="750" y="190">3 wins -> final glass.</text>
+  </g>
+  <g stroke="#38b6d6" stroke-width="2" fill="none" marker-end="url(#c)">
+    <path d="M246 140 H264"/>
+    <path d="M490 140 H508"/>
+    <path d="M714 140 H732"/>
+  </g>
+  <defs><marker id="c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#38b6d6"/></marker></defs>
+  <rect x="24" y="224" width="450" height="152" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="42" y="250" fill="#f5a623" font-size="14" font-weight="bold">How to land the Overkill</text>
+  <text x="42" y="274" fill="#e6eef4" font-size="12">Overkill = Femme ends the match at her max + 10 or more.</text>
+  <text x="42" y="294" fill="#9db3c4" font-size="12">Check the rack -> Demon's Blessing the glass you leave her</text>
+  <text x="42" y="312" fill="#9db3c4" font-size="12">-> Bell of Confusion last so she drinks two -> you drink a safe one.</text>
+  <text x="42" y="332" fill="#9db3c4" font-size="12">If the Last Call rule is active, only an Overkill beats her.</text>
+  <text x="42" y="356" fill="#6f8798" font-size="11">Max values Normal: L3 66/72/78, L4 108/138/168. Strong x1.5.</text>
+  <rect x="500" y="224" width="456" height="152" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="518" y="250" fill="#e05d5d" font-size="14" font-weight="bold">Lockouts to avoid</text>
+  <text x="518" y="274" fill="#e6eef4" font-size="12">Femme swallowing both keys is scripted: win 3 on Lv3 to get them back.</text>
+  <text x="518" y="294" fill="#9db3c4" font-size="12">Picking up a 3rd Cursed Soul locks the "door" ending to I'm In.</text>
+  <text x="518" y="312" fill="#9db3c4" font-size="12">A 3rd visit to Femme's room triggers Lussuria.</text>
+  <text x="518" y="330" fill="#9db3c4" font-size="12">A Game Over loses the keys on that save (coins and player LEVEL stay).</text>
+  <text x="518" y="356" fill="#6f8798" font-size="11">Steam achievement text: Silver Key "Key of Sin. Opens and closes Hell."</text>
+</svg>

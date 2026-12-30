@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" font-family="Arial, Helvetica, sans-serif">
+  <rect width="980" height="420" fill="#0b1620"/>
+  <text x="24" y="34" fill="#ffffff" font-size="20" font-weight="bold">How Drunken Deception cards unlock (community-compiled)</text>
+  <text x="24" y="56" fill="#8fa6b8" font-size="13">12 cards in practice: 3 basic, 7 house specials tied to Sin Soul drinks, plus 2 status cards.</text>
+  <rect x="24" y="80" width="290" height="150" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="42" y="106" fill="#38b6d6" font-size="14" font-weight="bold">Basic draw (3)</text>
+  <text x="42" y="130" fill="#e6eef4" font-size="12">Check  -  reveal a glass</text>
+  <text x="42" y="150" fill="#e6eef4" font-size="12">Double Fist  -  drink two glasses</text>
+  <text x="42" y="170" fill="#e6eef4" font-size="12">Cool Off  -  lower current, lower max</text>
+  <text x="42" y="196" fill="#9db3c4" font-size="11">Upgraded together by Lost Souls I - III</text>
+  <text x="42" y="212" fill="#9db3c4" font-size="11">(Lv1, Lv2, Lv3); Lv4 MAX is also listed as Lv1 - MAX.</text>
+
+  <rect x="344" y="80" width="612" height="150" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="362" y="106" fill="#f5a623" font-size="14" font-weight="bold">House Special (7): swallow the Sin Soul (50 coins) -> drink the bottle -> add the card</text>
+  <g fill="#e6eef4" font-size="12">
+    <text x="362" y="132">Lucifabsinthe (ABV 1)  / Prideful Soul    ->  Heaven or Hell</text>
+    <text x="362" y="152">Belphemead (ABV 1)     / Slothful Soul    ->  Bell of Confusion</text>
+    <text x="362" y="172">Asmoretto (ABV 1)      / Lustful Soul     ->  Pukey Kiss</text>
+    <text x="362" y="192">Satavodka (ABV 5)      / Wrathful Soul    ->  Breakthrough</text>
+    <text x="362" y="212">Mammotreau (ABV 5)     / Greedy Soul      ->  Demon's Blessing</text>
+  </g>
+  <g fill="#e6eef4" font-size="12">
+    <text x="640" y="132">Leviavit (ABV 5) / Envious Soul    ->  Resetting Shot</text>
+    <text x="640" y="152">Beelzebourbon (ABV 5) / Gluttonous ->  Doping</text>
+    <text x="640" y="192" fill="#9db3c4" font-size="11">Each card upgrades with its own Soul II - IV.</text>
+    <text x="640" y="210" fill="#9db3c4" font-size="11">Lustful Soul I needs the Overkill -> room visit.</text>
+  </g>
+
+  <rect x="24" y="244" width="450" height="152" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="42" y="270" fill="#8bc34a" font-size="14" font-weight="bold">Status cards (2)</text>
+  <text x="42" y="294" fill="#e6eef4" font-size="12">Demon's Liver  -  created by Doping; cuts intake per glass for two turns.</text>
+  <text x="42" y="314" fill="#e6eef4" font-size="12">Bad Buzz  -  from Femme's Hangover rule; adds +1 to +4 per glass.</text>
+  <text x="42" y="340" fill="#9db3c4" font-size="12">Thresholds on a card are a minimum current intoxication to use a level,</text>
+  <text x="42" y="358" fill="#9db3c4" font-size="12">not a payment. Sober below it and the card drops to a lower level.</text>
+  <text x="42" y="382" fill="#6f8798" font-size="11">Community-compiled; numbers are not in official patch notes.</text>
+  <rect x="490" y="244" width="466" height="152" rx="8" fill="#0f1c28" stroke="#1f3c4d"/>
+  <text x="508" y="270" fill="#b07be0" font-size="14" font-weight="bold">Ranking a level (thresholds, one community source)</text>
+  <text x="508" y="294" fill="#e6eef4" font-size="12">Levels: Lv1 to Lv2 to Lv3 (roughly 1 / 13 / 25 current)</text>
+  <text x="508" y="314" fill="#e6eef4" font-size="12">MAX (roughly 37-38, Demon's Blessing and Bell 46)</text>
+  <text x="508" y="334" fill="#9db3c4" font-size="12">Pukey Kiss counts down from max: max-4, max-3, max-2, max-1.</text>
+  <text x="508" y="356" fill="#9db3c4" font-size="12">Play setup cards first; Double Fist, Bell of Confusion,</text>
+  <text x="508" y="374" fill="#9db3c4" font-size="12">Breakthrough and Pukey Kiss jump straight to glass selection.</text>
+</svg>
