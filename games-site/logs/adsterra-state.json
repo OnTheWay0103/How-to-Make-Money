@@ -1278,5 +1278,25 @@
       "hash": "9e50587b760b",
       "deployedAt": "2026-12-29T05:05:20.536Z"
     }
+  },
+  "drunkengoddessrefluxwiki": {
+    "global": {
+      "hash": "ed2844909463",
+      "deployedAt": "2026-12-30T14:35:29.153Z"
+    },
+    "guide": {
+      "hash": "f71116366c4a",
+      "deployedAt": "2026-12-30T14:35:29.153Z"
+    }
+  },
+  "abyssallapidarywiki": {
+    "global": {
+      "hash": "4ac0cdb78389",
+      "deployedAt": "2026-12-30T14:36:41.938Z"
+    },
+    "guide": {
+      "hash": "797de353a1ef",
+      "deployedAt": "2026-12-30T14:36:41.938Z"
+    }
   }
 }
