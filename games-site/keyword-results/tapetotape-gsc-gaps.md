@@ -1,8 +1,8 @@
 # Tape to Tape Wiki（tapetotapewiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-12-01 → 2026-12-28（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 17 条、已有专门小节 13 条、只在正文提过 5 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 17 条、已有专门小节 13 条、只在正文提过 9 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,9 +20,13 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| tape to tape how to deke | 11 | 6.7 | beginner-guide |
-| tape to tape positions | 11 | 6.5 | beginner-guide |
+| tape to tape how to poke check | 17 | 7.5 | beginner-guide |
+| tape to tape poke check | 15 | 6.9 | beginner-guide |
+| tape to tape how to deke | 12 | 6.7 | beginner-guide |
+| tape to tape positions | 12 | 6.5 | beginner-guide |
+| how to poke check in tape to tape | 11 | 7.6 | beginner-guide |
+| tape to tape tutorial | 11 | 8.6 | beginner-guide |
 | how many acts in tape to tape | 10 | 8.2 | achievements-guide |
-| tape to tape point sniper | 10 | 8.5 | achievements-guide |
-| tape to tape tutorial | 10 | 9.4 | beginner-guide |
+| tape to tape manual poke check | 10 | 7.1 | beginner-guide |
+| tape to tape point sniper | 10 | 8.3 | achievements-guide |
 

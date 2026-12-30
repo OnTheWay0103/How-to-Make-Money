@@ -1,6 +1,6 @@
 # Grain Rot Wiki（grainrotwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-01 → 2026-12-28（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,14 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/how-to-repair-weapons-guide | 1007 | 10 | 0.99% | 5.9 | 1.05% | 0.95 | grain rot how to repair weapons | — |
-| / | 824 | 18 | 2.18% | 14.8 | 1.01% | 2.16 | grain rot | — |
-| /guides/game-mechanics-systems-guide | 752 | 5 | 0.66% | 13.9 | 1.01% | 0.66 | grain rot | — |
-| /guides/elevator-modifiers-fuse-guide | 404 | 17 | 4.21% | 10.0 | 1.05% | 4.03 | grain rot elevator symbols | — |
-| /guides/beginner-guide | 291 | 0 | 0.00% | 37.0 | — | — | grain rot | 样本不足 |
-| /guides | 287 | 3 | 1.05% | 6.8 | 1.05% | 1.00 | grain rot wiki | — |
-| /guides/all-enemies-guide | 255 | 5 | 1.96% | 11.9 | 1.01% | 1.94 | grain rot enemies | — |
-| /guides/crafting-resources-guide | 166 | 1 | 0.60% | 17.2 | 1.01% | 0.60 | grain rot guide | — |
-| /guides/solo-guide | 162 | 2 | 1.23% | 12.0 | 1.01% | 1.22 | grain rot solo | — |
-| /guides/co-op-guide | 127 | 1 | 0.79% | 16.9 | 1.01% | 0.78 | how many players is grain rot | — |
+| /guides/how-to-repair-weapons-guide | 1130 | 11 | 0.97% | 5.9 | 1.61% | 0.61 | grain rot repair items | — |
+| / | 823 | 18 | 2.19% | 14.7 | 0.79% | 2.76 | grain rot | — |
+| /guides/game-mechanics-systems-guide | 751 | 4 | 0.53% | 13.9 | 0.79% | 0.67 | grain rot | — |
+| /guides/elevator-modifiers-fuse-guide | 429 | 16 | 3.73% | 9.8 | 1.61% | 2.32 | grain rot elevator symbols | — |
+| /guides | 311 | 5 | 1.61% | 6.8 | 1.61% | 1.00 | grain rot wiki | — |
+| /guides/beginner-guide | 276 | 0 | 0.00% | 37.0 | — | — | grain rot | 样本不足 |
+| /guides/all-enemies-guide | 267 | 5 | 1.87% | 11.8 | 0.79% | 2.36 | grain rot enemies | — |
+| /guides/outpost-upgrade-guide | 183 | 1 | 0.55% | 11.1 | 0.79% | 0.69 | grain rot basement upgrade | — |
+| /guides/crafting-resources-guide | 169 | 1 | 0.59% | 16.7 | 0.79% | 0.75 | grain rot guide | — |
+| /guides/solo-guide | 161 | 2 | 1.24% | 12.3 | 0.79% | 1.57 | grain rot solo | — |
+| /guides/co-op-guide | 126 | 1 | 0.79% | 17.1 | 0.79% | 1.00 | how many players is grain rot | — |
 

@@ -1,6 +1,6 @@
 # Sailwind Wiki（sailwindwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-01 → 2026-12-28（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,13 +9,13 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/ships-guide | 1640 | 17 | 1.04% | 7.9 | 1.06% | 0.97 | sailwind ships | — |
-| /guides/fishing-cooking-guide | 1191 | 17 | 1.43% | 6.9 | 1.06% | 1.34 | sailwind scurvy | — |
-| /guides/money-trading-guide | 1084 | 10 | 0.92% | 7.7 | 1.06% | 0.87 | sailwind trade winds | — |
-| /guides/navigation-guide | 935 | 12 | 1.28% | 7.9 | 1.06% | 1.21 | sailwind map | — |
-| /guides/sails-rigging-guide | 725 | 13 | 1.79% | 7.3 | 1.06% | 1.69 | sailwind sails | — |
-| /guides | 658 | 7 | 1.06% | 9.1 | 1.06% | 1.00 | sailwind wiki | — |
-| / | 631 | 8 | 1.27% | 8.1 | 1.06% | 1.19 | sailwind wiki | — |
-| /guides/mods-coop-guide | 592 | 3 | 0.51% | 7.3 | 1.06% | 0.48 | sailwind multiplayer | 改 title/description |
-| /guides/beginner-guide | 570 | 2 | 0.35% | 8.3 | 1.06% | 0.33 | sailwind ships | 改 title/description |
+| /guides/ships-guide | 1869 | 21 | 1.12% | 7.8 | 1.12% | 1.00 | sailwind ships | — |
+| /guides/fishing-cooking-guide | 1258 | 19 | 1.51% | 6.8 | 1.12% | 1.34 | sailwind scurvy | — |
+| /guides/money-trading-guide | 1218 | 12 | 0.99% | 7.6 | 1.12% | 0.88 | sailwind trade winds | — |
+| /guides/navigation-guide | 1029 | 13 | 1.26% | 7.9 | 1.12% | 1.12 | sailwind map | — |
+| /guides/sails-rigging-guide | 802 | 13 | 1.62% | 7.2 | 1.12% | 1.44 | sailwind sails | — |
+| /guides | 713 | 8 | 1.12% | 9.0 | 1.12% | 1.00 | sailwind wiki | — |
+| / | 674 | 10 | 1.48% | 7.9 | 1.12% | 1.32 | sailwind wiki | — |
+| /guides/mods-coop-guide | 647 | 4 | 0.62% | 7.2 | 1.12% | 0.55 | sailwind multiplayer | — |
+| /guides/beginner-guide | 630 | 4 | 0.63% | 8.2 | 1.12% | 0.57 | sailwind ships | — |
 
