@@ -1,0 +1,409 @@
+{
+  "slug": "guildadventures",
+  "game": "Guild Adventures",
+  "runs": [
+    {
+      "at": "2026-12-30T20:26:03.982Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 145,
+      "dedup": 94,
+      "valid": 35,
+      "independent": 33,
+      "variants": 2,
+      "noise": 59,
+      "noiseRate": 0.6277,
+      "anchorRate": 0.3723,
+      "newKeywords": 35
+    }
+  ],
+  "keywords": {
+    "guild adventures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:classes",
+        "google_suggest:二阶:rooster",
+        "google_suggest:二阶:roosters",
+        "google_suggest:后缀:guide",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures classes": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures curseforge": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures mc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures minecraft modpack": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures minecraft wiki": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures mod list": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:list",
+        "google_suggest:二阶:mod",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack classes": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:classes",
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack modrinth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack",
+        "google_suggest:二阶:modrinth",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack",
+        "google_suggest:后缀:reddit",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack",
+        "google_suggest:二阶:server"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modpack wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack",
+        "google_suggest:后缀:wiki",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures modrinth": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures server pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pack",
+        "google_suggest:二阶:server",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "guild adventures steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "minecraft guild adventures classes": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:classes",
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "minecraft guild adventures modpack": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:modpack"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "guild adventures minecraft modpack"
+    },
+    "minecraft guild adventures server": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft",
+        "google_suggest:二阶:server"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "minecraft guild adventures wiki": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "guild adventures minecraft wiki"
+    },
+    "minecraft guild adventures 汉化": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "minecraft guild adventures 漢化": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures how to install": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures minecraft": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft",
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures server": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster",
+        "google_suggest:二阶:server"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures 汉化": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rooster's guild adventures 漢化": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "roosters guild adventures": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:roosters"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "roosters guild adventures reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rooster",
+        "google_suggest:二阶:roosters",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T20:26:03.982Z"
+}

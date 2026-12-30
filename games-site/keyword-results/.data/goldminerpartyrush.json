@@ -46,6 +46,21 @@
       "noiseRate": 0.7273,
       "anchorRate": 0.2727,
       "newKeywords": 2
+    },
+    {
+      "at": "2026-12-30T20:12:03.550Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 16,
+      "dedup": 9,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 7,
+      "noiseRate": 0.7778,
+      "anchorRate": 0.2222,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "gold miner party rush download": {
@@ -78,11 +93,11 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-24T20:25:08.652Z"
+  "updatedAt": "2026-12-30T20:12:03.550Z"
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.4635,
       "anchorRate": 0.5365,
       "newKeywords": 103
+    },
+    {
+      "at": "2026-12-30T20:21:59.096Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 318,
+      "dedup": 252,
+      "valid": 172,
+      "independent": 163,
+      "variants": 9,
+      "noise": 80,
+      "noiseRate": 0.3175,
+      "anchorRate": 0.6825,
+      "newKeywords": 91
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade def": {
@@ -86,7 +101,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade definition military": {
@@ -146,7 +161,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo mods": {
@@ -157,17 +172,18 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo multiplayer": {
       "category": "Co-op/Multiplayer",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo not working": {
@@ -177,7 +193,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo reddit": {
@@ -187,7 +203,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo release": {
@@ -198,7 +214,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo release date": {
@@ -211,7 +227,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo release time": {
@@ -219,11 +235,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:二阶:time",
-        "google_suggest:后缀:demo"
+        "google_suggest:二阶:time"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo review": {
@@ -234,7 +249,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo steam": {
@@ -244,19 +259,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:charts",
-        "google_suggest:后缀:demo",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo tips": {
@@ -266,7 +279,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo too hard": {
@@ -286,7 +299,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade demo update": {
@@ -297,7 +310,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade discord": {
@@ -307,7 +320,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade discord server": {
@@ -317,29 +330,30 @@
         "google_suggest:二阶:discord"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade engagement": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:date",
+        "google_suggest:二阶:early",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade etymology": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:early",
         "google_suggest:二阶:origin",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade fire": {
@@ -350,7 +364,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade fire definition": {
@@ -370,7 +384,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game ai": {
@@ -380,7 +394,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game demo": {
@@ -390,7 +404,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game discord": {
@@ -401,7 +415,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game engine": {
@@ -411,7 +425,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game factions": {
@@ -441,7 +455,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game multiplayer": {
@@ -451,7 +465,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game price": {
@@ -459,22 +473,20 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:price",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:ps5"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game reddit": {
@@ -484,18 +496,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game release date": {
@@ -504,10 +515,11 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:release date",
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game review": {
@@ -518,7 +530,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game steam": {
@@ -528,7 +540,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game tips": {
@@ -538,7 +550,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game units": {
@@ -555,10 +567,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:wiki"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade game xbox": {
@@ -568,39 +580,38 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade meaning": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:definition",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade mods": {
       "category": "Mods",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:mod",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade nexus mods": {
@@ -630,18 +641,17 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade pc game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade position definition": {
@@ -669,26 +679,27 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:origin",
+        "google_suggest:二阶:player",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade pronunciation": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:early",
         "google_suggest:二阶:origin",
+        "google_suggest:二阶:player",
         "google_suggest:二阶:review",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade reddit": {
@@ -698,7 +709,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade release date": {
@@ -706,11 +717,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade release date reddit": {
@@ -721,7 +731,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade release time": {
@@ -729,10 +739,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:release",
-        "google_suggest:裸词"
+        "google_suggest:二阶:time"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade review": {
@@ -742,18 +752,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade review reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:review",
-        "google_suggest:后缀:reddit"
+        "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts": {
@@ -773,7 +782,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts discord": {
@@ -784,7 +793,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts factions": {
@@ -794,7 +803,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts game": {
@@ -804,7 +813,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts game preview": {
@@ -814,7 +823,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts price": {
@@ -825,28 +834,27 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:rts",
-        "google_suggest:后缀:reddit"
+        "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:rts"
+        "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts release date": {
@@ -859,18 +867,17 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:rts",
-        "google_suggest:探针:steam"
+        "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade rts system requirements": {
@@ -890,7 +897,7 @@
         "google_suggest:二阶:rts"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade security": {
@@ -901,7 +908,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade shields": {
@@ -912,7 +919,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade steam": {
@@ -922,19 +929,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade steam charts": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:charts",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade steam deck": {
@@ -944,7 +950,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade steam demo": {
@@ -954,7 +960,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": "defilade demo steam"
     },
     "defilade steam game": {
@@ -964,7 +970,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": "defilade game steam"
     },
     "defilade steam key": {
@@ -981,21 +987,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "variantOf": null
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade price steam"
     },
     "defilade steam reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade steam release date": {
@@ -1008,7 +1013,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade synonym": {
@@ -1018,7 +1023,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade time": {
@@ -1028,7 +1033,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade tips and tricks": {
@@ -1038,7 +1043,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade updates": {
@@ -1048,29 +1053,29 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade vs enfilade": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade word origin": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:definition",
         "google_suggest:二阶:origin",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "defilade ww2": {
@@ -1081,7 +1086,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "reddit defilade game": {
@@ -1091,22 +1096,952 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": "defilade game reddit"
     },
     "what does defilade mean": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:definition",
         "google_suggest:二阶:origin"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
+    },
+    "defilade active players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade ai types": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade cheat codes": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade cover": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:co op"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade demo coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade demo not launching": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade demo not responding": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade discord fr": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access free download": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade early access review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early",
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade expected price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade full release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game ai reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game early access": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:early"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game modes": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:time"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game review android": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade game wont start": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:star"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade guide reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade guided bomb": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade launch price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade map mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade max players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod download": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod manager": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod menu": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod star wars": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod support": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod thai": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mod zombie": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade moddb": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade modes": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade modes explained": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mods nexus": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mods not working": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mod",
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade mods star wars": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade multiplayer mod": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade multiplayer not working": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade nexus": {
+      "category": "Mods",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade not starting": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:star"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade official discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:discord"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade player 1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade price on release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade price philippines": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade price reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade price steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade ps5 game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade game ps5"
+    },
+    "defilade release date price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade release date time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade release day": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade release price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts ai": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rts"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rts"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mods",
+        "google_suggest:二阶:rts"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:rts",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade rts units": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rts"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade star wars": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:star",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade star wars galactic conquest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:star"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade star wars galactic conquest mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:star"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade star wars mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:star",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade mod star wars"
+    },
+    "defilade steam machine": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam page": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam player count": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:player",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam sales": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam stats": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam store": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steam workshop": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade tips reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade unit guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade update today": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade wiki game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade game wiki"
+    },
+    "defilade wont start": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:star"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "defilade zombie mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade mod zombie"
+    },
+    "how many players is defilade": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "reddit defilade demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "defilade demo reddit"
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:31:01.277Z"
+  "updatedAt": "2026-12-30T20:21:59.096Z"
 }

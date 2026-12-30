@@ -1,0 +1,125 @@
+{
+  "slug": "desktopshrimp",
+  "game": "Desktop Shrimp",
+  "runs": [
+    {
+      "at": "2026-12-30T20:11:15.527Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 65,
+      "dedup": 34,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 27,
+      "noiseRate": 0.7941,
+      "anchorRate": 0.2059,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "desktop shrimp": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aquarium",
+        "google_suggest:二阶:ecosystem",
+        "google_suggest:二阶:jar",
+        "google_suggest:二阶:small",
+        "google_suggest:二阶:tank",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "desktop shrimp aquarium": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ecosystem",
+        "google_suggest:二阶:jar",
+        "google_suggest:二阶:small",
+        "google_suggest:二阶:tank",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "desktop shrimp ecosystem": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "desktop shrimp jar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "desktop shrimp meme": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "desktop shrimp tank": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aquarium",
+        "google_suggest:二阶:ecosystem",
+        "google_suggest:二阶:jar",
+        "google_suggest:二阶:small",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:multiplayer",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "small desktop shrimp tank": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:small",
+        "google_suggest:二阶:tank",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T20:11:15.527Z"
+}

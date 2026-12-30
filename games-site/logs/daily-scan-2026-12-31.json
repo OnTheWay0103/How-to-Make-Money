@@ -1,0 +1,509 @@
+{
+  "scannedAt": "2026-12-30T20:30:19.148Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-30",
+      "until": "2027-01-20"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-07-03"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-11-30"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 9582,
+    "pools": {
+      "A": 1731,
+      "B": 42,
+      "C": 1073
+    },
+    "typeRejected": {
+      "A": 1,
+      "B": 0,
+      "C": 28
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 8,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "hunger",
+        "horseracingmanager",
+        "magickingdom",
+        "digup",
+        "booknook",
+        "howtohunt",
+        "sandcastle",
+        "gearsmith"
+      ]
+    },
+    "skipped": {
+      "built": 45,
+      "noDate": 1000,
+      "tooFewReviews": 5316,
+      "outOfWindow": 147
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 10,
+      "stale": 10,
+      "skipped": 17
+    },
+    "historical": 0,
+    "gate1Pass": 4,
+    "buildable": 4,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "stormforge",
+        "dragonquestmonstersthewitheredworld",
+        "pathofexile2"
+      ]
+    },
+    "eaState": {
+      "inEa": 42,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "Defilade",
+      "appid": 5246700,
+      "slug": "defilade",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-15",
+      "ageDays": 15,
+      "daysToRelease": -15,
+      "reviews": 5112,
+      "words": 163,
+      "guideWords": 38,
+      "guideShare": 22.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "defilade.wiki",
+          "status": "200",
+          "urls": 35,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "defilade.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "defiladewiki.com",
+          "status": "200",
+          "urls": 42,
+          "verdict": "厚",
+          "ageDays": 95
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 1,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 1,
+        "shots": 10,
+        "developers": [
+          "RBGames"
+        ],
+        "publishers": [
+          "RBGames"
+        ]
+      }
+    },
+    {
+      "name": "Professor Layton and the New World of Steam",
+      "appid": 3384600,
+      "slug": "professorlaytonandthenewworldofsteam",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-09",
+      "ageDays": 21,
+      "daysToRelease": -21,
+      "reviews": 672,
+      "words": 174,
+      "guideWords": 19,
+      "guideShare": 9.9,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "professorlaytonandthenewworldofsteam.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "professorlaytonandthenewworldofsteam.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "professorlaytonandthenewworldofsteamwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 20,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Adventure"
+        ],
+        "movies": 2,
+        "shots": 9,
+        "developers": [
+          "LEVEL5 Inc."
+        ],
+        "publishers": [
+          "LEVEL5 Inc."
+        ]
+      }
+    },
+    {
+      "name": "TROLLHEIM: GNOMES",
+      "appid": 4139890,
+      "slug": "trollheimgnomes",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-07",
+      "ageDays": 23,
+      "daysToRelease": -23,
+      "reviews": 855,
+      "words": 70,
+      "guideWords": 17,
+      "guideShare": 23.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "trollheimgnomes.wiki",
+          "status": "301",
+          "verdict": "无站"
+        },
+        {
+          "domain": "trollheimgnomes.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "trollheimgnomeswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [
+          "多人/合作/在线PvP"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 7,
+        "dlc": 0,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Adventure",
+          "Indie",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 22,
+        "developers": [
+          "Trollheim ",
+          "Off-leash Interactive "
+        ],
+        "publishers": [
+          "Trollheim ",
+          "Fireshine Games"
+        ]
+      }
+    },
+    {
+      "name": "Guild Adventures",
+      "appid": 5390930,
+      "slug": "guildadventures",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-04",
+      "ageDays": 26,
+      "daysToRelease": -26,
+      "reviews": 82,
+      "words": 33,
+      "guideWords": 16,
+      "guideShare": 45.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "guildadventures.wiki",
+          "status": "000",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "guildadventures.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "guildadventureswiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "未定",
+        "green": [],
+        "red": [
+          "无多人/无工坊"
+        ],
+        "unchecked": [
+          "更新频率（上线不足 90 天，无法判定）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 0,
+        "dlc": 0,
+        "multiplayer": false,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Casual",
+          "Indie",
+          "RPG",
+          "Free To Play"
+        ],
+        "movies": 2,
+        "shots": 7,
+        "developers": [
+          "Consultio Games"
+        ],
+        "publishers": [
+          "Consultio Games"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Love Locks",
+      "slug": "lovelocks",
+      "eaState": null,
+      "reviews": 85,
+      "words": 148,
+      "guideWords": 9,
+      "guideShare": 5.9,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "One Billion Ducks",
+      "slug": "onebillionducks",
+      "eaState": null,
+      "reviews": 243,
+      "words": 27,
+      "guideWords": 9,
+      "guideShare": 32.1,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Snowed In",
+      "slug": "snowedin",
+      "eaState": null,
+      "reviews": 81,
+      "words": 133,
+      "guideWords": 8,
+      "guideShare": 6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "DataCenter Tycoon",
+      "slug": "datacentertycoon",
+      "eaState": null,
+      "reviews": 835,
+      "words": 20,
+      "guideWords": 7,
+      "guideShare": 33.3,
+      "P": 2,
+      "P_eff": 2,
+      "serp": null,
+      "why": "攻略型词 7<15"
+    },
+    {
+      "name": "Quest Quest",
+      "slug": "questquest",
+      "eaState": null,
+      "reviews": 84,
+      "words": 34,
+      "guideWords": 6,
+      "guideShare": 17.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Blood of Rome",
+      "slug": "bloodofrome",
+      "eaState": null,
+      "reviews": 741,
+      "words": 36,
+      "guideWords": 3,
+      "guideShare": 8.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 3<15"
+    },
+    {
+      "name": "The Serena Villa Files",
+      "slug": "theserenavillafiles",
+      "eaState": null,
+      "reviews": 990,
+      "words": 24,
+      "guideWords": 2,
+      "guideShare": 8.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "DeCube",
+      "slug": "decube",
+      "eaState": null,
+      "reviews": 427,
+      "words": 11,
+      "guideWords": 1,
+      "guideShare": 9.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "词不足 11<20"
+    },
+    {
+      "name": "The Hero's Legacy",
+      "slug": "theheroslegacy",
+      "eaState": null,
+      "reviews": 82,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<20"
+    },
+    {
+      "name": "Gravebound",
+      "slug": "gravebound",
+      "eaState": null,
+      "reviews": 80,
+      "words": 37,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 0<15"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-30T13:37:56.752Z",
+  "updatedAt": "2026-12-30T20:30:33.591Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -261,6 +261,11 @@
       "name": "territorybattle",
       "reason": "2026-12-30 21:00 撞名复核：47 个独立词里指向 Steam appid 5346440 的仅 'territory battle steam' / 'territory battle game(s)' / 'territory battle map' 等个位数；其余全部同名他指——'territory battle omicrons/teams swgoh/rise of the empire/geonosis/hoth/rote' 约 24 条属 Star Wars: Galaxy of Heroes；'territory battle tuyu/chunithm/maimai/lyrics/romaji' 约 8 条属 CHUNITHM 曲名；'territory battle royale/ultimate weapon' 属 Fortnite/其它大逃杀；'college football territory battle game' 等。攻略型 16 为假分类，指向本作的攻略型 ≈0 → 闸 1 实际不过，闸门 3 不通过",
       "rejectedAt": "2026-12-30T13:37:56.751Z"
+    },
+    "guildadventures": {
+      "name": "guildadventures",
+      "reason": "撞名：词表 35 条里 罗oster's Guild Adventures Minecraft 整合包占绝大多数（guild adventures minecraft modpack/server/wiki、rooster's guild adventures），与 Steam app 5390930 自动战斗游戏是两个实体；可归因词近乎 0",
+      "rejectedAt": "2026-12-30T20:30:33.590Z"
     }
   }
 }

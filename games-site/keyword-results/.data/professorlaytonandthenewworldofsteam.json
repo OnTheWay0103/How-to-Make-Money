@@ -16,6 +16,21 @@
       "noiseRate": 0.0342,
       "anchorRate": 0.9658,
       "newKeywords": 141
+    },
+    {
+      "at": "2026-12-30T20:27:10.431Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 320,
+      "dedup": 195,
+      "valid": 191,
+      "independent": 174,
+      "variants": 17,
+      "noise": 4,
+      "noiseRate": 0.0205,
+      "anchorRate": 0.9795,
+      "newKeywords": 86
     }
   ],
   "keywords": {
@@ -23,24 +38,21 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cost",
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam 2025": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:announcement",
-        "google_suggest:二阶:cost",
-        "google_suggest:后缀:demo",
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam ai": {
@@ -50,7 +62,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam ai reddit": {
@@ -77,22 +89,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:2025",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam announcement date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:announcement",
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam date de sortie": {
@@ -102,7 +112,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam eb games": {
@@ -112,7 +122,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam first announcement": {
@@ -129,23 +139,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:card",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam game key card": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:card",
-        "google_suggest:后缀:codes",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam game release date": {
@@ -166,7 +173,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam gamestop": {
@@ -176,18 +183,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam information": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam initial release date": {
@@ -228,7 +234,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam news": {
@@ -259,31 +265,28 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
-        "google_suggest:二阶:cost",
-        "google_suggest:探针:ps5"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
         "google_suggest:二阶:physical",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy amazon": {
@@ -293,7 +296,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy english": {
@@ -303,7 +306,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy preorder": {
@@ -321,11 +324,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy release": {
@@ -342,31 +344,30 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy"
+        "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy switch 1": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy"
+        "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy switch 2": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical copy uk": {
@@ -398,17 +399,17 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical game": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical pre order": {
@@ -418,7 +419,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical preorder": {
@@ -438,7 +439,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical release": {
@@ -448,7 +449,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical release date": {
@@ -458,7 +459,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam physical switch": {
@@ -478,7 +479,7 @@
         "google_suggest:二阶:physical"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam platforms": {
@@ -486,43 +487,36 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:card",
-        "google_suggest:二阶:cost",
-        "google_suggest:二阶:order",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:characters",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:price",
-        "google_suggest:探针:ps5",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cost",
-        "google_suggest:二阶:order",
+        "google_suggest:二阶:key",
         "google_suggest:二阶:pre",
-        "google_suggest:后缀:price",
-        "google_suggest:探针:ps5"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order bonus": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order date": {
@@ -549,34 +543,30 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical pre order"
     },
     "professor layton and the new world of steam pre order physical copy": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:copy",
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order switch": {
@@ -593,22 +583,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam pre order uk": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:order",
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam precio": {
@@ -628,7 +616,7 @@
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam preorder australia": {
@@ -638,7 +626,7 @@
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam preorder switch": {
@@ -648,7 +636,7 @@
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam preview": {
@@ -658,7 +646,7 @@
         "google_suggest:二阶:pre"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam price ps5": {
@@ -668,17 +656,18 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam price reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:price"
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam price switch": {
@@ -688,7 +677,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam price switch 2": {
@@ -698,7 +687,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam price uk": {
@@ -708,7 +697,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam ps5 disc": {
@@ -718,7 +707,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam ps5 physical": {
@@ -728,7 +717,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical ps5"
     },
     "professor layton and the new world of steam ps5 physical copy": {
@@ -738,7 +727,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical copy ps5"
     },
     "professor layton and the new world of steam ps5 pre order": {
@@ -748,18 +737,17 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam pre order ps5"
     },
     "professor layton and the new world of steam ps5 price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:cost",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam price ps5"
     },
     "professor layton and the new world of steam puzzle 11": {
@@ -769,18 +757,17 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 17": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:puzzle",
-        "google_suggest:裸词"
+        "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 22": {
@@ -801,18 +788,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 28": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:puzzle",
-        "google_suggest:裸词"
+        "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 29": {
@@ -822,7 +808,7 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 36": {
@@ -852,7 +838,7 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 61": {
@@ -862,7 +848,7 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 7": {
@@ -872,7 +858,7 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 78": {
@@ -882,7 +868,7 @@
         "google_suggest:二阶:puzzle"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam puzzle 99": {
@@ -920,49 +906,42 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:card",
-        "google_suggest:二阶:copy",
-        "google_suggest:二阶:cost",
-        "google_suggest:二阶:order",
+        "google_suggest:二阶:code",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:price",
         "google_suggest:后缀:tips",
-        "google_suggest:探针:skills",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:2025",
         "google_suggest:二阶:card",
-        "google_suggest:二阶:order",
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:boss",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:codes",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:price",
-        "google_suggest:后缀:update",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:2025",
+        "google_suggest:二阶:code",
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
         "google_suggest:后缀:codes",
@@ -970,19 +949,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date 2026": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date australia": {
@@ -993,7 +970,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date month": {
@@ -1011,12 +988,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date physical": {
@@ -1028,7 +1003,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical release date"
     },
     "professor layton and the new world of steam release date pre order": {
@@ -1036,23 +1011,21 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:二阶:order",
         "google_suggest:二阶:release",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
-        "google_suggest:后缀:release date"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date ps5": {
@@ -1061,22 +1034,23 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
-        "google_suggest:探针:ps5"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
-      "variantOf": null
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam ps5 release date"
     },
     "professor layton and the new world of steam release date reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:date",
-        "google_suggest:后缀:reddit"
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date switch": {
@@ -1088,7 +1062,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date switch 2": {
@@ -1100,7 +1074,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release date uk": {
@@ -1112,7 +1086,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam release time": {
@@ -1122,7 +1096,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam reviews": {
@@ -1142,18 +1116,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steam key": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:codes",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steam page": {
@@ -1163,7 +1136,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steam release": {
@@ -1173,7 +1146,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steam release date": {
@@ -1183,7 +1156,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steam store": {
@@ -1193,7 +1166,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam steamdb": {
@@ -1203,18 +1176,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:boss",
-        "google_suggest:裸词"
+        "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch 1": {
@@ -1232,10 +1204,11 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch 1 physical": {
@@ -1245,7 +1218,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch 1 release date": {
@@ -1272,21 +1245,21 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch",
-        "google_suggest:裸词"
+        "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch 2 physical": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch"
+        "google_suggest:二阶:switch",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical switch 2"
     },
     "professor layton and the new world of steam switch 2 physical copy": {
@@ -1296,7 +1269,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical copy switch 2"
     },
     "professor layton and the new world of steam switch 2 pre order": {
@@ -1326,7 +1299,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam release date switch 2"
     },
     "professor layton and the new world of steam switch 2 review": {
@@ -1336,18 +1309,17 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
-      "variantOf": null
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam review switch 2"
     },
     "professor layton and the new world of steam switch 2 upgrade": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:switch",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch game": {
@@ -1357,7 +1329,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam switch physical": {
@@ -1367,7 +1339,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam physical switch"
     },
     "professor layton and the new world of steam switch preorder": {
@@ -1377,7 +1349,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam preorder switch"
     },
     "professor layton and the new world of steam switch price": {
@@ -1397,7 +1369,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": "professor layton and the new world of steam release date switch"
     },
     "professor layton and the new world of steam switch vs switch 2": {
@@ -1407,7 +1379,7 @@
         "google_suggest:二阶:switch"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam tea minigame": {
@@ -1428,7 +1400,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam timeline": {
@@ -1456,21 +1428,20 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:announcement"
+        "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam video game release news": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:announcement",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam voice actors": {
@@ -1480,13 +1451,15 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:key",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:guide",
@@ -1495,7 +1468,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam website": {
@@ -1503,17 +1476,16 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:card",
-        "google_suggest:二阶:copy",
-        "google_suggest:二阶:order",
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:co op",
         "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:guide",
         "google_suggest:后缀:multiplayer",
-        "google_suggest:后缀:wiki",
-        "google_suggest:探针:steam"
+        "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam wiki": {
@@ -1523,7 +1495,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "professor layton and the new world of steam wikipedia": {
@@ -1534,7 +1506,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "will professor layton and the new world of steam be on steam": {
@@ -1544,11 +1516,922 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam cd key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam date de sortie fnac": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam date de sortie physique": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam date de sortie switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam early reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam eshop price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam estimated price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam full walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam game code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam game engine": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam game key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam game length": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam game time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam gamefaqs": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam gameplay hours": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam gameplay time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam gift card": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:card"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam guidelines": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam hints": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam key card": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:card",
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam minigame guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam no reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam pc key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam pc price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam physical copy us": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:physical"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam pre order switch 1": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam preis": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam preorder date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam prezzo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:pre"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam price australia": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam ps5 or switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam ps5 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam ps5 trophies": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam ps5 vs switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 17 walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 20": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 20 walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 26": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 27 walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 38": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 4": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 6 walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle 7 walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam puzzle solutions": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:puzzle",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam reddit ai": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam reddit review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release date and time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release date ireland": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release date physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release date uk ps5": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release date uk switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam release uk": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review ai": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review embargo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review ign": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review metacritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam reddit review"
+    },
+    "professor layton and the new world of steam review switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam review switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam reviews opencritic": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam steam achievements": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam steam code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam stream guidelines": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch 1 gameplay": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch 1 physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam physical copy switch 1"
+    },
+    "professor layton and the new world of steam switch 1 price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch 1 review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch 1 vs switch 2": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch 2 key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:key",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam switch physical copy": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam physical copy switch"
+    },
+    "professor layton and the new world of steam switch review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "professor layton and the new world of steam review switch"
+    },
+    "professor layton and the new world of steam trophy guide": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam walkthrough chapter 2": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "professor layton and the new world of steam walkthrough puzzles": {
+      "category": "Guide/Beginner",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:36:53.098Z"
+  "updatedAt": "2026-12-30T20:27:10.431Z"
 }
