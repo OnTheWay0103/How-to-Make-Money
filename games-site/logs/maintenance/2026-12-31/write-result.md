@@ -1,61 +1,78 @@
-# 旧站维护补页执行结果 2026-12-31（01:12 轮）
+# 旧站维护补页执行结果 2026-12-31（03:12 轮）
 
-队列：`logs/maintenance/2026-12-31/queue.json`（116 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-02 → 2026-12-29；generatedAt 2026-12-30T17:12:34Z）
+队列：`logs/maintenance/2026-12-31/queue.json`（272 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-02 → 2026-12-29；generatedAt 2026-12-30T19:12:29Z）
 
-**本轮结论：0 处理、116 跳过。** 14 条 weak-page 全部沿用 2026-12-29 05:12 轮已完成的 rewrite-title（commit `f1b0aaab`，文件自该 commit 未改）；49 条 gsc-gap 与 53 条 autocomplete 逐条核对后无「≥2 独立来源的新缺口」，不编内容。
+> 今日 01:12 轮的判定已存档在 `logs/maintenance/2026-12-31/round-0112/skips-0112.json` + `write-result-0112.md`（116 条 / 另 12 站）；本文件是 03:12 版 272 条的判定。
 
-## 为什么不改（三类）
+**本轮结论：0 处理、272 跳过（本轮首次评估）。** 22 条 weak-page 全部是 12-28/29/30 轮已改过的页面（commit `e7481c98` / `571f3dd0` / `f1b0aaab` / `a2cd3e7f`），GSC 窗口只滚了 1 天，不重复改；250 条 add-section / new-page 逐条核目标页与 gsc-gaps 判定后无「≥2 独立来源的新缺口」，不编内容。
 
-### 1. weak-page 14 条 —— 昨天 05:12 轮已改，GSC 窗口滞后致复现
+## 为什么没改（三类）
 
-用 `git log f1b0aaab..HEAD -- <file>` 逐个核对：14 个目标页在 `f1b0aaab`（2026-12-29 05:12）之后**一次都没被改过**（0 commits），且当前 title/description 与 `f1b0aaab` 时逐字相同。GSC 窗口只滚了 1 天（12-02→12-29 对比前一天 12-01→12-28），所以同一批页又进了队列。按 4b（「先读正文确认 query 在页内有对应」）复核，14 条的 query 在对应页正文都有 H2/段落，**不用也不该再改一遍**（再改只会把昨天定好的 title 推翻）。
+### 1. weak-page 22 条 —— 21 条沿用 12-28/29/30 已改，1 条缺节
 
-| # | 站点 | query | 目标页 | 昨天已定 title（字符） | 正文覆盖 |
-|---:|---|---|---|---|---|
-| 1 | godzillameleewiki | what are the two largest cities … remastered | stages-guide | Two Largest Cities in Godzilla Melee Remastered & All Maps (58) | H2 + H3 Beyond the Boundary |
-| 2 | tapetotapewiki | tape to tape tips | beginner-guide | Tape to Tape Tips Guide — Controls & One-Timer Scoring (54) | H2 Tips and Tricks + How to score |
-| 3 | godzillameleewiki | … remastered tournament mode | faq-content | Godzilla Melee Remastered Tournament Mode & Release FAQ (55) | FAQ Modes and Multiplayer |
-| 4 | boosterpackheroeswiki | booster pack heroes how to get all relics | how-to-get-all-relics | How to Get All Relics in Booster Pack Heroes (All 40 Relics) (60) | 整页 |
-| 5 | boosterpackheroeswiki | booster pack heroes ps5 | faq-guide | Is Booster Pack Heroes on PS5? Platforms, Price & Length FAQ (60) | FAQ PS5 条 |
-| 6 | godzillameleewiki | is … cross platform | online-multiplayer-guide | Is Godzilla Melee Remastered Cross Platform? Crossplay FAQ (58) | H2 Is Godzilla Melee Remastered Crossplay? |
-| 7 | psychosleuthwiki | psycho sleuth console | platforms-and-release | Is Psycho-Sleuth on PS5? Release, Price, Platforms & Demo (57) | H2 Is There a PS5, Switch or Xbox Version? + 首段「no official date for a console port」 |
-| 8 | fallentearwiki | fallen tear … how long to beat | game-length-guide | Fallen Tear: The Ascension How Long to Beat — Length Guide (58) | 长度数据节 |
-| 9 | expeditionssamuraiwiki | expeditions samurai classes | mistakes-to-avoid-guide | Expeditions: Samurai Classes & Mistakes to Avoid Guide (54) | 四职业节 |
-| 10 | expeditionssamuraiwiki | what is cooperative samurai | coop-multiplayer-guide | What Is Cooperative Samurai? Expeditions Co-op Guide (52) | 2 人在线战役节 |
-| 11 | relicfirstguardianwiki | the relic: first guardian + dlc | editions-preorder-guide | The Relic: First Guardian DLC & Editions Guide (46) | editions/DLC 表 |
-| 12 | relicfirstguardianwiki | how to start relic guardian | combat-guide | How to Start The Relic: First Guardian — Parry & Combat (55) | combat 新手清单 |
-| 13 | expeditionssamuraiwiki | how to sneak expedition | stealth-guide | How to Sneak in Expeditions: Samurai — Ambush & Stealth (55) | 整页 stealth |
-| 14 | expeditionssamuraiwiki | how to expedite samurai | tips-and-tricks | How to Expedite Samurai Runs in Expeditions: Samurai — Tips (59) | advanced tips |
+`git log -1 -- <file>` 逐个核对：21 个页面最后一次改动都在 12-28（`e7481c98` / `571f3dd0`）、12-29（`f1b0aaab`）或 12-30（`a2cd3e7f`），`updated` 与 commit 一致，title/description 已对齐 query 且正文 H2/段落覆盖；同窗口重改只会推翻上一轮刚定的标题。
 
-### 2. gsc-gap 49 条 —— 目标页已有对应内容；少数是真缺口但无第二来源
+| 站点 | query | 目标页 | 已定 title（字符） | updated |
+|---|---|---|---:|---|
+| queensdomainwiki | queens domain endings | endings-and-achievements | All Endings (1-4): How to Get Each — Queen's Domain (53) | 12-28 |
+| bigwalkwiki | can you play big walk with 2 players | multiplayer-coop-guide | Big Walk Multiplayer: Can You Play With 2 Players? (52) | 12-28 |
+| monomoonwiki | monomoon ps5 | faq | MONOMOON on PS5, Switch & Console? Platforms FAQ (50) | 12-28 |
+| laceysflashgameswiki | how long is laceys flash games | faq | How Long Is Lacey's Flash Games? Length & FAQ (47) | 12-28 |
+| queensdomainwiki | queen's domain castle | siraatsu-castle-walkthrough | Queen's Domain Siraatsu Castle Walkthrough & Seal Breakers (60) | 12-28 |
+| bigwalkwiki | how to play big walk | beginner-guide | How to Play Big Walk: Beginner Guide & First Walk (51) | 12-28 |
+| sephiriawiki | sephiria artifacts | artifacts-guide | Sephiria Bond Artifacts Guide: All Items & How to Use Them (60) | 12-28 |
+| queensdomainwiki | queens domain shop key | key-items-and-lenses | Queen's Domain Keys: Trident Keys, Shop Key & Lenses (54) | 12-28 |
+| mystraliawiki | mages of mystralia 2 | echoes-of-mystralia-sequel-guide | Mages of Mystralia 2: Echoes of Mystralia Sequel Explained (60) | 12-29 |
+| monomoonwiki | monomoon golden feathers translation | runes-translation-guide | MONOMOON Runes Translation: Golden Feathers & Alphabet (56) | 12-28 |
+| sephiriawiki | sephiria coop | coop-guide | Sephiria Co-op & Multiplayer Guide: 4-Player Tips (51) | 12-28 |
+| bigwalkwiki | how long is big walk | how-long-to-beat | Big Walk How Long to Beat: Game Length & Completion (53) | 12-28 |
+| tearsofmetalwiki | tears of metal bosses | boss-guide | Tears of Metal Bosses: Gilles the Hog & All Boss Fights (57) | 12-28 |
+| tearsofmetalwiki | tears of metal wiki | beginner-guide | Tears of Metal Wiki: Beginner Guide & First Expedition Tips (61) | 12-28 |
+| stagetourwiki | stage tour max players | multiplayer-crossplay | STAGE TOUR Max Players: How Many Can Play? (Up to 4) (54) | 12-30 |
+| sephiriawiki | sephiria release date | full-release-guide | Sephiria Release Date & 1.0 Launch: What's New (48) | 12-28 |
+| lunariumwiki | lunarium | beginner-guide | Lunarium Beginner Guide — Getting Started in Lunarium (55) | 12-29 |
+| sephiriawiki | （空） | game-length-guide | How Long to Beat Sephiria: Game Length & Completion Time (58) | 12-28 |
+| lunariumwiki | lunarium | lune-guide | Lunarium Lune Guide — Starfarer Abilities & Support Tactics (61) | 12-29 |
+| restorywiki | （空） | save-file-backup-guide | ReStory Save File Location, Backup & Fix (5 Save Slots) (57) | 12-28 |
+| restorywiki | （空） | faq-content | ReStory FAQ: Price, Platforms, Game Length & Known Issues (59) | 12-28 |
 
-逐条读了 queue 指的目标页（或同站对应页）。绝大多数 query 的 H2/段落早就在页里（例：godzilla `tier list` → `tier-list-guide` 整页 + 12 只 S/A/B/C 表 + 「Quick Answer」；`two largest cities` → `stages-guide` H2 + H3；`win melee matches in the two largest cities to investigate` → 同 H3 原句 + 5+5 场 setup；`rage` → `beginner-guide` H2；`scout plane vs star shell` → `reconnaissance-guide` H2「Scout Plane vs Star Shell: Why Pay More for the Plane?」；`benchwarmer benchmark` → `squads-guide` H2；`smoker`/`pot`/`scurvy` → `fishing-cooking-guide` 对应节）。
+**缺节 1 条（4b）：** `sephiriawiki / sephiria true damage` → `patch-1-0-31-build-changes-guide`（`updated: 2026-09-12`，自 10-24 未改）。query 的正式 H2 在 `stats-explained-guide`「True Damage — flat damage that skips the armor check」；本页只在 Midday Whetstone 行里出现 True Damage 一个词，不能据此改标题（2026-12-30 01:12 轮同判）。
 
-和「已覆盖」有出入、但本轮判定**不能写**的 3 条：
+### 2. gsc-gap add-section 173 条 —— 目标页已有对应内容（少数真缺口无第二来源）
 
-- `godzillameleewiki｜can you beam clash … remastered`（new-page，22 曝光）—— 站内多页讲 beam exchange / beam war（`combat-mechanics-guide` 61/72/134、`all-characters-guide` 49/89/107/161、`beginner-guide` 184/190、`controls-guide` 70/104），但**没有任何官方或第二来源**讲「beam clash」这个机制；要写就得编，不写。
-- `boosterpackheroeswiki｜booster pack heroes pyramid (monster)`（21+15 曝光）—— `boss-walkthrough-guide` H3「The "pyramid enemy"」已明确写「没有权威来源，类结果属于别的游戏，标 [Unconfirmed]」；无新来源。
-- `tapetotapewiki｜tape to tape how to poke check / poke check`（21+19 曝光）—— `beginner-guide`「Tape to Tape Controls」H2 内 bullet 已讲（位置型默认 / Modern squad 手动），`squads-guide` Modern 行有说明，`tapetotape.wiki/how-to-poke-check` 是唯一来源且无第二独立来源；不另开节。
+系统核对：对每条 `targetPage` 做 query 词元 grep，只有 4 条词元在目标页正文完全缺失（见下「真缺口但无源」）；其余 169 条在目标页的 H2/H3 或正文里都有对应内容。高频例子：
 
-### 3. autocomplete 53 条 —— 全部撞名噪声或已覆盖
+- queensdomainwiki 128 条（本批最多）：`top of tower of knowledge` → tower-of-knowledge-walkthrough H2「top of the tower of knowledge」；`money farm` / `ancient coin farm` / `farm coins` → shop-and-ancient-coins H2「queen's domain money farm」；`strange silver etched skull` → silver-skulls-and-mementos 整页；`first boss` → all-bosses H2「shrine guardian」；`skeleton boss` / `final boss` → all-bosses「final boss and skeleton bosses」；`true ending` / `ending 2 requirements` / `skull door` / `platinum` → endings-and-achievements 对应 H2；`where to go after whale boss` → all-bosses H2 同名；`recommended level` → all-bosses H2「recommended level by area」；`temple of knowledge` / `tower of wisdom` → tower-of-knowledge-walkthrough H2 末尾；`resting` → beginner-guide 第 93/115/181 行；`last chest` → map-and-treasure-rooms 第 202 行；`first chest` / `shipwreck chests` → 第 233 行；`all heads` → silver-skulls-and-mementos H2「"All heads" and other search terms」；`emergency shutdown` → ancient-world-walkthrough H2「initiate emergency shutdown」。
+- bigwalkwiki 21 条：`push to talk button` → controls-guide H2「What Is the Push-to-Talk Button in Big Walk?」；`can you play big walk with 2 people` 系列 → beginner-guide H2「Can You Beat Big Walk With 2 People?」+ multiplayer-coop-guide「For 2 players」；`max players` / `how many people` →「Player Count: 2-12 Players」；`couch coop` → multiplayer-coop-guide FAQ；`gourd holder` / `lost gourd` → hidden-secrets-guide 对应 H2；`holster` → inventory-carrying-guide H2「waist bag / hip bag / holster / satchel」；`controller or keyboard` → controls-guide H2。
+- monomoonwiki 13 条：`who made monomoon` → faq H2 同名；`first golden feather` → golden-feathers-locations「Feather 1: Elevator Top」；`golden items` → map-coordinates-guide「Relics」「Golden Feathers」；其余为单格坐标 / 无来源词（`benches`、`abilities`、`28 12`、`swamp elevator` 等）。
+- sephiriawiki 9 条：`planet build` → combo-system-guide H2「Planet builds」；`hard mode rewards` → hard-mode-guide H2 同名；`highest dps build` → crossbow-build-guide H2「Highest DPS Builds」；`tier list` → crossbow-build-guide「Sephiria Build Tier List」；`guardian build` → chapter-guide H2；`resonance stone` → artifact-evolution-guide。
+- tearsofmetalwiki `arena`（40 曝光 @5.1）→ 未在 healing-guide 找到 arena 内容；站内亦无 arena 解锁来源 → 无源不写。
+- restorywiki `what happens after midnight`（17 曝光）→ 站内无 midnight 事件描述 → 无源不写。
+- laceysflashgameswiki `lacey love meter answer` / `masies magic potions` → codes-and-arg-secrets / all-minigames-list（第 47 行 Maisie's Magic Potions）已覆盖；`masies` 只是拼写变体。
 
-- **撞名噪声 27 条**：`skillsandraidswiki` 的 survival 词（Subnautica / FNV / Fallout 76 / Rocket League / Palworld / Medieval Dynasty 等）、`grainrotwiki` 的 "how to fix wood that is rotting" / "how does grain affect putting"（搜的是谷物 / wood rotting，不是游戏）、`relicfirstguardianwiki` 的 "relic watch"（其他游戏）、`tapetotapewiki` 的 "cassette tape tier list"、`boosterpackheroeswiki` 的 pokemon 词（昨天已判）等。这些词不含任何可以写进本站的内容，**不建页**。
-- **已覆盖 26 条**：`sailwind ships list` / `map oasis`、`godzilla … tier list maker` / `character tier list` / `roster tier list`、`ironnest medals explained` / `triangulate`、`fallentear ending explained` / map 各区域、`relic full walkthrough` 等，对应页已有。
-- **撞名噪声且含真缺口的 0 条**（逐条核对）。
+**真缺口但无第二来源（不写）：**
+- queensdomainwiki `black chests`（16 曝光 @6.8）：map-and-treasure-rooms / all-bosses 全文无 black chest → GSC 单源。
+- queensdomainwiki `mimic weakness`（17 曝光 @10.4）：只提到 3 mimics 计入 Emptied Coffers，无 weakness 内容 → GSC 单源。
+- queensdomainwiki `character creation`（18 曝光）→ 站内无该系统的来源；`areas ranked`（15 曝光）→ 无排名内容。
+- monomoonwiki `benches`（19 曝光）→ 只在 beginner-guide 提到开局长椅，无独立机制来源。
+
+### 3. gsc-gap new-page 9 条 + autocomplete 68 条 —— 撞名 / 已覆盖 / 无源
+
+- 撞名噪声（autocomplete 为主）：restorywiki 的 `days gone` / `pilotwings resort` / `restore from icloud` / 5 条医疗恢复词 / `restore streak` / `reshare stories` / `restore your island` / `broken render`；stagetourwiki 的 fortnite concert / hamilton stage show / lefty 写作；laceysflashgameswiki 的 `lacey chabert net worth`；mistfallhunterwiki 的 `bellring games studio location`；carnivalhuntwiki 的 `how many hunt a killer games` / `play hunt a killer more than once`；bigwalkwiki 的 `big walk wikipedia`、monomoonwiki 的 `monomoon wikipedia`；lunariumwiki 的 `lunarium moon sign calculator`；sephiriawiki 的 `sephiria build planete`（build-a-planet 类游戏）。
+- 已覆盖（game 查询其实已有页）：`queens domain diempo mausoleum`（拼写变体 → deimpo-mausoleum-walkthrough）、`queens domain silberne schädel`（德语 = silver skulls → silver-skulls-and-mementos）、`monomoon math temple`（→ red-temple-puzzle-solutions）、`monomoon 9th painting`（→ golden-feathers-locations「Feather 2」）、stagetour 的 3 条 guitar turn on/off 下拉（→ controllers-compatibility 已有 H3）等。
+- 无源：`carnival hunt clan tier`、`tears of metal arena unlock`、`restory midnight`、`lunarium interactive map`（已覆盖）。
+
+## QA / 部署 / 线上验证
+
+本轮无改动：未改任何 guide、未新建页，因此未跑 lint / seo-check / ad-slots / build / deploy（无改动时按既往轮次口径不部署）。
 
 ## 跳过清单
 
-全部 116 条写入 `logs/maintenance/2026-12-31/skips.json`（每条 reason 有证据：文件名 + 行号 / commit / 来源）。其中：
-- `沿用 2026-12-29 已改（本轮复核未重复改）`：14 条（weak-page）
-- `本轮首次评估：跳过`：102 条（49 gsc-gap + 53 autocomplete）
+272 条全部写入 `logs/maintenance/2026-12-31/round-0312/skips-0312.json`（每条带 type / coverage / reason）。
+- 沿用 12-28/29/30 已改：21 条
+- 缺节（4b）：1 条
+- 本轮首次评估：跳过：250 条
 
-## 本轮未做（明确说明）
+## 剩余队列
 
-- 未改任何 guide、未新建页、未部署、未跑 lint/seo-check/ad-slots/build —— 因为没有改动，不需要。
-- 未把 12-29 已改的 14 页再改一遍（重复改会推翻昨天的 title）。
-- 未为「无第二来源」的 3 条编内容。
-
-## 给下一轮的提示
-
-- GSC 窗口每天只滚 1 天，weak-page 会「今天又出现」——判断前先 `git log -1 -- <file>` 看它是不是昨天/前天刚改；本队列的 weak-page 字段在 queue.json 里是 `type: weak-page`，分数高不代表需要再改。
-- 今天 116 条里**没有** ≥2 独立来源的真新缺口；下一轮窗口滚到 12-30 后，优先看 `type: gsc-gap` 且 `coverage: none` 的新词。
+272 条：0 处理 + 272 跳过；**0 条未判定**。下一轮窗口滚到 12-30 后，优先看 `gsc-gap` 且 `coverage: none` 的新词，以及 GSC 新出的 weak-page。
