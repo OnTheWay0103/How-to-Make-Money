@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered: Rumor and Research reset — current state of the reports, December 30, 2026</title>
+  <desc id="desc">A status diagram for the Rumor project reset reported by players in Godzilla: Destroy All Monsters Melee Remastered. On November 19, 2026 a bug-report thread described a completed Rumor whose project was removed and the Rumor restarted even with the new project active. On December 23, 2026 a reply in the official update discussion said the December 21 update reset progress on Showa Mechagodzilla. On November 4, 2026, after the November 4 hotfix, a thread titled Characters Locked and Progress Wiped since Hotfix got one yes same reply. The December 21 patch notes say rumor requirements were reduced, the requirements list scrolls, and low-power-mode save corruption was fixed, but they do not mention a Rumor reset bug. The developer asked for platforms and devices on November 23, 2026. No fix is mentioned in the December 21 notes or the December 22 hotfix. Footer: backup the save folder AppData Local GZPro Saved SaveGames, check the G-Force Lab Projects screen, and report details in the Bug Reporting forum.</desc>
+
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#f8fafc">Rumor / Project reset in Godzilla Melee Remastered — what is reported</text>
+  <text x="600" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" fill="#94a3b8">Steam community reports checked December 30, 2026 · no official fix listed · unofficial diagram</text>
+
+  <!-- Section label -->
+  <text x="40" y="112" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#fbbf24">THE SYMPTOM PLAYERS REPORT</text>
+
+  <!-- Symptom card -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="128" width="340" height="150" rx="14" fill="#1c1917" stroke="#f59e0b" stroke-width="2"/>
+  </g>
+  <text x="60" y="160" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#fbbf24">“Rumors even on completion and the</text>
+  <text x="60" y="182" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#fbbf24">new project active will reset and</text>
+  <text x="60" y="204" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#fbbf24">remove the project and restart</text>
+  <text x="60" y="226" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#fbbf24">the rumor.”</text>
+  <text x="60" y="254" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Steam Bug Reporting thread “Two bugs”, Nov 19, 2026</text>
+
+  <!-- Evidence rows -->
+  <g filter="url(#shadow)">
+    <rect x="420" y="128" width="370" height="150" rx="14" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="440" y="156" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#38bdf8">Evidence trail</text>
+  <text x="440" y="184" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">• Nov 19 — reset after a completed Rumor</text>
+  <text x="440" y="206" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">• Nov 21 — “Make it three” (2nd player)</text>
+  <text x="440" y="228" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">• Nov 23 — developer asks for platforms</text>
+  <text x="440" y="250" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">• Dec 23 — Showa MG progress reset after update</text>
+  <text x="440" y="268" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Sources: Bug Reporting + General Discussions</text>
+
+  <g filter="url(#shadow)">
+    <rect x="820" y="128" width="340" height="150" rx="14" fill="#111c33" stroke="#a78bfa" stroke-width="2"/>
+  </g>
+  <text x="840" y="156" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#a78bfa">Older report</text>
+  <text x="840" y="182" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">“Charecters [sic] Locked &amp; Progress Wiped</text>
+  <text x="840" y="202" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">since Hotfix” — Nov 4, 2026</text>
+  <text x="840" y="226" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Reply: “yes same”</text>
+  <text x="840" y="250" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Posted the same day as Hotfix 11/4</text>
+  <text x="840" y="268" font-family="system-ui, sans-serif" font-size="11.5" fill="#94a3b8">Roster lock-out from corrupted save was fixed 11/4</text>
+
+  <line x1="380" y1="203" x2="418" y2="203" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Official notes row -->
+  <text x="40" y="322" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#34d399">WHAT THE OFFICIAL NOTES SAY (Dec 21, 2026 First Major Update)</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="338" width="1120" height="120" rx="14" fill="#0f2a22" stroke="#34d399" stroke-width="2"/>
+  </g>
+  <text x="60" y="368" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0">✓ “Completion requirements for several rumors reduced.”</text>
+  <text x="60" y="392" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0">✓ “Character unlock requirements list now scrolls.”</text>
+  <text x="60" y="416" font-family="system-ui, sans-serif" font-size="13" fill="#e2e8f0">✓ “Fixed save corruption issue from low-power modes.”</text>
+  <text x="60" y="440" font-family="system-ui, sans-serif" font-size="13" fill="#fbbf24">✗ No line mentions a Rumor or Project reset bug. Next hotfix (Dec 22): arrow-key rebinding only.</text>
+
+  <!-- Decision flow -->
+  <text x="40" y="500" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#f8fafc">WHAT TO DO IF YOUR RUMOR COUNTER JUMPS BACK</text>
+  <g filter="url(#shadow)">
+    <rect x="40" y="516" width="260" height="100" rx="12" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="170" y="550" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">Step 1</text>
+  <text x="170" y="574" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Check G-Force Lab →</text>
+  <text x="170" y="594" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Projects: is one still active?</text>
+
+  <line x1="302" y1="566" x2="338" y2="566" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="342" y="516" width="260" height="100" rx="12" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="472" y="550" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">Step 2</text>
+  <text x="472" y="574" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Copy your save folder</text>
+  <text x="472" y="594" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">before playing again (PC)</text>
+
+  <line x1="604" y1="566" x2="640" y2="566" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="644" y="516" width="260" height="100" rx="12" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="774" y="550" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">Step 3</text>
+  <text x="774" y="574" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Re-activate the Project and</text>
+  <text x="774" y="594" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">redo the Rumor condition</text>
+
+  <line x1="906" y1="566" x2="942" y2="566" stroke="#38bdf8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <g filter="url(#shadow)">
+    <rect x="946" y="516" width="214" height="100" rx="12" fill="#111c33" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+  <text x="1053" y="550" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#38bdf8">Step 4</text>
+  <text x="1053" y="574" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Report it in the Bug</text>
+  <text x="1053" y="594" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#e2e8f0">Reporting forum + platform</text>
+
+  <text x="600" y="664" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">Labels: [Official] = Steam patch notes. Everything else is a player report, not a confirmed bug. PC save path: AppData\Local\GZPro\Saved\SaveGames</text>
+  <text x="600" y="690" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#94a3b8">Checks run December 30, 2026: Steam News API lists no announcement after the December 22, 2026 hotfix. Original diagram, not game footage.</text>
+
+  <!-- Legend -->
+  <rect x="40" y="714" width="16" height="10" fill="#f59e0b"/>
+  <text x="64" y="724" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">player report</text>
+  <rect x="190" y="714" width="16" height="10" fill="#34d399"/>
+  <text x="214" y="724" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">official patch note</text>
+  <rect x="370" y="714" width="16" height="10" fill="#38bdf8"/>
+  <text x="394" y="724" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">steps</text>
+</svg>
