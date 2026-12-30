@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="760" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight graphics settings: the bare-bones menu players describe and what to change instead</title>
+  <desc id="desc">Diagram for Shift At Midnight players, checked 30 December 2026. Players in a 17 December 2026 thread say the graphics settings are bare-bones and count about 3 settings: resolution, gamma and V-Sync, with an in-game frame rate option mentioned in a 22 December thread. Players report no texture quality, shadow or effects slider. Because those levers do not exist, a 60 FPS frame rate and V-Sync off did not fix the stutter for two December posters. What players say to try instead: set the frame rate to 60 with V-Sync off, drop resolution one step to 1080p, test V-Sync both ways, use gamma only for visibility, and report the stutter with PC specs. No official post or changelog lists the settings menu; Update 1.2 (15 December 2026) only says many bug fixes and optimizations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="760" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight graphics settings: there is almost nothing to lower</text>
+  <text x="450" y="51" text-anchor="middle" class="t muted" font-size="12">Checked 30 December 2026 · Steam Discussions (2 Aug – 25 Dec 2026) · No official settings list exists</text>
+
+  <!-- Top: the complaint -->
+  <rect x="60" y="66" width="780" height="54" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">"Notice how bare bones the graphics settings are?"</text>
+  <text x="450" y="110" text-anchor="middle" class="t muted" font-size="11.5">HURTN4ASQUIRTN, 18 Dec 2026 · "there is like what. 3 settings we can change? it's like Bare minimum if that."</text>
+
+  <line x1="450" y1="120" x2="450" y2="144" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Column 1: what the menu has -->
+  <rect x="60" y="150" width="240" height="250" rx="12" class="box-step"/>
+  <text x="180" y="176" text-anchor="middle" class="t h" font-size="13">In the menu, per players</text>
+  <text x="180" y="200" text-anchor="middle" class="t" font-size="11.5">Resolution</text>
+  <text x="180" y="220" text-anchor="middle" class="t" font-size="11.5">Gamma / brightness</text>
+  <text x="180" y="240" text-anchor="middle" class="t" font-size="11.5">V-Sync</text>
+  <text x="180" y="260" text-anchor="middle" class="t" font-size="11.5">Frame rate / target FPS</text>
+  <text x="180" y="286" text-anchor="middle" class="t muted" font-size="10.5">"yeah just resolution gamma and</text>
+  <text x="180" y="301" text-anchor="middle" class="t muted" font-size="10.5">some other worthless thing right?</text>
+  <text x="180" y="316" text-anchor="middle" class="t muted" font-size="10.5">oh yeah and vsync xD"</text>
+  <text x="180" y="340" text-anchor="middle" class="t muted" font-size="10.5">ShatteredPumpkin, 23 Dec 2026</text>
+  <text x="180" y="368" text-anchor="middle" class="t accent" font-size="10.5">Community list —</text>
+  <text x="180" y="383" text-anchor="middle" class="t accent" font-size="10.5">not an official one</text>
+
+  <!-- Column 2: what is missing -->
+  <rect x="330" y="150" width="240" height="250" rx="12" class="box"/>
+  <text x="450" y="176" text-anchor="middle" class="t h" font-size="13">Not in the menu, per players</text>
+  <text x="450" y="206" text-anchor="middle" class="t" font-size="11.5">Texture quality</text>
+  <text x="450" y="230" text-anchor="middle" class="t" font-size="11.5">Particles</text>
+  <text x="450" y="254" text-anchor="middle" class="t" font-size="11.5">Bloom</text>
+  <text x="450" y="278" text-anchor="middle" class="t" font-size="11.5">Effects quality</text>
+  <text x="450" y="302" text-anchor="middle" class="t" font-size="11.5">Shadow / lighting quality</text>
+  <text x="450" y="336" text-anchor="middle" class="t muted" font-size="10.5">"nothing really to change like</text>
+  <text x="450" y="351" text-anchor="middle" class="t muted" font-size="10.5">literally nothing no texture quality</text>
+  <text x="450" y="366" text-anchor="middle" class="t muted" font-size="10.5">particles bloom etc"</text>
+
+  <!-- Column 3: what happens -->
+  <rect x="600" y="150" width="240" height="250" rx="12" class="box-warn"/>
+  <text x="720" y="176" text-anchor="middle" class="t h" font-size="13">So the usual fix fails</text>
+  <text x="720" y="204" text-anchor="middle" class="t" font-size="11">"changing the FPS to 60, turning</text>
+  <text x="720" y="219" text-anchor="middle" class="t" font-size="11">off VSynch, nothing fixes it."</text>
+  <text x="720" y="237" text-anchor="middle" class="t muted" font-size="10.5">22 Dec 2026, solo player</text>
+  <text x="720" y="264" text-anchor="middle" class="t" font-size="11">60 FPS cap, "hell ive went</text>
+  <text x="720" y="279" text-anchor="middle" class="t" font-size="11">down to 30 and it hasn't</text>
+  <text x="720" y="294" text-anchor="middle" class="t" font-size="11">done anything."</text>
+  <text x="720" y="312" text-anchor="middle" class="t muted" font-size="10.5">22 Dec 2026, reply</text>
+  <text x="720" y="340" text-anchor="middle" class="t accent" font-size="10.5">Same build runs "perfectly fine"</text>
+  <text x="720" y="355" text-anchor="middle" class="t accent" font-size="10.5">on another player's 2-year-old PC</text>
+  <text x="720" y="370" text-anchor="middle" class="t accent" font-size="10.5">at 1440p (18 Dec 2026)</text>
+
+  <line x1="450" y1="400" x2="450" y2="430" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Bottom: what to try -->
+  <rect x="60" y="436" width="780" height="230" rx="12" class="box-ok"/>
+  <text x="450" y="462" text-anchor="middle" class="t h" font-size="14">What to change instead — community reports, not official fixes</text>
+
+  <text x="90" y="494" class="t" font-size="12">1  Frame rate 60 + V-Sync off: the most repeated workaround (hover stutter, dropped items)</text>
+  <text x="90" y="522" class="t" font-size="12">2  Drop the resolution one step: 1440p or 4K to 1080p — the one setting with a real report</text>
+  <text x="90" y="550" class="t" font-size="12">3  Test V-Sync both ways: one player says it fixed the drop stutter, others say no change</text>
+  <text x="90" y="578" class="t" font-size="12">4  Gamma / brightness: visibility only — it does nothing for frame rate</text>
+  <text x="90" y="606" class="t" font-size="12">5  Do not hunt for texture, shadow or effects sliders — players say they are not there</text>
+  <text x="90" y="634" class="t" font-size="12">6  Report with GPU, CPU, RAM, resolution and whether the demo also stuttered</text>
+
+  <text x="450" y="700" text-anchor="middle" class="t muted" font-size="11.5">No official settings list or workaround exists — Update 1.2 (15 Dec 2026): "Many bug fixes and optimizations."</text>
+  <text x="450" y="720" text-anchor="middle" class="t muted" font-size="11.5">Settings names are what players named in Steam Discussions; anything not quoted is [Unconfirmed].</text>
+  <text x="450" y="742" text-anchor="middle" class="t muted" font-size="10.5">Sources: store page, appdetails, Steam News API (39 items), Steam Discussions 30 Dec 2026</text>
+</svg>
