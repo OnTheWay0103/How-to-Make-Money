@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-30
 
 站点：gotownwiki　模式：本地 + 线上
-ERROR 0 / WARN 53
+ERROR 0 / WARN 54
 
 ## ERROR（必须修）
 
@@ -30,6 +30,7 @@ ERROR 0 / WARN 53
 | P-TITLE-LEN | gotownwiki/content/guides/creative-mode-guide.md | title 33 字符（口径 40–60） |
 | P-DESC-LEN | gotownwiki/content/guides/creative-mode-guide.md | description 217 字符（口径 140–160） |
 | P-WORDS | gotownwiki/content/guides/creative-mode-guide.md | 525 词，低于项目口径 1200 |
+| P-DESC-LEN | gotownwiki/content/guides/faq-guide.md | description 175 字符（口径 140–160） |
 | P-TITLE-LEN | gotownwiki/content/guides/money-making-guide.md | title 36 字符（口径 40–60） |
 | P-WORDS | gotownwiki/content/guides/money-making-guide.md | 707 词，低于项目口径 1200 |
 | P-INTERNAL | gotownwiki/content/guides/money-making-guide.md | 站内攻略链接 0 条（建议 ≥3） |

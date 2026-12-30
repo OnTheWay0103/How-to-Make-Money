@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-30
 
 站点：spiritvalewiki　模式：本地 + 线上
-ERROR 0 / WARN 118
+ERROR 0 / WARN 117
 
 ## ERROR（必须修）
 
@@ -42,8 +42,7 @@ ERROR 0 / WARN 118
 | P-WORDS | spiritvalewiki/content/guides/crafting-guide.md | 548 词，低于项目口径 1200 |
 | P-LEAD-LEN | spiritvalewiki/content/guides/crafting-guide.md | 首段 27 词（口径 40–60） |
 | P-DESC-LEN | spiritvalewiki/content/guides/daily-quests-guide.md | description 195 字符（口径 140–160） |
-| P-TITLE-LEN | spiritvalewiki/content/guides/dark-fortress-guide.md | title 85 字符（口径 40–60） |
-| P-DESC-LEN | spiritvalewiki/content/guides/dark-fortress-guide.md | description 242 字符（口径 140–160） |
+| P-DESC-LEN | spiritvalewiki/content/guides/dark-fortress-guide.md | description 170 字符（口径 140–160） |
 | P-WORDS | spiritvalewiki/content/guides/dungeon-guide.md | 858 词，低于项目口径 1200 |
 | P-LEAD-LEN | spiritvalewiki/content/guides/dungeon-guide.md | 首段 83 词（口径 40–60） |
 | P-TITLE-LEN | spiritvalewiki/content/guides/echoing-spire-endgame-guide.md | title 77 字符（口径 40–60） |
