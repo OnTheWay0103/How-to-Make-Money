@@ -16,6 +16,21 @@
       "noiseRate": 0.5825,
       "anchorRate": 0.4175,
       "newKeywords": 43
+    },
+    {
+      "at": "2026-12-30T13:18:26.934Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 261,
+      "dedup": 133,
+      "valid": 76,
+      "independent": 75,
+      "variants": 1,
+      "noise": 57,
+      "noiseRate": 0.4286,
+      "anchorRate": 0.5714,
+      "newKeywords": 44
     }
   ],
   "keywords": {
@@ -23,18 +38,19 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:access",
-        "google_suggest:二阶:city",
+        "google_suggest:二阶:advanced",
         "google_suggest:二阶:console",
+        "google_suggest:二阶:download",
         "google_suggest:二阶:early",
+        "google_suggest:二阶:gamepass",
         "google_suggest:二阶:gameplay",
         "google_suggest:二阶:gamestar",
-        "google_suggest:二阶:news",
+        "google_suggest:二阶:increase",
+        "google_suggest:二阶:patch",
         "google_suggest:二阶:review",
-        "google_suggest:二阶:steamdb",
-        "google_suggest:二阶:xbox",
         "google_suggest:后缀:demo",
-        "google_suggest:后缀:mods",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:money",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
@@ -43,13 +59,12 @@
         "google_suggest:后缀:unlock",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:skills",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis - gameplay trailer": {
@@ -60,7 +75,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis 2 release date": {
@@ -72,7 +87,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis 3 release date": {
@@ -84,7 +99,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis city builder": {
@@ -107,31 +122,28 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis early access": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:access",
-        "google_suggest:二阶:early",
-        "google_suggest:裸词"
+        "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis early access date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:access",
         "google_suggest:二阶:date",
         "google_suggest:二阶:early"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis early access release date": {
@@ -142,7 +154,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis game": {
@@ -152,7 +164,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis game engine": {
@@ -162,7 +174,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis game price": {
@@ -182,7 +194,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis game release date": {
@@ -190,11 +202,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:后缀:release date",
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis game xbox": {
@@ -212,11 +223,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis gamestar": {
@@ -226,7 +236,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis latest news": {
@@ -246,7 +256,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis mods": {
@@ -256,7 +266,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis news": {
@@ -276,7 +286,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis pc steam": {
@@ -286,7 +296,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis price": {
@@ -296,7 +306,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis ps5": {
@@ -306,7 +316,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis ps5 release date": {
@@ -316,7 +326,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis ps5 review": {
@@ -339,7 +349,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis release date ps5": {
@@ -351,7 +361,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": "citystate metropolis ps5 release date"
     },
     "citystate metropolis release date reddit": {
@@ -364,7 +374,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis review": {
@@ -374,7 +384,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis steam deck": {
@@ -384,7 +394,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis steam key": {
@@ -394,18 +404,17 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis steamdb": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis tips": {
@@ -422,10 +431,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:patch"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis vs city masterplan": {
@@ -466,11 +475,10 @@
       "sources": [
         "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:二阶:xbox",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "citystate metropolis xbox series x": {
@@ -490,7 +498,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "when does citystate metropolis release": {
@@ -500,11 +508,459 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis 1.2 download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis advanced industry": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:advanced"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis advanced office": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:advanced",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis advanced retail": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:advanced"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis console": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis download gratis": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis full download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis game size": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis gameplay deutsch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to change language": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to get advanced retail": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to increase land value": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to increase wealth": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to make money": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to play": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis how to raise land value": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis increase land value": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:increase"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis mods download": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis money cheat": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis money mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis patch": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis patch 1.1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis patch 1.2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis pc download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis roadmap": {
+      "category": "Info/发售平台",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis socioeconomic context": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis steam workshop": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis tipps": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis tips and tricks": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis unlimited money": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:money"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis vs cities skylines": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "citystate metropolis wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:36:48.137Z"
+  "updatedAt": "2026-12-30T13:18:26.934Z"
 }

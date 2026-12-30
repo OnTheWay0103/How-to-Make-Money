@@ -1,0 +1,739 @@
+{
+  "slug": "footballstory",
+  "game": "Football Story",
+  "runs": [
+    {
+      "at": "2026-12-30T13:29:01.297Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 186,
+      "dedup": 147,
+      "valid": 68,
+      "independent": 68,
+      "variants": 0,
+      "noise": 79,
+      "noiseRate": 0.5374,
+      "anchorRate": 0.4626,
+      "newKeywords": 68
+    }
+  ],
+  "keywords": {
+    "american football story aaron": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "american football story aaron cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "american football story aaron hernandez": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron",
+        "google_suggest:二阶:hernandez"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "american football story aaron hernandez cast": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron",
+        "google_suggest:二阶:hernandez"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "american football story hernandez": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hernandez"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "american football story movie aaron hernandez": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "bang average football story mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "best football story game": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "best football story mode": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "best football story movies": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:movies"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "college football story mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story 1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:life",
+        "google_suggest:后缀:how to",
+        "google_suggest:后缀:price",
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story aaron hernandez": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron",
+        "google_suggest:二阶:hernandez",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 10 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 11 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 12 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 5 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 6 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 7 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 8 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for 9 year olds": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for boys": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story books for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:books"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story captions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story captions for instagram": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:captions",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story example": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ideas",
+        "google_suggest:二阶:life",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:how to",
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story for kids": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story for kindergarten": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story for preschool": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story for toddlers": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game android": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:how to",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story in english": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story in hindi": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story life of aaron hernandez": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:aaron",
+        "google_suggest:二阶:hernandez",
+        "google_suggest:二阶:life",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story mode game": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:mode",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story movies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story names": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story part": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story part 10": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:life"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story pc": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story pc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story post": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:captions"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story prompts": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ideas"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story read aloud": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story time": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story title ideas": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:ideas"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story titles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:characters"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story today": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "football story website": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "hernandez football story": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hernandez"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "maximum football story mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "ncaa football story mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "volta football story mode": {
+      "category": "Modes/Missions",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:mode"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:29:01.297Z"
+}

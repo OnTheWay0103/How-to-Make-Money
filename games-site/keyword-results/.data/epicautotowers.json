@@ -16,6 +16,21 @@
       "noiseRate": 0.3654,
       "anchorRate": 0.6346,
       "newKeywords": 33
+    },
+    {
+      "at": "2026-12-30T13:19:34.593Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 154,
+      "dedup": 51,
+      "valid": 32,
+      "independent": 32,
+      "variants": 0,
+      "noise": 19,
+      "noiseRate": 0.3725,
+      "anchorRate": 0.6275,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -24,7 +39,6 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:alpha",
-        "google_suggest:二阶:ascension",
         "google_suggest:二阶:builds",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
@@ -32,29 +46,28 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers alpha": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:探针:skills",
-        "google_suggest:裸词"
+        "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers android": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:honey",
+        "google_suggest:二阶:mobile",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers annoyance": {
@@ -64,7 +77,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers ascension": {
@@ -85,7 +98,7 @@
         "google_suggest:二阶:builds"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers bee build": {
@@ -96,7 +109,7 @@
         "google_suggest:二阶:builds"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers best build": {
@@ -107,7 +120,7 @@
         "google_suggest:后缀:meta"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers builds": {
@@ -118,7 +131,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers builds inferno": {
@@ -129,7 +142,7 @@
         "google_suggest:二阶:builds"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers cheat engine": {
@@ -146,7 +159,7 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:honey",
+        "google_suggest:二阶:inferno",
         "google_suggest:二阶:key",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
@@ -158,7 +171,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers free": {
@@ -166,23 +179,25 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cheats",
+        "google_suggest:二阶:mobile",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:unlock",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:inferno",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers gameplay": {
@@ -193,7 +208,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers guide": {
@@ -203,7 +218,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers honey": {
@@ -220,20 +235,22 @@
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:inferno",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers ios": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:android"
+        "google_suggest:二阶:android",
+        "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers key": {
@@ -243,7 +260,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers mobile": {
@@ -252,13 +269,12 @@
       "sources": [
         "google_suggest:二阶:alpha",
         "google_suggest:二阶:android",
-        "google_suggest:二阶:ascension",
         "google_suggest:二阶:best",
         "google_suggest:二阶:build",
         "google_suggest:二阶:builds",
         "google_suggest:二阶:cheats",
         "google_suggest:二阶:free",
-        "google_suggest:二阶:honey",
+        "google_suggest:二阶:inferno",
         "google_suggest:二阶:key",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:demo",
@@ -270,7 +286,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers mods": {
@@ -280,7 +296,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers mosquito build": {
@@ -291,7 +307,7 @@
         "google_suggest:二阶:builds"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers necromancer build": {
@@ -302,7 +318,7 @@
         "google_suggest:二阶:builds"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers play": {
@@ -316,6 +332,8 @@
         "google_suggest:二阶:build",
         "google_suggest:二阶:builds",
         "google_suggest:二阶:free",
+        "google_suggest:二阶:inferno",
+        "google_suggest:二阶:mobile",
         "google_suggest:后缀:best build",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:demo",
@@ -329,7 +347,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers reddit": {
@@ -340,7 +358,7 @@
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers release date": {
@@ -361,7 +379,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers steamdb": {
@@ -371,7 +389,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers strategy": {
@@ -380,7 +398,6 @@
       "sources": [
         "google_suggest:二阶:alpha",
         "google_suggest:二阶:annoyance",
-        "google_suggest:二阶:ascension",
         "google_suggest:二阶:best",
         "google_suggest:二阶:build",
         "google_suggest:二阶:builds",
@@ -400,7 +417,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers switch": {
@@ -408,7 +425,7 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:cheats",
-        "google_suggest:二阶:honey",
+        "google_suggest:二阶:inferno",
         "google_suggest:二阶:key",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:secrets",
@@ -416,7 +433,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers tropical paradise build": {
@@ -426,7 +443,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "epic auto towers wiki": {
@@ -436,11 +453,43 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "epic auto towers necromancer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "epic auto towers online": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "epic auto towers скачать на андроид": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T05:16:11.838Z"
+  "updatedAt": "2026-12-30T13:19:34.593Z"
 }

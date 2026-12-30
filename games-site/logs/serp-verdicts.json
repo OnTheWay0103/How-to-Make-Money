@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-29T20:34:03.313Z",
+  "updatedAt": "2026-12-30T13:37:56.721Z",
   "verdicts": {
     "tyr": {
       "name": "Tyr",
@@ -567,6 +567,12 @@
       "note": "2026-12-30 04:00 差一点顺延 WebSearch '10 Million Pixels game wiki': 2 dedicated fan wikis: 10millionpixel.wiki (guides hub + balls tier list + upgrades) + 10millionpixels.wiki (balls & abilities, achievements, pt-BR); PCGamingWiki tech page; probe P=1 -> P_eff=max(1,3)=3 >= 3 -> skip",
       "checkedAt": "2026-12-29T20:34:03.313Z",
       "p": 3
+    },
+    "territorybattle": {
+      "name": "territorybattle",
+      "note": "WebSearch 'Territory Battle wiki' + '\"Territory Battle\" Steam roguelite conquest 2026': 无 Fextralife/Game8/IGN/Fandom 专属 hub（命中均为 idleon/territoryidle/SWGOH 等其它游戏）；仅 Steam/3DM/TUXDB/CritPick 聚合页 → P_serp 0，P_eff 0；但闸门 3 不通过（见 --reject3）",
+      "checkedAt": "2026-12-30T13:37:56.720Z",
+      "p": 0
     }
   }
 }

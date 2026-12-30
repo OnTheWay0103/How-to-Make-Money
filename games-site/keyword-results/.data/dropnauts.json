@@ -16,6 +16,21 @@
       "noiseRate": 0.9565,
       "anchorRate": 0.0435,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-12-30T13:25:04.128Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 155,
+      "dedup": 151,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 144,
+      "noiseRate": 0.9536,
+      "anchorRate": 0.0464,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -36,17 +51,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "dropnauts game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "dropnauts mods": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "dropnauts reddit": {
@@ -78,9 +93,50 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "variantOf": null
+    },
+    "dropnauts pc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "dropnauts steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "dropnauts steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:charts",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "dropnauts steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:37:30.592Z"
+  "updatedAt": "2026-12-30T13:25:04.128Z"
 }

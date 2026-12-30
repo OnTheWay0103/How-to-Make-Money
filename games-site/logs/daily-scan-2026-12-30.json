@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T20:33:14.673Z",
+  "scannedAt": "2026-12-30T13:34:20.422Z",
   "unavailable": false,
   "unavailableReason": null,
   "window": {
@@ -29,21 +29,21 @@
     "pLimit": 3
   },
   "counts": {
-    "fetched": 9686,
+    "fetched": 9716,
     "pools": {
-      "A": 1658,
+      "A": 1621,
       "B": 41,
-      "C": 1076
+      "C": 1083
     },
     "typeRejected": {
-      "A": 2,
+      "A": 0,
       "B": 0,
-      "C": 28
+      "C": 29
     },
     "gate3Rejected": {
       "A": 0,
       "B": 3,
-      "C": 6,
+      "C": 8,
       "ttlDays": 30,
       "slugs": [
         "dirtybusiness",
@@ -54,25 +54,27 @@
         "magickingdom",
         "digup",
         "booknook",
-        "howtohunt"
+        "howtohunt",
+        "sandcastle",
+        "gearsmith"
       ]
     },
     "skipped": {
-      "built": 41,
-      "noDate": 1209,
-      "tooFewReviews": 5254,
-      "outOfWindow": 173
+      "built": 45,
+      "noDate": 1241,
+      "tooFewReviews": 5289,
+      "outOfWindow": 155
     },
     "harvested": 20,
     "rotation": {
       "days": 5,
-      "first": 7,
-      "stale": 13,
-      "skipped": 16
+      "first": 13,
+      "stale": 7,
+      "skipped": 18
     },
     "historical": 0,
-    "gate1Pass": 7,
-    "buildable": 7,
+    "gate1Pass": 1,
+    "buildable": 1,
     "serp": {
       "applied": 0,
       "blocked": 0,
@@ -80,7 +82,7 @@
     },
     "serpPreRejected": {
       "A": 1,
-      "B": 4,
+      "B": 5,
       "C": 2,
       "ttlDays": 30,
       "slugs": [
@@ -89,6 +91,7 @@
         "zombiesarentreal",
         "openfront",
         "sandustry",
+        "stormforge",
         "dragonquestmonstersthewitheredworld",
         "pathofexile2"
       ]
@@ -101,483 +104,202 @@
   },
   "buildQueue": [
     {
-      "name": "Sword Master Story",
-      "appid": 4239590,
-      "slug": "swordmasterstory",
+      "name": "Territory Battle",
+      "appid": 5346440,
+      "slug": "territorybattle",
       "pool": "C",
       "eaState": null,
-      "releaseDate": "2026-12-22",
-      "ageDays": 7,
-      "daysToRelease": -7,
-      "reviews": 69,
-      "words": 191,
-      "guideWords": 194,
-      "guideShare": 100,
+      "releaseDate": "2026-12-17",
+      "ageDays": 12,
+      "daysToRelease": -12,
+      "reviews": 79,
+      "words": 47,
+      "guideWords": 16,
+      "guideShare": 32.7,
       "P": 0,
       "P_eff": 0,
       "serp": null,
       "probe": [
         {
-          "domain": "swordmasterstory.wiki",
+          "domain": "territorybattle.wiki",
           "status": "000",
           "verdict": "不可读"
         },
         {
-          "domain": "swordmasterstory.wiki.gg",
+          "domain": "territorybattle.wiki.gg",
           "status": "401",
           "verdict": "不可读"
         },
         {
-          "domain": "swordmasterstorywiki.com",
+          "domain": "territorybattlewiki.com",
           "status": "000",
           "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [
-          "模拟/经营/沙盒"
-        ],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "更新频率（News 接口不可达）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": null,
-        "dlc": 0,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "RPG",
-          "Strategy",
-          "Free To Play"
-        ],
-        "movies": 2,
-        "shots": 8,
-        "developers": [
-          "SuperPlanet corp."
-        ],
-        "publishers": [
-          "SuperPlanet corp."
-        ]
-      }
-    },
-    {
-      "name": "Haymaker",
-      "appid": 2855020,
-      "slug": "haymaker",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-11",
-      "ageDays": 18,
-      "daysToRelease": -18,
-      "reviews": 95,
-      "words": 267,
-      "guideWords": 76,
-      "guideShare": 27.7,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "haymaker.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "haymaker.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "haymakerwiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [
-          "模拟/经营/沙盒"
-        ],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "更新频率（News 接口不可达）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": null,
-        "dlc": 0,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Action",
-          "Simulation",
-          "Early Access"
-        ],
-        "movies": 1,
-        "shots": 9,
-        "developers": [
-          "Console Studios"
-        ],
-        "publishers": [
-          "GTDevice LLC"
-        ]
-      }
-    },
-    {
-      "name": "Minato",
-      "appid": 3165740,
-      "slug": "minato",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-14",
-      "ageDays": 15,
-      "daysToRelease": -15,
-      "reviews": 94,
-      "words": 350,
-      "guideWords": 60,
-      "guideShare": 17,
-      "P": 0,
-      "P_eff": 0,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "minato.wiki",
-          "status": "000",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "minato.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "minatowiki.com",
-          "status": "000",
-          "verdict": "不可读"
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [
-          "模拟/经营/沙盒"
-        ],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "更新频率（News 接口不可达）",
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": null,
-        "dlc": 1,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Casual",
-          "Indie",
-          "Strategy"
-        ],
-        "movies": 1,
-        "shots": 6,
-        "developers": [
-          "noshuio"
-        ],
-        "publishers": [
-          "noshuio"
-        ]
-      }
-    },
-    {
-      "name": "Drunken Goddess Reflux",
-      "appid": 4150720,
-      "slug": "drunkengoddessreflux",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-08",
-      "ageDays": 21,
-      "daysToRelease": -21,
-      "reviews": 17048,
-      "words": 229,
-      "guideWords": 60,
-      "guideShare": 25.6,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "drunkengoddessreflux.wiki",
-          "status": "200",
-          "urls": 162,
-          "verdict": "厚",
-          "ageDays": null
-        },
-        {
-          "domain": "drunkengoddessreflux.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "drunkengoddessrefluxwiki.com",
-          "status": "200",
-          "urls": 204,
-          "verdict": "厚",
-          "ageDays": 20
-        }
-      ],
-      "source": "C",
-      "lifecycle": {
-        "verdict": "未定",
-        "green": [
-          "有 DLC（2 个）"
-        ],
-        "red": [
-          "无多人/无工坊"
-        ],
-        "unchecked": [
-          "Build/职业/卡组深度（商店页无此字段，需人工判）",
-          "评测是否集中首月（无历史评测曲线）"
-        ],
-        "newsDays": null,
-        "dlc": 2,
-        "multiplayer": false,
-        "workshop": false
-      },
-      "detail": {
-        "genres": [
-          "Adventure",
-          "Casual",
-          "Indie"
-        ],
-        "movies": 2,
-        "shots": 7,
-        "developers": [
-          "Alliance Arts",
-          "WHO YOU"
-        ],
-        "publishers": [
-          " Alliance Arts"
-        ]
-      }
-    },
-    {
-      "name": "Abyssal Lapidary",
-      "appid": 3797790,
-      "slug": "abyssallapidary",
-      "pool": "C",
-      "eaState": null,
-      "releaseDate": "2026-12-09",
-      "ageDays": 20,
-      "daysToRelease": -20,
-      "reviews": 1084,
-      "words": 97,
-      "guideWords": 42,
-      "guideShare": 43.3,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "probe": [
-        {
-          "domain": "abyssallapidary.wiki",
-          "status": "200",
-          "urls": 88,
-          "verdict": "厚",
-          "ageDays": null
-        },
-        {
-          "domain": "abyssallapidary.wiki.gg",
-          "status": "401",
-          "verdict": "不可读"
-        },
-        {
-          "domain": "abyssallapidarywiki.com",
-          "status": "200",
-          "urls": 33,
-          "verdict": "厚",
-          "ageDays": 21
         }
       ],
       "source": "C",
       "lifecycle": {
         "verdict": "长期候选",
         "green": [
-          "模拟/经营/沙盒",
-          "创意工坊"
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒"
         ],
         "red": [],
         "unchecked": [
-          "更新频率（News 接口不可达）",
+          "更新频率（上线不足 90 天，无法判定）",
           "Build/职业/卡组深度（商店页无此字段，需人工判）",
           "评测是否集中首月（无历史评测曲线）"
         ],
-        "newsDays": null,
+        "newsDays": 1,
         "dlc": 0,
-        "multiplayer": false,
-        "workshop": true
+        "multiplayer": true,
+        "workshop": false
       },
       "detail": {
         "genres": [
           "Indie",
-          "RPG",
-          "Simulation"
+          "Strategy"
         ],
-        "movies": 3,
-        "shots": 17,
+        "movies": 1,
+        "shots": 10,
         "developers": [
-          "Light Worm"
+          "Territory Battle"
         ],
         "publishers": [
-          "XD"
+          "Territory Battle"
         ]
       }
     }
   ],
   "nearMiss": [
     {
-      "name": "Stormforge",
-      "slug": "stormforge",
-      "eaState": "in-ea",
-      "reviews": 344,
-      "words": 146,
-      "guideWords": 21,
-      "guideShare": 13.8,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "排序靠后（三闸已过）"
-    },
-    {
-      "name": "10 Million Pixels",
-      "slug": "10millionpixels",
+      "name": "Citystate Metropolis",
+      "slug": "citystatemetropolis",
       "eaState": null,
-      "reviews": 1711,
-      "words": 74,
-      "guideWords": 18,
-      "guideShare": 24.3,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "排序靠后（三闸已过）"
-    },
-    {
-      "name": "The Lantern of the Laughless Saint",
-      "slug": "thelanternofthelaughlesssaint",
-      "eaState": "in-ea",
-      "reviews": 1959,
-      "words": 28,
-      "guideWords": 12,
-      "guideShare": 42.9,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 12<15"
-    },
-    {
-      "name": "World League Football",
-      "slug": "worldleaguefootball",
-      "eaState": null,
-      "reviews": 1002,
-      "words": 49,
-      "guideWords": 5,
-      "guideShare": 10.2,
-      "P": 1,
-      "P_eff": 1,
-      "serp": null,
-      "why": "攻略型词 5<15"
-    },
-    {
-      "name": "Nothing Unusual",
-      "slug": "nothingunusual",
-      "eaState": null,
-      "reviews": 19,
-      "words": 38,
-      "guideWords": 5,
-      "guideShare": 12.8,
+      "reviews": 1673,
+      "words": 75,
+      "guideWords": 14,
+      "guideShare": 18.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 5<15"
+      "why": "攻略型词 14<15"
     },
     {
-      "name": "Theatre of War: Rearmed",
-      "slug": "theatreofwarrearmed",
+      "name": "Epic Auto Towers",
+      "slug": "epicautotowers",
       "eaState": null,
-      "reviews": 224,
-      "words": 15,
-      "guideWords": 3,
-      "guideShare": 20,
+      "reviews": 792,
+      "words": 32,
+      "guideWords": 11,
+      "guideShare": 34.4,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 15<20"
+      "why": "攻略型词 11<15"
     },
     {
-      "name": "Deeper Still",
-      "slug": "deeperstill",
+      "name": "Football Story",
+      "slug": "footballstory",
       "eaState": null,
-      "reviews": 25,
-      "words": 59,
-      "guideWords": 1,
-      "guideShare": 1.6,
+      "reviews": 91,
+      "words": 68,
+      "guideWords": 9,
+      "guideShare": 13.2,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Standard Procedures",
+      "slug": "standardprocedures",
+      "eaState": null,
+      "reviews": 3088,
+      "words": 51,
+      "guideWords": 9,
+      "guideShare": 17.3,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 9<15"
+    },
+    {
+      "name": "Path of Broken Builds",
+      "slug": "pathofbrokenbuilds",
+      "eaState": null,
+      "reviews": 81,
+      "words": 4,
+      "guideWords": 4,
+      "guideShare": 100,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "攻略型词 1<15"
+      "why": "词不足 4<20"
     },
     {
-      "name": "Carpet Daddy",
-      "slug": "carpetdaddy",
+      "name": "Deforest a Planet",
+      "slug": "deforestaplanet",
       "eaState": null,
-      "reviews": 92,
+      "reviews": 87,
       "words": 17,
-      "guideWords": 1,
-      "guideShare": 5.9,
-      "P": 0,
-      "P_eff": 0,
+      "guideWords": 2,
+      "guideShare": 11.8,
+      "P": 1,
+      "P_eff": 1,
       "serp": null,
       "why": "词不足 17<20"
     },
     {
-      "name": "Attack on Titan 3 / A.O.T. 3",
-      "slug": "attackontitan3aot3",
+      "name": "Goblin Smasher",
+      "slug": "goblinsmasher",
       "eaState": null,
-      "reviews": 1776,
-      "words": 11,
+      "reviews": 88,
+      "words": 9,
       "guideWords": 1,
-      "guideShare": 8.3,
+      "guideShare": 11.1,
       "P": 0,
       "P_eff": 0,
       "serp": null,
-      "why": "词不足 11<20"
+      "why": "词不足 9<20"
     },
     {
-      "name": "KYIV 2027",
-      "slug": "kyiv2027",
+      "name": "Dropnauts",
+      "slug": "dropnauts",
       "eaState": null,
-      "reviews": 94,
-      "words": 8,
+      "reviews": 607,
+      "words": 7,
+      "guideWords": 1,
+      "guideShare": 14.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<20"
+    },
+    {
+      "name": "Angelo and Deemon 2: Too Hell of a Quest",
+      "slug": "angeloanddeemon2toohellofaquest",
+      "eaState": null,
+      "reviews": 10,
+      "words": 2,
+      "guideWords": 1,
+      "guideShare": 50,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 2<20"
+    },
+    {
+      "name": "Beer Thirty",
+      "slug": "beerthirty",
+      "eaState": null,
+      "reviews": 54,
+      "words": 86,
       "guideWords": 0,
       "guideShare": 0,
-      "P": 1,
-      "P_eff": 1,
+      "P": 0,
+      "P_eff": 0,
       "serp": null,
-      "why": "词不足 8<20"
+      "why": "攻略型词 0<15"
     }
   ]
 }

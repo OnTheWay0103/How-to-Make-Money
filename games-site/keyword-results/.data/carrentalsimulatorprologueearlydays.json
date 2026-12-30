@@ -1,0 +1,36 @@
+{
+  "slug": "carrentalsimulatorprologueearlydays",
+  "game": "Car Rental Simulator: Prologue - Early Days",
+  "runs": [
+    {
+      "at": "2026-12-30T13:22:07.682Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 63,
+      "dedup": 29,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 28,
+      "noiseRate": 0.9655,
+      "anchorRate": 0.0345,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "car rental simulator prologue - early days": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:22:07.682Z"
+}

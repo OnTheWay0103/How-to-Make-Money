@@ -1,0 +1,90 @@
+{
+  "slug": "kioscosimulator",
+  "game": "Kiosco Simulator",
+  "runs": [
+    {
+      "at": "2026-12-30T13:34:13.373Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 126,
+      "dedup": 65,
+      "valid": 6,
+      "independent": 6,
+      "variants": 0,
+      "noise": 59,
+      "noiseRate": 0.9077,
+      "anchorRate": 0.0923,
+      "newKeywords": 6
+    }
+  ],
+  "keywords": {
+    "kiosco simulator argentina": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "kiosco simulator argentina descargar": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:argentina"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "kiosco simulator cuando sale": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cuando",
+        "google_suggest:二阶:sale",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "kiosco simulator descargar gratis": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:descargar",
+        "google_suggest:二阶:gratis",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "kiosco simulator juego": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "kiosco simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:34:13.373Z"
+}

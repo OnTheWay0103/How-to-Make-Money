@@ -1,0 +1,76 @@
+{
+  "slug": "waros",
+  "game": "WarOS",
+  "runs": [
+    {
+      "at": "2026-12-30T13:25:52.412Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 89,
+      "dedup": 89,
+      "valid": 5,
+      "independent": 5,
+      "variants": 0,
+      "noise": 84,
+      "noiseRate": 0.9438,
+      "anchorRate": 0.0562,
+      "newKeywords": 5
+    }
+  ],
+  "keywords": {
+    "waros definition": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "waros grill": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:meta"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "waros grill food truck": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:grill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "waros grill reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:grill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "waros grill venezuelan food truck": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:grill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:25:52.412Z"
+}

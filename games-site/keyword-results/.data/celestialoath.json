@@ -1,0 +1,136 @@
+{
+  "slug": "celestialoath",
+  "game": "Celestial Oath",
+  "runs": [
+    {
+      "at": "2026-12-30T13:15:44.834Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 62,
+      "dedup": 37,
+      "valid": 9,
+      "independent": 8,
+      "variants": 1,
+      "noise": 28,
+      "noiseRate": 0.7568,
+      "anchorRate": 0.2432,
+      "newKeywords": 9
+    }
+  ],
+  "keywords": {
+    "celestial oath": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:afs",
+        "google_suggest:二阶:band",
+        "google_suggest:二阶:chains",
+        "google_suggest:二阶:deepwoken",
+        "google_suggest:二阶:fighters",
+        "google_suggest:二阶:house",
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath afs": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath anime fighters": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:anime",
+        "google_suggest:二阶:fighters",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath band": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath bandcamp": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath deepwoken": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:afs",
+        "google_suggest:二阶:band",
+        "google_suggest:二阶:chains",
+        "google_suggest:二阶:fighters",
+        "google_suggest:二阶:house",
+        "google_suggest:二阶:meaning"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath deepwoken''": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:deepwoken",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": "celestial oath deepwoken"
+    },
+    "celestial oath house of chains": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:band",
+        "google_suggest:二阶:chains",
+        "google_suggest:二阶:fighters",
+        "google_suggest:二阶:house",
+        "google_suggest:二阶:meaning",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "celestial oath meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:15:44.834Z"
+}

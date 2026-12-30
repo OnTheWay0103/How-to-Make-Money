@@ -16,6 +16,21 @@
       "noiseRate": 0.3333,
       "anchorRate": 0.6667,
       "newKeywords": 84
+    },
+    {
+      "at": "2026-12-30T13:27:46.466Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 240,
+      "dedup": 131,
+      "valid": 86,
+      "independent": 86,
+      "variants": 0,
+      "noise": 45,
+      "noiseRate": 0.3435,
+      "anchorRate": 0.6565,
+      "newKeywords": 11
     }
   ],
   "keywords": {
@@ -27,7 +42,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty at jake's place": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty at jake's place menu": {
@@ -47,7 +62,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty at jake's place photos": {
@@ -57,7 +72,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty at jake's place reviews": {
@@ -67,7 +82,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty bar": {
@@ -77,7 +92,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty bar and grill": {
@@ -87,7 +102,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty beer": {
@@ -101,7 +116,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty beer brand": {
@@ -113,7 +128,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty beer menu": {
@@ -127,7 +142,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty binghamton": {
@@ -150,7 +165,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty brewery": {
@@ -163,7 +178,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty brewing": {
@@ -174,7 +189,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll": {
@@ -184,7 +199,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll hours": {
@@ -194,7 +209,7 @@
         "google_suggest:二阶:carroll"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll ia": {
@@ -204,7 +219,7 @@
         "google_suggest:二阶:carroll"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll iowa": {
@@ -212,22 +227,20 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:carroll",
-        "google_suggest:二阶:iowa",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll iowa hours": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:carroll",
-        "google_suggest:二阶:iowa"
+        "google_suggest:二阶:carroll"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll iowa menu": {
@@ -235,11 +248,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:carroll",
-        "google_suggest:二阶:iowa",
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll iowa weekly ad": {
@@ -271,7 +283,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty carroll reviews": {
@@ -282,7 +294,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty case": {
@@ -292,7 +304,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty definition": {
@@ -305,17 +317,18 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty denison": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:demo"
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty denison ia": {
@@ -326,19 +339,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty denison iowa": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:denison",
-        "google_suggest:二阶:iowa",
-        "google_suggest:裸词"
+        "google_suggest:二阶:denison"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty denison photos": {
@@ -350,7 +361,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty denison reviews": {
@@ -362,19 +373,20 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty drink": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:recipes",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:tips",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty food menu": {
@@ -384,7 +396,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty fuels pocahontas iowa": {
@@ -405,7 +417,7 @@
         "google_suggest:二阶:storm"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty fuels storm lake iowa": {
@@ -426,7 +438,7 @@
         "google_suggest:二阶:storm"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty gif": {
@@ -436,7 +448,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty hours": {
@@ -448,11 +460,12 @@
         "google_suggest:二阶:menu",
         "google_suggest:二阶:prices",
         "google_suggest:二阶:storm",
+        "google_suggest:后缀:guide",
         "google_suggest:品牌+game",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty humboldt iowa": {
@@ -472,7 +485,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty kyoto menu": {
@@ -482,7 +495,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty liquor store": {
@@ -492,7 +505,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty locations": {
@@ -504,7 +517,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty may be tired": {
@@ -516,7 +529,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty meaning": {
@@ -527,10 +540,11 @@
         "google_suggest:后缀:how to",
         "google_suggest:后缀:money",
         "google_suggest:后缀:wiki",
-        "google_suggest:探针:skills"
+        "google_suggest:探针:skills",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty meaning urban dictionary": {
@@ -541,7 +555,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty meme": {
@@ -551,7 +565,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty menu": {
@@ -571,7 +585,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty menu binghamton ny": {
@@ -581,7 +595,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty menu with prices": {
@@ -590,11 +604,12 @@
       "sources": [
         "google_suggest:二阶:menu",
         "google_suggest:二阶:prices",
+        "google_suggest:二阶:recipes",
         "google_suggest:后缀:price",
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty owner": {
@@ -604,7 +619,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty pack": {
@@ -616,7 +631,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty photos": {
@@ -626,7 +641,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty picture": {
@@ -636,7 +651,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty pliny the younger": {
@@ -646,7 +661,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty pocahontas iowa": {
@@ -678,7 +693,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty restaurant": {
@@ -688,7 +703,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty reviews": {
@@ -699,17 +714,18 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty santa cruz": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:探针:steam"
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty song": {
@@ -719,7 +735,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty store": {
@@ -729,7 +745,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty storm lake": {
@@ -742,7 +758,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty storm lake ia": {
@@ -753,20 +769,19 @@
         "google_suggest:二阶:storm"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty storm lake iowa": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:iowa",
         "google_suggest:二阶:lake",
         "google_suggest:二阶:storm",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty storm lake photos": {
@@ -779,7 +794,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty storm lake reviews": {
@@ -791,7 +806,7 @@
         "google_suggest:二阶:storm"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty surfside beach menu": {
@@ -801,7 +816,7 @@
         "google_suggest:二阶:menu"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty surfside beach photos": {
@@ -811,7 +826,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty surfside beach reviews": {
@@ -821,7 +836,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty time": {
@@ -838,7 +853,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty toledo": {
@@ -848,7 +863,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty toledo photos": {
@@ -860,7 +875,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty toledo reviews": {
@@ -872,7 +887,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty trivia": {
@@ -885,7 +900,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty victoria photos": {
@@ -895,7 +910,7 @@
         "google_suggest:二阶:photos"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty victoria reviews": {
@@ -905,7 +920,7 @@
         "google_suggest:二阶:reviews"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty victoria tx": {
@@ -915,7 +930,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty watch": {
@@ -923,11 +938,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:unlock",
-        "google_suggest:裸词"
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty website": {
@@ -940,7 +954,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "beer thirty yet": {
@@ -955,11 +969,122 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty 30 pack": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipes"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty food": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipes"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty game recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipes",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty game secret recipe": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty game trophy wife": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty kyoto reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:reviews"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty lyrics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty secret recipes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:recipes"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "beer thirty steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T05:03:06.543Z"
+  "updatedAt": "2026-12-30T13:27:46.466Z"
 }

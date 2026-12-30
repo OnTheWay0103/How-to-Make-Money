@@ -31,6 +31,21 @@
       "noiseRate": 0.9231,
       "anchorRate": 0.0769,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-30T13:17:17.459Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 79,
+      "dedup": 16,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 14,
+      "noiseRate": 0.875,
+      "anchorRate": 0.125,
+      "newKeywords": 1
     }
   ],
   "keywords": {
@@ -41,14 +56,27 @@
         "google_suggest:后缀:beginner guide",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:demo",
+        "google_suggest:后缀:guide",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-15",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "angelo and deemon 2 too hell of a quest walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-14T20:17:33.834Z"
+  "updatedAt": "2026-12-30T13:17:17.459Z"
 }

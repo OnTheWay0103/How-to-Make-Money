@@ -1,0 +1,140 @@
+{
+  "slug": "goblinsmasher",
+  "game": "Goblin Smasher",
+  "runs": [
+    {
+      "at": "2026-12-30T13:30:50.714Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 53,
+      "dedup": 25,
+      "valid": 9,
+      "independent": 9,
+      "variants": 0,
+      "noise": 16,
+      "noiseRate": 0.64,
+      "anchorRate": 0.36,
+      "newKeywords": 9
+    }
+  ],
+  "keywords": {
+    "goblin smasher": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:classic",
+        "google_suggest:二阶:forever",
+        "google_suggest:二阶:tauren",
+        "google_suggest:二阶:wow",
+        "google_suggest:二阶:wowhead",
+        "google_suggest:后缀:co op",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "goblin smasher anime": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "goblin smasher steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "goblin smasher wow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:classic",
+        "google_suggest:二阶:forever",
+        "google_suggest:二阶:tauren",
+        "google_suggest:二阶:wowhead",
+        "google_suggest:后缀:co op",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "goblin smasher wow classic": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:classic",
+        "google_suggest:二阶:forever",
+        "google_suggest:二阶:tauren",
+        "google_suggest:二阶:wow",
+        "google_suggest:二阶:wowhead",
+        "google_suggest:后缀:co op",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "goblin smasher wow forever": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forever",
+        "google_suggest:二阶:wow",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "laser powered goblin smasher": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "tauren goblin smasher": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tauren",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "wowhead goblin smasher": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow",
+        "google_suggest:二阶:wowhead",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-30T13:30:50.714Z"
+}

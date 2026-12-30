@@ -1,0 +1,207 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+    …池 C 已翻 50 页 / 5000 行
+  C 池（已发售）：50 页 / 5000 行 / 最早 2026-11-27（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-28（已翻到窗口边界）
+curl: (28) Operation timed out after 15149 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+    …池 A 已翻 10 页 / 1000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3115 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Operation timed out after 15151 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15150 milliseconds with 0 bytes received
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) SSL connection timeout
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3061 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3106 ms: Timeout was reached
+curl: (28) Operation timed out after 15143 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 15140 milliseconds with 0 bytes received
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3142 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3103 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3007 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3049 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3033 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3010 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3025 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3011 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3001 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3031 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3004 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3085 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3131 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3151 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3080 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3037 ms: Timeout was reached
+    …池 A 已翻 20 页 / 2000 行
+    …池 A 已翻 30 页 / 3000 行
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3135 ms: Timeout was reached
+  A 池（未发售）：34 页 / 3400 行 / 最晚 2026-12-29（已翻到窗口边界）
+  去重后 9716 个（C 4995 / B 1756 / A 2965）
+  预筛：A 1621 / B 74 / C 1083 ｜ 已建站 45 ｜ 无日期 1241 ｜ 评测不足 5289 ｜ 窗口外 155
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 41 ｜ 已转正 33（已剔除）｜ 不可判定 0
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3143 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3147 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3130 ms: Timeout was reached
+curl: (28) Failed to connect to store.steampowered.com port 443 after 3106 ms: Timeout was reached
+  池 C 类型闸拦掉 29 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 11 个：Dirty Business / Nazi Zombies / HANDS OVER / HUNGER / Horse Racing Manager / Magic Kingdom / Dig Up / Book Nook / How to Hunt / Sandcastle / GEARSMITH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 8 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / Stormforge / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: celestialoath.wiki
+curl: (6) Could not resolve host: celestialoathwiki.com
+curl: (6) Could not resolve host: 3dclassics21in1.wiki
+curl: (6) Could not resolve host: 3dclassics21in1wiki.com
+curl: (6) Could not resolve host: alchemyallornothing.wiki
+curl: (6) Could not resolve host: alchemyallornothingwiki.com
+curl: (6) Could not resolve host: anincrementalgameaboutpoo.wiki
+curl: (6) Could not resolve host: anincrementalgameaboutpoowiki.com
+curl: (7) Failed to connect to aria.wiki port 443 after 173 ms: Couldn't connect to server
+curl: (6) Could not resolve host: ariawiki.com
+curl: (6) Could not resolve host: ayakashiprofile.wiki
+curl: (6) Could not resolve host: ayakashiprofilewiki.com
+curl: (6) Could not resolve host: acherisbelloftheforsaken.wiki
+curl: (6) Could not resolve host: acherisbelloftheforsakenwiki.com
+curl: (6) Could not resolve host: beforetuonela.wiki
+curl: (6) Could not resolve host: beforetuonelawiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6145 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6137 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: thedeadweknewopenworldsurvivalwiki.com
+curl: (6) Could not resolve host: angeloanddeemon2toohellofaquest.wiki
+curl: (6) Could not resolve host: angeloanddeemon2toohellofaquestwiki.com
+curl: (28) Failed to connect to citystatemetropolis.wiki port 443 after 6100 ms: Timeout was reached
+curl: (6) Could not resolve host: citystatemetropoliswiki.com
+curl: (6) Could not resolve host: epicautotowers.wiki
+curl: (6) Could not resolve host: epicautotowerswiki.com
+curl: (6) Could not resolve host: bowbeforethehordewiki.com
+curl: (6) Could not resolve host: toastflipper.wiki
+curl: (6) Could not resolve host: toastflipperwiki.com
+curl: (6) Could not resolve host: carrentalsimulatorprologueearlydays.wiki
+curl: (6) Could not resolve host: carrentalsimulatorprologueearlydayswiki.com
+curl: (6) Could not resolve host: pathofbrokenbuilds.wiki
+curl: (6) Could not resolve host: pathofbrokenbuildswiki.com
+curl: (6) Could not resolve host: territorybattle.wiki
+curl: (6) Could not resolve host: territorybattlewiki.com
+curl: (28) Failed to connect to dropnauts.wiki port 443 after 6149 ms: Timeout was reached
+curl: (6) Could not resolve host: dropnautswiki.com
+curl: (6) Could not resolve host: waros.wiki
+curl: (6) Could not resolve host: waroswiki.com
+curl: (6) Could not resolve host: amberfallvillagedefense.wiki
+curl: (6) Could not resolve host: amberfallvillagedefensewiki.com
+curl: (6) Could not resolve host: beerthirtywiki.com
+curl: (6) Could not resolve host: footballstorywiki.com
+curl: (6) Could not resolve host: atidykonbini.wiki
+curl: (6) Could not resolve host: atidykonbiniwiki.com
+curl: (6) Could not resolve host: goblinsmasher.wiki
+curl: (6) Could not resolve host: goblinsmasherwiki.com
+curl: (6) Could not resolve host: standardprocedureswiki.com
+curl: (6) Could not resolve host: deforestaplanetwiki.com
+curl: (6) Could not resolve host: kioscosimulator.wiki
+curl: (6) Could not resolve host: kioscosimulatorwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 13 / 过期重采 7 / 5 天内已采跳过 18）：A 2 B 0 C 18
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Celestial Oath：genre=rpg
+  ✗ [A] Celestial Oath：独立词 8｜攻略型 0（0%）｜词不足 8<12
+    3D Classics - 21 in 1：genre=shooter
+  ✗ [A] 3D Classics - 21 in 1：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Angelo and Deemon 2: Too Hell of a Quest：已有 2026-11-15 报告，今天重采（窗口滚动 = 天然复采）
+    Angelo and Deemon 2: Too Hell of a Quest：genre=default
+  ✗ [C] Angelo and Deemon 2: Too Hell of a Quest：独立词 2｜攻略型 1（50%）｜词不足 2<20
+  · Citystate Metropolis：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Citystate Metropolis：genre=sim
+  ✗ [C] Citystate Metropolis：独立词 75｜攻略型 14（18.4%）｜攻略型词 14<15
+  · Epic Auto Towers：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Epic Auto Towers：genre=roguelite
+  ✗ [C] Epic Auto Towers：独立词 32｜攻略型 11（34.4%）｜攻略型词 11<15
+    Bow Before the Horde：genre=roguelite
+  ✗ [C] Bow Before the Horde：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    Toast Flipper：genre=default
+  ✗ [C] Toast Flipper：独立词 11｜攻略型 0（0%）｜词不足 11<20
+    Car Rental Simulator: Prologue - Early Days：genre=sim
+  ✗ [C] Car Rental Simulator: Prologue - Early Days：独立词 1｜攻略型 0（0%）｜词不足 1<20
+    Path of Broken Builds：genre=roguelite
+  ✗ [C] Path of Broken Builds：独立词 4｜攻略型 4（100%）｜词不足 4<20
+    Territory Battle：genre=roguelite
+  ✓ [C] Territory Battle：独立词 47｜攻略型 16（32.7%）｜PASS
+  · Dropnauts：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Dropnauts：genre=default
+  ✗ [C] Dropnauts：独立词 7｜攻略型 1（14.3%）｜词不足 7<20
+    WarOS：genre=roguelite
+  ✗ [C] WarOS：独立词 5｜攻略型 0（0%）｜词不足 5<20
+    Amberfall: Village Defense：genre=roguelite
+  ✗ [C] Amberfall: Village Defense：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Beer Thirty：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Beer Thirty：genre=sim
+  ✗ [C] Beer Thirty：独立词 86｜攻略型 0（0%）｜攻略型词 0<15
+    Football Story：genre=sim
+  ✗ [C] Football Story：独立词 68｜攻略型 9（13.2%）｜攻略型词 9<15
+  · A Tidy Konbini：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    A Tidy Konbini：genre=sim
+  ✗ [C] A Tidy Konbini：独立词 0｜攻略型 0（0%）｜词不足 0<20
+    Goblin Smasher：genre=default
+  ✗ [C] Goblin Smasher：独立词 9｜攻略型 1（11.1%）｜词不足 9<20
+  · Standard Procedures：已有 2026-12-15 报告，今天重采（窗口滚动 = 天然复采）
+    Standard Procedures：genre=shooter
+  ✗ [C] Standard Procedures：独立词 51｜攻略型 9（17.3%）｜攻略型词 9<15
+    Deforest a Planet：genre=sim
+  ✗ [C] Deforest a Planet：独立词 17｜攻略型 2（11.8%）｜词不足 17<20
+    Kiosco Simulator：genre=sim
+  ✗ [C] Kiosco Simulator：独立词 6｜攻略型 0（0%）｜词不足 6<20
+
+▶ 竞争探测 1 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Territory Battle：P=0（老 0 / 新 0）｜无站
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+  · Territory Battle：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒｜红灯 —｜未核 3 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | Territory Battle | 2026-12-17（D+12） | 79 | 47 | 16 | 32.7% | 0 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Citystate Metropolis（评测 1673，词 75，攻略型词 14<15）
+  · Epic Auto Towers（评测 792，词 32，攻略型词 11<15）
+  · Football Story（评测 91，词 68，攻略型词 9<15）
+  · Standard Procedures（评测 3088，词 51，攻略型词 9<15）
+  · Path of Broken Builds（评测 81，词 4，词不足 4<20）
+
+已写入 logs/daily-scan-2026-12-30.json / .md
+EXIT=0
