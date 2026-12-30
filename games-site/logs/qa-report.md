@@ -436,3 +436,28 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
 - **需人工**：飞书「站点台账(人工)2026-12」填 `quadrillioncarrotswiki` 两个广告位（zones 空，ad-slots exit 1 预期）；GSC 属性未建/未验证（验证文件 `google12f8715471cef7b7.html` 在线 200）；`public/icon.png` 仍模板图标；STATS 未跑 update-stats；dashboard 线上生效待确认；P1 候选 2 个未建（patch-notes-history / hidden-pass-and-secrets）。
 - 详报：`logs/qa-build-quadrillioncarrotswiki-2026-12-25.md`。
 - **主 Agent 处置（21:45）**：警告 2 已修（`beginner-guide.md:97-98` 容量数改标 [Community] 且 tier 2 不再写无源 50 → 写「full track 5→1,000」）；警告 3 已修（`tools-and-upgrades-guide.md` Carrot Price 段加「社区数据采于 Day One Patch 前 [Community]」）；两者已 rebuild + 重部署（deploy-log 21:44:13 + 21:49:43 两行 ok），线上复验命中。警告 1（模板文案 boss 措辞）与警告 4（注释 TODO）为非阻断遗留，记入下轮清理。
+
+---
+
+# QA Report — 2026-12-30 21:00 — EXPAND ×3（godzillameleewiki / shiftatmidnightwiki / sephiriawiki）+ QA deep 全站审计
+
+> 模式：**quick**（3 站各 1 篇扩充，子 Agent 逐站执行，主 Agent 复核汇总）+ **deep**（全站脚本化审计，上次 12-22，间隔 8 天逾期补跑，见 `logs/qa-deep-2026-12-30.md`）。
+
+## EXPAND godzillameleewiki — rumor-progress-reset-guide
+- 主题：Rumor / Research Project 进度重置（Steam Bug Reporting 讨论 + 12-23 回复指 12-21 更新重置 Showa Mechagodzilla 进度；官方补丁注未提重置修复）。
+- 规模：1,563 词 / title 59 / description 152 / H1 1 / 3 张数据表（22 行）+ 原创 SVG；10 源（4 官方 / 5 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint changed exit 0；seo-check --live exit 0（0 ERROR / 9 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、2 广告容器。commit `ddbe3455`。详报 `logs/expand-godzillameleewiki-2026-12-30.md`。
+
+## EXPAND shiftatmidnightwiki — graphics-settings-too-few-options-guide
+- 主题：画质设置选项过少（只有分辨率 / gamma / V-Sync / FPS），「调低画质」无从下手；证据：Steam 讨论贴 12-17/12-21/12-22 卡顿贴 + 官方 Update 1.2。
+- 规模：1,379 词 / title 60 / description 153 / H1 1 / 6 行数据表 + 原创 SVG；10 源（4 官方 / 5 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint changed exit 0；seo-check --live exit 0（0 ERROR / 80 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、2 广告容器。commit `9747fc09`。详报 `logs/expand-shiftatmidnightwiki-2026-12-30.md`。
+
+## EXPAND sephiriawiki — defense-evasion-toughness-guide
+- 主题：Defense vs Evasion vs Toughness 三防御属性怎么选（Steam General 7 帖 + 2 粉丝站 + 5 官方公告；现有 53 篇 0 覆盖 toughness）。
+- 规模：1,580 词 / title 54 / description 146 / H1 1 / 2 张数据表（10 行）+ 原创 SVG；12 源（5 官方 / 6 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint changed exit 0；seo-check --live exit 0（0 ERROR）；ad-slots --live exit 0；线上 200、H1=1、2 广告容器。commit `9c5388f9`。详报 `logs/expand-sephiriawiki-2026-12-30.md`。
+
+## QA deep（全站脚本审计）
+- residue 130 站全干净；seo-check --all ERROR 3 全在存量 `gunfirerebornbuildswiki`（结构层，待人工决策）；ad-slots 128/130 通过，失败 2 = `abyssallapidarywiki` / `drunkengoddessrefluxwiki`（12-30 D+0 新站，人工填飞书台账广告位两列）；dashboard 注册正常。
+- 结论：本轮 0 🔴 新阻断。下次 QA deep 到期 2027-01-06。

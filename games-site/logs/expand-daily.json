@@ -8,22 +8,22 @@
       "site": "godzillameleewiki",
       "pv": 1514,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-29",
-      "lastProduced": "rage-attack-locked-guide (1,495w)"
+      "lastExpanded": "2026-12-30",
+      "lastProduced": "rumor-progress-reset-guide (1,563w)"
     },
     {
       "site": "shiftatmidnightwiki",
       "pv": 1479,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-29",
-      "lastProduced": "pulse-scanner-heartbeat-doppelganger-guide (1,483w)"
+      "lastExpanded": "2026-12-30",
+      "lastProduced": "graphics-settings-too-few-options-guide (1,379w)"
     },
     {
       "site": "sephiriawiki",
       "pv": 1203,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-29",
-      "lastProduced": "mid-run-save-guide (1,563w)"
+      "lastExpanded": "2026-12-30",
+      "lastProduced": "defense-evasion-toughness-guide (1,580w)"
     }
   ],
   "skips": [
@@ -243,7 +243,7 @@
       "caughtUpResult": "全站 43 个站点各 +1 篇；名单内 5 站 lastExpanded 已更新为 2026-10-23；无 SKIP。"
     }
   ],
-  "lastRun": "2026-12-29",
+  "lastRun": "2026-12-30",
   "catchUps": [
     {
       "date": "2026-10-23",
@@ -608,6 +608,13 @@
       "produced": 3,
       "skipped": 0,
       "note": "2026-12-29 21:00 轮：STEP -1 新站体检 3 站（freestylefootball2wiki / grimkeepwiki / motocrossthegamewiki）全部无缺口；GSC sitemap 检查 128 / 提交 4（grimkeepwiki / mainsequencewiki / nekoparasekaiconnectwiki / pixelgun2wiki）/ 已是最新 122 / 跳过 2（gunfirerebornbuildswiki / steclassbuildswiki 无 GSC 属性，待人工）/ 失败 0。STEP 0 工作区干净；pending-deploys 空（Vercel 已用 1/6000）。扩充 eligible 3（godzillameleewiki 1511 / shiftatmidnightwiki 1470 / sephiriawiki 1202，均加码）全部产出 1 篇并部署+线上 200+seo-check --live 0 ERROR+ad-slots --live 0+QA quick PASS：godzillameleewiki rage-attack-locked-guide（1,495w，cd940f92）、shiftatmidnightwiki pulse-scanner-heartbeat-doppelganger-guide（1,483w，586f62a0）、sephiriawiki mid-run-save-guide（1,563w，808fb8d3）。三池扫描：A 1534 / B 41 在营 EA（已转正剔除 33）/ C 1073，类型闸 30，闸门3 10，SERP 预排 7；采词 20 → 过闸1 2、可建 2：Geareo（21/22 假攻略型：/gear/ 命中游戏名，全部为 download/demo/apk 事务词，去名重分攻略型 ≈1<15）、Check Please!（173 独立词几乎全为同名异指：OMG Check Please 漫画 / Cardi B 歌词 / Bay Area 美食节目 / 咖啡店，指向本作个位数）。主 Agent WebSearch 复核：Geareo P=max(probe0,SERP1 geareo.org)=1；Check Please! P=0（无本作 hub）；两者均以闸门 3 撞名排除并回写 gate3-rejects.json + serp-verdicts.json；差一点 10 条无一「三闸已过」，不轮转 → 本轮 0 建站。"
+    },
+    {
+      "date": "2026-12-30",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 3,
+      "skipped": 0,
+      "note": "2026-12-30 21:00 轮：STEP -1 新站体检 5 站（最近 3 天）→ 仅 abyssallapidarywiki / drunkengoddessrefluxwiki（D+0）缺广告位（人工，飞书「站点台账(人工)」）；其余 0 缺口。GSC sitemap：检查 130 / 提交 0 / 已是最新 126 / 跳过 4（abyssallapidarywiki / drunkengoddessrefluxwiki / gunfirerebornbuildswiki / steclassbuildswiki 无 GSC 属性，待人工）/ 失败 0。STEP 0 工作区干净（ledger-sync-log.jsonl 为脚本自写）；pending-deploys 空（Vercel 已用 5/6000）。扩充 eligible 3（godzillameleewiki 1549 / shiftatmidnightwiki 1502 / sephiriawiki 1238，均加码，--verify 全 0）各产出 1 篇并部署 + 线上 200 + seo-check --live 0 ERROR + ad-slots --live 0 + QA quick PASS：godzillameleewiki rumor-progress-reset-guide（1,563w）、shiftatmidnightwiki graphics-settings-too-few-options-guide（1,379w）、sephiriawiki defense-evasion-toughness-guide（1,580w）。三池扫描：A 1621 / B 41 在营 EA（转正剔除 33）/ C 1083，类型闸 29，闸门3 11，SERP 预排排除 8；采词 20（A2/B0/C18）→ 过闸1 1（Territory Battle 47/16，P_eff 0）；WebSearch 复核 P_serp 0 无专属 hub，但闸门 3 撞名不通过（47 独立词约 24 条属 SWGOH、约 8 条属 CHUNITHM 曲名，指向 appid 5346440 的个位数）→ --reject3 落盘，本轮不建站；差一点 10 条无「三闸已过」，不轮转。QA deep 距上次 12-22 满 8 天，本轮全站脚本审计。"
     }
   ],
   "pvCheckedAt": "2026-12-29T13:50:33.590Z",

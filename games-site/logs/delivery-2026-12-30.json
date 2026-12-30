@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-30",
+  "rows": [
+    {
+      "site": "godzillameleewiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "rumor-progress-reset-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://godzillameleewiki.vercel.app/guides/rumor-progress-reset-guide",
+      "verify": "200",
+      "commit": "ddbe3455",
+      "words": 1563
+    },
+    {
+      "site": "shiftatmidnightwiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "graphics-settings-too-few-options-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://shiftatmidnightwiki.vercel.app/guides/graphics-settings-too-few-options-guide",
+      "verify": "200",
+      "commit": "9747fc09",
+      "words": 1379
+    },
+    {
+      "site": "sephiriawiki",
+      "types": [
+        "扩充"
+      ],
+      "guides": [
+        "defense-evasion-toughness-guide"
+      ],
+      "qa": "PASS",
+      "url": "https://sephiriawiki.vercel.app/guides/defense-evasion-toughness-guide",
+      "verify": "200",
+      "commit": "9c5388f9",
+      "words": 1580
+    }
+  ]
+}
