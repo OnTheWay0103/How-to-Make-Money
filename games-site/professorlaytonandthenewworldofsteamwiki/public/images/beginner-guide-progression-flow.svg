@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+  <title id="t">Professor Layton and the New World of Steam — puzzle outcome flow</title>
+  <desc id="d">Explore Steam Bison, meet a puzzle, use hint coins or the hint system, solve it, then the story advances, town facilities develop, or a hidden puzzle is uncovered.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#22d3ee"/>
+    </marker>
+  </defs>
+  <rect width="960" height="520" rx="14" fill="#071013"/>
+  <text x="480" y="42" text-anchor="middle" fill="#e5e7eb" font-family="ui-sans-serif,system-ui,sans-serif" font-size="20" font-weight="700">How a puzzle moves the game forward</text>
+  <text x="480" y="66" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Based on the official LAYTON series site Game Overview and Steam store description (checked 2026-12-31)</text>
+
+  <rect x="40" y="110" width="170" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="125" y="140" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600" font-family="ui-sans-serif,system-ui,sans-serif">Explore Steam Bison</text>
+  <text x="125" y="160" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">streets, townspeople, Coindar</text>
+
+  <rect x="250" y="110" width="170" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="335" y="140" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600" font-family="ui-sans-serif,system-ui,sans-serif">Meet a puzzle</text>
+  <text x="335" y="160" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">story · town · hidden · daily</text>
+
+  <rect x="460" y="110" width="170" height="70" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="545" y="140" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600" font-family="ui-sans-serif,system-ui,sans-serif">Use hints if stuck</text>
+  <text x="545" y="160" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">hint button · hint coins</text>
+
+  <rect x="670" y="110" width="250" height="70" rx="10" fill="#0b2a2f" stroke="#22d3ee"/>
+  <text x="795" y="140" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600" font-family="ui-sans-serif,system-ui,sans-serif">Solve the puzzle</text>
+  <text x="795" y="160" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">the answer is the input to the game</text>
+
+  <line x1="210" y1="145" x2="248" y2="145" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="420" y1="145" x2="458" y2="145" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="630" y1="145" x2="668" y2="145" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+
+  <line x1="795" y1="180" x2="795" y2="232" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="185" y1="232" x2="795" y2="232" stroke="#22d3ee" stroke-width="2"/>
+  <line x1="185" y1="232" x2="185" y2="262" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="480" y1="232" x2="480" y2="262" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="795" y1="232" x2="795" y2="262" stroke="#22d3ee" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="264" width="290" height="100" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="185" y="296" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Story moves forward</text>
+  <text x="185" y="318" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">"Solve the puzzle, and the story</text>
+  <text x="185" y="336" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">moves forward." — official overview</text>
+
+  <rect x="340" y="264" width="290" height="100" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="485" y="296" text-anchor="middle" fill="#4ade80" font-size="14" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Town facilities develop</text>
+  <text x="485" y="318" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">"upgrade the town's facilities and</text>
+  <text x="485" y="336" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">watch the town flourish" — Steam page</text>
+
+  <rect x="640" y="264" width="290" height="100" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+  <text x="785" y="296" text-anchor="middle" fill="#a78bfa" font-size="14" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Hidden puzzle found</text>
+  <text x="785" y="318" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">Uncover hidden puzzles while</text>
+  <text x="785" y="336" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="ui-sans-serif,system-ui,sans-serif">exploring the streets</text>
+
+  <rect x="40" y="400" width="890" height="92" rx="10" fill="#0b1220" stroke="#1d3038"/>
+  <text x="60" y="428" fill="#e5e7eb" font-size="13" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Separate track: Daily Puzzles</text>
+  <text x="60" y="450" fill="#94a3b8" font-size="12" font-family="ui-sans-serif,system-ui,sans-serif">Title screen → Secret Content → load save → Daily Puzzle → Download Puzzles. A new puzzle is added daily for over a year after launch.</text>
+  <text x="60" y="470" fill="#94a3b8" font-size="12" font-family="ui-sans-serif,system-ui,sans-serif">Playable before finishing the story. Full details in the Daily Puzzles guide.</text>
+</svg>

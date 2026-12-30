@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-labelledby="t d">
+  <title id="t">Patch timeline</title>
+  <desc id="d">Timeline: Dec 7 Switch Daily Puzzle update; Dec 10 v1.0.1a Steam; Dec 17 v1.0.2 PS5/Steam; Dec 21 v1.0.2 Switch; Dec 24 PS5 capture; Dec 29-30 v1.0.3 PS5/Steam.</desc>
+  <rect width="960" height="330" rx="14" fill="#071013"/>
+  <text x="480" y="36" text-anchor="middle" fill="#e5e7eb" font-size="19" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Update timeline (JST dates, official patch notes, 2026-12-31)</text>
+  <line x1="40" y1="150" x2="920" y2="150" stroke="#22d3ee" stroke-width="3"/>
+  <g font-family="ui-sans-serif,system-ui,sans-serif">
+    <circle cx="90" cy="150" r="7" fill="#fbbf24"/>
+    <text x="90" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 7</text>
+    <text x="90" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">Switch</text>
+    <text x="90" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">Daily Puzzle</text>
+    <text x="90" y="212" text-anchor="middle" fill="#94a3b8" font-size="11">function update</text>
+
+    <circle cx="250" cy="150" r="7" fill="#22d3ee"/>
+    <text x="250" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 10</text>
+    <text x="250" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">v1.0.1a</text>
+    <text x="250" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">Steam</text>
+    <text x="250" y="212" text-anchor="middle" fill="#94a3b8" font-size="11">Daily Puzzle download</text>
+    <text x="250" y="228" text-anchor="middle" fill="#94a3b8" font-size="11">+ cross-save fix</text>
+
+    <circle cx="420" cy="150" r="7" fill="#4ade80"/>
+    <text x="420" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 17</text>
+    <text x="420" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">v1.0.2</text>
+    <text x="420" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">PS5 / Steam</text>
+    <text x="420" y="212" text-anchor="middle" fill="#94a3b8" font-size="11">Esc quit · HDR fix</text>
+    <text x="420" y="228" text-anchor="middle" fill="#94a3b8" font-size="11">Daily count fix</text>
+
+    <circle cx="560" cy="150" r="7" fill="#4ade80"/>
+    <text x="560" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 21</text>
+    <text x="560" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">v1.0.2</text>
+    <text x="560" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">Switch 2 / Switch</text>
+
+    <circle cx="700" cy="150" r="7" fill="#a78bfa"/>
+    <text x="700" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 24</text>
+    <text x="700" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">PS5 capture</text>
+    <text x="700" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">to end of Chapter 3</text>
+
+    <circle cx="860" cy="150" r="8" fill="#22d3ee"/>
+    <text x="860" y="122" text-anchor="middle" fill="#e5e7eb" font-size="12" font-weight="700">Dec 29 / 30</text>
+    <text x="860" y="180" text-anchor="middle" fill="#94a3b8" font-size="11">v1.0.3</text>
+    <text x="860" y="196" text-anchor="middle" fill="#94a3b8" font-size="11">PS5 / Steam</text>
+    <text x="860" y="212" text-anchor="middle" fill="#94a3b8" font-size="11">tutorial examples</text>
+    <text x="860" y="228" text-anchor="middle" fill="#94a3b8" font-size="11">mouse control</text>
+    <text x="860" y="244" text-anchor="middle" fill="#94a3b8" font-size="11">Switch: later date</text>
+  </g>
+  <rect x="40" y="268" width="880" height="44" rx="8" fill="#0b1220" stroke="#1d3038"/>
+  <text x="480" y="295" text-anchor="middle" fill="#64748b" font-size="12" font-family="ui-sans-serif,system-ui,sans-serif">Sources: layton.jp/jouki/patchnote/* and Steam News (steam_community_announcements) — translated from the Japanese notices</text>
+</svg>

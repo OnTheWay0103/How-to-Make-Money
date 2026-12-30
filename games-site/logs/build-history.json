@@ -2614,6 +2614,55 @@
         "P1 candidates not built (the-ritual-guide / hero-skills / unlocks-and-progression) — add before D+30 by data"
       ],
       "lessons": "slug is shortened (GrimKeep -> grimkeepwiki) vs title slug (grimkeep); built-filter still found nothing because it hadn't been built. Manual check still needed: LYSSA's slug lyssagoddessofrage did not match lyssawiki -> isBuilt now also reads site seo-config name (title based exact match) added 2026-12-29."
+    },
+    {
+      "game": "Defilade",
+      "date": "2026-12-31",
+      "genre": "modern-day real-time tactics RTS with smart AI soldiers (RBGames; Steam appid 5246700, Early Access 2026-12-15, 5,120 reviews 81% Very Positive, 163 indep / 38 guide keywords, $19.00, Windows/macOS, 13,118 current players 2026-12-31)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2026-12-31 04:00 queue #1; appid 5246700; C pool; D+15; 5,112 reviews; 163 indep / 38 guide words; P_eff 2.0 SERP / 1 probe <3; lifecycle 长期候选; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 12192,
+      "deployed": true,
+      "url": "https://defiladewiki.vercel.app",
+      "pipeline": "daily-scan 2026-12-31 04:00 queue #1 Defilade (P_eff 2.0<3) -> 8 guides 12,192 words (P0 rows covered: beginner / soldier-ai / game-modes-and-factions / trenches-buildings-cover / air-and-vehicles / patch-notes-and-roadmap / release-date-price-and-platforms-faq / multiplayer-and-coop) -> lint 0E/0W -> residue exit 0 -> seo-check local exit 0 (1 WARN canonical) -> build 21/21 -> deploy 04:48 -> seo-check --live exit 0 (0 ERROR / 11 WARN deferred) -> live 16 routes 200 h1=1 sitemap 16 loc",
+      "qa": "QA quick PASS (logs/qa-defiladewiki-quick.md): 8 guides 1,257-1,596 words (12,192 total), tables per page, sources >=2 with Official, lint 0E/0W, residue clean, seo-check --live 0 ERROR / 11 WARN deferred",
+      "ga4": "G-5G5FJBF6NM",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected, same as grimkeep)",
+        "GSC property pending (verification file deployed; create + verify, zhaoq8278@gmail.com profile 7)",
+        "public/icon.png is template icon (replace)",
+        "P1 candidates not built (troubleshooting) / P2 (mod-and-workshop, campaign-and-ai-generals) — add before D+30 by data",
+        "Name collision: Xbox Store game 'Defilade Command' is a different game; military term 'defilade' also collides — handled in FAQ"
+      ],
+      "lessons": "Defilade is an Early Access RTS launched 2026-12-15 (D+15) with very high cadence: 25 official Steam announcements in 15 days and an AI update on 2026-12-29. Keywords include military-meaning queries (defilade definition/etymology) and Star Wars/zombie mods that belong to other games — both marked not-this-game in the FAQ rather than built as pages. Developer is solo RBGames; official data is rich (appdetails, 25 Steam News posts, 3 pinned dev threads, Steam discussions, reviews)."
+    },
+    {
+      "game": "Professor Layton and the New World of Steam",
+      "date": "2026-12-31",
+      "genre": "puzzle-filled fantasy adventure (LEVEL5 Inc.; Steam appid 3384600, released 2026-12-09, 672 reviews 71% Mostly Positive, 174 indep / 19 guide keywords, $64.99, Windows; also PS5 / Switch 2 / Switch)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2026-12-31 04:00 queue #2; appid 3384600; C pool; D+21; 672 reviews; 174 indep / 19 guide words; P_eff 0 SERP / 0 probe <3; lifecycle 未定 (1 red light: no multiplayer/workshop); --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 11247,
+      "deployed": true,
+      "url": "https://professorlaytonandthenewworldofsteamwiki.vercel.app",
+      "pipeline": "daily-scan 2026-12-31 04:00 queue #2 -> 8 P0 guides (beginner / puzzle-system / daily-puzzles / minigames / characters-and-voices / platforms-price-switch-2 / updates-and-patch-notes / cross-save-and-save-data) + /faq (16) + /tier-list (priority, not power) -> lint 0E/0W -> residue exit 0 -> build 21/21 -> deploy 04:50 -> seo-check --live exit 0 (0 ERROR / 13 WARN deferred) -> live 16 routes 200 h1=1 sitemap 16 loc",
+      "qa": "QA quick PASS (logs/qa-professorlaytonandthenewworldofsteamwiki-quick.md): 8 guides 1,233-1,573 words (11,247 total), original SVG + tables per page, sources >=2 with Official, lint 0E/0W, residue clean, seo-check --live 0 ERROR / 13 WARN deferred",
+      "ga4": "G-924DTQTXPG",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected, same as grimkeep)",
+        "GSC property pending (verification file deployed; create + verify, zhaoq8278@gmail.com profile 7)",
+        "public/icon.png is template icon (replace)",
+        "Vercel auto-truncated the project's production alias to professorlaytonandthenewworldofstea.vercel.app (35 chars); added the full-name professorlaytonandthenewworldofsteamwiki.vercel.app as a project domain via API and verified 200",
+        "dashboard online registry not yet effective (dashboard needs redeploy — shared with defiladewiki)",
+        "Puzzle answers deliberately not published: LEVEL5 official guidelines prohibit posting puzzle hints/solutions (2026-12-24); puzzle-N / walkthrough keywords marked compliance-unwritable in matrix, no puzzle pages built",
+        "P1 candidates not built (release-date-price / physical-edition / preorder-bonus / demo / multiplayer / review) — add before D+30 by data",
+        "Steam reviews text / Steam Community / Reddit unreachable (DNS poison / 403) — recorded as not-retrieved in sources doc"
+      ],
+      "lessons": "This is a puzzle adventure, not a combat game: /tier-list reframed as an editorial priority order (no characters/weapons to rank), and the entire puzzle-solution keyword cluster (puzzle 4/6/7/11/17/20/26/27/28/29/38/61/78, walkthrough) cannot be written because LEVEL5's official guidelines prohibit publishing puzzle hints or solutions even for early chapters. Content therefore focuses on systems/settings/facts / official patch notes / FAQ. Vercel: project name 40 chars -> production alias truncated to 35 chars (professorlaytonandthenewworldofstea.vercel.app); manual `vercel alias set` gets SSO-protected (302 sso-api), so the full-name domain was added to the project via the Vercel API v10 /projects/:id/domains which serves 200."
     }
   ],
   "knownIssues": [

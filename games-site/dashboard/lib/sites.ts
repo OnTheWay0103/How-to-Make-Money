@@ -801,4 +801,14 @@ export const SITES: SiteConfig[] = [
     propertyId: '571951810',
     gaId: 'G-1KE20D7K5Z',
   },
+  {
+    name: 'Defilade Wiki',
+    propertyId: '572044535',
+    gaId: 'G-5G5FJBF6NM',
+  },
+  {
+    name: 'Professor Layton and the New World of Steam Wiki',
+    propertyId: '572043017',
+    gaId: 'G-924DTQTXPG',
+  },
 ];

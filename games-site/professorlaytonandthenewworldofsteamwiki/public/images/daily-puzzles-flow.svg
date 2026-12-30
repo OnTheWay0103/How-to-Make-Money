@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+  <title id="t">Daily Puzzles unlock path</title>
+  <desc id="d">Title screen to Secret Content to load save file to Daily Puzzle to Download Puzzles.</desc>
+  <rect width="960" height="300" rx="14" fill="#071013"/>
+  <text x="480" y="38" text-anchor="middle" fill="#e5e7eb" font-size="19" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">Daily Puzzles — the official path</text>
+  <g font-family="ui-sans-serif,system-ui,sans-serif">
+    <rect x="24" y="90" width="165" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="106" y="124" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">Title screen</text>
+    <text x="106" y="146" text-anchor="middle" fill="#94a3b8" font-size="11">start the game</text>
+
+    <rect x="215" y="90" width="165" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="297" y="124" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">Secret Content</text>
+    <text x="297" y="146" text-anchor="middle" fill="#94a3b8" font-size="11">menu on title screen</text>
+
+    <rect x="406" y="90" width="165" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="488" y="124" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">Load save file</text>
+    <text x="488" y="146" text-anchor="middle" fill="#94a3b8" font-size="11">required to enter</text>
+
+    <rect x="597" y="90" width="165" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="679" y="124" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">Daily Puzzle</text>
+    <text x="679" y="146" text-anchor="middle" fill="#94a3b8" font-size="11">in Secret Content</text>
+
+    <rect x="788" y="90" width="150" height="86" rx="10" fill="#0b2a2f" stroke="#22d3ee"/>
+    <text x="863" y="124" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600">Download</text>
+    <text x="863" y="146" text-anchor="middle" fill="#94a3b8" font-size="11">Puzzles (online)</text>
+
+    <g stroke="#22d3ee" stroke-width="2" fill="none">
+      <line x1="189" y1="133" x2="213" y2="133"/><polygon points="213,129 221,133 213,137" fill="#22d3ee"/>
+      <line x1="380" y1="133" x2="404" y2="133"/><polygon points="404,129 412,133 404,137" fill="#22d3ee"/>
+      <line x1="571" y1="133" x2="595" y2="133"/><polygon points="595,129 603,133 595,137" fill="#22d3ee"/>
+      <line x1="762" y1="133" x2="786" y2="133"/><polygon points="786,129 794,133 786,137" fill="#22d3ee"/>
+    </g>
+  </g>
+  <rect x="24" y="210" width="914" height="66" rx="10" fill="#0b1220" stroke="#1d3038"/>
+  <g font-family="ui-sans-serif,system-ui,sans-serif" fill="#94a3b8" font-size="12">
+    <text x="42" y="236">Available before finishing the story · No paid subscription required · Missed days can be downloaded later</text>
+    <text x="42" y="258">Switch 2 / Switch: link a Nintendo Account to download · Daily Puzzle is outside the allowed posting range</text>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="t d">
+  <title id="t">Steam Bison cast map</title>
+  <desc id="d">Character roles from the official character section: Layton and Luke at the centre, the Allinston twins, Eggmuffin, Sir Steeps, King Gunman Joe, Falcon and the fortune teller.</desc>
+  <rect width="960" height="500" rx="14" fill="#071013"/>
+  <text x="480" y="38" text-anchor="middle" fill="#e5e7eb" font-size="20" font-weight="700" font-family="ui-sans-serif,system-ui,sans-serif">The cast of Steam Bison (official roles, 2026-12-31)</text>
+
+  <g font-family="ui-sans-serif,system-ui,sans-serif">
+    <rect x="360" y="200" width="240" height="90" rx="12" fill="#0b2a2f" stroke="#22d3ee" stroke-width="2"/>
+    <text x="480" y="232" text-anchor="middle" fill="#e5e7eb" font-size="16" font-weight="700">Professor Layton</text>
+    <text x="480" y="252" text-anchor="middle" fill="#94a3b8" font-size="11">Gressenheller professor, archaeologist</text>
+    <text x="480" y="270" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 大泉 洋 (Yo Oizumi)</text>
+
+    <rect x="360" y="310" width="240" height="80" rx="12" fill="#0b2a2f" stroke="#22d3ee"/>
+    <text x="480" y="340" text-anchor="middle" fill="#e5e7eb" font-size="16" font-weight="700">Luke</text>
+    <text x="480" y="358" text-anchor="middle" fill="#94a3b8" font-size="11">"Detective Luke" — lives in America</text>
+    <text x="480" y="375" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 今田 美桜 (Mio Imada)</text>
+
+    <rect x="30" y="60" width="250" height="96" rx="10" fill="#0e1b20" stroke="#fbbf24"/>
+    <text x="155" y="86" text-anchor="middle" fill="#fbbf24" font-size="14" font-weight="700">Elida &amp; Ellie</text>
+    <text x="155" y="104" text-anchor="middle" fill="#94a3b8" font-size="11">Twin daughters of the Allinston family</text>
+    <text x="155" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">Elida: inventor · Ellie: actress</text>
+    <text x="155" y="140" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 吉岡 里帆 (Riho Yoshioka)</text>
+
+    <rect x="30" y="180" width="250" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="155" y="206" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">Eggmuffin</text>
+    <text x="155" y="224" text-anchor="middle" fill="#94a3b8" font-size="11">The town's foremost inventor</text>
+    <text x="155" y="244" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 高杉 真宙 (Mahiro Takasugi)</text>
+
+    <rect x="30" y="290" width="250" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="155" y="316" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">Sir Steeps</text>
+    <text x="155" y="334" text-anchor="middle" fill="#94a3b8" font-size="11">Wealthiest man; council chairman (mayor)</text>
+    <text x="155" y="354" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 小手 伸也 (Shin'ya Kotega)</text>
+
+    <rect x="30" y="400" width="250" height="80" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="155" y="426" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">King Gunman Joe</text>
+    <text x="155" y="444" text-anchor="middle" fill="#94a3b8" font-size="11">Sheriff; rides a steam bike</text>
+    <text x="155" y="462" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 山寺 宏一 (Koichi Yamadera)</text>
+
+    <rect x="680" y="60" width="250" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="805" y="86" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">Falcon</text>
+    <text x="805" y="104" text-anchor="middle" fill="#94a3b8" font-size="11">Eagle; collects treasure</text>
+    <text x="805" y="124" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 大塚 明夫 (Akio Otsuka)</text>
+
+    <rect x="680" y="170" width="250" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="805" y="196" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">Fortune teller</text>
+    <text x="805" y="214" text-anchor="middle" fill="#94a3b8" font-size="11">Runs the fortune-telling house</text>
+    <text x="805" y="234" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 佐藤ミケーラ倭子</text>
+
+    <rect x="680" y="280" width="250" height="86" rx="10" fill="#0e1b20" stroke="#1d3038"/>
+    <text x="805" y="306" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="700">Sunday</text>
+    <text x="805" y="324" text-anchor="middle" fill="#94a3b8" font-size="11">Character announced at the</text>
+    <text x="805" y="340" text-anchor="middle" fill="#94a3b8" font-size="11">completion event — [Unconfirmed] role</text>
+    <text x="805" y="358" text-anchor="middle" fill="#22d3ee" font-size="11">CV: 吉岡 茉祐 (Mayu Yoshioka)</text>
+
+    <rect x="680" y="390" width="250" height="90" rx="10" fill="#0b1220" stroke="#1d3038"/>
+    <text x="805" y="416" text-anchor="middle" fill="#e5e7eb" font-size="13" font-weight="700">Theme song: "The New World"</text>
+    <text x="805" y="436" text-anchor="middle" fill="#94a3b8" font-size="11">Music: Joe Hisaishi · Lyrics/vocals: Lilas</text>
+    <text x="805" y="456" text-anchor="middle" fill="#64748b" font-size="11">English voice cast: not published [Unconfirmed]</text>
+  </g>
+</svg>
