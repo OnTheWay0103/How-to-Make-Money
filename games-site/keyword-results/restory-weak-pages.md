@@ -9,17 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/walkthrough-guide | 2905 | 95 | 3.27% | 7.1 | 1.15% | 2.85 | restory or re-story | — |
-| /guides/game-length-guide | 2353 | 17 | 0.72% | 6.3 | 1.15% | 0.63 | restory how long to beat | — |
-| /guides/repair-process-guide | 1797 | 41 | 2.28% | 7.2 | 1.15% | 1.99 | restory soldering iron | — |
-| /guides/characters-guide | 796 | 29 | 3.64% | 7.7 | 1.15% | 3.18 | restory characters | — |
-| /guides/cleaning-guide | 667 | 3 | 0.45% | 8.2 | 1.15% | 0.39 | restory how to clean | 改 title/description |
-| / | 370 | 1 | 0.27% | 13.4 | 0.42% | 0.64 | restory wiki | — |
-| /guides/license-guide | 255 | 4 | 1.57% | 7.5 | 1.15% | 1.37 | how to unlock license | — |
-| /tier-list | 237 | 1 | 0.42% | 14.6 | 0.42% | 1.00 | restory best upgrades | — |
-| /guides/achievement-guide | 234 | 4 | 1.71% | 13.5 | 0.42% | 4.05 | restory chill electronics repairs 成就 | — |
-| /faq | 231 | 1 | 0.43% | 9.3 | 1.15% | 0.38 | restory time limit | 改 title/description |
-| /guides/save-file-backup-guide | 120 | 0 | 0.00% | 7.7 | 1.15% | 0.00 | — | 改 title/description |
-| /guides/device-database | 115 | 1 | 0.87% | 11.9 | 0.42% | 2.06 | autorolla | — |
-| /guides/faq-content | 110 | 0 | 0.00% | 17.1 | 0.42% | 0.00 | — | 改 title/description |
+| /guides/walkthrough-guide | 3029 | 101 | 3.33% | 7.0 | 1.29% | 2.59 | restory or re-story | — |
+| /guides/game-length-guide | 2482 | 16 | 0.64% | 6.3 | 1.29% | 0.50 | restory how long to beat | — |
+| /guides/repair-process-guide | 1861 | 41 | 2.20% | 7.2 | 1.29% | 1.71 | restory soldering iron | — |
+| /guides/characters-guide | 843 | 32 | 3.80% | 7.7 | 1.29% | 2.95 | restory characters | — |
+| /guides/cleaning-guide | 699 | 5 | 0.72% | 8.1 | 1.29% | 0.56 | restory how to clean | — |
+| / | 373 | 1 | 0.27% | 13.3 | 0.85% | 0.32 | restory wiki | 改 title/description |
+| /guides/license-guide | 269 | 5 | 1.86% | 7.3 | 1.29% | 1.44 | how to unlock license | — |
+| /tier-list | 265 | 3 | 1.13% | 13.7 | 0.85% | 1.34 | restory best upgrades | — |
+| /guides/achievement-guide | 250 | 3 | 1.20% | 13.2 | 0.85% | 1.42 | restory chill electronics repairs 成就 | — |
+| /faq | 234 | 1 | 0.43% | 9.3 | 1.29% | 0.33 | restory time limit | 改 title/description |
+| /guides/save-file-backup-guide | 121 | 0 | 0.00% | 7.8 | 1.29% | 0.00 | — | 改 title/description |
+| /guides/device-database | 118 | 1 | 0.85% | 11.8 | 0.85% | 1.00 | autorolla | — |
+| /guides/faq-content | 115 | 0 | 0.00% | 16.7 | 0.85% | 0.00 | — | 改 title/description |
 

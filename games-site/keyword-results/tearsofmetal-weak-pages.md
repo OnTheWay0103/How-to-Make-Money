@@ -9,16 +9,15 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/character-unlock-guide | 1096 | 22 | 2.01% | 9.3 | 2.15% | 0.93 | tears of metal how to unlock characters | — |
-| /guides/best-builds | 1071 | 23 | 2.15% | 9.5 | 2.15% | 1.00 | tears of metal best build | — |
-| /guides/brienne-build-guide | 694 | 21 | 3.03% | 6.1 | 2.15% | 1.41 | tears of metal brienne build | — |
-| /guides/heroes-tier-list | 458 | 27 | 5.90% | 11.5 | 1.22% | 4.82 | tears of metal tier list | — |
-| /guides/ruadh-build-guide | 457 | 15 | 3.28% | 6.8 | 2.15% | 1.53 | tears of metal ruadh build | — |
-| /guides/boss-guide | 441 | 4 | 0.91% | 7.9 | 2.15% | 0.42 | tears of metal bosses | 改 title/description |
-| /guides/beginner-guide | 398 | 2 | 0.50% | 16.6 | 1.22% | 0.41 | tears of metal wiki | 改 title/description |
-| /tier-list | 327 | 4 | 1.22% | 13.3 | 1.22% | 1.00 | tears of metal wiki | — |
-| /guides/equipment-guide | 272 | 14 | 5.15% | 9.7 | 2.15% | 2.40 | tears of metal wiki | — |
-| /guides/multiplayer-connection-fix-guide | 254 | 5 | 1.97% | 6.8 | 2.15% | 0.92 | tears of metal crossplay | — |
-| /guides/village-upgrade-guide | 246 | 4 | 1.63% | 8.6 | 2.15% | 0.76 | tears of metal wiki | — |
-| /guides/save-system-guide | 168 | 4 | 2.38% | 7.1 | 2.15% | 1.11 | tears of metal roadmap | — |
+| /guides/character-unlock-guide | 1106 | 21 | 1.90% | 9.3 | 2.12% | 0.89 | tears of metal how to unlock characters | — |
+| /guides/best-builds | 1092 | 24 | 2.20% | 9.4 | 2.12% | 1.03 | tears of metal best build | — |
+| /guides/brienne-build-guide | 723 | 22 | 3.04% | 5.9 | 2.12% | 1.43 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 456 | 16 | 3.51% | 6.7 | 2.12% | 1.65 | tears of metal ruadh build | — |
+| /guides/heroes-tier-list | 450 | 27 | 6.00% | 11.1 | 1.28% | 4.68 | tears of metal tier list | — |
+| /guides/boss-guide | 447 | 4 | 0.89% | 7.8 | 2.12% | 0.42 | tears of metal bosses | 改 title/description |
+| /guides/beginner-guide | 395 | 2 | 0.51% | 16.6 | 1.28% | 0.39 | tears of metal wiki | 改 title/description |
+| /tier-list | 312 | 4 | 1.28% | 13.6 | 1.28% | 1.00 | tears of metal wiki | — |
+| /guides/village-upgrade-guide | 248 | 4 | 1.61% | 8.6 | 2.12% | 0.76 | tears of metal wiki | — |
+| /guides/multiplayer-connection-fix-guide | 244 | 5 | 2.05% | 6.8 | 2.12% | 0.97 | tears of metal crossplay | — |
+| /guides/save-system-guide | 167 | 5 | 2.99% | 7.2 | 2.12% | 1.41 | how to save metal | — |
 

@@ -20,6 +20,6 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| restory game characters | 13 | 8.6 | achievement-guide |
+| restory game characters | 14 | 8.6 | achievement-guide |
 | restory what happens if you stay open past midnight | 11 | 7.5 | game-length-guide |
 
