@@ -1,9 +1,9 @@
 ---
-title: "Is CPM 2 on PS5? Platforms, Release Date & Crossplay FAQ"
-description: "Is CPM 2 on PS5 or Xbox? No console listing exists yet. Also answered: release date, free-to-play price, PC and mobile platforms, crossplay and cross-save."
+title: "Is CPM 2 on PS5, Xbox or Switch? Console Status & FAQ"
+description: "Is CPM 2 on PS5, Xbox or Switch? No console listing yet. Also answered: release date, free-to-play price, PC and mobile platforms, crossplay and cross-save."
 category: "FAQ"
 version: "Early Access (November 2026 build)"
-updated: "2026-12-29"
+updated: "2026-12-31"
 date: "2026-11-16"
 keywords:
   - "cpm 2 release date"

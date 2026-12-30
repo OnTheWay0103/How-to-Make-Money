@@ -1,9 +1,9 @@
 ---
-title: 'Go-Go Town! FAQ — Common Questions, Answered'
-description: 'Go-Go Town FAQ: saving, workers not working, co-op player limits, crossplay, couch co-op, demo, Early Access saves, EGO and vending machines.'
+title: 'Go-Go Town Crossplay and FAQ: Platforms, Co-op & Saves'
+description: 'Go-Go Town crossplay FAQ: PC-to-console co-op is not supported. Also answered: saving, workers not working, co-op player limits, couch co-op, demo, Early Access saves and EGO.'
 category: 'FAQ'
 version: '1.0'
-updated: '2026-11-26'
+updated: '2026-12-31'
 keywords:
   - Go-Go Town FAQ
   - Go-Go Town crossplay

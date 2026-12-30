@@ -1,9 +1,9 @@
 ---
-title: "SpiritVale Dark Fortress Guide — Level 150 Endgame Map, Echo Bosses & Dusk Gear Drops"
-description: "Dark Fortress is the level 150 map SpiritVale added in the 0.31.0 update. The eight Echo monsters and their elements, the seven level 155 Echo Master bosses, the full Dusk gear and crystal drop tables, and how to farm it without wasting runs."
+title: "SpiritVale Bosses Guide: Dark Fortress Echo Bosses & Drops"
+description: "A SpiritVale bosses guide to Dark Fortress, the level 150 endgame map from the 0.31.0 update: eight Echo monsters, seven level 155 Echo Master bosses and Dusk gear drops."
 category: "Guides"
 version: "EA"
-updated: "2026-09-17"
+updated: "2026-12-31"
 keywords: ["spiritvale dark fortress", "spiritvale level 150 map", "spiritvale echo boss", "spiritvale duskbreaker", "spiritvale dusk gear", "spiritvale gravion crystal", "spiritvale endgame farming"]
 related:
   - echoing-spire-endgame-guide
