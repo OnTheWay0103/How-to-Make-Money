@@ -1,0 +1,226 @@
+{
+  "slug": "carpetdaddy",
+  "game": "Carpet Daddy",
+  "runs": [
+    {
+      "at": "2026-12-29T20:20:39.656Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 108,
+      "dedup": 60,
+      "valid": 17,
+      "independent": 17,
+      "variants": 0,
+      "noise": 43,
+      "noiseRate": 0.7167,
+      "anchorRate": 0.2833,
+      "newKeywords": 17
+    }
+  ],
+  "keywords": {
+    "carpet daddy": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:trailer",
+        "google_suggest:二阶:trainer",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:unlock",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy collectables": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy game how to dry carpet": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy game xbox": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy levels": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy reviews": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:achievements",
+        "google_suggest:二阶:carpet",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:collectables",
+        "google_suggest:二阶:key",
+        "google_suggest:二阶:levels",
+        "google_suggest:二阶:sacramento",
+        "google_suggest:二阶:trailer",
+        "google_suggest:二阶:trainer",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:tips",
+        "google_suggest:后缀:unlock",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy sacramento": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy trailer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy trainer": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "carpet daddy's": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:carpet",
+        "google_suggest:二阶:cheats",
+        "google_suggest:二阶:levels",
+        "google_suggest:二阶:reviews",
+        "google_suggest:二阶:sacramento",
+        "google_suggest:二阶:steamdb",
+        "google_suggest:后缀:beginner guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-29T20:20:39.656Z"
+}

@@ -16,6 +16,21 @@
       "noiseRate": 0.6863,
       "anchorRate": 0.3137,
       "newKeywords": 32
+    },
+    {
+      "at": "2026-12-29T20:21:47.110Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 267,
+      "dedup": 162,
+      "valid": 97,
+      "independent": 97,
+      "variants": 0,
+      "noise": 65,
+      "noiseRate": 0.4012,
+      "anchorRate": 0.5988,
+      "newKeywords": 74
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary awareness": {
@@ -36,7 +51,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary corrupted ore": {
@@ -54,11 +69,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:corrupted",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary crusher": {
@@ -68,7 +82,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary demo length": {
@@ -88,7 +102,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary domefall metal": {
@@ -108,7 +122,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game console": {
@@ -118,37 +132,40 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:guide",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:后缀:price",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game release": {
@@ -158,7 +175,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game release date": {
@@ -168,7 +185,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game switch": {
@@ -178,7 +195,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary game xbox": {
@@ -188,7 +205,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary gameplay": {
@@ -198,7 +215,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary guide": {
@@ -208,17 +225,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary hush stone": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:hushstone"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary hushstone": {
@@ -261,18 +278,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary release date reddit": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
+        "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary release date xbox": {
@@ -283,17 +302,18 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary steam deck": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:deck",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary steam price": {
@@ -303,7 +323,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "abyssal lapidary stele": {
@@ -343,11 +363,778 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary abilities": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary anachronism": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary anachronistic ore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:anachronism"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary anachronite": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:anachronism"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary auction guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary beginner guide": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary beginner tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best abilities": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:abilities",
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best allure": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best cut": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best early tools": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best gem effects": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best gems": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best jewelry": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best jewelry effects": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best merchants": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best shop allure": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best skill tree": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best skills": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best tools": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary best way to make money": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:best"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary blind mans candle": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:blind",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary color guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary date de sortie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:date"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary demo playtime": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary endings guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary full awareness": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:awareness"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary game malachite": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary game mobile": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary gamepass": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary gem effects": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary gem guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary guide reddit": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary high awareness": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:awareness"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary how to access skill tree": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary jewelry guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary lower awareness": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:awareness"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary max awareness": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:awareness"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary ore guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary overall sale price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary pc steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary price history": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary price on steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary pyramid rock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary skill points": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:abilities",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary skill tree": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:abilities",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary skill tree guide": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:abilities",
+        "google_suggest:二阶:guide",
+        "google_suggest:二阶:skill",
+        "google_suggest:探针:skills"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary skills": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:abilities",
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary starter guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:beginner",
+        "google_suggest:二阶:guide",
+        "google_suggest:后缀:beginner guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary starting guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam deck compatibility": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam deck controls": {
+      "category": "Settings/Controls",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam deck reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:deck",
+        "google_suggest:后缀:reddit",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam deck review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steam workshop": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary steles": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary talents": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:abilities"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary tool guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary upgrade license": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:guide"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary what does awareness do": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:awareness"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "abyssal lapidary wiki guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "how to use skill points in abyssal lapidary": {
+      "category": "Build/Class",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:skill"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "when does abyssal lapidary release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:37:54.676Z"
+  "updatedAt": "2026-12-29T20:21:47.110Z"
 }

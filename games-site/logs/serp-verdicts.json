@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-29T13:50:07.979Z",
+  "updatedAt": "2026-12-29T20:34:03.313Z",
   "verdicts": {
     "tyr": {
       "name": "Tyr",
@@ -525,6 +525,48 @@
       "note": "2026-12-29 21:00 WebSearch 'Check Please! game wiki': 结果全是 Papers Please（请出示证件）中译、无本作专属 hub；域名探测 geareo 类站无 → P=0。但闸门3 不通过：173 独立词几乎全属同名异指——OMG Check Please! 网络漫画 (ngozi ukazu/book/webcomic/comic characters)、Cardi B 歌曲 'Check Please' (lyrics/cardi b)、KQED 'Check, Please! Bay Area' 美食节目 (restaurant map/episodes/host)、Check Please Cafe Grafton OH、Check Please Mind Games 等，仅 check please steam/steamdb/game download/cafe game 等个位数指向本作 → 不建",
       "checkedAt": "2026-12-29T13:50:07.978Z",
       "p": 0
+    },
+    "swordmasterstory": {
+      "name": "swordmasterstory",
+      "note": "2026-12-30 04:00 WebSearch 'Sword Master Story wiki': SWORDMASTER-STORY-UNOFFICIAL.FANDOM.COM = dedicated hub (55 characters, skill pages) THICK + namu.wiki (en) character page + PocketGamer tier list; mobile gacha game (SuperPlanet, appid 4239590) with 194/194 guide-type words = collision with mobile gacha content (many 'codes'/'tier list' queries). P=max(probe 0, SERP 3)=3 >= 3 -> skip",
+      "checkedAt": "2026-12-29T20:33:56.192Z",
+      "p": 3
+    },
+    "haymaker": {
+      "name": "haymaker",
+      "note": "2026-12-30 04:00 WebSearch 'Haymaker game wiki': GIANTBOMB.COM/wiki Haymaker (Games/Haymaker page) + ModDB/IndieDB hubs (appid 2855020 'Haymaker - An 80s Boxing Adventure' boxing adventure; also a VR brawler and browser boxing game named Haymaker). Name collision: App 2855020 is 80s boxing adventure, not a physics VR brawler per Steam; multiple unrelated Haymakers (Giant Bomb wiki, GamePix browser game, LoL Sett ability) -> gate3 collision risk high; P=max(probe 1, SERP 3)=3 -> skip",
+      "checkedAt": "2026-12-29T20:33:56.823Z",
+      "p": 3
+    },
+    "minato": {
+      "name": "minato",
+      "note": "2026-12-30 04:00 WebSearch 'Minato game wiki': ALL results are Naruto character (Minato Namikaze) fandom pages / narutoblazingrevival.wiki / narutomobile.wiki / Dead or Alive 6 Minato / P3 Minato -> name collision: 'Minato' is dominantly a Naruto character, zero dedicated wiki for appid 3165740 (roguelite) found -> gate3 collision fails (350 words likely largely anime character queries). P=SERP 3 -> skip",
+      "checkedAt": "2026-12-29T20:33:57.334Z",
+      "p": 3
+    },
+    "drunkengoddessreflux": {
+      "name": "drunkengoddessreflux",
+      "note": "2026-12-30 04:00 WebSearch 'Drunken Goddess Reflux wiki': no dedicated community wiki hub (no Fextralife/Game8/Fandom); guide coverage = single articles on GameRant (cards, endings, keys), Destructoid (cards), HardcoreGamer (combos), VGTimes (endings), CriticalHits (pt-br) — single-article sites not counted as hubs; Wikipedia article exists (not a guide hub). probe P=1 -> P_eff=max(1,2)=2<3 gate2 passes; gate3: 'Drunken Goddess Reflux' is specific (no generic collision) -> buildable",
+      "checkedAt": "2026-12-29T20:33:57.952Z",
+      "p": 2
+    },
+    "abyssallapidary": {
+      "name": "abyssallapidary",
+      "note": "2026-12-30 04:00 WebSearch 'Abyssal Lapidary wiki': THIN/scattered official-ish sites: abyssallapidary.wiki (ore list, in probe 88 urls), abyssallapidary.com (multi-lang Stele guides), whisperofthehouse.com (merchants), outputlag.com (3 guides), Destructoid single gem list -> probe already P=1; these guide fragments do not form a thick dedicated hub -> P_SERP=1, P_eff=max(1,1)=1<3 gate2 passes; gate3: specific title, no generic collision -> buildable",
+      "checkedAt": "2026-12-29T20:33:58.478Z",
+      "p": 2
+    },
+    "stormforge": {
+      "name": "stormforge",
+      "note": "2026-12-30 04:00 差一点顺延 WebSearch 'Stormforge game wiki': 4 dedicated fan wikis: stormforge.run/wiki (classes/storms/bosses/creatures/items), stormforgegame.wiki (classes/crests), stormforgeguides.wiki (beginner guides, ~11 wiki entries), stormforgeguide.wiki/database/materials; official wiki.playstormforge.com empty; probe P=1 -> P_eff=max(1,3)=3 >= 3 -> skip",
+      "checkedAt": "2026-12-29T20:34:03.280Z",
+      "p": 3
+    },
+    "10millionpixels": {
+      "name": "10millionpixels",
+      "note": "2026-12-30 04:00 差一点顺延 WebSearch '10 Million Pixels game wiki': 2 dedicated fan wikis: 10millionpixel.wiki (guides hub + balls tier list + upgrades) + 10millionpixels.wiki (balls & abilities, achievements, pt-BR); PCGamingWiki tech page; probe P=1 -> P_eff=max(1,3)=3 >= 3 -> skip",
+      "checkedAt": "2026-12-29T20:34:03.313Z",
+      "p": 3
     }
   }
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.8188,
       "anchorRate": 0.1812,
       "newKeywords": 27
+    },
+    {
+      "at": "2026-12-29T20:22:55.545Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 216,
+      "dedup": 154,
+      "valid": 49,
+      "independent": 49,
+      "variants": 0,
+      "noise": 105,
+      "noiseRate": 0.6818,
+      "anchorRate": 0.3182,
+      "newKeywords": 26
     }
   ],
   "keywords": {
@@ -23,11 +38,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cards",
-        "google_suggest:二阶:value"
+        "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 pro set world league football": {
@@ -37,7 +51,7 @@
         "google_suggest:二阶:1991"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 pro set world league football cards": {
@@ -48,7 +62,7 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 pro set world league football cards most valuable": {
@@ -59,7 +73,7 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 pro set world league football cards value": {
@@ -67,11 +81,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:1991",
-        "google_suggest:二阶:cards",
-        "google_suggest:二阶:value"
+        "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 pro set world league football checklist": {
@@ -81,7 +94,7 @@
         "google_suggest:二阶:1991"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1991 world league football cards": {
@@ -92,30 +105,27 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1992 ultimate world league football cards": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:1992",
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "1992 world league football cards value": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:1992",
-        "google_suggest:二阶:cards",
-        "google_suggest:二阶:value"
+        "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "are world league football cards worth anything": {
@@ -125,7 +135,7 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "original world league football teams": {
@@ -135,7 +145,7 @@
         "google_suggest:二阶:teams"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "premier edition world league football cards": {
@@ -145,7 +155,7 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "pro set world league football cards": {
@@ -155,32 +165,31 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "pro set world league football cards value": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:cards",
-        "google_suggest:二阶:value"
+        "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:manager",
+        "google_suggest:二阶:atölye",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football 1991": {
@@ -190,7 +199,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football 2025": {
@@ -217,24 +226,24 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:value",
+        "google_suggest:二阶:cheat",
         "google_suggest:后缀:guide",
+        "google_suggest:后缀:price",
+        "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football cards 1992": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:1992",
-        "google_suggest:二阶:cards",
-        "google_suggest:裸词"
+        "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football cards value": {
@@ -242,11 +251,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cards",
-        "google_suggest:二阶:value",
+        "google_suggest:二阶:cheat",
+        "google_suggest:后缀:price",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football game": {
@@ -256,17 +266,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football helmets": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:二阶:atölye",
+        "google_suggest:二阶:cheat"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football manager": {
@@ -286,7 +297,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "world league football schedule": {
@@ -304,23 +315,292 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:1991",
-        "google_suggest:二阶:1992",
-        "google_suggest:二阶:manager",
-        "google_suggest:二阶:schedule",
+        "google_suggest:二阶:atölye",
+        "google_suggest:二阶:gameplay",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:stream",
+        "google_suggest:二阶:tactics",
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
-        "google_suggest:后缀:tier list",
+        "google_suggest:后缀:price",
         "google_suggest:后缀:update",
         "google_suggest:后缀:wiki",
         "google_suggest:探针:characters",
+        "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football best tactics": {
+      "category": "Best/Ranking",
+      "pageType": "3 Tier List",
+      "sources": [
+        "google_suggest:二阶:tactics"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football cheat engine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football cheat table": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cheat"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football full download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit",
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football game tactics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football mods download": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football pc download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football pc game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steam atölye": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:atölye",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steam workshop": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football stream": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football tactics": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "world league football vs football manager": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T13:40:56.833Z"
+  "updatedAt": "2026-12-29T20:22:55.545Z"
 }

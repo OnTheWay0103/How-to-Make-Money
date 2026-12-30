@@ -1,8 +1,8 @@
 # The Lantern of the Laughless Saint — Google Suggest 关键词
 
-> 采集日期: 2026-12-24 | 原始建议: 252 | 去重: 156 | 有效词条数: 31 | 独立词数: 31（近重复变体 0） | 噪声率: 80.1% | 品牌锚定率: 19.9%
+> 采集日期: 2026-12-30 | 原始建议: 241 | 去重: 149 | 有效词条数: 28 | 独立词数: 28（近重复变体 0） | 噪声率: 81.2% | 品牌锚定率: 18.8%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `The Lantern of the Laughless Saint`，--resolve suggestqueries.google.com:443:172.253.118.138）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `The Lantern of the Laughless Saint`，--resolve suggestqueries.google.com:443:74.125.200.113）
 > 别名: — | 品类: rpg
 
 ## 采集覆盖（证据链）
@@ -32,18 +32,18 @@
 | 探针:skills | `The Lantern of the Laughless Saint skills` | 200 | 8 |
 | 二阶:xbox | `The Lantern of the Laughless Saint xbox` | 200 | 6 |
 | 二阶:best | `The Lantern of the Laughless Saint best` | 200 | 11 |
+| 二阶:builds | `The Lantern of the Laughless Saint builds` | 200 | 6 |
 | 二阶:character | `The Lantern of the Laughless Saint character` | 200 | 10 |
 | 二阶:console | `The Lantern of the Laughless Saint console` | 200 | 5 |
 | 二阶:cost | `The Lantern of the Laughless Saint cost` | 200 | 8 |
 | 二阶:dark | `The Lantern of the Laughless Saint dark` | 200 | 12 |
 | 二阶:date | `The Lantern of the Laughless Saint date` | 200 | 11 |
+| 二阶:fishing | `The Lantern of the Laughless Saint fishing` | 200 | 6 |
 | 二阶:gameplay | `The Lantern of the Laughless Saint gameplay` | 200 | 5 |
 | 二阶:instant | `The Lantern of the Laughless Saint instant` | 200 | 5 |
-| 二阶:interactive | `The Lantern of the Laughless Saint interactive` | 200 | 6 |
-| 二阶:length | `The Lantern of the Laughless Saint length` | 200 | 10 |
-| 二阶:magic | `The Lantern of the Laughless Saint magic` | 200 | 12 |
+| 二阶:interactive | `The Lantern of the Laughless Saint interactive` | 200 | 5 |
 
-## 有效关键词（31 条，其中近重复变体 0 条）
+## 有效关键词（28 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -51,7 +51,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| the lantern of the laughless saint best build | google_suggest:二阶:best | 3 Tier List |  |
+| the lantern of the laughless saint best build | google_suggest:二阶:best<br>google_suggest:二阶:builds | 3 Tier List |  |
 | the lantern of the laughless saint best class | google_suggest:二阶:best<br>google_suggest:后缀:classes | 3 Tier List |  |
 
 ### Boss/Characters（2）
@@ -65,7 +65,7 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| the lantern of the laughless saint classes | google_suggest:裸词 | 待定 |  |
+| the lantern of the laughless saint builds | google_suggest:裸词 | 4 核心机制/Boss |  |
 
 ### Mods（1）
 
@@ -73,22 +73,21 @@
 |---|---|---|---|
 | the lantern of the laughless saint mods | google_suggest:裸词 | 4 核心机制/Boss |  |
 
-### Maps（4）
+### Maps（5）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | the lantern of the laughless saint interactive map | google_suggest:二阶:interactive<br>google_suggest:后缀:map | 4 核心机制/Boss |  |
-| the lantern of the laughless saint map size | google_suggest:二阶:length<br>google_suggest:后缀:map | 5 FAQ |  |
+| the lantern of the laughless saint map | google_suggest:裸词 | 4 核心机制/Boss |  |
+| the lantern of the laughless saint map size | google_suggest:后缀:map | 5 FAQ |  |
 | the lantern of the laughless saint road map | google_suggest:后缀:map | 4 核心机制/Boss |  |
 | the lantern of the laughless saint world map | google_suggest:后缀:map | 4 核心机制/Boss |  |
 
-### How-to（3）
+### How-to（1）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | the lantern of the laughless saint how many players | google_suggest:裸词 | 待定 |  |
-| the lantern of the laughless saint how to cast magic | google_suggest:二阶:magic | 4 核心机制/Boss |  |
-| the lantern of the laughless saint how to use magic | google_suggest:二阶:magic | 4 核心机制/Boss |  |
 
 ### Info/发售平台（7）
 
@@ -102,21 +101,19 @@
 | the lantern of the laughless saint xbox | google_suggest:裸词 | 5 FAQ |  |
 | the lantern of the laughless saint xbox release date | google_suggest:二阶:date<br>google_suggest:二阶:xbox<br>google_suggest:后缀:release date | 5 FAQ |  |
 
-### Other（11）
+### Other（9）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | games like the lantern of the laughless saint | google_suggest:品牌+game | 待定 |  |
-| the lantern of the laughless saint ai | google_suggest:裸词 | 待定 |  |
 | the lantern of the laughless saint console | google_suggest:裸词 | 待定 |  |
 | the lantern of the laughless saint dark water | google_suggest:二阶:dark<br>google_suggest:裸词 | 待定 |  |
+| the lantern of the laughless saint fishing | google_suggest:裸词 | 待定 |  |
 | the lantern of the laughless saint gameplay | google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
-| the lantern of the laughless saint how long to beat | google_suggest:裸词 | 待定 |  |
 | the lantern of the laughless saint instant gaming | google_suggest:二阶:gameplay<br>google_suggest:二阶:instant<br>google_suggest:品牌+game | 待定 |  |
-| the lantern of the laughless saint length | google_suggest:裸词 | 待定 |  |
 | the lantern of the laughless saint magic | google_suggest:裸词 | 待定 |  |
-| the lantern of the laughless saint online | google_suggest:二阶:interactive | 待定 |  |
 | the lantern of the laughless saint right where i found it | google_suggest:裸词 | 待定 |  |
+| the lantern of the laughless saint spells | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -124,31 +121,26 @@
 |---|---|
 | all lantern corps symbols | 同名/系列混淆 |
 | description of lantern | 同名/系列混淆 |
-| how many lantern are there | 同名/系列混淆 |
+| how many lantern fish are there | 同名/系列混淆 |
 | how many lanterns are there dc | 近音回退/无关 |
 | how much is lantern | 同名/系列混淆 |
 | how to play lantern of the laughless saint multiplayer | 同名/系列混淆 |
-| how to use magic lantern | 同名/系列混淆 |
 | lantern code | 同名/系列混淆 |
-| lantern dimensions | 同名/系列混淆 |
 | lantern of the laughless saint best armor | 同名/系列混淆 |
 | lantern of the laughless saint best perks | 同名/系列混淆 |
 | lantern of the laughless saint best spells | 同名/系列混淆 |
 | lantern of the laughless saint best weapons | 同名/系列混淆 |
 | lantern of the laughless saint black screen | 同名/系列混淆 |
-| lantern of the laughless saint blood magic | 同名/系列混淆 |
 | lantern of the laughless saint character customization | 同名/系列混淆 |
 | lantern of the laughless saint console release date | 同名/系列混淆 |
 | lantern of the laughless saint dark well | 同名/系列混淆 |
 | lantern of the laughless saint final boss | 同名/系列混淆 |
+| lantern of the laughless saint fishing guide | 同名/系列混淆 |
 | lantern of the laughless saint game engine | 同名/系列混淆 |
 | lantern of the laughless saint game length | 同名/系列混淆 |
-| lantern of the laughless saint learn magic | 同名/系列混淆 |
 | lantern of the laughless saint magic build | 同名/系列混淆 |
-| lantern of the laughless saint magic vendor | 同名/系列混淆 |
 | lantern of the laughless saint online coop | 同名/系列混淆 |
 | lantern of the laughless saint patch notes | 同名/系列混淆 |
-| lantern of the laughless saint size | 同名/系列混淆 |
 | lantern of the laughless saint skill points | 同名/系列混淆 |
 | lantern of the laughless saint stolen items | 同名/系列混淆 |
 | lantern of the laughless saint subreddit | 同名/系列混淆 |
@@ -164,6 +156,7 @@
 | saint laugh | 同名/系列混淆 |
 | saint laughter | 同名/系列混淆 |
 | saint luven's lantern | 同名/系列混淆 |
+| saints lantern | 同名/系列混淆 |
 | steam lanterns | 近音回退/无关 |
 | the lament build | 同名/系列混淆 |
 | the lament build destiny 2 | 同名/系列混淆 |
@@ -176,6 +169,7 @@
 | the lantern blox fruits | 同名/系列混淆 |
 | the lantern cannon falls | 同名/系列混淆 |
 | the lantern festival promo code | 同名/系列混淆 |
+| the lantern fish | 同名/系列混淆 |
 | the lantern game | 同名/系列混淆 |
 | the lantern in the darkness | 同名/系列混淆 |
 | the lantern in the darkness painting | 同名/系列混淆 |
@@ -199,6 +193,8 @@
 | the lantern puzzle | 同名/系列混淆 |
 | the lantern puzzle solution | 同名/系列混淆 |
 | the lantern release | 同名/系列混淆 |
+| the lantern salmon idaho | 同名/系列混淆 |
+| the lantern ship | 同名/系列混淆 |
 | the lantern ship blox fruits | 同名/系列混淆 |
 | the lantern solo game | 同名/系列混淆 |
 | the lantern solo rpg | 同名/系列混淆 |
@@ -220,9 +216,6 @@
 | the laughing saint | 同名/系列混淆 |
 | the laughing skull quest | 同名/系列混淆 |
 | the laughter star rail | 同名/系列混淆 |
-| the magic lantern ash | 同名/系列混淆 |
-| the magic lantern of marcel proust | 同名/系列混淆 |
-| the magic lanterns videos | 同名/系列混淆 |
 | tier list the last flame | 同名/系列混淆 |
 | tier list the silent | 同名/系列混淆 |
 | tier list the silent cards | 同名/系列混淆 |

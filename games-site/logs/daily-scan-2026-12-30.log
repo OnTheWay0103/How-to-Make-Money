@@ -1,0 +1,201 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：49 页 / 4900 行 / 最早 2026-11-27（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-06-26（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+    …池 A 已翻 20 页 / 2000 行
+    …池 A 已翻 30 页 / 3000 行
+  A 池（未发售）：35 页 / 3500 行 / 最晚 2026-12-28（已翻到窗口边界）
+  去重后 9686 个（C 4900 / B 1771 / A 3015）
+  预筛：A 1658 / B 74 / C 1076 ｜ 已建站 41 ｜ 无日期 1209 ｜ 评测不足 5254 ｜ 窗口外 173
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 41 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：Aidacra — 非攻略型类型（Free To Play））
+  池 C 类型闸拦掉 28 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 9 个：Dirty Business / Nazi Zombies / HANDS OVER / HUNGER / Horse Racing Manager / Magic Kingdom / Dig Up / Book Nook / How to Hunt（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 7 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: desktopplanet.wiki
+curl: (6) Could not resolve host: desktopplanetwiki.com
+curl: (6) Could not resolve host: pillstoimmortality.wiki
+curl: (6) Could not resolve host: pillstoimmortalitywiki.com
+curl: (6) Could not resolve host: alicedefense.wiki
+curl: (6) Could not resolve host: alicedefensewiki.com
+curl: (6) Could not resolve host: speedruncontroversy.wiki
+curl: (6) Could not resolve host: speedruncontroversywiki.com
+curl: (6) Could not resolve host: tintademana.wiki
+curl: (6) Could not resolve host: tintademanawiki.com
+curl: (6) Could not resolve host: deathcasino.wiki
+curl: (6) Could not resolve host: deathcasinowiki.com
+curl: (7) Failed to connect to aria.wiki port 443 after 96 ms: Couldn't connect to server
+curl: (6) Could not resolve host: ariawiki.com
+curl: (6) Could not resolve host: ayakashiprofile.wiki
+curl: (6) Could not resolve host: ayakashiprofilewiki.com
+curl: (7) Failed to connect to stormforge.wiki port 443 after 419 ms: Couldn't connect to server
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (6) Could not resolve host: galvateinadventurersguild.wiki
+curl: (6) Could not resolve host: galvateinadventurersguildwiki.com
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6135 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: deeperstill.wiki
+curl: (6) Could not resolve host: deeperstillwiki.com
+curl: (28) Failed to connect to nothingunusual.wiki port 443 after 6009 ms: Timeout was reached
+curl: (6) Could not resolve host: nothingunusualwiki.com
+curl: (28) Failed to connect to minato.wiki port 443 after 6016 ms: Timeout was reached
+curl: (6) Could not resolve host: minatowiki.com
+curl: (6) Could not resolve host: 10millionpixelswiki.com
+curl: (6) Could not resolve host: carpetdaddywiki.com
+curl: (6) Could not resolve host: worldleaguefootballwiki.com
+curl: (28) Failed to connect to theatreofwarrearmed.wiki port 443 after 6146 ms: Timeout was reached
+curl: (6) Could not resolve host: theatreofwarrearmedwiki.com
+curl: (6) Could not resolve host: dunemechanicsurvivethesteampunkera.wiki
+curl: (6) Could not resolve host: dunemechanicsurvivethesteampunkerawiki.com
+curl: (6) Could not resolve host: swordmasterstory.wiki
+curl: (6) Could not resolve host: swordmasterstorywiki.com
+curl: (6) Could not resolve host: atrain9primeline.wiki
+curl: (6) Could not resolve host: atrain9primelinewiki.com
+curl: (6) Could not resolve host: cardoom.wiki
+curl: (6) Could not resolve host: cardoomwiki.com
+curl: (6) Could not resolve host: haymaker.wiki
+curl: (6) Could not resolve host: haymakerwiki.com
+curl: (6) Could not resolve host: attackontitan3aot3.wiki
+curl: (6) Could not resolve host: attackontitan3aot3wiki.com
+curl: (6) Could not resolve host: kyiv2027wiki.com
+curl: (6) Could not resolve host: amberfallvillagedefense.wiki
+curl: (6) Could not resolve host: amberfallvillagedefensewiki.com
+curl: (28) Failed to connect to citystatemetropolis.wiki port 443 after 6092 ms: Timeout was reached
+curl: (6) Could not resolve host: citystatemetropoliswiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 7 / 过期重采 13 / 5 天内已采跳过 16）：A 2 B 2 C 16
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Desktop Planet：genre=sim
+  ✗ [A] Desktop Planet：独立词 1｜攻略型 0（0%）｜词不足 1<12
+    Pills to Immortality：genre=sim
+  ✗ [A] Pills to Immortality：独立词 1｜攻略型 0（0%）｜词不足 1<12
+  · Stormforge：已有 2026-11-29 报告，今天重采（窗口滚动 = 天然复采）
+    Stormforge：genre=survival
+  ✓ [B] Stormforge：独立词 146｜攻略型 21（13.8%）｜PASS
+  · The Lantern of the Laughless Saint：已有 2026-12-24 报告，今天重采（窗口滚动 = 天然复采）
+    The Lantern of the Laughless Saint：genre=rpg
+  ✗ [B] The Lantern of the Laughless Saint：独立词 28｜攻略型 12（42.9%）｜攻略型词 12<15
+  · Deeper Still：已有 2026-12-08 报告，今天重采（窗口滚动 = 天然复采）
+    Deeper Still：genre=shooter
+  ✗ [C] Deeper Still：独立词 59｜攻略型 1（1.6%）｜攻略型词 1<15
+  · Nothing Unusual：已有 2026-12-08 报告，今天重采（窗口滚动 = 天然复采）
+    Nothing Unusual：genre=roguelite
+  ✗ [C] Nothing Unusual：独立词 38｜攻略型 5（12.8%）｜攻略型词 5<15
+  · Drunken Goddess Reflux：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Drunken Goddess Reflux：genre=roguelite
+  ✓ [C] Drunken Goddess Reflux：独立词 229｜攻略型 60（25.6%）｜PASS
+    Minato：genre=roguelite
+  ✓ [C] Minato：独立词 350｜攻略型 60（17%）｜PASS
+  · 10 Million Pixels：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    10 Million Pixels：genre=sim
+  ✓ [C] 10 Million Pixels：独立词 74｜攻略型 18（24.3%）｜PASS
+    Carpet Daddy：genre=sim
+  ✗ [C] Carpet Daddy：独立词 17｜攻略型 1（5.9%）｜词不足 17<20
+  · Abyssal Lapidary：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Abyssal Lapidary：genre=rpg
+  ✓ [C] Abyssal Lapidary：独立词 97｜攻略型 42（43.3%）｜PASS
+  · World League Football：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    World League Football：genre=sim
+  ✗ [C] World League Football：独立词 49｜攻略型 5（10.2%）｜攻略型词 5<15
+  · Theatre of War: Rearmed：已有 2026-12-15 报告，今天重采（窗口滚动 = 天然复采）
+    Theatre of War: Rearmed：genre=default
+  ✗ [C] Theatre of War: Rearmed：独立词 15｜攻略型 3（20%）｜词不足 15<20
+  · Dune Mechanic : Survive The Steampunk Era：已有 2026-12-15 报告，今天重采（窗口滚动 = 天然复采）
+    Dune Mechanic : Survive The Steampunk Era：genre=shooter
+  ✗ [C] Dune Mechanic : Survive The Steampunk Era：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    Sword Master Story：genre=rpg
+  ✓ [C] Sword Master Story：独立词 191｜攻略型 194（100%）｜PASS
+  · A-Train 9 PRIME LINE：已有 2026-12-15 报告，今天重采（窗口滚动 = 天然复采）
+    A-Train 9 PRIME LINE：genre=sim
+  ✗ [C] A-Train 9 PRIME LINE：独立词 3｜攻略型 0（0%）｜词不足 3<20
+  · Cardoom：已有 2026-12-15 报告，今天重采（窗口滚动 = 天然复采）
+    Cardoom：genre=roguelite
+  ✗ [C] Cardoom：独立词 2｜攻略型 0（0%）｜词不足 2<20
+    Haymaker：genre=default
+  ✓ [C] Haymaker：独立词 267｜攻略型 76（27.7%）｜PASS
+  · Attack on Titan 3 / A.O.T. 3：已有 2026-12-14 报告，今天重采（窗口滚动 = 天然复采）
+    Attack on Titan 3 / A.O.T. 3：genre=default
+  ✗ [C] Attack on Titan 3 / A.O.T. 3：独立词 11｜攻略型 1（8.3%）｜词不足 11<20
+    KYIV 2027：genre=sim
+  ✗ [C] KYIV 2027：独立词 8｜攻略型 0（0%）｜词不足 8<20
+
+▶ 竞争探测 7 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [B] Stormforge：P=1（老 0 / 新 1）｜stormforgewiki.com:0@127d
+  ✓ [C] Drunken Goddess Reflux：P=1（老 0 / 新 1）｜drunkengoddessreflux.wiki:162? drunkengoddessrefluxwiki.com:204@20d
+  ✓ [C] Minato：P=0（老 0 / 新 0）｜无站
+  ✓ [C] 10 Million Pixels：P=1（老 0 / 新 1）｜10millionpixels.wiki:144?
+  ✓ [C] Abyssal Lapidary：P=1（老 0 / 新 1）｜abyssallapidary.wiki:88? abyssallapidarywiki.com:33@21d
+  ✓ [C] Sword Master Story：P=0（老 0 / 新 0）｜无站
+  ✓ [C] Haymaker：P=0（老 0 / 新 0）｜无站
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+curl: (28) Operation timed out after 10018 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10000 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10023 milliseconds with 0 bytes received
+  · Sword Master Story：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Operation timed out after 10013 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10135 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Operation timed out after 10148 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10127 milliseconds with 0 bytes received
+  · Haymaker：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3145 ms: Timeout was reached
+curl: (28) Operation timed out after 10144 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3146 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Operation timed out after 10143 milliseconds with 0 bytes received
+  · Minato：未定｜绿灯 模拟/经营/沙盒｜红灯 无多人/无工坊｜未核 3 项
+curl: (28) Operation timed out after 10123 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3138 ms: Timeout was reached
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3150 ms: Timeout was reached
+curl: (28) Operation timed out after 10147 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10011 milliseconds with 0 bytes received
+  · Drunken Goddess Reflux：未定｜绿灯 有 DLC（2 个）｜红灯 无多人/无工坊｜未核 2 项
+  · Abyssal Lapidary：长期候选｜绿灯 模拟/经营/沙盒、创意工坊｜红灯 —｜未核 3 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | Sword Master Story | 2026-12-22（D+7） | 69 | 191 | 194 | 100% | 0 | 未定
+  2 | C | — | Haymaker | 2026-12-11（D+18） | 95 | 267 | 76 | 27.7% | 0 | 未定
+  3 | C | — | Minato | 2026-12-14（D+15） | 94 | 350 | 60 | 17% | 0 | 未定
+  4 | C | — | Drunken Goddess Reflux | 2026-12-08（D+21） | 17048 | 229 | 60 | 25.6% | 1 | 未定
+  5 | C | — | Abyssal Lapidary | 2026-12-09（D+20） | 1084 | 97 | 42 | 43.3% | 1 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Stormforge（评测 344，词 146，排序靠后（三闸已过））
+  · 10 Million Pixels（评测 1711，词 74，排序靠后（三闸已过））
+  · The Lantern of the Laughless Saint（评测 1959，词 28，攻略型词 12<15）
+  · World League Football（评测 1002，词 49，攻略型词 5<15）
+  · Nothing Unusual（评测 19，词 38，攻略型词 5<15）
+
+已写入 logs/daily-scan-2026-12-30.json / .md

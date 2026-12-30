@@ -16,6 +16,21 @@
       "noiseRate": 0.1263,
       "anchorRate": 0.8737,
       "newKeywords": 166
+    },
+    {
+      "at": "2026-12-29T20:12:39.708Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 240,
+      "dedup": 176,
+      "valid": 152,
+      "independent": 146,
+      "variants": 6,
+      "noise": 24,
+      "noiseRate": 0.1364,
+      "anchorRate": 0.8636,
+      "newKeywords": 28
     }
   ],
   "keywords": {
@@ -46,7 +61,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge 2024": {
@@ -58,7 +73,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge bg3": {
@@ -69,7 +84,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge bosses": {
@@ -79,7 +94,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge bot": {
@@ -89,7 +104,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge character boost": {
@@ -99,7 +114,7 @@
         "google_suggest:探针:characters"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge characters": {
@@ -109,28 +124,30 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge cli": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commands",
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge com": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commands",
         "google_suggest:二阶:console",
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge commands": {
@@ -141,7 +158,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge company": {
@@ -152,7 +169,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge competitors": {
@@ -162,30 +179,32 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge console": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commands",
         "google_suggest:二阶:xbox",
         "google_suggest:后缀:co op",
         "google_suggest:后缀:codes",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge console commands": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:commands",
         "google_suggest:二阶:console"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge cost": {
@@ -196,7 +215,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge date de sortie": {
@@ -206,7 +225,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge demo review": {
@@ -217,7 +236,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge development or test server": {
@@ -227,7 +246,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge docs": {
@@ -237,7 +256,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge down": {
@@ -248,7 +267,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge essence price": {
@@ -268,7 +287,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne changes": {
@@ -278,7 +297,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne discord": {
@@ -288,7 +307,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne gold": {
@@ -298,7 +317,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne gold buy": {
@@ -325,12 +344,11 @@
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:frostmourne",
         "google_suggest:二阶:leveling",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne logs": {
@@ -340,7 +358,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne player count": {
@@ -360,7 +378,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne private server": {
@@ -380,7 +398,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "reddit stormforge frostmourne"
     },
     "stormforge frostmourne release": {
@@ -402,7 +420,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne review": {
@@ -413,7 +431,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne server": {
@@ -424,7 +442,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne shop": {
@@ -434,7 +452,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne wotlk": {
@@ -444,7 +462,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne wow": {
@@ -454,7 +472,7 @@
         "google_suggest:二阶:frostmourne"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge frostmourne wow private server": {
@@ -475,7 +493,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game ai": {
@@ -485,7 +503,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game console": {
@@ -496,7 +514,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game engine": {
@@ -506,7 +524,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game platforms": {
@@ -516,7 +534,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game price": {
@@ -526,7 +544,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game ps5": {
@@ -537,30 +555,28 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "variantOf": null
+      "lastSeen": "2026-12-30",
+      "variantOf": "reddit stormforge game"
     },
     "stormforge game release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:release",
         "google_suggest:后缀:release date",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game review": {
@@ -571,7 +587,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game steam": {
@@ -592,7 +608,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge game xbox": {
@@ -603,17 +619,18 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge gameplay": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:品牌+game"
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge gg reddit": {
@@ -623,7 +640,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge github": {
@@ -633,18 +650,19 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:commands",
         "google_suggest:后缀:map",
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge guild": {
@@ -654,7 +672,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge legion release date": {
@@ -666,7 +684,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge level boost": {
@@ -676,7 +694,7 @@
         "google_suggest:二阶:leveling"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge leveling guide'": {
@@ -687,7 +705,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge location": {
@@ -697,7 +715,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge mac": {
@@ -707,7 +725,7 @@
         "google_suggest:后缀:map"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge mop private server": {
@@ -727,7 +745,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge multibox": {
@@ -737,7 +755,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge n10 reddit": {
@@ -747,7 +765,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge netherwing private server": {
@@ -767,7 +785,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge news": {
@@ -777,7 +795,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge pc": {
@@ -790,7 +808,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge pcs": {
@@ -800,7 +818,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge player count": {
@@ -810,7 +828,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge plus": {
@@ -820,30 +838,27 @@
         "google_suggest:二阶:survival"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:codes",
-        "google_suggest:裸词"
+        "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge private server": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:private",
-        "google_suggest:二阶:server",
-        "google_suggest:裸词"
+        "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge private server population": {
@@ -871,11 +886,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:private",
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge private wow": {
@@ -905,18 +919,17 @@
         "google_suggest:二阶:xbox"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge realmlist": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:release",
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge realms": {
@@ -926,7 +939,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge reddit": {
@@ -937,7 +950,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge reddit wow": {
@@ -947,7 +960,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge release": {
@@ -958,7 +971,7 @@
         "google_suggest:后缀:update"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge release date": {
@@ -970,7 +983,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge review": {
@@ -980,7 +993,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge roboto games": {
@@ -1000,7 +1013,7 @@
         "google_suggest:后缀:resources"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge s2": {
@@ -1010,7 +1023,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server down": {
@@ -1020,7 +1033,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server location": {
@@ -1030,7 +1043,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server population": {
@@ -1040,7 +1053,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server rates": {
@@ -1061,7 +1074,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server rules": {
@@ -1081,7 +1094,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server status": {
@@ -1091,7 +1104,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server time": {
@@ -1101,7 +1114,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge server wow": {
@@ -1111,7 +1124,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge sheilun reddit": {
@@ -1121,7 +1134,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge skyrim": {
@@ -1131,7 +1144,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge steam": {
@@ -1142,7 +1155,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge steam charts": {
@@ -1152,7 +1165,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge steam deck": {
@@ -1162,7 +1175,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge steam game": {
@@ -1172,7 +1185,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge game steam"
     },
     "stormforge steam key": {
@@ -1193,7 +1206,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge stl": {
@@ -1203,7 +1216,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge stormforge": {
@@ -1214,7 +1227,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge survival game": {
@@ -1225,7 +1238,7 @@
         "google_suggest:后缀:multiplayer"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge system": {
@@ -1235,7 +1248,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge systems": {
@@ -1245,7 +1258,7 @@
         "google_suggest:后缀:base building"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge tbc private server": {
@@ -1265,7 +1278,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge tbc server": {
@@ -1275,7 +1288,7 @@
         "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge timeline": {
@@ -1285,7 +1298,7 @@
         "google_suggest:二阶:date"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge ulduar release": {
@@ -1295,7 +1308,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge video game": {
@@ -1315,7 +1328,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge warcraft": {
@@ -1325,7 +1338,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge world boss": {
@@ -1335,7 +1348,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wotlk": {
@@ -1453,11 +1466,10 @@
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:wotlk",
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wotlk review": {
@@ -1474,11 +1486,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:server",
-        "google_suggest:二阶:wotlk"
+        "google_suggest:二阶:server"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wotlk tier list": {
@@ -1518,7 +1529,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow addons": {
@@ -1538,7 +1549,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow discord": {
@@ -1548,7 +1559,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow frostmourne": {
@@ -1558,7 +1569,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge frostmourne wow"
     },
     "stormforge wow legion": {
@@ -1578,7 +1589,7 @@
         "google_suggest:二阶:leveling"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow log": {
@@ -1598,7 +1609,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow pandaria": {
@@ -1608,7 +1619,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow private server": {
@@ -1618,7 +1629,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge private server wow"
     },
     "stormforge wow private server reddit": {
@@ -1638,7 +1649,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge reddit wow"
     },
     "stormforge wow release date": {
@@ -1650,7 +1661,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow review": {
@@ -1660,7 +1671,7 @@
         "google_suggest:二阶:review"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow server": {
@@ -1671,7 +1682,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge server wow"
     },
     "stormforge wow server population": {
@@ -1681,7 +1692,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow shutting down": {
@@ -1691,7 +1702,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow tbc": {
@@ -1701,7 +1712,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow wiki": {
@@ -1711,7 +1722,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": null
     },
     "stormforge wow wotlk": {
@@ -1721,7 +1732,7 @@
         "google_suggest:二阶:wow"
       ],
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-12-30",
       "variantOf": "stormforge wotlk wow"
     },
     "stormforge xbox": {
@@ -1733,9 +1744,303 @@
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "variantOf": null
+    },
+    "frostmourne stormforge player count": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:frostmourne"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "reddit stormforge game": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge console release": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge console release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:console",
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge dedicated server": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:server"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge demo coop": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge demo reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge first boss": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:boss"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge frostmourne shutting down": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:frostmourne"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge frostmourne timeline": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:frostmourne"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge game console commands": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge game copper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge game weapons": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge interactive map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:map"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge map": {
+      "category": "Maps",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge ps5 release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:release date",
+        "google_suggest:探针:ps5"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge release notes": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge releases": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge review reddit": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge server hosting": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:server"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge steam review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge wow classic": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge wow private": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge wow shutdown": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "stormforge xbox release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:二阶:xbox",
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-11-28T16:58:56.324Z"
+  "updatedAt": "2026-12-29T20:12:39.708Z"
 }

@@ -31,10 +31,46 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-29T20:27:34.877Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 204,
+      "dedup": 204,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 202,
+      "noiseRate": 0.9902,
+      "anchorRate": 0.0098,
+      "newKeywords": 2
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "cardoom game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    },
+    "cardoom steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T13:47:30.450Z"
+  "updatedAt": "2026-12-29T20:27:34.877Z"
 }
