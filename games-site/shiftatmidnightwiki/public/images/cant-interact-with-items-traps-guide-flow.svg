@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="820" viewBox="0 0 900 820" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight: can't interact with traps, boards or items — reported shapes and what to try</title>
+  <desc id="desc">Decision diagram checked 1 January 2027. Start: traps, boards or loose items stop highlighting in Shift At Midnight. Reported shapes: traps and boards left out after a Blood Moon night go dead (Gripper Broth, 17 December 2026, no replies); restocking freezes the camera in the interaction state (ryuu, 31 July 2026, developer-badged reply says aware and working on it); a co-op player cannot interact with anything and appears running in place to the host (Slushified Milk, 30 July 2026, developer-badged reply); items go through the player after rejoining a save (4 September 2026). Triage order: check hands, swap inventory slot, test the shop computer, down-and-revive in co-op, rejoin after backing up the save, report in the Bugs sub-forum. The 37-event Steam News hub contains no trap or item-interaction fix.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="820" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Shift At Midnight: traps, boards and items that won't interact</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 1 January 2027 · Steam Discussions threads (30 Jul – 24 Dec 2026) · Steam News hub ×37 · developer-badge replies</text>
+
+  <rect x="60" y="66" width="780" height="58" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">"I randomly stopped being able to interact with most of it."</text>
+  <text x="450" y="111" text-anchor="middle" class="t muted" font-size="11.5">Gripper Broth, 17 December 2026 — boards and traps left out after a Blood Moon night · 0 replies</text>
+
+  <line x1="450" y1="124" x2="450" y2="150" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="154" width="230" height="252" rx="12" class="box-step"/>
+  <text x="133" y="178" text-anchor="middle" class="t h" font-size="12.5">Which report matches?</text>
+  <text x="133" y="206" text-anchor="middle" class="t" font-size="10.5">1  Traps / boards dead</text>
+  <text x="133" y="222" text-anchor="middle" class="t muted" font-size="10">  after a Blood Moon night</text>
+  <text x="133" y="250" text-anchor="middle" class="t" font-size="10.5">2  Restocking freezes</text>
+  <text x="133" y="266" text-anchor="middle" class="t muted" font-size="10">  the camera in place</text>
+  <text x="133" y="294" text-anchor="middle" class="t" font-size="10.5">3  Co-op partner can't</text>
+  <text x="133" y="310" text-anchor="middle" class="t muted" font-size="10">  interact, "running in place"</text>
+  <text x="133" y="338" text-anchor="middle" class="t" font-size="10.5">4  Items go through you</text>
+  <text x="133" y="354" text-anchor="middle" class="t muted" font-size="10">  after rejoining a save</text>
+  <text x="133" y="384" text-anchor="middle" class="t muted" font-size="10.5">All are reported, none</text>
+  <text x="133" y="398" text-anchor="middle" class="t muted" font-size="10.5">has a confirmed fix</text>
+
+  <line x1="248" y1="280" x2="278" y2="280" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="282" y="154" width="300" height="120" rx="12" class="box"/>
+  <text x="432" y="178" text-anchor="middle" class="t h" font-size="12.5">1 · Traps and boards go dead</text>
+  <text x="432" y="200" text-anchor="middle" class="t muted" font-size="10.5">"left some stuff out and about, boards and</text>
+  <text x="432" y="215" text-anchor="middle" class="t muted" font-size="10.5">traps. I randomly stopped being able to interact</text>
+  <text x="432" y="230" text-anchor="middle" class="t muted" font-size="10.5">with most of it ... around 15-20 traps and weapons"</text>
+  <text x="432" y="252" text-anchor="middle" class="t accent" font-size="10.5">17 Dec 2026 — no reply, no developer</text>
+  <text x="432" y="266" text-anchor="middle" class="t accent" font-size="10.5">confirmation [Community]</text>
+
+  <rect x="598" y="154" width="284" height="120" rx="12" class="box"/>
+  <text x="740" y="178" text-anchor="middle" class="t h" font-size="12.5">2 · Frozen in interaction state</text>
+  <text x="740" y="200" text-anchor="middle" class="t muted" font-size="10.5">"frozen in the interaction state, unable</text>
+  <text x="740" y="215" text-anchor="middle" class="t muted" font-size="10.5">to press esc or move my camera"</text>
+  <text x="740" y="230" text-anchor="middle" class="t muted" font-size="10.5">while restocking in co-op</text>
+  <text x="740" y="252" text-anchor="middle" class="t accent" font-size="10.5">31 Jul 2026 — hermionekw [developer]:</text>
+  <text x="740" y="266" text-anchor="middle" class="t accent" font-size="10.5">"an issue we are aware of" [Official]</text>
+
+  <rect x="282" y="286" width="300" height="120" rx="12" class="box"/>
+  <text x="432" y="310" text-anchor="middle" class="t h" font-size="12.5">3 · Co-op: "can't interact with anything"</text>
+  <text x="432" y="332" text-anchor="middle" class="t muted" font-size="10.5">"lose the ability to interact with anything,</text>
+  <text x="432" y="347" text-anchor="middle" class="t muted" font-size="10.5">and they see me stuck in place"</text>
+  <text x="432" y="362" text-anchor="middle" class="t muted" font-size="10.5">— host saw them "running in place"</text>
+  <text x="432" y="384" text-anchor="middle" class="t accent" font-size="10.5">30 Jul 2026 — hermionekw [developer]</text>
+  <text x="432" y="398" text-anchor="middle" class="t accent" font-size="10.5">asked for detail [Official]</text>
+
+  <rect x="598" y="286" width="284" height="120" rx="12" class="box-warn"/>
+  <text x="740" y="310" text-anchor="middle" class="t h" font-size="12.5">4 · Items go "right trough" you</text>
+  <text x="740" y="332" text-anchor="middle" class="t muted" font-size="10.5">"you cant pick any items up ... everything</text>
+  <text x="740" y="347" text-anchor="middle" class="t muted" font-size="10.5">goes right trough ... after rejoining a save"</text>
+  <text x="740" y="368" text-anchor="middle" class="t muted" font-size="10.5">Reply, 4 Sep 2026. Solo story.</text>
+  <text x="740" y="390" text-anchor="middle" class="t muted" font-size="10.5">No official reply [Community]</text>
+
+  <text x="450" y="440" text-anchor="middle" class="t h" font-size="13">What the record says</text>
+
+  <rect x="18" y="456" width="282" height="138" rx="12" class="box-ok"/>
+  <text x="159" y="479" text-anchor="middle" class="t h" font-size="12">Developer acknowledgement</text>
+  <text x="159" y="501" text-anchor="middle" class="t muted" font-size="10.5">hermionekw [developer]:</text>
+  <text x="159" y="517" text-anchor="middle" class="t muted" font-size="10.5">"this is an issue we are aware of</text>
+  <text x="159" y="532" text-anchor="middle" class="t muted" font-size="10.5">and are working on!"</text>
+  <text x="159" y="552" text-anchor="middle" class="t muted" font-size="10.5">31 Jul 2026 — restocking report</text>
+  <text x="159" y="576" text-anchor="middle" class="t accent" font-size="10.5">No cause or fix posted</text>
+
+  <rect x="309" y="456" width="282" height="138" rx="12" class="box-ok"/>
+  <text x="450" y="479" text-anchor="middle" class="t h" font-size="12">What changelogs say</text>
+  <text x="450" y="501" text-anchor="middle" class="t muted" font-size="10.5">37 Steam News hub events</text>
+  <text x="450" y="517" text-anchor="middle" class="t muted" font-size="10.5">scanned 1 Jan 2027:</text>
+  <text x="450" y="533" text-anchor="middle" class="t muted" font-size="10.5">"interact" appears once — the</text>
+  <text x="450" y="549" text-anchor="middle" class="t muted" font-size="10.5">23 Jul 2026 crash / cursor line</text>
+  <text x="450" y="572" text-anchor="middle" class="t accent" font-size="10.5">No trap, board or item fix named</text>
+
+  <rect x="600" y="456" width="282" height="138" rx="12" class="box-ok"/>
+  <text x="741" y="479" text-anchor="middle" class="t h" font-size="12">Latest update</text>
+  <text x="741" y="501" text-anchor="middle" class="t muted" font-size="10.5">MAJOR UPDATE 1.2</text>
+  <text x="741" y="517" text-anchor="middle" class="t muted" font-size="10.5">15 Dec 2026 — closes with</text>
+  <text x="741" y="533" text-anchor="middle" class="t muted" font-size="10.5">"Many bug fixes and</text>
+  <text x="741" y="546" text-anchor="middle" class="t muted" font-size="10.5">optimizations"</text>
+  <text x="741" y="572" text-anchor="middle" class="t accent" font-size="10.5">No interaction itemised</text>
+
+  <rect x="18" y="610" width="864" height="128" rx="12" class="box"/>
+  <text x="450" y="634" text-anchor="middle" class="t h" font-size="12.5">Order to try</text>
+  <text x="450" y="656" text-anchor="middle" class="t muted" font-size="10.5">1  Drop what is in your hands, then look at the trap or board again — no message is shown when a slot blocks a prompt.</text>
+  <text x="450" y="673" text-anchor="middle" class="t muted" font-size="10.5">2  Swap inventory slots once — one July 2026 report tied dead interaction to a selected slot.</text>
+  <text x="450" y="690" text-anchor="middle" class="t muted" font-size="10.5">3  Try the shop computer or register: if they respond, only the objects are failing.</text>
+  <text x="450" y="707" text-anchor="middle" class="t muted" font-size="10.5">4  Co-op: down-and-revive was one player's last resort (partial help only). Back up the save, then rejoin.</text>
+  <text x="450" y="724" text-anchor="middle" class="t muted" font-size="10.5">5  Report in the Steam Bugs sub-forum: traps out, decoration value, Blood Moon night, solo or co-op. [Editorial]</text>
+
+  <text x="450" y="762" text-anchor="middle" class="t muted" font-size="10.5">Legend: [Official] = developer-badge reply or Steam announcement · [Community] = player report, dated and quoted · [Editorial] = this site's advice</text>
+  <text x="450" y="786" text-anchor="middle" class="t muted" font-size="10.5">Quotes verified against Steam Discussion pages fetched 1 January 2027.</text>
+  <text x="450" y="806" text-anchor="middle" class="t muted" font-size="10.5">Scope: traps, boards and dropped items after a Blood Moon night. For late-campaign pickup failures see the bug fixes guide.</text>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered: Mechagodzilla Challenge sighting and Hidden Treasure — requirement flow</title>
+  <desc id="desc">Original diagram for Godzilla: Destroy All Monsters Melee Remastered. The question: why does Mechagodzilla's Adventure Challenge never award its sighting? Reported answer: finish the Kiryu fight with at least 50% health, then finish the Orga fight on the Vortaak Mothership with at least 50% health, then beat King Ghidorah and Mecha-King Ghidorah. Finish any of those below 50% and the run still ends but the sighting is not awarded. Green repair kits from the UFO are random; keep city destruction low so the military does not focus on you; Easy AI is recommended. Reported by Steam players November 18, 2026 and confirmed by the original poster; repeated December 31, 2026. A separate thread says Hidden Treasure needs any hidden gallery token, which can come from building drops as well. Original diagram, not game footage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/>
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 16px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 13.5px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">Mechagodzilla's Challenge sighting: what the game does not tell you</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">The 50% health route Steam players confirmed · checked December 31, 2026 · original diagram</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="100" width="262" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="62" cy="132" r="17" fill="#f97316"/>
+  <text x="62" y="138" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">1</text>
+  <text x="90" y="138" class="t boxh">Kiryu fight</text>
+  <text x="48" y="170" class="t body">Beat Kiryu with 50%</text>
+  <text x="48" y="191" class="t body">or more of your health</text>
+  <text x="48" y="212" class="t body">still intact.</text>
+  <text x="48" y="236" class="t small">Grab the green repair kits</text>
+
+  <line x1="294" y1="175" x2="340" y2="175" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="350" y="100" width="262" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="382" cy="132" r="17" fill="#f97316"/>
+  <text x="382" y="138" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">2</text>
+  <text x="410" y="138" class="t boxh">Orga fight</text>
+  <text x="368" y="170" class="t body">Beat Orga on the</text>
+  <text x="368" y="191" class="t body">Vortaak Mothership</text>
+  <text x="368" y="212" class="t body">with 50%+ health too.</text>
+  <text x="368" y="236" class="t small">Reported: no direct confirmation</text>
+
+  <line x1="614" y1="175" x2="660" y2="175" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="670" y="100" width="262" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="702" cy="132" r="17" fill="#f97316"/>
+  <text x="702" y="138" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">3</text>
+  <text x="730" y="138" class="t boxh">Final round</text>
+  <text x="688" y="170" class="t body">Beat King Ghidorah</text>
+  <text x="688" y="191" class="t body">and Mecha-King</text>
+  <text x="688" y="212" class="t body">Ghidorah together.</text>
+  <text x="688" y="236" class="t small">Sighting awarded on win</text>
+
+  <line x1="934" y1="175" x2="980" y2="175" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Result -->
+  <rect x="990" y="100" width="180" height="150" rx="12" fill="#14532d" stroke="#22c55e" stroke-width="3"/>
+  <text x="1010" y="140" class="t" font-size="22" font-weight="700" fill="#bbf7d0">Sighting</text>
+  <text x="1010" y="170" class="t body">Mechagodzilla</text>
+  <text x="1010" y="191" class="t body">gallery entry</text>
+  <text x="1010" y="216" class="t small">then 100% complete?</text>
+  <text x="1010" y="236" class="t small">poster confirmed it</text>
+
+  <!-- Fail branch -->
+  <rect x="350" y="290" width="340" height="124" rx="12" fill="#3b1d1d" stroke="#ef4444" stroke-width="2"/>
+  <text x="374" y="322" class="t" font-size="16" font-weight="700" fill="#fecaca">Finish under 50% health</text>
+  <text x="374" y="350" class="t body">The run still ends and you can</text>
+  <text x="374" y="371" class="t body">finish the mode — but by player</text>
+  <text x="374" y="392" class="t body">reports the sighting is not awarded.</text>
+  <text x="374" y="412" class="t small">One poster cleared it 9 times, no unlock</text>
+
+  <line x1="520" y1="250" x2="520" y2="286" stroke="#ef4444" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+
+  <!-- Tips -->
+  <rect x="30" y="290" width="300" height="124" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="322" class="t boxh">What tips the odds</text>
+  <text x="54" y="349" class="t body">• Green repair kits come from the UFO</text>
+  <text x="54" y="369" class="t body">  and are random</text>
+  <text x="54" y="390" class="t body">• Low city destruction = less military</text>
+  <text x="54" y="409" class="t small">Players recommend Easy AI</text>
+
+  <!-- Hidden treasure note -->
+  <rect x="710" y="290" width="460" height="124" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="734" y="322" class="t boxh">"Hidden Treasure" achievement</text>
+  <text x="734" y="349" class="t body">Official text: "Locate a hidden gallery token"</text>
+  <text x="734" y="370" class="t body">Not tied to this chain: any hidden token counts,</text>
+  <text x="734" y="391" class="t body">including building drops on Monster Island towers.</text>
+  <text x="734" y="411" class="t small">14.2% of players have it (Steam, Dec 31, 2026)</text>
+
+  <!-- Two routes / what's confirmed -->
+  <rect x="30" y="440" width="560" height="176" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="472" class="t boxh">Two claims, two confidence levels</text>
+  <text x="54" y="500" class="t body">• The 50% health route: players in a bug-report thread</text>
+  <text x="54" y="520" class="t body">  (Nov 18, 2026) describe it; the poster said it worked.</text>
+  <text x="54" y="540" class="t body">• A Dec 31 thread repeats the same advice without the</text>
+  <text x="54" y="560" class="t body">  mechanics, and the poster confirms all sightings done.</text>
+  <text x="54" y="590" class="t small">No official page describes the challenge condition.</text>
+
+  <rect x="610" y="440" width="560" height="176" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="634" y="472" class="t boxh">Not the same as Gallery Coins</text>
+  <text x="634" y="500" class="t body">Gallery Coins: blue shield pickups inside buildings</text>
+  <text x="634" y="520" class="t body">(Adventure / Adventure Classic). This sighting is a</text>
+  <text x="634" y="540" class="t body">Challenge reward, not a pickup — smashing more</text>
+  <text x="634" y="560" class="t body">buildings will never produce it.</text>
+  <text x="634" y="590" class="t small">Community-reported: Challenge drops no coins</text>
+
+  <text x="600" y="680" text-anchor="middle" class="t small">Sources: Steam "Mechagodzilla's Adventure challenge mode not awarding its sighting" (Nov 18, 2026); Steam "Hidden Treasure achievement" (Dec 30, 2026); Steam "Sightings Help" (Nov 24, 2026)</text>
+  <text x="600" y="700" text-anchor="middle" class="t small">Steam store page; Steam achievements page (global percentages, Dec 31, 2026)</text>
+  <text x="600" y="726" text-anchor="middle" class="t small">Diagram by Godzilla Melee Wiki · not game footage · player-reported, marked as such</text>
+</svg>

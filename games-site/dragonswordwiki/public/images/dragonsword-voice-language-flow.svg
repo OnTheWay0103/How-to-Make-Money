@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">DragonSword: Awakening voice language — options and Japanese dub status</title>
+  <desc id="desc">Diagram of the DragonSword: Awakening voice language settings as of January 1, 2027. Open Options then Voice Language to pick Korean, English or Chinese. Korean is the original dub from launch. English and Chinese arrived in Update 1.2.0 on December 17, 2026. Japanese voice-over and re-translation are in development with no release date. Text language is a separate setting: 11 supported text languages, including Japanese, French, German, Spanish, Russian, Thai, Portuguese - Brazil and Italian. Source: HOUND13 Steam announcements.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 26px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 14px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+      .tag { font-size: 12.5px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">DragonSword: Awakening voice language options</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">Update 1.2.0 added English and Chinese dubs · checked January 1, 2027 · original diagram</text>
+
+  <!-- Step 1: where -->
+  <rect x="30" y="100" width="250" height="140" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="50" y="134" class="t boxh">Options</text>
+  <text x="50" y="162" class="t body">Open the in-game menu</text>
+  <text x="50" y="184" class="t body">and go to:</text>
+  <text x="50" y="214" class="t" font-size="16" font-weight="700" fill="#fbbf24">Voice Language</text>
+
+  <line x1="282" y1="170" x2="330" y2="170" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Dubs -->
+  <rect x="340" y="96" width="250" height="70" rx="10" fill="#1b3a2b" stroke="#22c55e" stroke-width="2"/>
+  <text x="358" y="124" class="t boxh">Korean</text>
+  <text x="358" y="148" class="t small">Original dub · launch, Jul 22 2026</text>
+
+  <rect x="340" y="180" width="250" height="70" rx="10" fill="#1b3a2b" stroke="#22c55e" stroke-width="2"/>
+  <text x="358" y="208" class="t boxh">English</text>
+  <text x="358" y="232" class="t small">Added in Update 1.2.0 · Dec 17 2026</text>
+
+  <rect x="340" y="264" width="250" height="70" rx="10" fill="#1b3a2b" stroke="#22c55e" stroke-width="2"/>
+  <text x="358" y="292" class="t boxh">Chinese</text>
+  <text x="358" y="316" class="t small">Added in Update 1.2.0 · Dec 17 2026</text>
+
+  <text x="340" y="358" class="t small">All three are live. Switch at any time.</text>
+
+  <!-- Japanese -->
+  <rect x="640" y="96" width="530" height="140" rx="12" fill="#3b2a12" stroke="#f59e0b" stroke-width="2"/>
+  <text x="662" y="128" class="t boxh">Japanese voice-over</text>
+  <rect x="900" y="110" width="248" height="26" rx="13" fill="#f59e0b"/>
+  <text x="1024" y="128" text-anchor="middle" class="t tag" fill="#1c1917">IN DEVELOPMENT · NO DATE</text>
+  <text x="662" y="158" class="t body">HOUND13: "a Japanese re-translation and voice-over</text>
+  <text x="662" y="179" class="t body">are currently in the works" (Dec 18, 2026)</text>
+  <text x="662" y="201" class="t body">"We will also deliver the results ... we promised"</text>
+  <text x="662" y="222" class="t small">CEO letter, 500,000 copies sold, Dec 29, 2026</text>
+
+  <!-- Text language separate -->
+  <rect x="640" y="264" width="530" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="662" y="296" class="t boxh">Text language is separate</text>
+  <text x="662" y="324" class="t body">11 text languages — Japanese, French, German,</text>
+  <text x="662" y="345" class="t body">Spanish, Russian, Thai, Portuguese - Brazil, Italian,</text>
+  <text x="662" y="366" class="t body">and English / Korean / Chinese.</text>
+  <text x="662" y="394" class="t small">Changing the dub does not change subtitles.</text>
+
+  <!-- timeline -->
+  <line x1="40" y1="500" x2="1160" y2="500" stroke="#475569" stroke-width="2"/>
+  <circle cx="160" cy="500" r="8" fill="#22c55e"/>
+  <text x="160" y="478" text-anchor="middle" class="t small">Jul 22 2026</text>
+  <text x="160" y="526" text-anchor="middle" class="t body">Launch — Korean only</text>
+
+  <circle cx="500" cy="500" r="8" fill="#22c55e"/>
+  <text x="500" y="478" text-anchor="middle" class="t small">Dec 17 2026</text>
+  <text x="500" y="526" text-anchor="middle" class="t body">Update 1.2.0 — English + Chinese</text>
+
+  <circle cx="880" cy="500" r="8" fill="#f59e0b"/>
+  <text x="880" y="478" text-anchor="middle" class="t small">Dec 18 / Dec 29 2026</text>
+  <text x="880" y="526" text-anchor="middle" class="t body">Japanese dub confirmed in the works</text>
+
+  <circle cx="1130" cy="500" r="8" fill="#64748b"/>
+  <text x="1130" y="478" text-anchor="middle" class="t small">Jan 1 2027</text>
+  <text x="1130" y="526" text-anchor="middle" class="t body">Still no date</text>
+
+  <text x="600" y="600" text-anchor="middle" class="t body">Only part of the game is voiced: main story scenes are voiced; many side scenes and NPC lines are not.</text>
+
+  <!-- Sources -->
+  <rect x="30" y="630" width="1140" height="96" rx="12" fill="#111c30" stroke="#334155" stroke-width="1.5"/>
+  <text x="50" y="658" class="t small">Sources (checked January 1, 2027): Steam announcement "Update Notes 1.2.0" (Dec 17, 2026) ·</text>
+  <text x="50" y="680" class="t small">"English &amp; Chinese Voice-Overs Now Available" (Dec 18, 2026) · "Thank You for 500,000 Copies Sold" (Dec 29, 2026) ·</text>
+  <text x="50" y="702" class="t small">Steam store language list · Steam Community threads. Unofficial fan diagram, not affiliated with HOUND13.</text>
+</svg>
