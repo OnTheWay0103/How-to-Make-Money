@@ -1,6 +1,6 @@
 # VOID/BREAKER Wiki（voidbreakerwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,9 +9,9 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 6262 | 78 | 1.25% | 5.9 | 1.50% | 0.83 | voidbreaker tips | — |
-| / | 1952 | 52 | 2.66% | 7.7 | 1.50% | 1.78 | void breaker wiki | — |
-| /guides/bosses-guide | 1070 | 16 | 1.50% | 5.1 | 1.50% | 1.00 | gravaxis | — |
-| /guides/achievements-guide | 763 | 18 | 2.36% | 6.6 | 1.50% | 1.58 | void breaker trophy guide | — |
-| /guides/faq | 656 | 0 | 0.00% | 6.5 | 1.50% | 0.00 | is void breaker multiplayer | 改 title/description |
+| /guides/beginner-guide | 6372 | 81 | 1.27% | 5.9 | 1.56% | 0.81 | voidbreaker tips | — |
+| / | 1929 | 51 | 2.64% | 7.7 | 1.56% | 1.69 | void breaker wiki | — |
+| /guides/bosses-guide | 1089 | 17 | 1.56% | 5.0 | 1.56% | 1.00 | gravaxis | — |
+| /guides/achievements-guide | 798 | 17 | 2.13% | 6.7 | 1.56% | 1.36 | void breaker trophy guide | — |
+| /guides/faq | 651 | 0 | 0.00% | 6.5 | 1.56% | 0.00 | is void breaker multiplayer | 改 title/description |
 

@@ -1,8 +1,8 @@
 # Mycopunk Wiki（mycopunkwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 37 条、已有专门小节 1 条、只在正文提过 7 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 37 条、已有专门小节 2 条、只在正文提过 7 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| mycopunk 5th character | 18 | 0 | 0.00% | 1.9 | 核心机制 | characters-guide | 观察 |
+| mycopunk 5th character | 17 | 0 | 0.00% | 1.8 | 核心机制 | characters-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,11 +20,11 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| mycopunk boundary incursion | 21 | 5.3 | progression-guide |
-| mycopunk sector id token | 19 | 9.1 | mycopunk-computer-codes |
+| mycopunk boundary incursion | 23 | 5.3 | progression-guide |
+| mycopunk new character | 14 | 2.4 | beginner-guide |
+| mycopunk ouroboros how many rooms | 14 | 4.9 | coop-guide |
+| mycopunk sector id token | 14 | 9.0 | mycopunk-computer-codes |
 | mycopunk tem crossplay | 14 | 8.8 | characters-guide |
-| mycopunk new character | 13 | 2.1 | beginner-guide |
-| mycopunk ouroboros how many rooms | 13 | 4.9 | coop-guide |
+| mycopunk appreciation score | 11 | 1.6 | missions-guide |
 | mycopunk ouroboros end | 11 | 5.4 | beginner-guide |
-| mycopunk upgrade crafting | 10 | 11.5 | beginner-guide |
 

@@ -1,8 +1,8 @@
 # Aincrad Wiki（aincradwiki.vercel.app）GSC 缺口词
 
-- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 60 条、已有专门小节 11 条、只在正文提过 2 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 62 条、已有专门小节 12 条、只在正文提过 3 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,8 +10,8 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| echos of aincrad mods | 51 | 0 | 0.00% | 7.6 | 核心机制 | builds-guide | 该写 |
-| echoes of aincrad multijoueur | 18 | 0 | 0.00% | 9.5 | 核心机制 | beginner-guide | 观察 |
+| echos of aincrad mods | 52 | 0 | 0.00% | 7.9 | 核心机制 | builds-guide | 该写 |
+| echoes of aincrad multijoueur | 16 | 0 | 0.00% | 9.6 | 核心机制 | beginner-guide | 观察 |
 | echoes of aincrad crossplay | 12 | 0 | 0.00% | 10.5 | 核心机制 | beginner-guide | 观察 |
 
 共 3 条候选，其中「该写」1 条。
@@ -22,6 +22,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| echoes of aincrad coop mod | 83 | 8.7 | game-modes-guide |
+| echoes of aincrad coop mod | 82 | 8.9 | game-modes-guide |
 | echoes of aincrad extra attack damage | 13 | 21.5 | builds-guide |
+| sao echoes of aincrad max level | 13 | 8.9 | beginner-guide |
 

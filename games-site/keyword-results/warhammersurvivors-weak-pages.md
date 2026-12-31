@@ -1,6 +1,6 @@
 # Warhammer Survivors Wiki（warhammersurvivorswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-02 → 2026-12-29（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,11 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/warhammer-survivors-unlock-guide | 876 | 8 | 0.91% | 8.3 | 1.19% | 0.77 | warhammer survivors wiki | — |
-| /guides/warhammer-survivors-beginner-guide | 814 | 13 | 1.60% | 7.1 | 1.19% | 1.35 | warhammer survivors how to play | — |
-| /guides/warhammer-survivors-stages-guide | 590 | 7 | 1.19% | 6.7 | 1.19% | 1.00 | warhammer survivors eavy metal | — |
-| /guides/warhammer-survivors-followers-squad | 441 | 8 | 1.81% | 7.1 | 1.19% | 1.53 | warhammer survivors 5 followers not working | — |
-| /tier-list | 341 | 7 | 2.05% | 8.4 | 1.19% | 1.73 | warhammer survivors tier list | — |
-| / | 341 | 3 | 0.88% | 9.6 | 1.19% | 0.74 | warhammer survivors wiki | — |
-| /guides/warhammer-survivors-demo | 100 | 0 | 0.00% | 6.9 | 1.19% | 0.00 | warhammer survivors demo | 改 title/description |
+| /guides/warhammer-survivors-unlock-guide | 776 | 8 | 1.03% | 8.3 | 1.46% | 0.71 | warhammer survivors wiki | — |
+| /guides/warhammer-survivors-beginner-guide | 637 | 12 | 1.88% | 7.3 | 1.46% | 1.29 | warhammer survivors how to play | — |
+| /guides/warhammer-survivors-stages-guide | 636 | 7 | 1.10% | 6.7 | 1.46% | 0.76 | warhammer survivors eavy metal | — |
+| /guides/warhammer-survivors-followers-squad | 378 | 8 | 2.12% | 7.1 | 1.46% | 1.45 | warhammer survivors have 5 followers bugged | — |
+| / | 334 | 3 | 0.90% | 9.5 | 1.46% | 0.62 | warhammer survivors wiki | — |
+| /tier-list | 276 | 5 | 1.81% | 8.5 | 1.46% | 1.24 | warhammer survivors tier list | — |
 
