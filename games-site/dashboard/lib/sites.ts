@@ -811,4 +811,9 @@ export const SITES: SiteConfig[] = [
     propertyId: '572043017',
     gaId: 'G-924DTQTXPG',
   },
+  {
+    name: 'Meltdown Crew Wiki',
+    propertyId: '572131075',
+    gaId: 'G-0QD767LDHW',
+  },
 ];

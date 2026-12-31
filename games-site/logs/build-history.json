@@ -2663,6 +2663,30 @@
         "Steam reviews text / Steam Community / Reddit unreachable (DNS poison / 403) — recorded as not-retrieved in sources doc"
       ],
       "lessons": "This is a puzzle adventure, not a combat game: /tier-list reframed as an editorial priority order (no characters/weapons to rank), and the entire puzzle-solution keyword cluster (puzzle 4/6/7/11/17/20/26/27/28/29/38/61/78, walkthrough) cannot be written because LEVEL5's official guidelines prohibit publishing puzzle hints or solutions even for early chapters. Content therefore focuses on systems/settings/facts / official patch notes / FAQ. Vercel: project name 40 chars -> production alias truncated to 35 chars (professorlaytonandthenewworldofstea.vercel.app); manual `vercel alias set` gets SSO-protected (302 sso-api), so the full-name domain was added to the project via the Vercel API v10 /projects/:id/domains which serves 200."
+    },
+    {
+      "game": "Meltdown Crew",
+      "date": "2027-01-01",
+      "genre": "1980s nuclear reactor online co-op physics chaos game (Duhndal; Steam appid 4824220, released 2026-12-10, 584 reviews 85% Very Positive, 77 indep / 36 guide keywords, $7.99, Windows, 378 current players 2027-01-01, DLC Supporter Pack $2.99)",
+      "template": "wiki-base via new-site.mjs",
+      "mode": "new (daily-scan 2027-01-01 04:00 queue; appid 4824220; C pool; D+21; 584 reviews; 77 indep / 36 guide words; P_eff 1.5 (SERP 1.0 + 0.5, probe 1.0 thick meltdowncrew.wiki 39 URLs) <3; lifecycle 长期候选; --no-codes)",
+      "guidesAdded": 8,
+      "guides": 8,
+      "words": 12001,
+      "deployed": true,
+      "url": "https://meltdowncrewwiki.vercel.app",
+      "pipeline": "daily-scan 2027-01-01 04:00 -> 8 P0 guides (beginner / cooling-and-turbine / fuel-rods / upgrades / coop-and-multiplayer / release-date-price-and-platforms / door-codes / patch-notes-and-roadmap) + /faq (12) + /tier-list (priority, editorial) -> lint 0E/0W -> residue exit 0 -> seo-check local exit 0 (1 WARN canonical) -> build 21/21 -> deploy 04:44 -> seo-check --live exit 0 (0 ERROR / 11 WARN deferred) -> live 16 routes 200 h1=1 sitemap 16 loc",
+      "qa": "QA quick PASS (logs/qa-meltdowncrewwiki-quick.md): 8 guides 1,214-1,481 words (~12,000 total), >=5-row data tables per page, sources >=2 with Official, lint 0E/0W, residue clean, seo-check --live 0 ERROR / 11 WARN deferred",
+      "ga4": "G-0QD767LDHW",
+      "issues": [
+        "Ad zones global/guide pending human 飞书 ledger fill (check-ad-slots exit 1 expected)",
+        "GSC property pending (verification file deployed; create + verify, zhaoq8278@gmail.com profile 7)",
+        "Dashboard locally registered but not live until dashboard is redeployed",
+        "public/icon.png is template icon (replace)",
+        "P1 candidates not built (demo-guide, achievements, fixes-and-bugs) — add before D+30 by data",
+        "Official sources name only one locked door (secret door) and no keypad answers — door-code page labels other door names [Unconfirmed]"
+      ],
+      "lessons": "Meltdown Crew is a $7.99 paid co-op game (not EA) with 8 official Steam News posts in 3 weeks: Dec 11 balance patch (Mercury disk 7,500->3,000, radio 1,000->500), Dec 12 Chinese localization, Dec 14 Freeplay Mode + invite codes + lobby purchase restrictions, Dec 15 cart/door physics. 'Codes' searches are in-game door keypads, not promo codes: --no-codes for promo wording but one puzzle page (door-codes, page type boss-or-mechanic) covers the 20 code terms, with no answers printed. Fuel-rod lifetimes, upgrade price table, shift count (community says 30 days), keybinds and console plans are not published -> marked [Unconfirmed]. Steam reviews JSON endpoint was unreachable; counts read from store page HTML (85% of 584)."
     }
   ],
   "knownIssues": [
