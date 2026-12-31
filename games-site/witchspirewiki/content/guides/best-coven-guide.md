@@ -1,9 +1,9 @@
 ---
-title: "Best Witchspire Coven Guide — Which Class to Pick"
-description: "Complete breakdown of all 6 Witchspire Coven classes: Cloudpiercers, Starsmiths, Foretellers, Wildroots, Tomekeepers, Nightscribes. Solo and co-op rankings included."
+title: "Witchspire Best Class: All 6 Coven Classes Ranked"
+description: "Witchspire best class guide: all 6 Coven classes (Cloudpiercers, Starsmiths, Foretellers, Wildroots, Tomekeepers, Nightscribes) ranked for solo and co-op play."
 category: "Guides"
 version: "0.1.4"
-updated: "2026-08-10"
+updated: "2027-01-01"
 keywords: ["Witchspire Coven guide", "best Coven in Witchspire", "Witchspire class pick", "Cloudpiercers", "Wildroots", "Spellblade vs Wand", "Witchspire solo class"]
 related:
   - beginner-guide

@@ -3,7 +3,7 @@ title: "Shift At Midnight Forest: Outdoor Tasks & Meat Run Guide"
 description: "Shift At Midnight forest tasks: the 60-second Collect Meat run, the 15 pieces you need, the reward, and how to leave the register without losing a sale."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-29"
+updated: "2027-01-01"
 date: "2026-12-05"
 keywords:
   - "shift at midnight outdoor tasks"

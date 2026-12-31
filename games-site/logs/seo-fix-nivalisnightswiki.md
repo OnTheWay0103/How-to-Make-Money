@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-31
 
 站点：nivalisnightswiki　模式：本地 + 线上
-ERROR 0 / WARN 63
+ERROR 0 / WARN 61
 
 ## ERROR（必须修）
 
@@ -44,8 +44,6 @@ ERROR 0 / WARN 63
 | P-TITLE-LEN | nivalisnightswiki/content/guides/hidden-locations-guide.md | title 69 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/hidden-locations-guide.md | description 204 字符（口径 140–160） |
 | P-LEAD-LEN | nivalisnightswiki/content/guides/hidden-locations-guide.md | 首段 90 词（口径 40–60） |
-| P-TITLE-LEN | nivalisnightswiki/content/guides/how-long-to-beat-guide.md | title 67 字符（口径 40–60） |
-| P-DESC-LEN | nivalisnightswiki/content/guides/how-long-to-beat-guide.md | description 205 字符（口径 140–160） |
 | P-INTERNAL | nivalisnightswiki/content/guides/manager-restock-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-TITLE-LEN | nivalisnightswiki/content/guides/npc-relationships-guide.md | title 79 字符（口径 40–60） |
 | P-DESC-LEN | nivalisnightswiki/content/guides/npc-relationships-guide.md | description 193 字符（口径 140–160） |

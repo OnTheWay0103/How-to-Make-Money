@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-31
 
 站点：footballlifesimulatorwiki　模式：本地 + 线上
 ERROR 0 / WARN 12

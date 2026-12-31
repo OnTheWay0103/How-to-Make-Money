@@ -1,10 +1,10 @@
 ---
-title: 'DragonSword: Awakening Wiki — FAQ, Heroes & Combat'
-description: 'DragonSword: Awakening wiki FAQ: price, platforms, heroes, combat, familiars, co-op and system requirements, with fact-checked answers and TBD items marked.'
+title: "DragonSword: Awakening Wiki — FAQ, Heroes & Combat"
+description: "DragonSword: Awakening wiki FAQ: price, platforms, heroes, combat, familiars, co-op and system requirements, with fact-checked answers and TBD items marked."
 keywords: ['FAQ', 'frequently asked questions', 'common questions', 'game info', 'system requirements']
 category: 'FAQ'
 version: '1.0'
-updated: '2026-12-29'
+updated: "2027-01-01"
 sources:
   - tier: "Official"
     text: "Buy-to-play open-world action RPG by South Korean studio Hound13 Inc.; launched July 22, 2026 on Steam; $29.99 base with a Deluxe Edition bundle; no gacha, and all 19 heroes earnable in-game — Steam store page"

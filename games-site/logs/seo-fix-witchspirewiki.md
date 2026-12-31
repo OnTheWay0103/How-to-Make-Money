@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2026-12-31
 
 站点：witchspirewiki　模式：本地 + 线上
-ERROR 0 / WARN 101
+ERROR 0 / WARN 99
 
 ## ERROR（必须修）
 
@@ -20,8 +20,6 @@ ERROR 0 / WARN 101
 | P-DESC-LEN | witchspirewiki/content/guides/all-familiars-guide.md | description 238 字符（口径 140–160） |
 | P-TITLE-LEN | witchspirewiki/content/guides/alunean-golem-boss-guide.md | title 62 字符（口径 40–60） |
 | P-WORDS | witchspirewiki/content/guides/alunean-golem-boss-guide.md | 724 词，低于项目口径 1200 |
-| P-DESC-LEN | witchspirewiki/content/guides/beginner-guide.md | description 228 字符（口径 140–160） |
-| P-DESC-LEN | witchspirewiki/content/guides/best-coven-guide.md | description 165 字符（口径 140–160） |
 | P-WORDS | witchspirewiki/content/guides/best-coven-guide.md | 700 词，低于项目口径 1200 |
 | P-TITLE-LEN | witchspirewiki/content/guides/character-creation-guide.md | title 75 字符（口径 40–60） |
 | P-DESC-LEN | witchspirewiki/content/guides/character-creation-guide.md | description 175 字符（口径 140–160） |

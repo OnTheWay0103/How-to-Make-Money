@@ -1,9 +1,9 @@
 ---
-title: "Witchspire Beginner Guide — First 5 Hours & Survival Tips"
-description: "New to Witchspire? This beginner guide covers the first 5 hours, resource priorities, common mistakes, and the fastest progression path — plus survival basics: hunger, thirst, temperature, healing, and what happens when you die."
+title: "Witchspire Wiki Beginner Guide: First 5 Hours & Tips"
+description: "Witchspire wiki beginner guide: first 5 hours, resource priorities, common mistakes, fastest progression path, and survival basics from hunger to healing."
 category: "Guides"
 version: "0.1.4"
-updated: "2026-08-10"
+updated: "2027-01-01"
 keywords: ["Witchspire beginner guide", "Witchspire first 5 hours", "Witchspire tips", "Witchspire starter guide", "how to start Witchspire", "Witchspire survival", "Witchspire hunger", "Witchspire healing", "how to survive Witchspire"]
 related:
   - best-coven-guide

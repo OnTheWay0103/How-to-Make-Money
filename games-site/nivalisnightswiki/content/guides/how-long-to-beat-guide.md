@@ -1,9 +1,9 @@
 ---
-title: "How Long to Beat Nivalis Nights — Estimated Playtime & Length Guide"
-description: "How long to beat Nivalis Nights — estimated playtime for the story, businesses, relationships, and completionist runs. Pre-release estimates based on confirmed scope, genre comparisons, and community data."
+title: "How Long to Beat Nivalis Nights: Playtime & Length Guide"
+description: "How long to beat Nivalis Nights? Estimated playtime: 20-35h main business arc, 35-60h with life-sim side content, 80-150h+ completionist. Pre-release."
 category: "Game Info"
 version: "Pre-release"
-updated: "2026-08-09"
+updated: "2027-01-01"
 date: "2026-08-09"
 keywords: ["nivalis nights how long to beat", "nivalis nights playtime", "nivalis nights game length", "nivalis nights hours", "nivalis nights how many hours", "nivalis nights completionist", "nivalis nights how long is the game"]
 related:
