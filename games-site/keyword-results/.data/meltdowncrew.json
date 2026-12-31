@@ -16,6 +16,21 @@
       "noiseRate": 0.6964,
       "anchorRate": 0.3036,
       "newKeywords": 34
+    },
+    {
+      "at": "2026-12-31T20:18:21.890Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 228,
+      "dedup": 152,
+      "valid": 81,
+      "independent": 77,
+      "variants": 4,
+      "noise": 71,
+      "noiseRate": 0.4671,
+      "anchorRate": 0.5329,
+      "newKeywords": 49
     }
   ],
   "keywords": {
@@ -26,40 +41,36 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew and co": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:code",
         "google_suggest:二阶:date",
-        "google_suggest:二阶:discord",
-        "google_suggest:二阶:door",
-        "google_suggest:二阶:download",
-        "google_suggest:二阶:drain",
         "google_suggest:二阶:elevator",
+        "google_suggest:二阶:expected",
+        "google_suggest:二阶:full",
         "google_suggest:二阶:gameplay",
-        "google_suggest:二阶:play",
+        "google_suggest:二阶:many",
+        "google_suggest:二阶:player",
         "google_suggest:二阶:release",
         "google_suggest:二阶:xbox",
-        "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
+        "google_suggest:后缀:mods",
         "google_suggest:后缀:multiplayer",
         "google_suggest:后缀:price",
         "google_suggest:后缀:reddit",
         "google_suggest:后缀:release date",
         "google_suggest:后缀:tips",
         "google_suggest:后缀:wiki",
-        "google_suggest:品牌+game",
         "google_suggest:探针:skills",
-        "google_suggest:探针:steam",
-        "google_suggest:裸词"
+        "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew code": {
@@ -69,7 +80,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo": {
@@ -79,7 +90,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo download": {
@@ -100,7 +111,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo length": {
@@ -110,17 +121,20 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo"
+        "google_suggest:二阶:date",
+        "google_suggest:二阶:release",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo removed": {
@@ -130,7 +144,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew demo steam": {
@@ -140,7 +154,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew discord": {
@@ -161,8 +175,8 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
-      "variantOf": null
+      "lastSeen": "2027-01-01",
+      "variantOf": "meltdown crew code for door"
     },
     "meltdown crew elevator": {
       "category": "Other",
@@ -171,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game": {
@@ -181,7 +195,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game price": {
@@ -192,7 +206,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game ps5": {
@@ -203,17 +217,18 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:后缀:reddit",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game release date": {
@@ -226,18 +241,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game steam": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:品牌+game",
-        "google_suggest:探针:steam"
+        "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew game xbox": {
@@ -248,7 +262,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew gameplay": {
@@ -258,7 +272,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew how to drain coolant room": {
@@ -268,17 +282,18 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew how to play": {
       "category": "How-to",
       "pageType": "2 Beginner",
       "sources": [
+        "google_suggest:二阶:play",
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew mods": {
@@ -288,17 +303,19 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew player count": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:play"
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew playstation": {
@@ -308,7 +325,7 @@
         "google_suggest:二阶:play"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew playtest": {
@@ -318,7 +335,7 @@
         "google_suggest:二阶:play"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew price": {
@@ -328,7 +345,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew ps5": {
@@ -338,7 +355,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew reddit": {
@@ -348,7 +365,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew release date": {
@@ -360,7 +377,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew steam": {
@@ -370,7 +387,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew wiki": {
@@ -380,7 +397,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "meltdown crew xbox": {
@@ -390,11 +407,520 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "how many players is meltdown crew": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:many",
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "how many shifts are in meltdown crew demo": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:many",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "how to get meltdown crew demo": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew blast door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew bunker code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew bunker door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew code for door": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew code to door": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": "meltdown crew code for door"
+    },
+    "meltdown crew demo how many players": {
+      "category": "How-to",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:many",
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player",
+        "google_suggest:后缀:demo"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew demo multiplayer": {
+      "category": "Co-op/Multiplayer",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:multiplayer"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew door code reddit": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew door key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew door password": {
+      "category": "Weapons/Gear",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew expected price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:expected",
+        "google_suggest:后缀:price"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew full game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:full",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew game control rods jumping": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew game door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew game how to play": {
+      "category": "How-to",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew how many players": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew how many shifts": {
+      "category": "How-to",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:many"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew how to start": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew key code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew keypad code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew lobby door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew locked door": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew locked door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew more players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew more players mod": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew nuclear door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew pin code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew players": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew playtime": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:play"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew release time": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:release"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew room code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew secret code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew secret door": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew secret door code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code",
+        "google_suggest:二阶:door"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew secret room. code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew single player": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:play",
+        "google_suggest:二阶:player"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew steam charts": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew steam demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": "meltdown crew demo steam"
+    },
+    "meltdown crew steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": "meltdown crew game steam"
+    },
+    "meltdown crew steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew steam preis": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew steam price": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:price",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "meltdown crew vault code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:code"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "nuclear meltdown crew game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:45:36.791Z"
+  "updatedAt": "2026-12-31T20:18:21.890Z"
 }

@@ -1,0 +1,37 @@
+{
+  "slug": "oomisnook",
+  "game": "Oomi’s Nook",
+  "runs": [
+    {
+      "at": "2026-12-31T13:31:17.463Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 88,
+      "dedup": 66,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 65,
+      "noiseRate": 0.9848,
+      "anchorRate": 0.0152,
+      "newKeywords": 1
+    }
+  ],
+  "keywords": {
+    "oomi's nook game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-31T13:31:17.463Z"
+}

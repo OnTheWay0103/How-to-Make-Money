@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-30T20:30:33.591Z",
+  "updatedAt": "2026-12-31T20:31:36.549Z",
   "rejects": {
     "autoimmune": {
       "name": "Auto Immune",
@@ -266,6 +266,11 @@
       "name": "guildadventures",
       "reason": "撞名：词表 35 条里 罗oster's Guild Adventures Minecraft 整合包占绝大多数（guild adventures minecraft modpack/server/wiki、rooster's guild adventures），与 Steam app 5390930 自动战斗游戏是两个实体；可归因词近乎 0",
       "rejectedAt": "2026-12-30T20:30:33.590Z"
+    },
+    "orion": {
+      "name": "ORION",
+      "reason": "2027-01-01 04:00 复核（slate 首次进队列）：419 独立词/169 攻略型词撞名彻底——词表全是别的 Orion：orion tv codes / orion remote codes / orion vcr codes（电视遥控器，15 条 Codes 全是）、cyberpunk orion（赛博朋克 2077 续作传闻）、master of orion tier list（老 4X）、warframe sirius and orion / sirius orion best build（Warframe 角色）、orion drift（另一游戏）、orion and the dark（电影）、orion constellation / orion nebula / orion township demographics（天文/地名）。指向 Steam appid 4914960 Low Orbit Games 4X 的词：唯一疑似命中 orion township demographics 也不是，game-specific 词 0 条（empire/galaxy/4x/fleet/colony/sector/crisis 0 命中）。攻略型 169 全是 orion tier list / orion best build / orion best character combination（brawlhalla/free fire/warframe/mech arena 等别的游戏）。→ 闸门 3 不通过",
+      "rejectedAt": "2026-12-31T20:31:36.548Z"
     }
   }
 }

@@ -16,6 +16,21 @@
       "noiseRate": 0.8354,
       "anchorRate": 0.1646,
       "newKeywords": 13
+    },
+    {
+      "at": "2026-12-31T20:21:23.408Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 198,
+      "dedup": 117,
+      "valid": 30,
+      "independent": 30,
+      "variants": 0,
+      "noise": 87,
+      "noiseRate": 0.7436,
+      "anchorRate": 0.2564,
+      "newKeywords": 20
     }
   ],
   "keywords": {
@@ -37,7 +52,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods characters": {
@@ -48,18 +63,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods demo": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:后缀:demo",
-        "google_suggest:裸词"
+        "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods game": {
@@ -70,7 +84,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods pelle": {
@@ -81,41 +95,38 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods price": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:裸词"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods ps5": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:探针:ps5",
-        "google_suggest:裸词"
+        "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods release date": {
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:date",
         "google_suggest:二阶:release",
-        "google_suggest:后缀:release date",
-        "google_suggest:裸词"
+        "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods steam": {
@@ -126,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods switch": {
@@ -137,7 +148,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "muri wildwoods trailer": {
@@ -161,9 +172,226 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "variantOf": null
+    },
+    "how long to beat muri wildwoods": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods achievement guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods all achievements": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:achievement",
+        "google_suggest:二阶:achievements"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods beach": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beach"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods beach outfit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beach",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods beach pixie locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:beach"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods beach pixies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:beach"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods forest": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:forest",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods heart and haven": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:heart",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods nintendo switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:switch"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods outfits": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:outfits",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods pixie locations": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:pixie",
+        "google_suggest:二阶:pixies",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods pixies": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pixie",
+        "google_suggest:二阶:pixies",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:gameplay",
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "muri wildwoods zen": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:33:32.250Z"
+  "updatedAt": "2026-12-31T20:21:23.408Z"
 }

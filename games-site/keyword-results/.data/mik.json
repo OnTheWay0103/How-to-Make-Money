@@ -16,6 +16,21 @@
       "noiseRate": 0.7393,
       "anchorRate": 0.2607,
       "newKeywords": 67
+    },
+    {
+      "at": "2026-12-31T20:20:14.276Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 293,
+      "dedup": 279,
+      "valid": 80,
+      "independent": 79,
+      "variants": 1,
+      "noise": 199,
+      "noiseRate": 0.7133,
+      "anchorRate": 0.2867,
+      "newKeywords": 20
     }
   ],
   "keywords": {
@@ -26,7 +41,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "clara de mik wikipedia": {
@@ -36,7 +51,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "codestory mik": {
@@ -46,7 +61,7 @@
         "google_suggest:后缀:codes"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "demonio mik": {
@@ -56,7 +71,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "dik mik wikipedia": {
@@ -67,7 +82,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "fit by mik cool down": {
@@ -77,7 +92,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "fit by mik reddit": {
@@ -87,7 +102,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "g mik release date": {
@@ -97,7 +112,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik a demográfiai adatok": {
@@ -107,7 +122,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik a demonok": {
@@ -118,7 +133,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik allen kpop demon hunters": {
@@ -139,7 +154,7 @@
         "google_suggest:二阶:cookie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik art": {
@@ -169,7 +184,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik lewes": {
@@ -179,7 +194,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik liverpool": {
@@ -189,7 +204,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik tour": {
@@ -199,7 +214,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik tour 2026": {
@@ -209,7 +224,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik wikipedia": {
@@ -221,7 +236,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik artistik youtube": {
@@ -231,7 +246,7 @@
         "google_suggest:二阶:artistik"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik bike cooler": {
@@ -241,7 +256,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik co": {
@@ -251,7 +266,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik compatible cooler": {
@@ -261,7 +276,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cookie": {
@@ -271,7 +286,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cookies": {
@@ -281,7 +296,7 @@
         "google_suggest:二阶:cookie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cool": {
@@ -291,7 +306,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cool band": {
@@ -301,7 +316,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cool first ave": {
@@ -311,7 +326,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cooler": {
@@ -321,7 +336,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cooler bag": {
@@ -331,7 +346,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik coolkase": {
@@ -341,7 +356,7 @@
         "google_suggest:二阶:cool"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik cox": {
@@ -351,7 +366,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik de": {
@@ -361,7 +376,7 @@
         "google_suggest:二阶:demokrati"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik demokrati": {
@@ -371,7 +386,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik demolition": {
@@ -381,7 +396,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik demolition photos": {
@@ -392,7 +407,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik demon": {
@@ -402,7 +417,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik game demo": {
@@ -412,7 +427,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik game steam": {
@@ -422,7 +437,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik group wiki": {
@@ -442,7 +457,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks ava age": {
@@ -452,7 +467,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks boo boo song": {
@@ -462,7 +477,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks cast": {
@@ -472,7 +487,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks death": {
@@ -482,7 +497,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks family": {
@@ -492,7 +507,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks finger family": {
@@ -502,7 +517,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks halloween": {
@@ -512,7 +527,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks kids": {
@@ -532,7 +547,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks names": {
@@ -542,7 +557,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks net worth": {
@@ -552,7 +567,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks songs": {
@@ -562,7 +577,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks wiki": {
@@ -572,7 +587,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks wikipedia": {
@@ -584,7 +599,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik maks youtube": {
@@ -594,7 +609,7 @@
         "google_suggest:二阶:maks"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik quick release": {
@@ -604,7 +619,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik quick release basket": {
@@ -614,7 +629,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik quick release system": {
@@ -624,7 +639,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik release date": {
@@ -634,7 +649,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik release date valorant": {
@@ -645,7 +660,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik release key": {
@@ -655,7 +670,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik video game": {
@@ -675,7 +690,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "mik wiktionary": {
@@ -685,7 +700,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "ps5 mik": {
@@ -697,9 +712,211 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "variantOf": null
+    },
+    "codestory with mik": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codestorywith"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "codestorywith mik github": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codestorywith",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "codestorywith mik leetcode": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codestorywith",
+        "google_suggest:后缀:codes"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "gtw mik wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "jeannine mik wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "loketo mik release date": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:release date"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik artistik brudenell": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:artistik"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik artistik tour dates": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:artistik"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik artistik trades club": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:artistik"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik coding": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:codestorywith"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik cooling solutions": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cool"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik game endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik game explained": {
+      "category": "Guide/Beginner",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik game lore": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik game reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik game review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik maks age": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:maks"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik scriba wikipedia": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:wiki"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "mik steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": "mik game steam"
+    },
+    "stack codestory with mik": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:codestorywith"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:44:25.355Z"
+  "updatedAt": "2026-12-31T20:20:14.276Z"
 }

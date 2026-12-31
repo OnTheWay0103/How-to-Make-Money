@@ -31,6 +31,21 @@
       "noiseRate": 0.6516,
       "anchorRate": 0.3484,
       "newKeywords": 5
+    },
+    {
+      "at": "2026-12-31T13:37:12.564Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 274,
+      "dedup": 213,
+      "valid": 71,
+      "independent": 71,
+      "variants": 0,
+      "noise": 142,
+      "noiseRate": 0.6667,
+      "anchorRate": 0.3333,
+      "newKeywords": 12
     }
   ],
   "keywords": {
@@ -51,7 +66,7 @@
         "google_suggest:二阶:bucket"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker basket": {
@@ -64,7 +79,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker basket nearby": {
@@ -75,7 +90,7 @@
         "google_suggest:二阶:bucket"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker board game": {
@@ -83,11 +98,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:board",
-        "google_suggest:二阶:bomgaars",
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker bomgaars": {
@@ -98,18 +112,17 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker bucket": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:bomgaars",
         "google_suggest:后缀:best build"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker cartoon": {
@@ -119,7 +132,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker code": {
@@ -129,21 +142,23 @@
         "google_suggest:二阶:costume",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:co op",
+        "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker costume": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:co op"
+        "google_suggest:后缀:co op",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker csgo": {
@@ -153,7 +168,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker device": {
@@ -165,7 +180,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker drawing": {
@@ -175,7 +190,7 @@
         "google_suggest:二阶:cartoon"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker dress pattern": {
@@ -185,7 +200,7 @@
         "google_suggest:二阶:costume"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker exercise": {
@@ -195,7 +210,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker extension": {
@@ -205,18 +220,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker for sale": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:price",
-        "google_suggest:裸词"
+        "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker from ground": {
@@ -226,7 +240,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker game": {
@@ -238,7 +252,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker game online": {
@@ -248,7 +262,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker game unity": {
@@ -259,7 +273,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker github": {
@@ -268,12 +282,13 @@
       "sources": [
         "google_suggest:二阶:code",
         "google_suggest:后缀:best build",
+        "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker ios": {
@@ -283,7 +298,7 @@
         "google_suggest:二阶:code"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker job description": {
@@ -293,7 +308,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker jobs": {
@@ -308,7 +323,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker machine": {
@@ -318,7 +333,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker meaning": {
@@ -328,7 +343,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker muck bucket cart": {
@@ -338,7 +353,7 @@
         "google_suggest:二阶:bucket"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker name": {
@@ -349,7 +364,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker near me": {
@@ -360,7 +375,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker nearby": {
@@ -371,7 +386,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker person": {
@@ -384,7 +399,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker pole": {
@@ -394,7 +409,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker pole amazon": {
@@ -502,11 +517,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:board",
-        "google_suggest:二阶:pole"
+        "google_suggest:二阶:board"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker position": {
@@ -517,7 +531,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker price": {
@@ -527,7 +541,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker reddit": {
@@ -538,7 +552,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker reviews": {
@@ -551,7 +565,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker salary": {
@@ -562,7 +576,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker slang": {
@@ -582,7 +596,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker sticks": {
@@ -592,7 +606,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker stl": {
@@ -602,7 +616,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker term": {
@@ -622,7 +636,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool amazon": {
@@ -632,7 +646,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool argos": {
@@ -642,7 +656,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool b&q": {
@@ -662,7 +676,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool canadian tire": {
@@ -672,7 +686,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool diy": {
@@ -683,7 +697,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool for sale": {
@@ -713,7 +727,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool near me": {
@@ -724,7 +738,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool nearby": {
@@ -734,7 +748,7 @@
         "google_suggest:二阶:tool"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tool uk": {
@@ -754,7 +768,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker tractor supply": {
@@ -774,7 +788,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker wheel": {
@@ -786,7 +800,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "bomgaars apple picker": {
@@ -828,7 +842,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "manual apple picker": {
@@ -838,7 +852,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "telescopic apple picker amazon": {
@@ -860,6 +874,7 @@
         "google_suggest:二阶:code",
         "google_suggest:二阶:costume",
         "google_suggest:后缀:characters",
+        "google_suggest:后缀:codes",
         "google_suggest:后缀:demo",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:release date",
@@ -867,7 +882,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "what is an apple picker called": {
@@ -907,7 +922,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "apple picker nyt crossword": {
@@ -937,7 +952,7 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "early apple picker crossword clue": {
@@ -947,11 +962,132 @@
         "google_suggest:二阶:crossword"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "apple picker outfit": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:costume"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "apple picker tool from ground": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:tool"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "apple picker upper machine": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "apple picker upper roller": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "apple picker upper tool": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "crab apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "fallen apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "gardena apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "ground apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "hedge apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "horse apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "rolling apple picker upper": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:upper"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T13:45:46.235Z"
+  "updatedAt": "2026-12-31T13:37:12.564Z"
 }

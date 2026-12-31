@@ -1,0 +1,25 @@
+{
+  "slug": "afkthrone",
+  "game": "AFK Throne",
+  "runs": [
+    {
+      "at": "2026-12-31T20:19:05.546Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 5,
+      "dedup": 5,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 5,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-31T20:19:05.546Z"
+}

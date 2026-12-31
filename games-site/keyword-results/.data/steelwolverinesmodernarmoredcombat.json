@@ -16,6 +16,21 @@
       "noiseRate": 0.9877,
       "anchorRate": 0.0123,
       "newKeywords": 1
+    },
+    {
+      "at": "2026-12-31T13:42:09.668Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 109,
+      "dedup": 86,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 83,
+      "noiseRate": 0.9651,
+      "anchorRate": 0.0349,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -26,11 +41,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "steel wolverines modern armored combat demo": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:demo",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "steel wolverines modern armored combat review": {
+      "category": "Weapons/Gear",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-16T13:37:59.903Z"
+  "updatedAt": "2026-12-31T13:42:09.668Z"
 }

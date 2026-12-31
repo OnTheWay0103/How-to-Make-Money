@@ -1,0 +1,186 @@
+{
+  "slug": "killtheclock",
+  "game": "Kill The Clock",
+  "runs": [
+    {
+      "at": "2026-12-31T20:23:24.094Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 118,
+      "dedup": 79,
+      "valid": 14,
+      "independent": 14,
+      "variants": 0,
+      "noise": 65,
+      "noiseRate": 0.8228,
+      "anchorRate": 0.1772,
+      "newKeywords": 14
+    }
+  ],
+  "keywords": {
+    "did buddy kill the clock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:buddy",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:football"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock characters": {
+      "category": "Boss/Characters",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock chart football": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:football"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock endings": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock football": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:tips"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:buddy",
+        "google_suggest:二阶:endings",
+        "google_suggest:二阶:football",
+        "google_suggest:二阶:gif",
+        "google_suggest:二阶:review",
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:guide",
+        "google_suggest:后缀:tips",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock gif": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:football",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:guide"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:walkthrough",
+        "google_suggest:后缀:tips",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:endings",
+        "google_suggest:二阶:review",
+        "google_suggest:后缀:characters",
+        "google_suggest:后缀:reddit",
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock romance": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "kill the clock walkthrough": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:guide",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2026-12-31T20:23:24.094Z"
+}

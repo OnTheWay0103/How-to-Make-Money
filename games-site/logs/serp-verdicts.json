@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-30T20:30:36.842Z",
+  "updatedAt": "2026-12-31T20:31:15.583Z",
   "verdicts": {
     "tyr": {
       "name": "Tyr",
@@ -591,6 +591,18 @@
       "note": "SERP 'TROLLHEIM GNOMES wiki' 2026-12-31：4 个专属域名站 trollheimgame.wiki（about/guides/vasen/codes）/ trollheim.wiki（Väsen 角色页）/ trollheim-gnomes.wiki（survival guide）/ thegameswiki.com/trollheim-gnomes/wiki（the-dark-forest 等，属于 thegameswiki 该游戏专属 hub）；TechRaptor 2 篇指南不计（大站单篇），GameRant 数据库页不计。厚站计 4×1=4 或薄站 4×0.5=2 —— 保守取 3.5（其中 trollheimgame.wiki、trollheim.wiki 有 ≥20 页结构按厚站 2 + 薄站 2×0.5=1 → 3）；P_eff=max(0,3)=3.0≥3 → 今天跳过",
       "checkedAt": "2026-12-30T20:30:36.841Z",
       "p": 3.5
+    },
+    "orion": {
+      "name": "ORION",
+      "note": "P_SERP=0：WebSearch 无专属 wiki；wikiwiki.jp/orione 是另一款同名生存游戏（bosses/coyotes），非 Low Orbit Games 4X。仅新闻站/数据站（GamingOnLinux/Gamemeca/SteamDB）",
+      "checkedAt": "2026-12-31T20:31:15.551Z",
+      "p": 0
+    },
+    "meltdowncrew": {
+      "name": "Meltdown Crew",
+      "note": "P_SERP=1.5：探测 meltdowncrew.wiki 厚站(10 guides, 39 URLs) + WebSearch 发现 meltdowncrew.rest 独立 wiki hub(/guides/) 再加 0.5 厚站；无 Fextralife/Game8/IGN/Fandom hub",
+      "checkedAt": "2026-12-31T20:31:15.583Z",
+      "p": 1.5
     }
   }
 }

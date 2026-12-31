@@ -31,6 +31,21 @@
       "noiseRate": 0.2727,
       "anchorRate": 0.7273,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-31T13:45:32.229Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 113,
+      "dedup": 58,
+      "valid": 43,
+      "independent": 43,
+      "variants": 0,
+      "noise": 15,
+      "noiseRate": 0.2586,
+      "anchorRate": 0.7414,
+      "newKeywords": 5
     }
   ],
   "keywords": {
@@ -39,10 +54,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cards",
+        "google_suggest:二阶:free",
         "google_suggest:后缀:items"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards 1.1 2": {
@@ -52,7 +68,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards android": {
@@ -62,7 +78,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards best strategy": {
@@ -75,13 +91,14 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards build": {
       "category": "Build/Class",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:gem",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
         "google_suggest:后缀:guide",
@@ -91,7 +108,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards builds": {
@@ -103,7 +120,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards cards": {
@@ -117,7 +134,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards console": {
@@ -127,7 +144,7 @@
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards crack reddit": {
@@ -137,31 +154,32 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards game": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:gem",
         "google_suggest:探针:ps5",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards game guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:gem",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:secrets",
-        "google_suggest:品牌+game",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards game reddit": {
@@ -171,7 +189,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards game wiki": {
@@ -181,7 +199,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards gameplay": {
@@ -191,7 +209,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards guide": {
@@ -202,6 +220,8 @@
         "google_suggest:二阶:build",
         "google_suggest:二阶:builds",
         "google_suggest:二阶:cards",
+        "google_suggest:二阶:free",
+        "google_suggest:二阶:gem",
         "google_suggest:二阶:strategy",
         "google_suggest:后缀:boss",
         "google_suggest:后缀:characters",
@@ -210,13 +230,12 @@
         "google_suggest:后缀:secrets",
         "google_suggest:后缀:tier list",
         "google_suggest:后缀:unlock",
-        "google_suggest:品牌+game",
         "google_suggest:探针:ps5",
         "google_suggest:探针:skills",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards ios": {
@@ -226,17 +245,18 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards mobile": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:free",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards mod": {
@@ -246,7 +266,7 @@
         "google_suggest:二阶:mobile"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards mods": {
@@ -266,20 +286,20 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards reddit": {
       "category": "Info/发售平台",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:discord",
         "google_suggest:后缀:meta",
         "google_suggest:后缀:release date",
-        "google_suggest:后缀:tier list",
-        "google_suggest:裸词"
+        "google_suggest:后缀:tier list"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards review": {
@@ -292,7 +312,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards roadmap": {
@@ -302,7 +322,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards steam": {
@@ -312,7 +332,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards steam deck": {
@@ -322,7 +342,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards steam game": {
@@ -332,7 +352,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards steamdb": {
@@ -342,7 +362,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards strategy": {
@@ -354,7 +374,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards strats": {
@@ -366,7 +386,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards structure": {
@@ -376,7 +396,7 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards structures": {
@@ -386,7 +406,7 @@
         "google_suggest:二阶:build"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards switch": {
@@ -396,7 +416,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards tarot": {
@@ -406,7 +426,7 @@
         "google_suggest:二阶:cards"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards terraria": {
@@ -416,7 +436,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards tips": {
@@ -424,11 +444,10 @@
       "pageType": "2 Beginner",
       "sources": [
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:secrets",
-        "google_suggest:裸词"
+        "google_suggest:后缀:secrets"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards trailer": {
@@ -448,7 +467,7 @@
         "google_suggest:后缀:boss"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards unblocked": {
@@ -458,7 +477,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards update": {
@@ -469,7 +488,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "terracards wiki": {
@@ -479,11 +498,63 @@
         "google_suggest:后缀:characters"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "terracards code": {
+      "category": "Codes",
+      "pageType": "1 Codes",
+      "sources": [
+        "google_suggest:二阶:discord",
+        "google_suggest:二阶:free"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "terracards discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "terracards free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "terracards gem infusion": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gem",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "terracards gnome": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:gem"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-17T14:08:57.743Z"
+  "updatedAt": "2026-12-31T13:45:32.229Z"
 }

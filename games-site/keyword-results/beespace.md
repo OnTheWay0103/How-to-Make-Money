@@ -1,15 +1,15 @@
 # Bee Space — Google Suggest 关键词
 
-> 采集日期: 2026-12-15 | 原始建议: 112 | 去重: 76 | 有效词条数: 40 | 独立词数: 40（近重复变体 0） | 噪声率: 47.4% | 品牌锚定率: 52.6%
+> 采集日期: 2026-12-31 | 原始建议: 103 | 去重: 71 | 有效词条数: 39 | 独立词数: 39（近重复变体 0） | 噪声率: 45.1% | 品牌锚定率: 54.9%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Bee Space`，--resolve suggestqueries.google.com:443:142.251.175.101）
+> 采集方式: script `scripts/harvest-keywords.mjs`（33 次请求，失败 0；locale=en，锚定词 `Bee Space`，--resolve suggestqueries.google.com:443:172.253.118.139）
 > 别名: — | 品类: roguelite
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Bee Space` | 200 | 14 |
+| 裸词 | `Bee Space` | 200 | 12 |
 | 品牌+game | `Bee Space game` | 200 | 3 |
 | 后缀:release date | `Bee Space release date` | 200 | 7 |
 | 后缀:tier list | `Bee Space tier list` | 200 | 0 |
@@ -31,10 +31,8 @@
 | 探针:ps5 | `Bee Space ps5` | 200 | 0 |
 | 探针:skills | `Bee Space skills` | 200 | 0 |
 | 二阶:design | `Bee Space design` | 200 | 8 |
-| 二阶:program | `Bee Space program` | 200 | 15 |
-| 二阶:band | `Bee Space band` | 200 | 11 |
 | 二阶:board | `Bee Space board` | 200 | 6 |
-| 二阶:discovered | `Bee Space discovered` | 200 | 6 |
+| 二阶:definition | `Bee Space definition` | 200 | 3 |
 | 二阶:discovery | `Bee Space discovery` | 200 | 0 |
 | 二阶:lettings | `Bee Space lettings` | 200 | 4 |
 | 二阶:marines | `Bee Space marines` | 200 | 7 |
@@ -42,8 +40,10 @@
 | 二阶:movie | `Bee Space movie` | 200 | 4 |
 | 二阶:nottingham | `Bee Space nottingham` | 200 | 4 |
 | 二阶:photos | `Bee Space photos` | 200 | 8 |
+| 二阶:program | `Bee Space program` | 200 | 15 |
+| 二阶:wikipedia | `Bee Space wikipedia` | 200 | 7 |
 
-## 有效关键词（40 条，其中近重复变体 0 条）
+## 有效关键词（39 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
@@ -51,56 +51,55 @@
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
-| bee space explained | google_suggest:二阶:meaning | 待定 |  |
+| bee space explained | google_suggest:二阶:definition<br>google_suggest:二阶:meaning | 待定 |  |
 
-### Info/发售平台（3）
+### Info/发售平台（4）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | bee space design sdn bhd reviews | google_suggest:二阶:design | 5 FAQ |  |
 | bee space steam | google_suggest:裸词 | 5 FAQ |  |
+| bee space wiki | google_suggest:二阶:wikipedia | 待定 |  |
 | bee space wikipedia | google_suggest:后缀:wiki | 待定 |  |
 
-### Other（36）
+### Other（34）
 
 | 关键词 | 来源 | 页型 | 备注 |
 |---|---|---|---|
 | bee space board game | google_suggest:二阶:board<br>google_suggest:品牌+game | 待定 |  |
-| bee space definition | google_suggest:二阶:design<br>google_suggest:二阶:discovered<br>google_suggest:二阶:meaning | 待定 |  |
+| bee space definition | google_suggest:二阶:design<br>google_suggest:二阶:meaning<br>google_suggest:二阶:wikipedia<br>google_suggest:裸词 | 待定 |  |
 | bee space design | google_suggest:裸词 | 待定 |  |
 | bee space design sdn bhd | google_suggest:二阶:design<br>google_suggest:裸词 | 待定 |  |
 | bee space design sdn bhd photos | google_suggest:二阶:design<br>google_suggest:二阶:photos | 待定 |  |
-| bee space discovered by | google_suggest:二阶:discovered<br>google_suggest:裸词 | 待定 |  |
-| bee space discovery | google_suggest:二阶:design<br>google_suggest:二阶:discovered<br>google_suggest:后缀:release date | 待定 |  |
+| bee space discovery | google_suggest:二阶:design<br>google_suggest:后缀:release date | 待定 |  |
 | bee space game | google_suggest:二阶:board<br>google_suggest:探针:steam<br>google_suggest:裸词 | 待定 |  |
 | bee space honey | google_suggest:二阶:photos | 待定 |  |
 | bee space in a hive | google_suggest:裸词 | 待定 |  |
 | bee space lettings | google_suggest:裸词 | 待定 |  |
 | bee space marines | google_suggest:裸词 | 待定 |  |
-| bee space meaning | google_suggest:二阶:board<br>google_suggest:二阶:design<br>google_suggest:二阶:lettings<br>google_suggest:二阶:movie<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:品牌+game<br>google_suggest:裸词 | 待定 |  |
+| bee space meaning | google_suggest:二阶:board<br>google_suggest:二阶:definition<br>google_suggest:二阶:design<br>google_suggest:二阶:lettings<br>google_suggest:二阶:movie<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:release date<br>google_suggest:后缀:wiki<br>google_suggest:品牌+game | 待定 |  |
 | bee space measurement | google_suggest:二阶:meaning | 待定 |  |
 | bee space mm | google_suggest:裸词 | 待定 |  |
-| bee space movie | google_suggest:后缀:release date | 待定 |  |
+| bee space movie | google_suggest:二阶:wikipedia<br>google_suggest:后缀:release date | 待定 |  |
 | bee space nottingham | google_suggest:裸词 | 待定 |  |
 | bee space photos | google_suggest:裸词 | 待定 |  |
 | bee space program | google_suggest:二阶:movie<br>google_suggest:二阶:photos | 待定 |  |
 | bee space program art | google_suggest:二阶:program | 待定 |  |
 | bee space program artist | google_suggest:二阶:program | 待定 |  |
-| bee space program band | google_suggest:二阶:band<br>google_suggest:二阶:program | 待定 |  |
-| bee space program band comic | google_suggest:二阶:band<br>google_suggest:二阶:program | 待定 |  |
-| bee space program band merch | google_suggest:二阶:band<br>google_suggest:二阶:program | 待定 |  |
-| bee space program band merch comic | google_suggest:二阶:band<br>google_suggest:二阶:program<br>google_suggest:裸词 | 待定 |  |
-| bee space program band name | google_suggest:二阶:band | 待定 |  |
-| bee space program band shirt | google_suggest:二阶:band<br>google_suggest:二阶:program<br>google_suggest:裸词 | 待定 |  |
-| bee space program band shirt 3 | google_suggest:二阶:band<br>google_suggest:二阶:program | 待定 |  |
+| bee space program band | google_suggest:二阶:program | 待定 |  |
+| bee space program band comic | google_suggest:二阶:program | 待定 |  |
+| bee space program band merch | google_suggest:二阶:program | 待定 |  |
+| bee space program band merch comic | google_suggest:二阶:program | 待定 |  |
+| bee space program band name | google_suggest:二阶:program | 待定 |  |
+| bee space program band shirt | google_suggest:二阶:program<br>google_suggest:裸词 | 待定 |  |
+| bee space program band shirt 3 | google_suggest:二阶:program | 待定 |  |
 | bee space program buying merch | google_suggest:二阶:program | 待定 |  |
-| bee space program i think i dreamt this interaction | google_suggest:二阶:program | 待定 |  |
 | bee space program merch | google_suggest:二阶:program | 待定 |  |
 | bee space program merch comic | google_suggest:二阶:program | 待定 |  |
 | bee space program shirt | google_suggest:二阶:program | 待定 |  |
 | bee space program tumbler | google_suggest:二阶:program | 待定 |  |
-| bee space program tumblr band shirt | google_suggest:二阶:band<br>google_suggest:二阶:program | 待定 |  |
-| what is bee space | google_suggest:二阶:board<br>google_suggest:二阶:design<br>google_suggest:二阶:discovered<br>google_suggest:二阶:meaning<br>google_suggest:后缀:wiki | 待定 |  |
+| bee space program x | google_suggest:二阶:program | 待定 |  |
+| what is bee space | google_suggest:二阶:board<br>google_suggest:二阶:definition<br>google_suggest:二阶:design<br>google_suggest:二阶:meaning<br>google_suggest:二阶:wikipedia<br>google_suggest:后缀:wiki | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -111,7 +110,6 @@
 | bee bulletin board ideas | 同名/系列混淆 |
 | bee coworking space photos | 同名/系列混淆 |
 | bee designed | 同名/系列混淆 |
-| bee discovered | 同名/系列混淆 |
 | bee in a space suit | 同名/系列混淆 |
 | bee marines | 同名/系列混淆 |
 | bee movie facts | 同名/系列混淆 |
@@ -136,9 +134,6 @@
 | nottingham bees llc | 近音回退/无关 |
 | nottingham bees reviews | 近音回退/无关 |
 | nottingham honey bees | 近音回退/无关 |
-| space bandit bee and puppycat | 同名/系列混淆 |
-| space bee band | 同名/系列混淆 |
-| space bee banda | 同名/系列混淆 |
 | space game coming soon | 同名/系列混淆 |
 | space marine chapter companies | 同名/系列混淆 |
 | space marines explained | 同名/系列混淆 |

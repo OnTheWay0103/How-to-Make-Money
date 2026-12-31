@@ -1,0 +1,375 @@
+{
+  "scannedAt": "2026-12-31T20:30:48.525Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2026-12-31",
+      "until": "2027-01-21"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-07-04"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-12-01"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8532,
+    "pools": {
+      "A": 1806,
+      "B": 41,
+      "C": 1035
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 28
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 7,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "hunger",
+        "horseracingmanager",
+        "digup",
+        "booknook",
+        "howtohunt",
+        "sandcastle",
+        "gearsmith"
+      ]
+    },
+    "skipped": {
+      "built": 45,
+      "noDate": 1,
+      "tooFewReviews": 5266,
+      "outOfWindow": 145
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 4,
+      "stale": 16,
+      "skipped": 5
+    },
+    "historical": 1,
+    "gate1Pass": 2,
+    "buildable": 2,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "stormforge",
+        "dragonquestmonstersthewitheredworld",
+        "pathofexile2"
+      ]
+    },
+    "eaState": {
+      "inEa": 41,
+      "exited": 33,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [
+    {
+      "name": "ORION",
+      "appid": 4914960,
+      "slug": "orion",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-21",
+      "ageDays": 10,
+      "daysToRelease": -10,
+      "reviews": 72,
+      "words": 419,
+      "guideWords": 169,
+      "guideShare": 39.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "orion.wiki",
+          "status": "302",
+          "verdict": "无站"
+        },
+        {
+          "domain": "orion.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "orionwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "模拟/经营/沙盒",
+          "创意工坊"
+        ],
+        "red": [],
+        "unchecked": [
+          "更新频率（News 接口不可达）",
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": null,
+        "dlc": 1,
+        "multiplayer": true,
+        "workshop": true
+      },
+      "detail": {
+        "genres": [
+          "Indie",
+          "Strategy",
+          "Early Access"
+        ],
+        "movies": 2,
+        "shots": 31,
+        "developers": [
+          "Low Orbit Games"
+        ],
+        "publishers": [
+          "Low Orbit Games"
+        ]
+      }
+    },
+    {
+      "name": "Meltdown Crew",
+      "appid": 4824220,
+      "slug": "meltdowncrew",
+      "pool": "C",
+      "eaState": null,
+      "releaseDate": "2026-12-10",
+      "ageDays": 21,
+      "daysToRelease": -21,
+      "reviews": 583,
+      "words": 77,
+      "guideWords": 36,
+      "guideShare": 44.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "probe": [
+        {
+          "domain": "meltdowncrew.wiki",
+          "status": "200",
+          "urls": 39,
+          "verdict": "厚",
+          "ageDays": null
+        },
+        {
+          "domain": "meltdowncrew.wiki.gg",
+          "status": "401",
+          "verdict": "不可读"
+        },
+        {
+          "domain": "meltdowncrewwiki.com",
+          "status": "000",
+          "verdict": "不可读"
+        }
+      ],
+      "source": "C",
+      "lifecycle": {
+        "verdict": "长期候选",
+        "green": [
+          "多人/合作/在线PvP",
+          "有 DLC（2 个）",
+          "模拟/经营/沙盒"
+        ],
+        "red": [],
+        "unchecked": [
+          "Build/职业/卡组深度（商店页无此字段，需人工判）",
+          "评测是否集中首月（无历史评测曲线）"
+        ],
+        "newsDays": 16,
+        "dlc": 2,
+        "multiplayer": true,
+        "workshop": false
+      },
+      "detail": {
+        "genres": [
+          "Action",
+          "Simulation",
+          "Strategy"
+        ],
+        "movies": 1,
+        "shots": 12,
+        "developers": [
+          "Duhndal"
+        ],
+        "publishers": [
+          "Duhndal"
+        ]
+      }
+    }
+  ],
+  "nearMiss": [
+    {
+      "name": "Gunman Contracts - Stand Alone",
+      "slug": "gunmancontractsstandalone",
+      "eaState": "in-ea",
+      "reviews": 1488,
+      "words": 48,
+      "guideWords": 10,
+      "guideShare": 20.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Japanese Ramen Simulator",
+      "slug": "japaneseramensimulator",
+      "eaState": "in-ea",
+      "reviews": 962,
+      "words": 42,
+      "guideWords": 10,
+      "guideShare": 23.8,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 10<15"
+    },
+    {
+      "name": "Mik",
+      "slug": "mik",
+      "eaState": null,
+      "reviews": 509,
+      "words": 79,
+      "guideWords": 6,
+      "guideShare": 7.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Nuclear Design Bureau",
+      "slug": "nucleardesignbureau",
+      "eaState": "in-ea",
+      "reviews": 571,
+      "words": 30,
+      "guideWords": 6,
+      "guideShare": 19.4,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 6<15"
+    },
+    {
+      "name": "Muri: Wildwoods",
+      "slug": "muriwildwoods",
+      "eaState": null,
+      "reviews": 493,
+      "words": 30,
+      "guideWords": 5,
+      "guideShare": 16.7,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 5<15"
+    },
+    {
+      "name": "Guixu Cultivation",
+      "slug": "guixucultivation",
+      "eaState": "in-ea",
+      "reviews": 707,
+      "words": 16,
+      "guideWords": 5,
+      "guideShare": 31.3,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Frostrail",
+      "slug": "frostrail",
+      "eaState": null,
+      "reviews": 0,
+      "words": 48,
+      "guideWords": 4,
+      "guideShare": 8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<8"
+    },
+    {
+      "name": "The Guild 1 Remake: Europa 1410",
+      "slug": "theguild1remakeeuropa1410",
+      "eaState": "in-ea",
+      "reviews": 952,
+      "words": 25,
+      "guideWords": 4,
+      "guideShare": 16,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Geoplanetical",
+      "slug": "geoplanetical",
+      "eaState": "in-ea",
+      "reviews": 1050,
+      "words": 14,
+      "guideWords": 4,
+      "guideShare": 28.6,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 14<20"
+    },
+    {
+      "name": "Kill The Clock",
+      "slug": "killtheclock",
+      "eaState": null,
+      "reviews": 75,
+      "words": 14,
+      "guideWords": 3,
+      "guideShare": 21.4,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 14<20"
+    }
+  ]
+}

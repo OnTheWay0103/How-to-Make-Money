@@ -61,6 +61,21 @@
       "noiseRate": 0.8261,
       "anchorRate": 0.1739,
       "newKeywords": 3
+    },
+    {
+      "at": "2026-12-31T20:14:01.486Z",
+      "locale": "en",
+      "requests": 29,
+      "failures": 0,
+      "raw": 161,
+      "dedup": 84,
+      "valid": 16,
+      "independent": 16,
+      "variants": 0,
+      "noise": 68,
+      "noiseRate": 0.8095,
+      "anchorRate": 0.1905,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -71,7 +86,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation guide": {
@@ -82,7 +97,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mods": {
@@ -92,7 +107,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm": {
@@ -104,7 +119,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm gameplay": {
@@ -118,7 +133,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm guide": {
@@ -131,7 +146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm mods": {
@@ -152,11 +167,10 @@
       "pageType": "5 FAQ",
       "sources": [
         "google_suggest:二阶:mortal",
-        "google_suggest:二阶:realm",
-        "google_suggest:探针:steam"
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm key": {
@@ -176,11 +190,13 @@
       "category": "Other",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:location",
         "google_suggest:二阶:mortal",
-        "google_suggest:二阶:realm"
+        "google_suggest:二阶:realm",
+        "google_suggest:二阶:save"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation steam": {
@@ -190,7 +206,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation trainer": {
@@ -222,7 +238,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation mortal realm tips": {
@@ -235,7 +251,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation discord": {
@@ -245,7 +261,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation reddit": {
@@ -255,7 +271,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "guixu cultivation sects": {
@@ -267,9 +283,40 @@
       "firstSeen": "2026-12-26",
       "lastSeen": "2026-12-26",
       "variantOf": null
+    },
+    "guixu cultivation cracked": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "guixu cultivation save location": {
+      "category": "Other",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:save",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "guixu cultivation tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-26T13:18:16.809Z"
+  "updatedAt": "2026-12-31T20:14:01.486Z"
 }

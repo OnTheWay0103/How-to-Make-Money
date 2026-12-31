@@ -1,0 +1,192 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：49 页 / 4900 行 / 最早 2026-11-30（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：23 页 / 2300 行 / 最早 2026-07-01（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：19 页 / 1900 行 / 最晚 2026-12-31（已翻到窗口边界）
+  去重后 8532 个（C 4900 / B 1758 / A 1874）
+  预筛：A 1806 / B 74 / C 1035 ｜ 已建站 45 ｜ 无日期 1 ｜ 评测不足 5266 ｜ 窗口外 145
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 41 ｜ 已转正 33（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：200 Cats in a Pile: A Cluster Puzzle — 非攻略型类型（Casual/Indie））
+  池 C 类型闸拦掉 28 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 10 个：Dirty Business / Nazi Zombies / HANDS OVER / HUNGER / Horse Racing Manager / Dig Up / Book Nook / How to Hunt / Sandcastle / GEARSMITH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 8 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / Stormforge / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: blunderbegone.wiki
+curl: (6) Could not resolve host: blunderbegonewiki.com
+curl: (6) Could not resolve host: frostrail.wiki
+curl: (6) Could not resolve host: frostrailwiki.com
+curl: (6) Could not resolve host: bugcityantlantis.wiki
+curl: (6) Could not resolve host: bugcityantlantiswiki.com
+curl: (6) Could not resolve host: dustlead.wiki
+curl: (6) Could not resolve host: dustleadwiki.com
+curl: (6) Could not resolve host: alicedefense.wiki
+curl: (6) Could not resolve host: alicedefensewiki.com
+curl: (6) Could not resolve host: firstcurse.wiki
+curl: (6) Could not resolve host: firstcursewiki.com
+curl: (6) Could not resolve host: frod.wiki
+curl: (6) Could not resolve host: frodwiki.com
+curl: (6) Could not resolve host: deathcasino.wiki
+curl: (6) Could not resolve host: deathcasinowiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: farmersdiarywiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6059 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: nucleardesignbureauwiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (6) Could not resolve host: granule.wiki
+curl: (6) Could not resolve host: granulewiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6115 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: meltdowncrewwiki.com
+curl: (28) Failed to connect to afkthrone.wiki port 443 after 6062 ms: Timeout was reached
+curl: (6) Could not resolve host: afkthronewiki.com
+curl: (60) SSL: no alternative certificate subject name matches target host name 'mik.wiki'
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+curl: (6) Could not resolve host: mikwiki.com
+curl: (6) Could not resolve host: muriwildwoods.wiki
+curl: (6) Could not resolve host: muriwildwoodswiki.com
+curl: (6) Could not resolve host: isekaiguardians.wiki
+curl: (6) Could not resolve host: isekaiguardianswiki.com
+curl: (6) Could not resolve host: killtheclock.wiki
+curl: (6) Could not resolve host: killtheclockwiki.com
+curl: (6) Could not resolve host: slavstribesatwar.wiki
+curl: (6) Could not resolve host: slavstribesatwarwiki.com
+curl: (6) Could not resolve host: flightlineairlinesim.wiki
+curl: (6) Could not resolve host: flightlineairlinesimwiki.com
+curl: (6) Could not resolve host: smarttrainsimulator.wiki
+curl: (6) Could not resolve host: smarttrainsimulatorwiki.com
+curl: (28) Failed to connect to borderfall.wiki port 443 after 6123 ms: Timeout was reached
+curl: (6) Could not resolve host: borderfallwiki.com
+curl: (28) Failed to connect to taskbardeads.wiki port 443 after 6130 ms: Timeout was reached
+curl: (6) Could not resolve host: taskbardeadswiki.com
+curl: (6) Could not resolve host: gotchasurvivor.wiki
+curl: (6) Could not resolve host: gotchasurvivorwiki.com
+curl: (6) Could not resolve host: tinyfortresswiki.com
+curl: (6) Could not resolve host: dokimonfrontierwiki.com
+curl: (6) Could not resolve host: ninjabaseballleaguemanbasesloaded.wiki
+curl: (6) Could not resolve host: ninjabaseballleaguemanbasesloadedwiki.com
+curl: (6) Could not resolve host: hitlerbackrooms.wiki
+curl: (6) Could not resolve host: hitlerbackroomswiki.com
+curl: (6) Could not resolve host: escapethewallswiki.com
+curl: (6) Could not resolve host: marmillionsarerising.wiki
+curl: (6) Could not resolve host: marmillionsarerisingwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 4 / 过期重采 16 / 5 天内已采跳过 5）：A 2 B 12 C 6
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Blunder Begone!：genre=default
+  ✗ [A] Blunder Begone!：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · Frostrail：已有 历史 报告，今天重采（窗口滚动 = 天然复采）
+    Frostrail：genre=shooter
+  ✗ [A] Frostrail：独立词 48｜攻略型 4（8%）｜攻略型词 4<8
+  · One Way Tickets：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    One Way Tickets：genre=roguelite
+  ✗ [B] One Way Tickets：独立词 75｜攻略型 2（2.7%）｜攻略型词 2<15
+  · Geoplanetical：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Geoplanetical：genre=sim
+  ✗ [B] Geoplanetical：独立词 14｜攻略型 4（28.6%）｜词不足 14<20
+  · Guixu Cultivation：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Guixu Cultivation：genre=sim
+  ✗ [B] Guixu Cultivation：独立词 16｜攻略型 5（31.3%）｜词不足 16<20
+  · Gunman Contracts - Stand Alone：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Gunman Contracts - Stand Alone：genre=shooter
+  ✗ [B] Gunman Contracts - Stand Alone：独立词 48｜攻略型 10（20.8%）｜攻略型词 10<15
+  · Farmer's Diary：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Farmer's Diary：genre=sim
+  ✗ [B] Farmer's Diary：独立词 7｜攻略型 1（14.3%）｜词不足 7<20
+  · Japanese Ramen Simulator：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Japanese Ramen Simulator：genre=sim
+  ✗ [B] Japanese Ramen Simulator：独立词 42｜攻略型 10（23.8%）｜攻略型词 10<15
+  · Meltdown Crew：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Meltdown Crew：genre=sim
+  ✓ [C] Meltdown Crew：独立词 77｜攻略型 36（44.4%）｜PASS
+    AFK Throne：genre=rpg
+  ✗ [C] AFK Throne：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Mik：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Mik：genre=default
+  ✗ [C] Mik：独立词 79｜攻略型 6（7.5%）｜攻略型词 6<15
+  · Muri: Wildwoods：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Muri: Wildwoods：genre=sim
+  ✗ [C] Muri: Wildwoods：独立词 30｜攻略型 5（16.7%）｜攻略型词 5<15
+    Isekai Guardians：genre=sim
+  ✗ [C] Isekai Guardians：独立词 10｜攻略型 1（10%）｜词不足 10<20
+    Kill The Clock：genre=default
+  ✗ [C] Kill The Clock：独立词 14｜攻略型 3（21.4%）｜词不足 14<20
+  · Dungeons & Dynasties：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Dungeons & Dynasties：genre=sim
+  ✗ [B] Dungeons & Dynasties：独立词 10｜攻略型 2（20%）｜词不足 10<20
+  · The Guild 1 Remake: Europa 1410：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    The Guild 1 Remake: Europa 1410：genre=sim
+  ✗ [B] The Guild 1 Remake: Europa 1410：独立词 25｜攻略型 4（16%）｜攻略型词 4<15
+  · Nuclear Design Bureau：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Nuclear Design Bureau：genre=sim
+  ✗ [B] Nuclear Design Bureau：独立词 30｜攻略型 6（19.4%）｜攻略型词 6<15
+  · Berserk Heroes Online：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Berserk Heroes Online：genre=default
+  ✗ [B] Berserk Heroes Online：独立词 15｜攻略型 0（0%）｜词不足 15<20
+  · Three Kingdoms:BOND：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Three Kingdoms:BOND：genre=roguelite
+  ✗ [B] Three Kingdoms:BOND：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Wonderia：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Wonderia：genre=survival
+  ✗ [B] Wonderia：独立词 52｜攻略型 1（1.9%）｜攻略型词 1<15
+curl: (28) Operation timed out after 12146 milliseconds with 0 bytes received
+
+▶ 历史已过闸顺延 1 个（窗口内 + 报告 ≤ 14 天 + 未被闸门2/3 排除）：ORION(169/419@0d)
+
+▶ 竞争探测 2 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+  ✓ [C] Meltdown Crew：P=1（老 0 / 新 1）｜meltdowncrew.wiki:39?
+curl: (6) Could not resolve host: orionwiki.com
+  ✓ [C] ORION：P=0（老 0 / 新 0）｜无站
+
+▶ 生命周期信号（STRATEGY-生命周期与止损 §4.2）
+curl: (28) Operation timed out after 10139 milliseconds with 0 bytes received
+curl: (28) Failed to connect to api.steampowered.com port 443 after 3149 ms: Timeout was reached
+curl: (28) Operation timed out after 10013 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10139 milliseconds with 0 bytes received
+curl: (28) Operation timed out after 10004 milliseconds with 0 bytes received
+  · ORION：长期候选｜绿灯 多人/合作/在线PvP、模拟/经营/沙盒、创意工坊｜红灯 —｜未核 3 项
+  · Meltdown Crew：长期候选｜绿灯 多人/合作/在线PvP、有 DLC（2 个）、模拟/经营/沙盒｜红灯 —｜未核 2 项
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  # | 池 | EA | 游戏 | 发售 | 评测 | 独立词 | 攻略型词 | 攻略型占比 | P | 生命周期
+  1 | C | — | ORION | 2026-12-21（D+10） | 72 | 419 | 169 | 39.7% | 0 | 长期候选
+  2 | C | — | Meltdown Crew | 2026-12-10（D+21） | 583 | 77 | 36 | 44.4% | 1 | 长期候选
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Gunman Contracts - Stand Alone（评测 1488，词 48，攻略型词 10<15）
+  · Japanese Ramen Simulator（评测 962，词 42，攻略型词 10<15）
+  · Mik（评测 509，词 79，攻略型词 6<15）
+  · Nuclear Design Bureau（评测 571，词 30，攻略型词 6<15）
+  · Muri: Wildwoods（评测 493，词 30，攻略型词 5<15）
+
+已写入 logs/daily-scan-2027-01-01.json / .md

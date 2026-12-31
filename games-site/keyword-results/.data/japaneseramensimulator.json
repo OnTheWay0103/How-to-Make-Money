@@ -255,6 +255,21 @@
       "noiseRate": 0.7121,
       "anchorRate": 0.2879,
       "newKeywords": 9
+    },
+    {
+      "at": "2026-12-31T20:17:11.444Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 255,
+      "dedup": 145,
+      "valid": 42,
+      "independent": 42,
+      "variants": 0,
+      "noise": 103,
+      "noiseRate": 0.7103,
+      "anchorRate": 0.2897,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -315,7 +330,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator game download": {
@@ -335,7 +350,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator ps5": {
@@ -345,7 +360,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator reddit": {
@@ -355,7 +370,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator release date": {
@@ -367,7 +382,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator review": {
@@ -387,7 +402,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator steam price": {
@@ -398,7 +413,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator steamdb": {
@@ -408,7 +423,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator xbox": {
@@ -418,17 +433,18 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator broth recipe": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:recipes"
+        "google_suggest:二阶:broth",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator console": {
@@ -448,7 +464,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator critic guide": {
@@ -456,13 +472,12 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:critic",
-        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:tips",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator critics bowl": {
@@ -472,7 +487,7 @@
         "google_suggest:二阶:critic"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator designs": {
@@ -482,7 +497,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator disposal bin": {
@@ -503,7 +518,7 @@
         "google_suggest:二阶:critic"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator food critic": {
@@ -513,7 +528,7 @@
         "google_suggest:二阶:critic"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator gameplay": {
@@ -523,18 +538,17 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator guide": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
-        "google_suggest:二阶:walkthrough",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator mod thai": {
@@ -545,7 +559,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator mod ภาษา ไทย": {
@@ -568,7 +582,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator modไทย": {
@@ -589,7 +603,7 @@
         "google_suggest:二阶:designs"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator recipes": {
@@ -599,7 +613,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator reviews": {
@@ -609,7 +623,7 @@
         "google_suggest:二阶:critic"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator steam charts": {
@@ -619,7 +633,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator steam deck": {
@@ -629,7 +643,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-11-12",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator game engine": {
@@ -639,7 +653,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "true ramen critic japanese ramen simulator": {
@@ -670,7 +684,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator monk": {
@@ -680,7 +694,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator monk critic": {
@@ -691,7 +705,7 @@
         "google_suggest:二阶:monk"
       ],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator wiki": {
@@ -711,7 +725,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "games like japanese ramen simulator": {
@@ -721,7 +735,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator best recipes": {
@@ -731,7 +745,7 @@
         "google_suggest:二阶:recipes"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator broth recipes": {
@@ -741,7 +755,7 @@
         "google_suggest:二阶:recipes"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator how to make chashu": {
@@ -751,7 +765,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator mod ไทย": {
@@ -762,7 +776,7 @@
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator steam release date": {
@@ -775,7 +789,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator toilet": {
@@ -785,7 +799,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator true ramen critic": {
@@ -795,22 +809,54 @@
         "google_suggest:二阶:critic"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "japanese ramen simulator walkthrough": {
       "category": "Guide/Beginner",
       "pageType": "4 核心机制/Boss",
       "sources": [
+        "google_suggest:二阶:gameplay",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "japanese ramen simulator how to upload image": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:how to"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "japanese ramen simulator patch notes": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch",
+        "google_suggest:后缀:update"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "variantOf": null
+    },
+    "japanese ramen simulator update": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:patch"
+      ],
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-26T13:19:27.737Z"
+  "updatedAt": "2026-12-31T20:17:11.444Z"
 }

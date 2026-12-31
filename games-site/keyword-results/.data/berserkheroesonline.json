@@ -46,6 +46,21 @@
       "noiseRate": 0.7333,
       "anchorRate": 0.2667,
       "newKeywords": 6
+    },
+    {
+      "at": "2026-12-31T20:27:42.621Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 76,
+      "dedup": 54,
+      "valid": 15,
+      "independent": 15,
+      "variants": 0,
+      "noise": 39,
+      "noiseRate": 0.7222,
+      "anchorRate": 0.2778,
+      "newKeywords": 0
     }
   ],
   "keywords": {
@@ -56,7 +71,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online ccg": {
@@ -66,7 +81,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online decks": {
@@ -76,7 +91,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online ios": {
@@ -86,7 +101,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online reddit": {
@@ -96,7 +111,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online steam": {
@@ -106,7 +121,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online дата выхода": {
@@ -117,7 +132,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online колоды": {
@@ -127,7 +142,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online скачать": {
@@ -137,7 +152,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online download": {
@@ -148,7 +163,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online discord": {
@@ -158,7 +173,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online google play": {
@@ -170,7 +185,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online promo code": {
@@ -189,11 +204,12 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
+        "google_suggest:二阶:charts",
         "google_suggest:探针:steam",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online промокоды": {
@@ -203,21 +219,22 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     },
     "berserk heroes online скачать на андроид": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:скачать"
+        "google_suggest:二阶:скачать",
+        "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-01",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-26T13:30:24.063Z"
+  "updatedAt": "2026-12-31T20:27:42.621Z"
 }

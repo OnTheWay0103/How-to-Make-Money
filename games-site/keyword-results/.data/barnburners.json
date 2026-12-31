@@ -16,6 +16,21 @@
       "noiseRate": 0.8036,
       "anchorRate": 0.1964,
       "newKeywords": 22
+    },
+    {
+      "at": "2026-12-31T13:32:26.380Z",
+      "locale": "en",
+      "requests": 33,
+      "failures": 0,
+      "raw": 143,
+      "dedup": 119,
+      "valid": 22,
+      "independent": 22,
+      "variants": 0,
+      "noise": 97,
+      "noiseRate": 0.8151,
+      "anchorRate": 0.1849,
+      "newKeywords": 9
     }
   ],
   "keywords": {
@@ -26,19 +41,17 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners and hunkers": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:handsome",
-        "google_suggest:二阶:hunkers",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners band": {
@@ -46,11 +59,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:cbc",
-        "google_suggest:二阶:club",
+        "google_suggest:二阶:video",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners cbc": {
@@ -60,7 +73,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners definition us history": {
@@ -82,7 +95,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners game": {
@@ -92,7 +105,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners handsome jack": {
@@ -124,7 +137,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners hockey game": {
@@ -136,7 +149,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners meaning": {
@@ -154,11 +167,10 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:democrats",
-        "google_suggest:裸词"
+        "google_suggest:二阶:democrats"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners political party": {
@@ -178,7 +190,7 @@
         "google_suggest:后缀:co op"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners run club": {
@@ -210,7 +222,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "barnburners us history": {
@@ -242,7 +254,7 @@
         "google_suggest:二阶:band"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "handsome jack barnburners bandcamp": {
@@ -252,11 +264,103 @@
         "google_suggest:二阶:band"
       ],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners discord": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners documentary": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners steam deck": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners teams": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "barnburners video game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:video",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "handsome jack barnburners review": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:review"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T13:58:07.596Z"
+  "updatedAt": "2026-12-31T13:32:26.380Z"
 }

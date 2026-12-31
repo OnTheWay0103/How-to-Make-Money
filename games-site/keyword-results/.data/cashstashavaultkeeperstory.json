@@ -31,6 +31,21 @@
       "noiseRate": 0.9697,
       "anchorRate": 0.0303,
       "newKeywords": 0
+    },
+    {
+      "at": "2026-12-31T13:34:54.271Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 97,
+      "dedup": 38,
+      "valid": 3,
+      "independent": 3,
+      "variants": 0,
+      "noise": 35,
+      "noiseRate": 0.9211,
+      "anchorRate": 0.0789,
+      "newKeywords": 2
     }
   ],
   "keywords": {
@@ -41,11 +56,33 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "cash & stash a vaultkeeper story indir": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:indir",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "cash & stash a vaultkeeper story скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:скачать",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-14T20:37:36.985Z"
+  "updatedAt": "2026-12-31T13:34:54.271Z"
 }

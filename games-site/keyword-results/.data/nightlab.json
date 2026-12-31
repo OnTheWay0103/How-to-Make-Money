@@ -16,6 +16,21 @@
       "noiseRate": 0.5299,
       "anchorRate": 0.4701,
       "newKeywords": 55
+    },
+    {
+      "at": "2026-12-31T13:44:23.581Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 136,
+      "dedup": 117,
+      "valid": 54,
+      "independent": 51,
+      "variants": 3,
+      "noise": 63,
+      "noiseRate": 0.5385,
+      "anchorRate": 0.4615,
+      "newKeywords": 17
     }
   ],
   "keywords": {
@@ -67,7 +82,7 @@
         "google_suggest:二阶:clothing"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab apparel": {
@@ -87,7 +102,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab assistant jobs": {
@@ -97,18 +112,17 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab assistant jobs near me": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:jobs",
-        "google_suggest:二阶:near"
+        "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab black hoodie": {
@@ -118,7 +132,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab blue hoodie": {
@@ -128,7 +142,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab brand clothing": {
@@ -138,7 +152,7 @@
         "google_suggest:二阶:brand"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab brand meaning": {
@@ -148,7 +162,7 @@
         "google_suggest:二阶:brand"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab brown hoodie": {
@@ -158,7 +172,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab clothing": {
@@ -169,7 +183,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab clothing brand": {
@@ -181,7 +195,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": "night lab brand clothing"
     },
     "night lab clothing fleece": {
@@ -191,7 +205,7 @@
         "google_suggest:二阶:clothing"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab clothing meaning": {
@@ -201,7 +215,7 @@
         "google_suggest:二阶:clothing"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab clothing website": {
@@ -213,7 +227,7 @@
         "google_suggest:二阶:website"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab com": {
@@ -223,7 +237,7 @@
         "google_suggest:二阶:website"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab fashion": {
@@ -233,7 +247,7 @@
         "google_suggest:二阶:clothing"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab frost museum": {
@@ -288,7 +302,7 @@
         "google_suggest:二阶:zip"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab fuse hoodie": {
@@ -298,7 +312,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab hoodie": {
@@ -308,7 +322,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab hoodie pacsun": {
@@ -318,7 +332,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab jobs": {
@@ -328,7 +342,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab jobs near me": {
@@ -336,11 +350,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:jobs",
-        "google_suggest:二阶:near",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab jobs utah": {
@@ -350,7 +363,7 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab miami": {
@@ -431,7 +444,7 @@
         "google_suggest:二阶:studios"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab studio": {
@@ -441,20 +454,18 @@
         "google_suggest:二阶:studios"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab studios": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:near",
-        "google_suggest:二阶:pdx",
         "google_suggest:二阶:website",
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab sweatshirt": {
@@ -464,7 +475,7 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab tech jobs": {
@@ -474,7 +485,7 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab technician": {
@@ -484,7 +495,7 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab technician jobs": {
@@ -494,7 +505,7 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab the most": {
@@ -514,7 +525,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab work": {
@@ -524,7 +535,7 @@
         "google_suggest:二阶:jobs"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab zip hoodie": {
@@ -535,7 +546,7 @@
         "google_suggest:二阶:zip"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab zip up": {
@@ -546,18 +557,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "night lab zip up hoodie": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:hoodie",
         "google_suggest:二阶:zip"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "nightlab dbd": {
@@ -567,7 +577,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     },
     "pacsun night lab zip up": {
@@ -587,11 +597,183 @@
         "google_suggest:二阶:hoodie"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "dire marsh night lab key": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:key"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab game steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab hoodie meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hoodie"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab hoodie pink": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:hoodie"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab pacsun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab pacsun hoodie": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pacsun"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "night lab hoodie pacsun"
+    },
+    "night lab simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab steam game": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": "night lab game steam"
+    },
+    "night lab steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:二阶:key",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab steamdb": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab x pacsun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pacsun"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "night lab zip up pacsun": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pacsun",
+        "google_suggest:二阶:zip"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "pacsun night lab jacket": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pacsun"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "variantOf": null
+    },
+    "pacsun night lab shirt": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:pacsun"
+      ],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-16T13:40:42.899Z"
+  "updatedAt": "2026-12-31T13:44:23.581Z"
 }

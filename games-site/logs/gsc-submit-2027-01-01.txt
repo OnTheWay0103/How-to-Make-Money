@@ -1,0 +1,4 @@
+GSC sitemap：检查 132｜提交 1｜已是最新 129｜跳过 2｜失败 0
+  skip      gunfirerebornbuildswiki.vercel.app — GSC 里没有这个属性
+  submitted pitofgoblinwiki.vercel.app — lastSubmitted 2026-12-31T20:01:48.504Z
+  skip      steclassbuildswiki.vercel.app — GSC 里没有这个属性
