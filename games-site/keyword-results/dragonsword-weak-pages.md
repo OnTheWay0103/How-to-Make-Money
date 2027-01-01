@@ -1,6 +1,6 @@
 # DragonSword Wiki（dragonswordwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -35,18 +35,19 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（43.1%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（42.4%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/team-compositions | 3.23% | 359 | 42.62% | -0.5pt | — |
-| /guides/hero-builds-guide | 4.17% | 167 | 43.11% | 0.0pt | — |
-| /guides/endgame-guide | 2.02% | 47 | 40.43% | -2.7pt | — |
-| /guides/leveling-guide | 2.06% | 47 | 36.17% | -6.9pt | — |
-| /guides/boss-guide | 1.71% | 25 | 48.00% | 4.9pt | — |
-| /guides/reina-guide | 3.52% | 26 | 42.31% | -0.8pt | — |
-| /guides/kalsion-guide | 3.73% | 23 | 56.52% | 13.4pt | — |
-| / | 1.99% | 23 | 65.22% | 22.1pt | — |
+| /guides/team-compositions | 3.23% | 361 | 42.38% | -0.1pt | — |
+| /guides/hero-builds-guide | 4.17% | 167 | 42.51% | 0.1pt | — |
+| /guides/endgame-guide | 2.02% | 47 | 40.43% | -2.0pt | — |
+| /guides/leveling-guide | 2.06% | 46 | 36.96% | -5.5pt | — |
+| /guides/boss-guide | 1.71% | 26 | 50.00% | 7.6pt | — |
+| /guides/reina-guide | 3.52% | 29 | 41.38% | -1.1pt | — |
+| /guides/cerese-guide | 2.01% | 17 | 52.94% | 10.5pt | 样本不足 |
+| /guides/kalsion-guide | 3.73% | 22 | 59.09% | 16.6pt | — |
+| / | 1.99% | 24 | 62.50% | 20.1pt | — |
 

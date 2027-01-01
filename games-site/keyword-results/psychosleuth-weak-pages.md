@@ -1,6 +1,6 @@
 # Psycho-Sleuth Wiki（psychosleuthwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,10 +9,19 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/endings-and-deaths | 2070 | 114 | 5.51% | 5.1 | 6.77% | 0.81 | psycho sleuth death order | — |
-| / | 1032 | 83 | 8.04% | 6.8 | 6.77% | 1.19 | psycho sleuth wiki | — |
-| /guides/cognitive-disorders-guide | 300 | 28 | 9.33% | 5.0 | 6.77% | 1.38 | psycho sleuth all disorders | — |
-| /guides/platforms-and-release | 170 | 1 | 0.59% | 6.3 | 6.77% | 0.09 | psycho sleuth console | 改 title/description |
+| /guides/endings-and-deaths | 2531 | 129 | 5.10% | 5.1 | 6.58% | 0.77 | psycho sleuth ending | — |
+| / | 1153 | 93 | 8.07% | 6.8 | 6.58% | 1.23 | psycho sleuth wiki | — |
+| /guides/cognitive-disorders-guide | 342 | 29 | 8.48% | 4.9 | 6.58% | 1.29 | psycho sleuth all disorders | — |
+| /guides/platforms-and-release | 185 | 1 | 0.54% | 6.4 | 6.58% | 0.08 | psycho sleuth console | 改 title/description |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -22,7 +31,7 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/endings-and-deaths | 5.51% | 118 | 55.08% | 0.0pt | — |
-| / | 8.04% | 99 | 34.34% | -20.7pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/cognitive-disorders-guide | 9.33% | 28 | 75.00% | 19.9pt | — |
+| /guides/endings-and-deaths | 5.10% | 118 | 55.08% | 0.0pt | — |
+| / | 8.07% | 101 | 34.65% | -20.4pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/cognitive-disorders-guide | 8.48% | 28 | 75.00% | 19.9pt | — |
 

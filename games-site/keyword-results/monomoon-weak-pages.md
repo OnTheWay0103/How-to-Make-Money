@@ -1,6 +1,6 @@
 # MONOMOON Wiki（monomoonwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -21,19 +21,19 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（40.3%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（40.6%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/golden-feathers-locations | 1.41% | 191 | 37.70% | -2.6pt | — |
-| /guides/elevator-codes-guide | 3.33% | 164 | 44.51% | 4.2pt | — |
-| /guides/beginner-guide | 1.59% | 69 | 43.48% | 3.2pt | — |
-| /guides/map-coordinates-guide | 1.37% | 51 | 37.25% | -3.0pt | — |
-| /guides/faq | 0.26% | 12 | 16.67% | -23.6pt | 样本不足 |
-| /guides/red-temple-puzzle-solutions | 0.85% | 56 | 42.86% | 2.6pt | — |
-| / | 2.46% | 66 | 25.76% | -14.5pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/runes-translation-guide | 0.58% | 11 | 45.45% | 5.2pt | 样本不足 |
-| /tier-list | 2.54% | 3 | 33.33% | -6.9pt | 样本不足 |
+| /guides/golden-feathers-locations | 1.41% | 191 | 37.70% | -2.9pt | — |
+| /guides/elevator-codes-guide | 3.33% | 165 | 44.85% | 4.3pt | — |
+| /guides/beginner-guide | 1.59% | 69 | 43.48% | 2.9pt | — |
+| /guides/map-coordinates-guide | 1.37% | 51 | 37.25% | -3.3pt | — |
+| /guides/faq | 0.26% | 13 | 15.38% | -25.2pt | 样本不足 |
+| /guides/red-temple-puzzle-solutions | 0.85% | 55 | 45.45% | 4.9pt | — |
+| / | 2.46% | 68 | 26.47% | -14.1pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/runes-translation-guide | 0.58% | 11 | 45.45% | 4.9pt | 样本不足 |
+| /tier-list | 2.54% | 3 | 33.33% | -7.3pt | 样本不足 |
 

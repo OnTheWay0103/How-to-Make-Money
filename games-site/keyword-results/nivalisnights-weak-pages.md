@@ -1,6 +1,6 @@
 # Nivalis Nights Wiki（nivalisnightswiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -32,20 +32,20 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（38.2%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（39.6%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 0.25% | 27 | 29.63% | -8.6pt | — |
-| /guides | 0.47% | 19 | 47.37% | 9.2pt | 样本不足 |
-| /guides/photo-mode-snapshot-quest-guide | 0.93% | 23 | 21.74% | -16.4pt | 词页不匹配：改首段直答 / 补内容 |
-| / | 0.56% | 26 | 50.00% | 11.8pt | — |
-| /guides/day-night-cycle-guide | 0.63% | 14 | 35.71% | -2.5pt | 样本不足 |
-| /guides/best-business-guide | 0.96% | 20 | 40.00% | 1.8pt | — |
-| /guides/no-customers-venue-empty-guide | 1.38% | 25 | 44.00% | 5.8pt | — |
-| /guides/hidden-locations-guide | 1.26% | 22 | 36.36% | -1.8pt | — |
-| /guides/thaddeus-retirement-quest-guide | 5.46% | 42 | 47.62% | 9.4pt | — |
-| /guides/fill-venue-inventory-stuck-guide | 0.93% | 24 | 4.17% | -34.0pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 0.25% | 27 | 29.63% | -9.9pt | — |
+| /guides | 0.47% | 19 | 47.37% | 7.8pt | 样本不足 |
+| /guides/photo-mode-snapshot-quest-guide | 0.93% | 22 | 22.73% | -16.8pt | 词页不匹配：改首段直答 / 补内容 |
+| / | 0.56% | 26 | 50.00% | 10.4pt | — |
+| /guides/day-night-cycle-guide | 0.63% | 14 | 35.71% | -3.9pt | 样本不足 |
+| /guides/best-business-guide | 0.96% | 20 | 40.00% | 0.4pt | — |
+| /guides/no-customers-venue-empty-guide | 1.38% | 24 | 41.67% | 2.1pt | — |
+| /guides/hidden-locations-guide | 1.26% | 23 | 39.13% | -0.4pt | — |
+| /guides/thaddeus-retirement-quest-guide | 5.46% | 41 | 48.78% | 9.2pt | — |
+| /guides/fill-venue-inventory-stuck-guide | 0.93% | 24 | 4.17% | -35.4pt | 词页不匹配：改首段直答 / 补内容 |
 

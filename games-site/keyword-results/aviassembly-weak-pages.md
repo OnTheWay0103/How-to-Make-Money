@@ -1,6 +1,6 @@
 # Aviassembly Wiki（aviassemblywiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -25,7 +25,7 @@
 |---|---|---:|---:|---:|---|
 | /guides/aviassembly-beginner-guide | 1.66% | 13 | 7.69% | -30.4pt | 样本不足 |
 | /guides/aviassembly-release-faq | 0.42% | 4 | 0.00% | -38.1pt | 样本不足 |
-| /guides/aviassembly-aircraft-design | 0.70% | 14 | 35.71% | -2.4pt | 样本不足 |
+| /guides/aviassembly-aircraft-design | 0.70% | 15 | 33.33% | -4.8pt | 样本不足 |
 | / | 4.72% | 21 | 38.10% | 0.0pt | — |
 | /guides/aviassembly-helicopter-vtol | 1.90% | 6 | 33.33% | -4.8pt | 样本不足 |
 

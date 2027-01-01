@@ -1,6 +1,6 @@
 # Tape to Tape Wiki（tapetotapewiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -9,19 +9,28 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 7605 | 120 | 1.58% | 6.5 | 3.57% | 0.44 | tape to tape tips | 改 title/description |
-| /guides/unlock-guide | 1847 | 66 | 3.57% | 5.7 | 3.57% | 1.00 | tape to tape benchwarmers | — |
-| /guides/talents-tier-list | 1683 | 66 | 3.92% | 4.8 | 3.57% | 1.10 | tape to tape tier list | — |
+| /guides/beginner-guide | 8437 | 132 | 1.56% | 6.5 | 3.46% | 0.45 | tape to tape tips | 改 title/description |
+| /guides/unlock-guide | 1850 | 64 | 3.46% | 5.8 | 3.46% | 1.00 | tape to tape benchwarmers | — |
+| /guides/talents-tier-list | 1812 | 67 | 3.70% | 4.8 | 3.46% | 1.07 | tape to tape tier list | — |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.7%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.3%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 1.58% | 148 | 39.86% | 3.2pt | — |
-| /guides/unlock-guide | 3.57% | 79 | 36.71% | 0.0pt | — |
-| /guides/talents-tier-list | 3.92% | 78 | 35.90% | -0.8pt | — |
+| /guides/beginner-guide | 1.56% | 155 | 40.00% | 3.8pt | — |
+| /guides/unlock-guide | 3.46% | 80 | 36.25% | 0.0pt | — |
+| /guides/talents-tier-list | 3.70% | 79 | 35.44% | -0.8pt | — |
 

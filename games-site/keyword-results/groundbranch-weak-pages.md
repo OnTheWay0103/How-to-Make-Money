@@ -1,6 +1,6 @@
 # GROUND BRANCH Wiki（groundbranchwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -35,8 +35,8 @@
 | /guides/groundbranch-settings-controls | 1.83% | 25 | 24.00% | -6.6pt | — |
 | /guides/groundbranch-beginner-guide | 0.62% | 21 | 19.05% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/groundbranch-mods | 1.44% | 13 | 46.15% | 15.6pt | 样本不足 |
-| /guides/ground-branch-vs-operator | 0.90% | 8 | 37.50% | 6.9pt | 样本不足 |
-| / | 4.12% | 22 | 40.91% | 10.4pt | — |
+| /guides/ground-branch-vs-operator | 0.90% | 9 | 44.44% | 13.9pt | 样本不足 |
+| / | 4.12% | 23 | 39.13% | 8.6pt | — |
 | /guides/groundbranch-game-modes | 0.47% | 6 | 50.00% | 19.4pt | 样本不足 |
 | /guides | 1.67% | 4 | 25.00% | -5.6pt | 样本不足 |
 

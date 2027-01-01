@@ -1,6 +1,6 @@
 # Casualties: Unknown Wiki（casualtiesunknownwiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -28,8 +28,8 @@
 | /guides/multiplayer-and-coop-guide | 0.29% | 17 | 35.29% | — | 样本不足 |
 | /guides/characters-and-unlock-guide | 0.34% | 7 | 28.57% | — | 样本不足 |
 | /guides/console-commands-and-cheats | 0.45% | 11 | 36.36% | — | 样本不足 |
-| /guides/medical-and-injury-guide | 0.41% | 8 | 25.00% | — | 样本不足 |
-| / | 0.17% | 11 | 27.27% | — | 样本不足 |
+| /guides/medical-and-injury-guide | 0.41% | 7 | 28.57% | — | 样本不足 |
+| / | 0.17% | 10 | 20.00% | — | 样本不足 |
 | /tier-list | 3.74% | 12 | 50.00% | — | 样本不足 |
 | /guides/layers-and-endings-guide | 0.34% | 3 | 33.33% | — | 样本不足 |
 

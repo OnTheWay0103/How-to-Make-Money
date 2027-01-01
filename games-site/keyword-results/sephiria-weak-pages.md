@@ -1,6 +1,6 @@
 # Sephiria Wiki（sephiriawiki.vercel.app）弱页 — CTR 自参照
 
-- 数据窗口：2026-12-03 → 2026-12-30（GSC 延迟 2-3 天，截止日已回退 2 天）
+- 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算。
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
@@ -51,18 +51,18 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（31.2%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（32.6%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/builds-guide | 1.70% | 151 | 31.13% | -0.1pt | — |
-| /guides | 0.61% | 29 | 34.48% | 3.3pt | — |
-| / | 0.88% | 190 | 23.16% | -8.0pt | — |
-| /guides/hard-mode-guide | 3.30% | 64 | 26.56% | -4.6pt | — |
-| /guides/weapons-guide | 0.82% | 37 | 51.35% | 20.2pt | — |
-| /tier-list | 1.29% | 28 | 32.14% | 1.0pt | — |
-| /guides/chapter-guide | 1.13% | 29 | 20.69% | -10.5pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/endgame-guide | 2.43% | 48 | 31.25% | 0.1pt | — |
+| /guides/builds-guide | 1.70% | 153 | 30.07% | -2.6pt | — |
+| /guides | 0.61% | 28 | 35.71% | 3.1pt | — |
+| / | 0.88% | 188 | 22.87% | -9.8pt | — |
+| /guides/hard-mode-guide | 3.30% | 63 | 23.81% | -8.8pt | — |
+| /guides/weapons-guide | 0.82% | 36 | 50.00% | 17.4pt | — |
+| /tier-list | 1.29% | 29 | 34.48% | 1.9pt | — |
+| /guides/endgame-guide | 2.43% | 47 | 31.91% | -0.7pt | — |
+| /guides/multiplayer-connection-fix-guide | 2.11% | 21 | 33.33% | 0.7pt | — |
 
