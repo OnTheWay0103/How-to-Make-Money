@@ -16,10 +16,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2027-01-01T20:26:35.603Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 174,
+      "dedup": 169,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 168,
+      "noiseRate": 0.9941,
+      "anchorRate": 0.0059,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "dungekon online wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:46:20.537Z"
+  "updatedAt": "2027-01-01T20:26:35.603Z"
 }

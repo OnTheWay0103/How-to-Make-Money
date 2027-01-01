@@ -1,0 +1,66 @@
+{
+  "slug": "dokimonfrontier",
+  "game": "Dokimon Frontier",
+  "runs": [
+    {
+      "at": "2027-01-01T20:25:02.657Z",
+      "locale": "en",
+      "requests": 22,
+      "failures": 0,
+      "raw": 149,
+      "dedup": 137,
+      "valid": 4,
+      "independent": 4,
+      "variants": 0,
+      "noise": 133,
+      "noiseRate": 0.9708,
+      "anchorRate": 0.0292,
+      "newKeywords": 4
+    }
+  ],
+  "keywords": {
+    "dokimon frontier reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "dokimon frontier steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "dokimon frontier switch": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "dokimon frontier wiki": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2027-01-01T20:25:02.657Z"
+}

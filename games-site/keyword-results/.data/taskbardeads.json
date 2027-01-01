@@ -16,10 +16,36 @@
       "noiseRate": 1,
       "anchorRate": 0,
       "newKeywords": 0
+    },
+    {
+      "at": "2027-01-01T20:13:37.824Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 90,
+      "dedup": 52,
+      "valid": 1,
+      "independent": 1,
+      "variants": 0,
+      "noise": 51,
+      "noiseRate": 0.9808,
+      "anchorRate": 0.0192,
+      "newKeywords": 1
     }
   ],
-  "keywords": {},
+  "keywords": {
+    "task bar deads game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-15T20:31:44.854Z"
+  "updatedAt": "2027-01-01T20:13:37.824Z"
 }

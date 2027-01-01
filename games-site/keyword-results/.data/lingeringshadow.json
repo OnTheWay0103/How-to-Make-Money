@@ -1,0 +1,221 @@
+{
+  "slug": "lingeringshadow",
+  "game": "Lingering Shadow",
+  "runs": [
+    {
+      "at": "2027-01-01T20:18:14.772Z",
+      "locale": "en",
+      "requests": 30,
+      "failures": 0,
+      "raw": 102,
+      "dedup": 54,
+      "valid": 17,
+      "independent": 16,
+      "variants": 1,
+      "noise": 37,
+      "noiseRate": 0.6852,
+      "anchorRate": 0.3148,
+      "newKeywords": 17
+    }
+  ],
+  "keywords": {
+    "how to use lingering shadow nioh 3": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:nioh"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crimson",
+        "google_suggest:二阶:desert",
+        "google_suggest:二阶:mortal",
+        "google_suggest:二阶:nioh",
+        "google_suggest:二阶:rogue",
+        "google_suggest:二阶:shell",
+        "google_suggest:二阶:sub",
+        "google_suggest:二阶:wow",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:demo",
+        "google_suggest:后缀:reddit",
+        "google_suggest:后缀:release date",
+        "google_suggest:后缀:wiki",
+        "google_suggest:品牌+game",
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow crimson desert": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:crimson",
+        "google_suggest:二阶:desert",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow game": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow meaning": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow mortal shell 2": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:mortal",
+        "google_suggest:二阶:shell",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow mystic art nioh 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nioh"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow nioh 3": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:nioh",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow rogue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow rogue wow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rogue"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow sub rogue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rogue",
+        "google_suggest:二阶:sub",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow wow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:rogue",
+        "google_suggest:二阶:sub",
+        "google_suggest:后缀:co op",
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "lingering shadow wow rogue": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": "lingering shadow rogue wow"
+    },
+    "nioh 3 lingering shadow reddit": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:后缀:reddit"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "wow lingering shadow talent": {
+      "category": "Build/Class",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "wowhead lingering shadow": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:wow"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2027-01-01T20:18:14.772Z"
+}

@@ -1,0 +1,236 @@
+{
+  "scannedAt": "2027-01-01T20:26:35.627Z",
+  "unavailable": false,
+  "unavailableReason": null,
+  "window": {
+    "A": {
+      "min": 0,
+      "max": 21,
+      "since": "2027-01-01",
+      "until": "2027-01-22"
+    },
+    "B": {
+      "minAge": 30,
+      "maxAge": 180,
+      "since": "2026-07-05"
+    },
+    "C": {
+      "days": 30,
+      "since": "2026-12-02"
+    }
+  },
+  "filters": {
+    "minReviews": 10,
+    "eaMinReviews": 300,
+    "minWords": 20,
+    "minGuideWords": 15,
+    "preMinWords": 12,
+    "preMinGuideWords": 8,
+    "pLimit": 3
+  },
+  "counts": {
+    "fetched": 8550,
+    "pools": {
+      "A": 1840,
+      "B": 42,
+      "C": 974
+    },
+    "typeRejected": {
+      "A": 2,
+      "B": 0,
+      "C": 27
+    },
+    "gate3Rejected": {
+      "A": 0,
+      "B": 3,
+      "C": 6,
+      "ttlDays": 30,
+      "slugs": [
+        "dirtybusiness",
+        "nazizombies",
+        "handsover",
+        "hunger",
+        "horseracingmanager",
+        "digup",
+        "howtohunt",
+        "sandcastle",
+        "gearsmith"
+      ]
+    },
+    "skipped": {
+      "built": 46,
+      "noDate": 0,
+      "tooFewReviews": 5269,
+      "outOfWindow": 185
+    },
+    "harvested": 20,
+    "rotation": {
+      "days": 5,
+      "first": 11,
+      "stale": 9,
+      "skipped": 16
+    },
+    "historical": 0,
+    "gate1Pass": 0,
+    "buildable": 0,
+    "serp": {
+      "applied": 0,
+      "blocked": 0,
+      "ttlDays": 30
+    },
+    "serpPreRejected": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "ttlDays": 30,
+      "slugs": [
+        "emberville",
+        "frontwars",
+        "zombiesarentreal",
+        "openfront",
+        "sandustry",
+        "stormforge",
+        "dragonquestmonstersthewitheredworld",
+        "pathofexile2"
+      ]
+    },
+    "eaState": {
+      "inEa": 42,
+      "exited": 32,
+      "unknown": 0
+    }
+  },
+  "buildQueue": [],
+  "nearMiss": [
+    {
+      "name": "Granule",
+      "slug": "granule",
+      "eaState": "in-ea",
+      "reviews": 339,
+      "words": 115,
+      "guideWords": 8,
+      "guideShare": 6.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 8<15"
+    },
+    {
+      "name": "Borderfall",
+      "slug": "borderfall",
+      "eaState": null,
+      "reviews": 307,
+      "words": 27,
+      "guideWords": 4,
+      "guideShare": 13.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "攻略型词 4<15"
+    },
+    {
+      "name": "Flightline: Airline Sim",
+      "slug": "flightlineairlinesim",
+      "eaState": null,
+      "reviews": 272,
+      "words": 16,
+      "guideWords": 4,
+      "guideShare": 25,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "HARMA",
+      "slug": "harma",
+      "eaState": "in-ea",
+      "reviews": 425,
+      "words": 32,
+      "guideWords": 2,
+      "guideShare": 6.1,
+      "P": 1,
+      "P_eff": 1,
+      "serp": null,
+      "why": "攻略型词 2<15"
+    },
+    {
+      "name": "Lingering Shadow",
+      "slug": "lingeringshadow",
+      "eaState": null,
+      "reviews": 72,
+      "words": 16,
+      "guideWords": 2,
+      "guideShare": 11.8,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 16<20"
+    },
+    {
+      "name": "Tiny Fortress",
+      "slug": "tinyfortress",
+      "eaState": null,
+      "reviews": 447,
+      "words": 8,
+      "guideWords": 1,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Midnight Monitor: Anomaly Watch",
+      "slug": "midnightmonitoranomalywatch",
+      "eaState": null,
+      "reviews": 86,
+      "words": 8,
+      "guideWords": 1,
+      "guideShare": 12.5,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 8<20"
+    },
+    {
+      "name": "Lone City",
+      "slug": "lonecity",
+      "eaState": null,
+      "reviews": 141,
+      "words": 17,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 17<20"
+    },
+    {
+      "name": "MAR: Millions Are Rising",
+      "slug": "marmillionsarerising",
+      "eaState": null,
+      "reviews": 373,
+      "words": 10,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 10<20"
+    },
+    {
+      "name": "Smart Train Simulator",
+      "slug": "smarttrainsimulator",
+      "eaState": null,
+      "reviews": 60,
+      "words": 7,
+      "guideWords": 0,
+      "guideShare": 0,
+      "P": 0,
+      "P_eff": 0,
+      "serp": null,
+      "why": "词不足 7<20"
+    }
+  ]
+}

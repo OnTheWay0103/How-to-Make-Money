@@ -1,0 +1,25 @@
+{
+  "slug": "catinzaco",
+  "game": "CATINZACO",
+  "runs": [
+    {
+      "at": "2027-01-01T20:09:35.914Z",
+      "locale": "en",
+      "requests": 21,
+      "failures": 0,
+      "raw": 96,
+      "dedup": 94,
+      "valid": 0,
+      "independent": 0,
+      "variants": 0,
+      "noise": 94,
+      "noiseRate": 1,
+      "anchorRate": 0,
+      "newKeywords": 0
+    }
+  ],
+  "keywords": {},
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2027-01-01T20:09:35.914Z"
+}

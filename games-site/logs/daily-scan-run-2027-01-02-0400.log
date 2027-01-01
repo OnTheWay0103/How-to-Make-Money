@@ -1,0 +1,162 @@
+▶ 三池：A 前瞻 T+0~T+21 ｜ B EA 30~180 天·仅限在营 EA（评测 ≥ 300） ｜ C 发售 最近 30 天（评测 ≥ 10）
+    …池 C 已翻 10 页 / 1000 行
+    …池 C 已翻 20 页 / 2000 行
+    …池 C 已翻 30 页 / 3000 行
+    …池 C 已翻 40 页 / 4000 行
+  C 池（已发售）：48 页 / 4800 行 / 最早 2026-12-01（已翻到窗口边界）
+    …池 B 已翻 10 页 / 1000 行
+    …池 B 已翻 20 页 / 2000 行
+  B 池（EA 在营）：24 页 / 2400 行 / 最早 2026-06-22（已翻到窗口边界）
+    …池 A 已翻 10 页 / 1000 行
+  A 池（未发售）：19 页 / 1900 行 / 最晚 2027-01-01（已翻到窗口边界）
+  去重后 8550 个（C 4800 / B 1861 / A 1889）
+  预筛：A 1840 / B 74 / C 974 ｜ 已建站 46 ｜ 无日期 0 ｜ 评测不足 5269 ｜ 窗口外 185
+    EA 状态 50/74（本批 50 个）
+    EA 状态 74/74（本批 24 个）
+  B 池 EA 判定：在营 42 ｜ 已转正 32（已剔除）｜ 不可判定 0
+  池 A 类型闸拦掉 2 个（例：Love Love Netanyahu — 非攻略型类型（Casual））
+  池 C 类型闸拦掉 27 个（例：Pigeon Agents — 非攻略型类型（Free To Play））
+  闸门3（撞名/可写性）排除 9 个：Dirty Business / Nazi Zombies / HANDS OVER / HUNGER / Horse Racing Manager / Dig Up / How to Hunt / Sandcastle / GEARSMITH（TTL 30 天；放回用 --unreject3 <slug>）
+  闸门2（SERP 结论，采词前生效）排除 8 个：Emberville / FrontWars / Zombies Aren't Real / OpenFront / Sandustry / Stormforge / DRAGON QUEST MONSTERS: The Withered World / Path of Exile 2（TTL 30 天；已落盘的不再占采词名额，名额让给更深候选）
+
+▶ 采词前竞争预探测 44 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+curl: (6) Could not resolve host: brickflation.wiki
+curl: (6) Could not resolve host: brickflationwiki.com
+curl: (6) Could not resolve host: catinzaco.wiki
+curl: (6) Could not resolve host: catinzacowiki.com
+curl: (6) Could not resolve host: drinktheoceanwiki.com
+curl: (6) Could not resolve host: chessfactory.wiki
+curl: (6) Could not resolve host: chessfactorywiki.com
+curl: (6) Could not resolve host: alicedefense.wiki
+curl: (6) Could not resolve host: alicedefensewiki.com
+curl: (6) Could not resolve host: fluffyalchemist.wiki
+curl: (6) Could not resolve host: fluffyalchemistwiki.com
+curl: (6) Could not resolve host: policedoctrine.wiki
+curl: (6) Could not resolve host: policedoctrinewiki.com
+curl: (6) Could not resolve host: deathcasino.wiki
+curl: (6) Could not resolve host: deathcasinowiki.com
+curl: (6) Could not resolve host: harmawiki.com
+curl: (6) Could not resolve host: granule.wiki
+curl: (6) Could not resolve host: granulewiki.com
+curl: (6) Could not resolve host: onewayticketswiki.com
+curl: (6) Could not resolve host: geoplaneticalwiki.com
+curl: (6) Could not resolve host: guixucultivation.wiki
+curl: (6) Could not resolve host: guixucultivationwiki.com
+curl: (6) Could not resolve host: farmersdiarywiki.com
+curl: (6) Could not resolve host: japaneseramensimulatorwiki.com
+curl: (28) Failed to connect to dungeonsdynasties.wiki port 443 after 6140 ms: Timeout was reached
+curl: (6) Could not resolve host: dungeonsdynastieswiki.com
+curl: (6) Could not resolve host: theguild1remakeeuropa1410.wiki
+curl: (6) Could not resolve host: theguild1remakeeuropa1410wiki.com
+curl: (6) Could not resolve host: berserkheroesonline.wiki
+curl: (6) Could not resolve host: berserkheroesonlinewiki.com
+curl: (6) Could not resolve host: threekingdomsbond.wiki
+curl: (6) Could not resolve host: threekingdomsbondwiki.com
+curl: (6) Could not resolve host: wonderiawiki.com
+curl: (28) Failed to connect to zombieapocalypsetogether.wiki port 443 after 6146 ms: Timeout was reached
+curl: (6) Could not resolve host: zombieapocalypsetogetherwiki.com
+curl: (6) Could not resolve host: thelanternofthelaughlesssaintwiki.com
+curl: (6) Could not resolve host: gunmancontractsstandalonewiki.com
+curl: (6) Could not resolve host: cinderwakewiki.com
+curl: (6) Could not resolve host: suddenattackzeropointwiki.com
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelol.wiki
+curl: (6) Could not resolve host: warotailivenexttothedemonkingscastlelolwiki.com
+curl: (6) Could not resolve host: lonecitywiki.com
+curl: (28) Failed to connect to taskbardeads.wiki port 443 after 6143 ms: Timeout was reached
+curl: (6) Could not resolve host: taskbardeadswiki.com
+curl: (6) Could not resolve host: tinyfortresswiki.com
+curl: (6) Could not resolve host: midnightmonitoranomalywatch.wiki
+curl: (6) Could not resolve host: midnightmonitoranomalywatchwiki.com
+curl: (6) Could not resolve host: slavstribesatwar.wiki
+curl: (6) Could not resolve host: slavstribesatwarwiki.com
+curl: (6) Could not resolve host: flightlineairlinesim.wiki
+curl: (6) Could not resolve host: flightlineairlinesimwiki.com
+curl: (6) Could not resolve host: lingeringshadow.wiki
+curl: (6) Could not resolve host: lingeringshadowwiki.com
+curl: (6) Could not resolve host: seoulzombiecity.wiki
+curl: (6) Could not resolve host: seoulzombiecitywiki.com
+curl: (28) Failed to connect to borderfall.wiki port 443 after 6139 ms: Timeout was reached
+curl: (6) Could not resolve host: borderfallwiki.com
+curl: (6) Could not resolve host: smarttrainsimulator.wiki
+curl: (6) Could not resolve host: smarttrainsimulatorwiki.com
+curl: (6) Could not resolve host: hitlerbackrooms.wiki
+curl: (6) Could not resolve host: hitlerbackroomswiki.com
+curl: (6) Could not resolve host: gotchasurvivor.wiki
+curl: (6) Could not resolve host: gotchasurvivorwiki.com
+curl: (6) Could not resolve host: marmillionsarerising.wiki
+curl: (6) Could not resolve host: marmillionsarerisingwiki.com
+curl: (6) Could not resolve host: dokimonfrontierwiki.com
+curl: (6) Could not resolve host: justplaceittidyupthecozyhouse.wiki
+curl: (6) Could not resolve host: justplaceittidyupthecozyhousewiki.com
+curl: (6) Could not resolve host: dungekononline.wiki
+curl: (6) Could not resolve host: dungekononlinewiki.com
+curl: (6) Could not resolve host: theregreeningwiki.com
+curl: (6) Could not resolve host: ninjabaseballleaguemanbasesloaded.wiki
+curl: (6) Could not resolve host: ninjabaseballleaguemanbasesloadedwiki.com
+  探测全部 P<3，无剔除
+  采词队列 20 个（配额 A 2 / B 6 / C 6；首次 11 / 过期重采 9 / 5 天内已采跳过 16）：A 2 B 2 C 16
+
+▶ 采词队列 20 个（上限 --max-harvest 20）
+    Brickflation：genre=roguelite
+  ✗ [A] Brickflation：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+    CATINZACO：genre=rpg
+  ✗ [A] CATINZACO：独立词 0｜攻略型 0（0%）｜发售前无后缀词（观察，不判死）
+  · HARMA：已有 2026-12-17 报告，今天重采（窗口滚动 = 天然复采）
+    HARMA：genre=roguelite
+  ✗ [B] HARMA：独立词 32｜攻略型 2（6.1%）｜攻略型词 2<15
+  · Granule：已有 2026-12-26 报告，今天重采（窗口滚动 = 天然复采）
+    Granule：genre=sim
+  ✗ [B] Granule：独立词 115｜攻略型 8（6.8%）｜攻略型词 8<15
+    Lone City：genre=shooter
+  ✗ [C] Lone City：独立词 17｜攻略型 0（0%）｜词不足 17<20
+  · Task Bar Deads：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Task Bar Deads：genre=rpg
+  ✗ [C] Task Bar Deads：独立词 1｜攻略型 0（0%）｜词不足 1<20
+  · Tiny Fortress：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Tiny Fortress：genre=default
+  ✗ [C] Tiny Fortress：独立词 8｜攻略型 1（12.5%）｜词不足 8<20
+    Midnight Monitor: Anomaly Watch：genre=default
+  ✗ [C] Midnight Monitor: Anomaly Watch：独立词 8｜攻略型 1（12.5%）｜词不足 8<20
+    Slavs: Tribes at War：genre=default
+  ✗ [C] Slavs: Tribes at War：独立词 0｜攻略型 0（0%）｜词不足 0<20
+  · Flightline: Airline Sim：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Flightline: Airline Sim：genre=default
+  ✗ [C] Flightline: Airline Sim：独立词 16｜攻略型 4（25%）｜词不足 16<20
+    Lingering Shadow：genre=default
+  ✗ [C] Lingering Shadow：独立词 16｜攻略型 2（11.8%）｜词不足 16<20
+    Seoul Zombie City：genre=roguelite
+  ✗ [C] Seoul Zombie City：独立词 6｜攻略型 0（0%）｜词不足 6<20
+  · Borderfall：已有 2026-12-17 报告，今天重采（窗口滚动 = 天然复采）
+    Borderfall：genre=sim
+  ✗ [C] Borderfall：独立词 27｜攻略型 4（13.8%）｜攻略型词 4<15
+    Smart Train Simulator：genre=sim
+  ✗ [C] Smart Train Simulator：独立词 7｜攻略型 0（0%）｜词不足 7<20
+  · HITLER BACKROOMS：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    HITLER BACKROOMS：genre=coop
+  ✗ [C] HITLER BACKROOMS：独立词 6｜攻略型 0（0%）｜词不足 6<20
+    Gotcha!SURVIVOR：genre=shooter
+  ✗ [C] Gotcha!SURVIVOR：独立词 2｜攻略型 0（0%）｜词不足 2<20
+  · MAR: Millions Are Rising：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    MAR: Millions Are Rising：genre=roguelite
+  ✗ [C] MAR: Millions Are Rising：独立词 10｜攻略型 0（0%）｜词不足 10<20
+    Dokimon Frontier：genre=roguelite
+  ✗ [C] Dokimon Frontier：独立词 4｜攻略型 0（0%）｜词不足 4<20
+    Just Place It: Tidy Up the Cozy House：genre=sim
+  ✗ [C] Just Place It: Tidy Up the Cozy House：独立词 2｜攻略型 0（0%）｜词不足 2<20
+  · Dungekon Online：已有 2026-12-16 报告，今天重采（窗口滚动 = 天然复采）
+    Dungekon Online：genre=default
+  ✗ [C] Dungekon Online：独立词 1｜攻略型 0（0%）｜词不足 1<20
+
+▶ 竞争探测 0 个（{slug}.wiki / {slug}.wiki.gg / {slug}wiki.com）
+
+── 建站队列（产能闸：每天最多 5 个） ──
+  今日 0 个合格（不是漏做，是三闸全过的没有）
+
+── 差一点（进不了今天队列，明天窗口还在会重扫）──
+  · Granule（评测 339，词 115，攻略型词 8<15）
+  · Borderfall（评测 307，词 27，攻略型词 4<15）
+  · Flightline: Airline Sim（评测 272，词 16，词不足 16<20）
+  · HARMA（评测 425，词 32，攻略型词 2<15）
+  · Lingering Shadow（评测 72，词 16，词不足 16<20）
+
+已写入 logs/daily-scan-2027-01-02.json / .md

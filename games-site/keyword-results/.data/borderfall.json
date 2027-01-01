@@ -16,6 +16,21 @@
       "noiseRate": 0.8667,
       "anchorRate": 0.1333,
       "newKeywords": 18
+    },
+    {
+      "at": "2027-01-01T20:20:17.173Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 186,
+      "dedup": 157,
+      "valid": 29,
+      "independent": 27,
+      "variants": 2,
+      "noise": 128,
+      "noiseRate": 0.8153,
+      "anchorRate": 0.1847,
+      "newKeywords": 12
     }
   ],
   "keywords": {
@@ -23,12 +38,13 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:download",
         "google_suggest:二阶:http",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall game": {
@@ -38,18 +54,17 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall guild": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:后缀:guide",
-        "google_suggest:裸词"
+        "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall horse": {
@@ -59,7 +74,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall location": {
@@ -69,11 +84,10 @@
         "google_suggest:二阶:guild",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:how to",
-        "google_suggest:后缀:unlock",
-        "google_suggest:裸词"
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall location octopath 2": {
@@ -81,11 +95,10 @@
       "pageType": "4 核心机制/Boss",
       "sources": [
         "google_suggest:二阶:location",
-        "google_suggest:后缀:unlock",
-        "google_suggest:裸词"
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall location octopath traveler 2": {
@@ -97,7 +110,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall map": {
@@ -108,7 +121,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall octopath": {
@@ -117,16 +130,14 @@
       "sources": [
         "google_suggest:二阶:guild",
         "google_suggest:二阶:http",
-        "google_suggest:二阶:operation",
         "google_suggest:二阶:traveler",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
         "google_suggest:后缀:how to",
-        "google_suggest:后缀:unlock",
-        "google_suggest:裸词"
+        "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall octopath 2": {
@@ -136,14 +147,12 @@
         "google_suggest:二阶:guild",
         "google_suggest:二阶:http",
         "google_suggest:二阶:octopath",
-        "google_suggest:二阶:operation",
         "google_suggest:后缀:best layout",
         "google_suggest:后缀:guide",
-        "google_suggest:后缀:how to",
-        "google_suggest:裸词"
+        "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall octopath 2 location": {
@@ -153,7 +162,7 @@
         "google_suggest:二阶:octopath"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": "borderfall location octopath 2"
     },
     "borderfall octopath traveler": {
@@ -161,12 +170,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:octopath",
-        "google_suggest:二阶:operation",
         "google_suggest:二阶:traveler",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall octopath traveler 2": {
@@ -174,11 +182,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:octopath",
-        "google_suggest:二阶:operation",
         "google_suggest:二阶:traveler"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall ot2": {
@@ -186,12 +193,10 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:octopath",
-        "google_suggest:二阶:operation",
-        "google_suggest:二阶:traveler",
-        "google_suggest:裸词"
+        "google_suggest:二阶:traveler"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall steam": {
@@ -201,7 +206,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "borderfall zone": {
@@ -211,7 +216,7 @@
         "google_suggest:二阶:location"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "http://borderfall.net": {
@@ -221,7 +226,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "operation borderfall": {
@@ -234,9 +239,132 @@
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-17",
       "variantOf": null
+    },
+    "borderfall cheats": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall download free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall free": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall free download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:free",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": "borderfall download free"
+    },
+    "borderfall game download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:download",
+        "google_suggest:品牌+game"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall gameplay": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:品牌+game",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall guide": {
+      "category": "Guide/Beginner",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall io": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall mods": {
+      "category": "Mods",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall octopath 1": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:octopath"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall steam key": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:探针:steam"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "borderfall tips": {
+      "category": "Guide/Beginner",
+      "pageType": "2 Beginner",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-16T20:25:12.558Z"
+  "updatedAt": "2027-01-01T20:20:17.173Z"
 }

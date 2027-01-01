@@ -1,0 +1,47 @@
+{
+  "slug": "justplaceittidyupthecozyhouse",
+  "game": "Just Place It: Tidy Up the Cozy House",
+  "runs": [
+    {
+      "at": "2027-01-01T20:25:51.468Z",
+      "locale": "en",
+      "requests": 23,
+      "failures": 0,
+      "raw": 93,
+      "dedup": 53,
+      "valid": 2,
+      "independent": 2,
+      "variants": 0,
+      "noise": 51,
+      "noiseRate": 0.9623,
+      "anchorRate": 0.0377,
+      "newKeywords": 2
+    }
+  ],
+  "keywords": {
+    "just place it tidy up the cozy house": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "just place it tidy up the cozy house records": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:records",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2027-01-01T20:25:51.468Z"
+}

@@ -31,6 +31,21 @@
       "noiseRate": 0.5105,
       "anchorRate": 0.4895,
       "newKeywords": 32
+    },
+    {
+      "at": "2027-01-01T20:11:53.173Z",
+      "locale": "en",
+      "requests": 34,
+      "failures": 0,
+      "raw": 288,
+      "dedup": 259,
+      "valid": 118,
+      "independent": 115,
+      "variants": 3,
+      "noise": 141,
+      "noiseRate": 0.5444,
+      "anchorRate": 0.4556,
+      "newKeywords": 3
     }
   ],
   "keywords": {
@@ -41,7 +56,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "cd107a granule release assay": {
@@ -51,7 +66,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "cortical granule release": {
@@ -61,7 +76,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "cytotoxic granule release": {
@@ -71,7 +86,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "define granule density": {
@@ -81,7 +96,7 @@
         "google_suggest:二阶:define"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "define granule loss": {
@@ -91,7 +106,7 @@
         "google_suggest:二阶:define"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "dense granule release": {
@@ -101,7 +116,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "glysikot granule how to use": {
@@ -121,7 +136,7 @@
         "google_suggest:后缀:money"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells": {
@@ -131,7 +146,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells and purkinje": {
@@ -141,7 +156,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells cerebellum": {
@@ -151,7 +166,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells cerebellum function": {
@@ -161,7 +176,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells dentate gyrus": {
@@ -171,7 +186,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells function": {
@@ -181,7 +196,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells in cerebral cortex": {
@@ -191,7 +206,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells in hippocampus": {
@@ -201,7 +216,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells in olfactory bulb": {
@@ -221,7 +236,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cells vs pyramidal cells": {
@@ -231,7 +246,7 @@
         "google_suggest:二阶:cells"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule concrete": {
@@ -241,7 +256,7 @@
         "google_suggest:二阶:construct"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule consomme": {
@@ -251,7 +266,7 @@
         "google_suggest:二阶:cooking"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule consommé": {
@@ -261,7 +276,7 @@
         "google_suggest:二阶:cooking"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule construct swarm": {
@@ -272,7 +287,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule cooking": {
@@ -282,7 +297,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule de": {
@@ -293,7 +308,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule def": {
@@ -304,7 +319,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule deficiency": {
@@ -314,7 +329,7 @@
         "google_suggest:二阶:def"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule define": {
@@ -325,7 +340,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule definition": {
@@ -335,7 +350,7 @@
         "google_suggest:二阶:def"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule definition anatomy": {
@@ -355,7 +370,7 @@
         "google_suggest:二阶:def"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule definition biology": {
@@ -365,7 +380,7 @@
         "google_suggest:二阶:def"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule details": {
@@ -375,7 +390,7 @@
         "google_suggest:后缀:demo"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule details meaning": {
@@ -385,7 +400,7 @@
         "google_suggest:二阶:details"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule dose": {
@@ -396,7 +411,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule etymology": {
@@ -406,7 +421,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule for ticks": {
@@ -416,7 +431,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game": {
@@ -426,7 +441,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game itch.io": {
@@ -436,7 +451,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game mobile": {
@@ -446,7 +461,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game mods": {
@@ -457,7 +472,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game price": {
@@ -478,7 +493,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game sandbox": {
@@ -488,7 +503,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game secrets": {
@@ -498,7 +513,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game skins": {
@@ -508,7 +523,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game wiki": {
@@ -519,7 +534,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule grain": {
@@ -529,29 +544,27 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule granular": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:grain",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule granule": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:grain",
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule india share price": {
@@ -571,7 +584,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss after hail": {
@@ -581,7 +594,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss in gutters": {
@@ -591,7 +604,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss in spanish": {
@@ -601,7 +614,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss meaning": {
@@ -611,7 +624,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on asphalt shingles": {
@@ -621,7 +634,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on edge of shingles": {
@@ -631,7 +644,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on gaf shingles": {
@@ -641,7 +654,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on modified bitumen": {
@@ -661,7 +674,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on new shingles": {
@@ -671,7 +684,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on roof": {
@@ -682,7 +695,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on roof meaning": {
@@ -692,7 +705,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on roof shingles": {
@@ -702,7 +715,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss on shingles": {
@@ -712,7 +725,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss vs hail damage": {
@@ -722,7 +735,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule lumber": {
@@ -733,7 +746,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule machine price": {
@@ -743,7 +756,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule medicine meaning": {
@@ -753,7 +766,7 @@
         "google_suggest:二阶:use"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule nc": {
@@ -763,7 +776,7 @@
         "google_suggest:二阶:construct"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule pellets": {
@@ -776,7 +789,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule poele a bois": {
@@ -856,7 +869,7 @@
         "google_suggest:后缀:beginner guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule project": {
@@ -866,7 +879,7 @@
         "google_suggest:二阶:construct"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule protection table": {
@@ -876,7 +889,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule release": {
@@ -886,7 +899,7 @@
         "google_suggest:后缀:release date"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule release assay": {
@@ -896,7 +909,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule release date": {
@@ -906,7 +919,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule release platelets": {
@@ -916,7 +929,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule scrabble": {
@@ -927,7 +940,7 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule steam game": {
@@ -937,7 +950,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": "granule game steam"
     },
     "granule stitch": {
@@ -949,7 +962,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule stitch crochet": {
@@ -963,7 +976,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule strength": {
@@ -973,7 +986,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule treatment": {
@@ -983,7 +996,7 @@
         "google_suggest:后缀:tips"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule unscramble": {
@@ -994,7 +1007,7 @@
         "google_suggest:后缀:unlock"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule used in a sentence": {
@@ -1004,7 +1017,7 @@
         "google_suggest:二阶:use"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule view": {
@@ -1014,7 +1027,7 @@
         "google_suggest:后缀:best layout"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule wiki": {
@@ -1044,7 +1057,7 @@
         "google_suggest:二阶:etymology"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "how much is a granule": {
@@ -1054,7 +1067,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "mast cell granule release": {
@@ -1064,7 +1077,7 @@
         "google_suggest:二阶:release"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "plastic granule price": {
@@ -1074,7 +1087,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "poele a granule guide": {
@@ -1094,7 +1107,7 @@
         "google_suggest:后缀:guide"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "poele a granule wikipedia": {
@@ -1104,7 +1117,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "poele granule canalisable": {
@@ -1181,11 +1194,11 @@
       "category": "Other",
       "pageType": "待定",
       "sources": [
-        "google_suggest:二阶:grain",
+        "google_suggest:二阶:details",
         "google_suggest:后缀:mods"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "promo poele granule": {
@@ -1205,7 +1218,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "talisule granule use": {
@@ -1215,7 +1228,7 @@
         "google_suggest:二阶:use"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "what is a granule": {
@@ -1227,19 +1240,20 @@
         "google_suggest:探针:skills"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "what is granule": {
       "category": "Other",
       "pageType": "待定",
       "sources": [
+        "google_suggest:二阶:details",
         "google_suggest:二阶:use",
         "google_suggest:后缀:mods",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": "what is a granule"
     },
     "what is the meaning of granule": {
@@ -1250,7 +1264,7 @@
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "brit care granule grain free": {
@@ -1270,7 +1284,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "glysikot granule benefits": {
@@ -1280,7 +1294,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule brit grain free": {
@@ -1297,11 +1311,10 @@
       "category": "Info/发售平台",
       "pageType": "5 FAQ",
       "sources": [
-        "google_suggest:二阶:express",
         "google_suggest:探针:ps5"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game android": {
@@ -1311,7 +1324,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game free": {
@@ -1331,7 +1344,7 @@
         "google_suggest:后缀:reddit"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game steam": {
@@ -1341,7 +1354,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule game the reach": {
@@ -1351,7 +1364,7 @@
         "google_suggest:品牌+game"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule grain free": {
@@ -1381,7 +1394,7 @@
         "google_suggest:后缀:how to"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule loss vs hail": {
@@ -1391,7 +1404,7 @@
         "google_suggest:二阶:loss"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule meds": {
@@ -1401,7 +1414,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule mods": {
@@ -1411,7 +1424,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule pro psy grain free": {
@@ -1431,7 +1444,7 @@
         "google_suggest:后缀:price"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule root meaning": {
@@ -1441,7 +1454,7 @@
         "google_suggest:二阶:etymology"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule root word": {
@@ -1451,7 +1464,7 @@
         "google_suggest:二阶:etymology"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule steam mods": {
@@ -1461,8 +1474,8 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
-      "variantOf": null
+      "lastSeen": "2027-01-02",
+      "variantOf": "granule mods steam"
     },
     "granule steamdb": {
       "category": "Info/发售平台",
@@ -1471,7 +1484,7 @@
         "google_suggest:探针:steam"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "granule vs grain": {
@@ -1521,7 +1534,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "panacur granule dose": {
@@ -1531,7 +1544,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "salofalk granule dose": {
@@ -1541,7 +1554,7 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "site granule express": {
@@ -1571,11 +1584,41 @@
         "google_suggest:二阶:dose"
       ],
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "granule cells olfactory bulb": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:cells"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "granule mods steam": {
+      "category": "Mods",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:后缀:mods"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "granule unlocks": {
+      "category": "How-to",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:后缀:unlock"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-26T13:15:01.275Z"
+  "updatedAt": "2027-01-01T20:11:53.173Z"
 }

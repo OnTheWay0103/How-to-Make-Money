@@ -1,0 +1,101 @@
+{
+  "slug": "smarttrainsimulator",
+  "game": "Smart Train Simulator",
+  "runs": [
+    {
+      "at": "2027-01-01T20:21:14.363Z",
+      "locale": "en",
+      "requests": 28,
+      "failures": 0,
+      "raw": 53,
+      "dedup": 41,
+      "valid": 7,
+      "independent": 7,
+      "variants": 0,
+      "noise": 34,
+      "noiseRate": 0.8293,
+      "anchorRate": 0.1707,
+      "newKeywords": 7
+    }
+  ],
+  "keywords": {
+    "smart train simulator steam": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "smart train simulator vk": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "smart train simulator дата выхода": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:выхода",
+        "google_suggest:二阶:дата",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "smart train simulator игра": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "smart train simulator скачать": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "smart train simulator скачать на андроид": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:андроид",
+        "google_suggest:二阶:скачать",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "sts smart train simulator": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:二阶:sts",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    }
+  },
+  "aliases": [],
+  "locale": "en",
+  "updatedAt": "2027-01-01T20:21:14.363Z"
+}

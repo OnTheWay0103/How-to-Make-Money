@@ -1,43 +1,47 @@
 # Dungekon Online — Google Suggest 关键词
 
-> 采集日期: 2026-12-16 | 原始建议: 183 | 去重: 178 | 有效词条数: 0 | 独立词数: 0（近重复变体 0） | 噪声率: 100.0% | 品牌锚定率: 0.0%
+> 采集日期: 2027-01-02 | 原始建议: 174 | 去重: 169 | 有效词条数: 1 | 独立词数: 1（近重复变体 0） | 噪声率: 99.4% | 品牌锚定率: 0.6%
 > **可归因数**: [待人工剔撞名] | **预估可建页数**: [待人工合同义词] — 双门槛 可归因 ≥20 且 可建页 ≥10（规则见 `docs/STRATEGY-挖词与词库.md` 4.2）
-> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Dungekon Online`，--resolve suggestqueries.google.com:443:142.251.175.100）
+> 采集方式: script `scripts/harvest-keywords.mjs`（21 次请求，失败 0；locale=en，锚定词 `Dungekon Online`，--resolve suggestqueries.google.com:443:74.125.200.100）
 > 别名: — | 品类: default
 
-> ⚠️ 独立词数 0 < 20（有效词条数 0）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
+> ⚠️ 独立词数 1 < 20（有效词条数 1）→ 可归因数只会更低，门槛 1 必然不过：按规则判「**搜索需求低**」，不进入建站评分。先确认锚定词写法是否正确，再判断是否真的没需求。
 
 ## 采集覆盖（证据链）
 
 | 锚定批次 | 查询 | HTTP | 返回条数 |
 |---|---|---:|---:|
-| 裸词 | `Dungekon Online` | 200 | 3 |
+| 裸词 | `Dungekon Online` | 200 | 4 |
 | 品牌+game | `Dungekon Online game` | 200 | 15 |
 | 后缀:release date | `Dungekon Online release date` | 200 | 7 |
 | 后缀:codes | `Dungekon Online codes` | 200 | 7 |
-| 后缀:tier list | `Dungekon Online tier list` | 200 | 14 |
+| 后缀:tier list | `Dungekon Online tier list` | 200 | 13 |
 | 后缀:guide | `Dungekon Online guide` | 200 | 10 |
-| 后缀:wiki | `Dungekon Online wiki` | 200 | 11 |
-| 后缀:best build | `Dungekon Online best build` | 200 | 7 |
+| 后缀:wiki | `Dungekon Online wiki` | 200 | 6 |
+| 后缀:best build | `Dungekon Online best build` | 200 | 6 |
 | 后缀:boss | `Dungekon Online boss` | 200 | 10 |
 | 后缀:beginner guide | `Dungekon Online beginner guide` | 200 | 7 |
 | 后缀:tips | `Dungekon Online tips` | 200 | 0 |
-| 后缀:multiplayer | `Dungekon Online multiplayer` | 200 | 15 |
-| 后缀:co op | `Dungekon Online co op` | 200 | 11 |
-| 后缀:demo | `Dungekon Online demo` | 200 | 9 |
+| 后缀:multiplayer | `Dungekon Online multiplayer` | 200 | 14 |
+| 后缀:co op | `Dungekon Online co op` | 200 | 10 |
+| 后缀:demo | `Dungekon Online demo` | 200 | 8 |
 | 后缀:price | `Dungekon Online price` | 200 | 4 |
-| 后缀:characters | `Dungekon Online characters` | 200 | 12 |
+| 后缀:characters | `Dungekon Online characters` | 200 | 11 |
 | 后缀:update | `Dungekon Online update` | 200 | 4 |
-| 后缀:reddit | `Dungekon Online reddit` | 200 | 9 |
+| 后缀:reddit | `Dungekon Online reddit` | 200 | 11 |
 | 探针:steam | `Dungekon Online steam` | 200 | 13 |
 | 探针:ps5 | `Dungekon Online ps5` | 200 | 8 |
-| 探针:skills | `Dungekon Online skills` | 200 | 7 |
+| 探针:skills | `Dungekon Online skills` | 200 | 6 |
 
-## 有效关键词（0 条，其中近重复变体 0 条）
+## 有效关键词（1 条，其中近重复变体 0 条）
 
 > 「来源」= 这个词由哪一轮锚定采到；同一词可能来自多轮，全部列出。
 
-无。MUST NOT 用商店页事实反推关键词。
+### Info/发售平台（1）
+
+| 关键词 | 来源 | 页型 | 备注 |
+|---|---|---|---|
+| dungekon online wiki | google_suggest:裸词 | 待定 |  |
 
 ## 噪声词（已剔除）
 
@@ -55,9 +59,7 @@
 | cabal online dungeon tier list | 同名/系列混淆 |
 | can ps4 online play with ps5 | 同名/系列混淆 |
 | can you play online on ps5 | 同名/系列混淆 |
-| codes for dungeon | 近音回退/无关 |
 | darkest dungeon online co op | 同名/系列混淆 |
-| darkest dungeon steam online | 同名/系列混淆 |
 | deep dish dungeon demo online | 同名/系列混淆 |
 | dnd online dungeon | 同名/系列混淆 |
 | dnd online dungeon master | 同名/系列混淆 |
@@ -74,8 +76,8 @@
 | dungeon and dragons online steam | 同名/系列混淆 |
 | dungeon and dragons online steam charts | 同名/系列混淆 |
 | dungeon and dragons online steamdb | 同名/系列混淆 |
-| dungeon and dragons online wiki | 同名/系列混淆 |
 | dungeon beginner guide | 近音回退/无关 |
+| dungeon blitz online reddit | 同名/系列混淆 |
 | dungeon boss on pc | 近音回退/无关 |
 | dungeon boss online | 同名/系列混淆 |
 | dungeon boss original | 近音回退/无关 |
@@ -83,19 +85,20 @@
 | dungeon builds | 近音回退/无关 |
 | dungeon characters | 近音回退/无关 |
 | dungeon characters names | 近音回退/无关 |
+| dungeon codes | 近音回退/无关 |
 | dungeon codes roblox | 近音回退/无关 |
 | dungeon core online reddit | 同名/系列混淆 |
-| dungeon core online wiki | 同名/系列混淆 |
+| dungeon crawler carl game online | 同名/系列混淆 |
 | dungeon crawler carl online reddit | 同名/系列混淆 |
 | dungeon defenders online co op | 同名/系列混淆 |
 | dungeon defenders online multiplayer | 同名/系列混淆 |
 | dungeon defense tier list | 近音回退/无关 |
+| dungeon dice monsters online multiplayer | 同名/系列混淆 |
 | dungeon fighter online 2025 reddit | 同名/系列混淆 |
 | dungeon fighter online 2026 reddit | 同名/系列混淆 |
 | dungeon fighter online 3d release date | 同名/系列混淆 |
 | dungeon fighter online all characters | 同名/系列混淆 |
 | dungeon fighter online anime characters | 同名/系列混淆 |
-| dungeon fighter online anime wiki | 同名/系列混淆 |
 | dungeon fighter online beginner guide | 同名/系列混淆 |
 | dungeon fighter online beginners guide 2023 | 同名/系列混淆 |
 | dungeon fighter online beginners guide 2024 | 同名/系列混淆 |
@@ -104,16 +107,12 @@
 | dungeon fighter online character tier list | 同名/系列混淆 |
 | dungeon fighter online characters | 同名/系列混淆 |
 | dungeon fighter online characters names | 同名/系列混淆 |
-| dungeon fighter online characters spectre | 同名/系列混淆 |
-| dungeon fighter online class tier list 2025 | 同名/系列混淆 |
 | dungeon fighter online class tier list 2026 | 同名/系列混淆 |
 | dungeon fighter online classes tier list | 同名/系列混淆 |
-| dungeon fighter online co-op | 同名/系列混淆 |
 | dungeon fighter online codes | 同名/系列混淆 |
 | dungeon fighter online coupon codes | 同名/系列混淆 |
 | dungeon fighter online demon | 同名/系列混淆 |
 | dungeon fighter online demon guardian | 同名/系列混淆 |
-| dungeon fighter online demon guardian envoy | 同名/系列混淆 |
 | dungeon fighter online demon slayer | 同名/系列混淆 |
 | dungeon fighter online demonic lancer | 同名/系列混淆 |
 | dungeon fighter online donghua release date | 同名/系列混淆 |
@@ -140,23 +139,18 @@
 | dungeon fighter online steam deck | 同名/系列混淆 |
 | dungeon fighter online steam or launcher | 同名/系列混淆 |
 | dungeon fighter online steam player count | 同名/系列混淆 |
-| dungeon fighter online steam stats | 同名/系列混淆 |
 | dungeon fighter online steam vs client | 同名/系列混淆 |
-| dungeon fighter online steamdb | 同名/系列混淆 |
 | dungeon fighter online tier list | 同名/系列混淆 |
 | dungeon fighter online tier list 2023 | 同名/系列混淆 |
 | dungeon fighter online tier list 2024 | 同名/系列混淆 |
 | dungeon fighter online tier list 2025 | 同名/系列混淆 |
 | dungeon fighter online tier list 2026 | 同名/系列混淆 |
 | dungeon fighter online update | 同名/系列混淆 |
-| dungeon fighter online wiki | 同名/系列混淆 |
-| dungeon fighter online wiki classes | 同名/系列混淆 |
-| dungeon fighter online wikipedia | 同名/系列混淆 |
 | dungeon games online free | 同名/系列混淆 |
 | dungeon keeper 2 online multiplayer | 同名/系列混淆 |
+| dungeon link wikipedia | 近音回退/无关 |
 | dungeon master game online | 同名/系列混淆 |
 | dungeon master guide online | 同名/系列混淆 |
-| dungeon master skill levels | 近音回退/无关 |
 | dungeon master tips for beginners | 近音回退/无关 |
 | dungeon mayhem online multiplayer | 同名/系列混淆 |
 | dungeon meshi manga online reddit | 同名/系列混淆 |
@@ -167,13 +161,15 @@
 | dungeon online fighter anime | 同名/系列混淆 |
 | dungeon online game | 同名/系列混淆 |
 | dungeon online games | 同名/系列混淆 |
+| dungeon online steam | 同名/系列混淆 |
+| dungeon online wiki | 同名/系列混淆 |
 | dungeon prices | 近音回退/无关 |
 | dungeon ps5 | 近音回退/无关 |
 | dungeon ps5 game | 近音回退/无关 |
+| dungeon rampage steam online | 同名/系列混淆 |
 | dungeon release date | 近音回退/无关 |
 | dungeon release order | 近音回退/无关 |
 | dungeon rpgs online codes | 同名/系列混淆 |
-| dungeon siege 1 best build | 近音回退/无关 |
 | dungeon siege 3 online co op | 同名/系列混淆 |
 | dungeon siege online multiplayer | 同名/系列混淆 |
 | dungeon skill hypixel skyblock | 近音回退/无关 |
@@ -195,19 +191,15 @@
 | dungeons and dragons online update error | 同名/系列混淆 |
 | dungeons and dragons online wikipedia | 同名/系列混淆 |
 | elder scrolls online dungeon bosses | 同名/系列混淆 |
+| endless dungeon multiplayer online | 同名/系列混淆 |
 | endless dungeon online co op | 同名/系列混淆 |
-| enter the gungeon online co op | 同名/系列混淆 |
-| fellowship multiplayer online dungeon adventure | 同名/系列混淆 |
 | game dungeon fighter online | 同名/系列混淆 |
-| grand piece online wiki dungeon | 同名/系列混淆 |
 | how much is online ps5 | 同名/系列混淆 |
 | minecraft dungeon online co op | 同名/系列混淆 |
 | minecraft dungeons online multiplayer | 同名/系列混淆 |
 | multiplayer online dungeon | 同名/系列混淆 |
 | multiplayer online dungeon adventure | 同名/系列混淆 |
-| multiplayer online dungeon adventure (mods) | 同名/系列混淆 |
 | multiplayer online dungeon adventure games | 同名/系列混淆 |
-| multiplayer online dungeon arena | 同名/系列混淆 |
 | online co op dungeon crawler | 同名/系列混淆 |
 | online co op dungeon crawler games | 同名/系列混淆 |
 | online dungeon games multiplayer | 同名/系列混淆 |
@@ -215,10 +207,12 @@
 | online multiplayer dungeon crawler | 同名/系列混淆 |
 | pixel dungeon online game | 同名/系列混淆 |
 | pokemon dungeon online game | 同名/系列混淆 |
+| pokemon mystery dungeon online co op | 同名/系列混淆 |
 | pokemon mystery dungeon online game | 同名/系列混淆 |
 | pokemon mystery dungeon online multiplayer | 同名/系列混淆 |
+| pokemon mystery dungeon online reddit | 同名/系列混淆 |
 | pokemon revolution online dungeon guide | 同名/系列混淆 |
-| sherwood dungeon game online | 同名/系列混淆 |
+| steamdb dungeon fighter online | 同名/系列混淆 |
 | sword art online dungeon bosses | 同名/系列混淆 |
 | uncharted waters online dungeon guide | 同名/系列混淆 |
 

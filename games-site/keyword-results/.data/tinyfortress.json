@@ -16,6 +16,21 @@
       "noiseRate": 0.875,
       "anchorRate": 0.125,
       "newKeywords": 7
+    },
+    {
+      "at": "2027-01-01T20:14:29.908Z",
+      "locale": "en",
+      "requests": 25,
+      "failures": 0,
+      "raw": 75,
+      "dedup": 63,
+      "valid": 8,
+      "independent": 8,
+      "variants": 0,
+      "noise": 55,
+      "noiseRate": 0.873,
+      "anchorRate": 0.127,
+      "newKeywords": 4
     }
   ],
   "keywords": {
@@ -24,10 +39,11 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:dnd",
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:wiki"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "tiny fortress 5e": {
@@ -35,11 +51,12 @@
       "pageType": "待定",
       "sources": [
         "google_suggest:二阶:dnd",
+        "google_suggest:后缀:demo",
         "google_suggest:后缀:wiki",
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "tiny fortress dnd": {
@@ -49,7 +66,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "tiny fortress game": {
@@ -79,7 +96,7 @@
         "google_suggest:裸词"
       ],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2027-01-02",
       "variantOf": null
     },
     "tiny fortress скачать": {
@@ -91,9 +108,50 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-16",
       "variantOf": null
+    },
+    "minecraft tiny fortress": {
+      "category": "Weapons/Gear",
+      "pageType": "4 核心机制/Boss",
+      "sources": [
+        "google_suggest:二阶:minecraft",
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "tiny fortress demo": {
+      "category": "Info/发售平台",
+      "pageType": "5 FAQ",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "tiny fortress download": {
+      "category": "Info/发售平台",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
+    },
+    "tiny fortress igg": {
+      "category": "Other",
+      "pageType": "待定",
+      "sources": [
+        "google_suggest:裸词"
+      ],
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "variantOf": null
     }
   },
   "aliases": [],
   "locale": "en",
-  "updatedAt": "2026-12-16T13:33:35.043Z"
+  "updatedAt": "2027-01-01T20:14:29.908Z"
 }
