@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Does Shift At Midnight use generative AI? What each official page says and where to look</title>
+  <desc id="desc">Fact diagram checked 1 January 2027. Three official places: Steamworks Content Survey (Generative Artificial Intelligence Content section, pre-generated and live-generated), the Steam store page for app 3722330 (no AI Generated Content Disclosure shown, appdetails has no AI field, 39 Steam News items mention AI zero times), and the developer's itch.io page which lists 'Content: No generative AI was used' on the demo page. Third-party trackers GameAICheck (checked 16 December 2026) and PCGame.com (checked 25 December 2026) also report no AI disclosure on Steam. Missing disclosure is self-reported, not an independent guarantee.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-step { fill: #17182f; stroke: #6366f1; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="900" height="900" fill="#0f1020"/>
+
+  <text x="450" y="30" text-anchor="middle" class="t h" font-size="17">Does Shift At Midnight use generative AI?</text>
+  <text x="450" y="50" text-anchor="middle" class="t muted" font-size="12">Checked 1 January 2027 · Steamworks Content Survey · Steam store app 3722330 · developer itch.io page</text>
+
+  <rect x="60" y="66" width="780" height="62" rx="12" class="box-warn"/>
+  <text x="450" y="90" text-anchor="middle" class="t h" font-size="13.5">People search: "does shift at midnight use ai" · "shift at midnight ai"</text>
+  <text x="450" y="111" text-anchor="middle" class="t muted" font-size="11.5">GSC Dec 2026: 57 impressions, ~0 clicks — landing on the homepage, which does not answer it [Editorial]</text>
+
+  <line x1="450" y1="128" x2="450" y2="156" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="160" width="282" height="300" rx="12" class="box-step"/>
+  <text x="159" y="186" text-anchor="middle" class="t h" font-size="12.5">1. What does Valve require?</text>
+  <text x="32" y="212" class="t muted" font-size="11">Steamworks Documentation</text>
+  <text x="32" y="230" class="t muted" font-size="11">"Content Survey" → section 3:</text>
+  <text x="32" y="248" class="t muted" font-size="11">"Generative Artificial</text>
+  <text x="32" y="264" class="t muted" font-size="11">Intelligence Content"</text>
+  <text x="32" y="288" class="t" font-size="11">Covers content that ships with</text>
+  <text x="32" y="304" class="t" font-size="11">the game and is consumed by</text>
+  <text x="32" y="320" class="t" font-size="11">players: artwork, sound,</text>
+  <text x="32" y="336" class="t" font-size="11">narrative, localization, etc.</text>
+  <text x="32" y="360" class="t muted" font-size="11">Efficiency gains from AI tools</text>
+  <text x="32" y="376" class="t muted" font-size="11">"not the focus of this section"</text>
+  <text x="32" y="400" class="t accent" font-size="11">Pre-Generated · Live-Generated</text>
+  <text x="32" y="424" class="t muted" font-size="11">Source: partner.steamgames.com</text>
+  <text x="32" y="440" class="t muted" font-size="11">/doc/gettingstarted/contentsurvey</text>
+
+  <rect x="309" y="160" width="282" height="300" rx="12" class="box"/>
+  <text x="450" y="186" text-anchor="middle" class="t h" font-size="12.5">2. What does Steam show?</text>
+  <text x="323" y="212" class="t muted" font-size="11">Steam store page, app 3722330</text>
+  <text x="323" y="234" class="t" font-size="11">No "AI Generated Content</text>
+  <text x="323" y="250" class="t" font-size="11">Disclosure" section.</text>
+  <text x="323" y="272" class="t" font-size="11">appdetails has no AI field.</text>
+  <text x="323" y="294" class="t" font-size="11">39 Steam News items: 0 say</text>
+  <text x="323" y="310" class="t" font-size="11">"AI" / "generative".</text>
+  <text x="323" y="336" class="t muted" font-size="11">Content notes only:</text>
+  <text x="323" y="352" class="t muted" font-size="11">"Plenty of gore and blood present."</text>
+  <text x="323" y="380" class="t accent" font-size="11">= nothing declared to Steam</text>
+  <text x="323" y="404" class="t muted" font-size="11">Trackers agree: GameAICheck</text>
+  <text x="323" y="420" class="t muted" font-size="11">(16 Dec 2026), PCGame.com</text>
+  <text x="323" y="436" class="t muted" font-size="11">(25 Dec 2026)</text>
+
+  <rect x="600" y="160" width="282" height="300" rx="12" class="box-ok"/>
+  <text x="741" y="186" text-anchor="middle" class="t h" font-size="12.5">3. What did the dev write?</text>
+  <text x="614" y="212" class="t muted" font-size="11">itch.io: "Shift At Midnight</text>
+  <text x="614" y="228" class="t muted" font-size="11">by bun muen"</text>
+  <text x="614" y="254" class="t accent h" font-size="12">"Content: No generative</text>
+  <text x="614" y="272" class="t accent h" font-size="12">AI was used"</text>
+  <text x="614" y="298" class="t muted" font-size="11">Caveat: that itch page is the</text>
+  <text x="614" y="314" class="t muted" font-size="11">demo listing ("Demo</text>
+  <text x="614" y="330" class="t muted" font-size="11">Playthrough: ~40 mins"),</text>
+  <text x="614" y="346" class="t muted" font-size="11">not the Steam full game.</text>
+  <text x="614" y="372" class="t muted" font-size="11">Source: bunmuen.itch.io</text>
+  <text x="614" y="388" class="t muted" font-size="11">/shiftatmidnight</text>
+  <text x="614" y="414" class="t muted" font-size="11">Bun Muen · publisher Kwalee</text>
+  <text x="614" y="430" class="t muted" font-size="11">Release: 22 Jul 2026</text>
+
+  <line x1="159" y1="460" x2="159" y2="488" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="450" y1="460" x2="450" y2="488" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="741" y1="460" x2="741" y2="488" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="159" y1="488" x2="741" y2="488" stroke="#f59e0b" stroke-width="2"/>
+  <line x1="450" y1="488" x2="450" y2="512" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="516" width="780" height="70" rx="12" class="box-warn"/>
+  <text x="450" y="542" text-anchor="middle" class="t h" font-size="13">Verdict: no AI content is declared — but a missing disclosure is self-reported, not proof</text>
+  <text x="450" y="562" text-anchor="middle" class="t muted" font-size="11.5">Valve's survey is completed by the developer. GameAICheck: "A missing disclosure means the developer hasn't declared any — it is not an independent guarantee."</text>
+  <text x="450" y="578" text-anchor="middle" class="t muted" font-size="11.5">Note: "AI" in solo play means no AI teammates/bots — a different question from generative AI content.</text>
+
+  <line x1="450" y1="586" x2="450" y2="612" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="18" y="616" width="282" height="130" rx="12" class="box-step"/>
+  <text x="159" y="642" text-anchor="middle" class="t h" font-size="12">Check it yourself · 1</text>
+  <text x="32" y="666" class="t muted" font-size="11">Open the Steam store page →</text>
+  <text x="32" y="682" class="t muted" font-size="11">scroll below "About this game"</text>
+  <text x="32" y="698" class="t muted" font-size="11">Look for an "AI Generated</text>
+  <text x="32" y="714" class="t muted" font-size="11">Content Disclosure" block.</text>
+  <text x="32" y="734" class="t" font-size="11">Not there on 1 Jan 2027.</text>
+
+  <rect x="309" y="616" width="282" height="130" rx="12" class="box-step"/>
+  <text x="450" y="642" text-anchor="middle" class="t h" font-size="12">Check it yourself · 2</text>
+  <text x="323" y="666" class="t muted" font-size="11">Steam appdetails API:</text>
+  <text x="323" y="682" class="t muted" font-size="11">store.steampowered.com/api/</text>
+  <text x="323" y="698" class="t muted" font-size="11">appdetails?appids=3722330</text>
+  <text x="323" y="718" class="t" font-size="11">No AI field is returned.</text>
+
+  <rect x="600" y="616" width="282" height="130" rx="12" class="box-step"/>
+  <text x="741" y="642" text-anchor="middle" class="t h" font-size="12">Check it yourself · 3</text>
+  <text x="614" y="666" class="t muted" font-size="11">Developer's own itch.io page:</text>
+  <text x="614" y="682" class="t muted" font-size="11">"Shift At Midnight by bun muen"</text>
+  <text x="614" y="702" class="t accent" font-size="11">"Content: No generative AI</text>
+  <text x="614" y="718" class="t accent" font-size="11">was used"</text>
+
+  <text x="450" y="778" text-anchor="middle" class="t muted" font-size="11">Sources: Steamworks Content Survey · Steam store page + appdetails (app 3722330) · Steam News (39 items) · itch.io page · GameAICheck · PCGame.com</text>
+  <text x="450" y="798" text-anchor="middle" class="t muted" font-size="11">Diagram by shiftatmidnightwiki.vercel.app · our synthesis of the dated sources above · not a developer statement</text>
+</svg>
