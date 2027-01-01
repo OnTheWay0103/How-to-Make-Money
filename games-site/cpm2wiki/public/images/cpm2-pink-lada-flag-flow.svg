@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">CPM 2 Pink Lada: how a car ends up shown as a pink Lada to other players</title>
+  <desc id="dsc">Flow diagram of the CPM 2 pink Lada report, based on player reports from October to December 2026. A car you see normally can be shown as a pink Lada to other players when the server-side anti-dupe / anti-cheat system flags the account or the vehicle. The diagram shows the reported symptoms (other players see a pink Lada, you see your real car, selling and trading can be blocked), the community-reported legitimate triggers (trading between your own accounts, paid or traded cars), and the absence of any official developer fix or acknowledgement on Steam.</desc>
+  <defs>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; fill: #e6edf3; }
+      .h { font-size: 24px; font-weight: 700; }
+      .s { font-size: 15px; fill: #9fb0c3; }
+      .b { font-size: 15px; }
+      .bs { font-size: 13px; fill: #9fb0c3; }
+      .lbl { font-size: 14px; font-weight: 700; }
+      .box { fill: #161b22; stroke: #30363d; stroke-width: 2; rx: 10; }
+      .good { fill: #12261a; stroke: #2ea043; }
+      .bad { fill: #2a1516; stroke: #f85149; }
+      .warn { fill: #2a2110; stroke: #d29922; }
+      .arrow { stroke: #8b949e; stroke-width: 2.5; fill: none; }
+      .note { font-size: 12px; fill: #6e7681; }
+    </style>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b949e"/>
+    </marker>
+    <marker id="arrr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f85149"/>
+    </marker>
+    <marker id="arrw" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d29922"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="600" fill="#0d1117"/>
+  <text class="t h" x="30" y="42">CPM 2 Pink Lada: what players see and why</text>
+  <text class="t s" x="30" y="68">Player-reported, October–December 2026. No official OGames statement on Steam describes this system.</text>
+
+  <!-- Step 1 -->
+  <rect class="box" x="30" y="110" width="250" height="110" rx="10"/>
+  <text class="t lbl" x="48" y="142">1. Your garage</text>
+  <text class="t bs" x="48" y="168">You buy, tune or trade a car.</text>
+  <text class="t bs" x="48" y="188">On your own screen it</text>
+  <text class="t bs" x="48" y="208">looks normal.</text>
+
+  <path class="arrow" d="M280,165 L330,165" marker-end="url(#arr)"/>
+
+  <!-- Step 2 -->
+  <rect class="box warn" x="340" y="110" width="290" height="110" rx="10"/>
+  <text class="t lbl" x="358" y="142">2. Server flag (reported)</text>
+  <text class="t bs" x="358" y="168">Anti-dupe / anti-cheat marks</text>
+  <text class="t bs" x="358" y="188">the account or the vehicle.</text>
+  <text class="t bs" x="358" y="208">Player-called "pink Lada".</text>
+
+  <path class="arrow" d="M630,165 L680,165" marker-end="url(#arr)"/>
+
+  <!-- Step 3 -->
+  <rect class="box bad" x="690" y="110" width="280" height="110" rx="10"/>
+  <text class="t lbl" x="708" y="142">3. What other players see</text>
+  <text class="t bs" x="708" y="168">A pink Lada instead of</text>
+  <text class="t bs" x="708" y="188">your real car — every time</text>
+  <text class="t bs" x="708" y="208">they look at it.</text>
+
+  <!-- Down arrows to outcomes -->
+  <path class="arrow" d="M555,220 L555,290" marker-end="url(#arrw)"/>
+  <path class="arrow" d="M830,220 L830,290" marker-end="url(#arr)"/>
+
+  <!-- Outcomes row -->
+  <rect class="box" x="330" y="300" width="330" height="130" rx="10"/>
+  <text class="t lbl" x="348" y="332">Reported knock-on effects</text>
+  <text class="t bs" x="348" y="358">• Cannot sell, trade or buy the car</text>
+  <text class="t bs" x="348" y="378">• Others see a fake / flagged account</text>
+  <text class="t bs" x="348" y="398">• Sold cars displayed as pink Lada</text>
+  <text class="t bs" x="348" y="418">  (e.g. a paid Tesla, a Ferrari 458)</text>
+
+  <rect class="box good" x="690" y="300" width="280" height="130" rx="10"/>
+  <text class="t lbl" x="708" y="332">You, meanwhile</text>
+  <text class="t bs" x="708" y="358">Your own screen shows the</text>
+  <text class="t bs" x="708" y="378">real car and looks fine.</text>
+  <text class="t bs" x="708" y="398">"in my screen car stil good"</text>
+  <text class="t bs" x="708" y="418">— a player report, Oct 2026</text>
+
+  <!-- Bottom band: what players report triggers it -->
+  <path class="arrow" d="M555,430 L555,480" marker-end="url(#arrr)"/>
+
+  <rect class="box" x="30" y="490" width="940" height="90" rx="10"/>
+  <text class="t lbl" x="48" y="520">Community-reported triggers (not officially confirmed)</text>
+  <text class="t bs" x="48" y="546">Trading between your own accounts  •  Buying or trading cars  •  Paying real money (e.g. a Tesla)</text>
+  <text class="t bs" x="48" y="568">Officially: only the Winter Update (15 Dec 2026) says "strengthened anti-cheat protections".</text>
+</svg>
