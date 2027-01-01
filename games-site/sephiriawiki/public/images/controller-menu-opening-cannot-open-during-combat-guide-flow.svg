@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="600" viewBox="0 0 920 600" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria cannot open during combat: controller menu bind check order</title>
+  <desc id="desc">Flow chart for the Sephiria message cannot open during combat on a controller. Step one: you are holding block and pressing attack on a gamepad. Step two: an input bound to a menu is firing, most often a click of the left stick, as reported on 25 December 2026 when the player realized they were clicking down on the left stick in combat and it opens a menu in town. Step three: the game blocks the menu during a fight and prints cannot open during combat. Step four: the check order: read the in-game binds for inventory or menu on a stick click or face button, test each button in the town between runs, rebind the menu away from the stick click, check a Steam Input layout for a hidden bind, restart and test one fight. A footer notes that Sephiria does not use Steam Input by default per the pinned Technical Support FAQ, and that no patch note through 1.1.5 mentions this message. A community and official-note synthesis, not an official TEAM HORAY diagram.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#fbbf24"/>
+    </marker>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #f3f4f6; }
+      .h { font-weight: 700; }
+      .muted { fill: #cbd5e1; }
+      .accent { fill: #fbbf24; }
+      .tiny { font-size: 11.5px; }
+      .box { fill: #1a1a3e; stroke: #4c4c8a; stroke-width: 2; }
+      .box-warn { fill: #2a2333; stroke: #f59e0b; stroke-width: 2; }
+      .box-ok { fill: #162a2a; stroke: #34d399; stroke-width: 2; }
+      .box-bad { fill: #2b1a22; stroke: #f87171; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="920" height="600" fill="#0f1020"/>
+
+  <text x="460" y="30" text-anchor="middle" class="t h" font-size="18">Sephiria "Cannot open during combat" on a controller: the menu bind</text>
+  <text x="460" y="52" text-anchor="middle" class="t muted" font-size="12.5">Checked 2 January 2027 | Newest build 1.1.5 (4 December 2026) | Community + official-note synthesis, not an official diagram</text>
+
+  <rect x="250" y="72" width="420" height="40" rx="10" class="box"/>
+  <text x="460" y="97" text-anchor="middle" class="t h" font-size="14">You hold block (LB) and press attack (X) in a fight</text>
+
+  <path d="M 460 112 L 460 130" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="250" y="132" width="420" height="56" rx="10" class="box-warn"/>
+  <text x="460" y="155" text-anchor="middle" class="t h" font-size="13.5">A menu key fires at the same moment</text>
+  <text x="460" y="175" text-anchor="middle" class="t muted tiny">Reported cause: clicking down on the left stick (L3), 25 Dec 2026</text>
+
+  <path d="M 460 188 L 460 206" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="250" y="208" width="420" height="44" rx="10" class="box-bad"/>
+  <text x="460" y="230" text-anchor="middle" class="t h" font-size="13.5">Menus are blocked mid-fight: "Cannot open during combat"</text>
+  <text x="460" y="245" text-anchor="middle" class="t muted tiny">The message itself proves a menu key was pressed</text>
+
+  <path d="M 460 252 L 460 270" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="40" y="292" class="t h" font-size="13.5">Check order</text>
+
+  <rect x="40" y="302" width="200" height="86" rx="10" class="box"/>
+  <text x="52" y="322" class="t h" font-size="12.5">1. Read the binds</text>
+  <text x="52" y="340" class="t muted tiny">Inventory or menu on a</text>
+  <text x="52" y="354" class="t muted tiny">stick click (L3) or a</text>
+  <text x="52" y="368" class="t muted tiny">face button</text>
+
+  <path d="M 240 345 L 260 345" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="262" y="302" width="200" height="86" rx="10" class="box"/>
+  <text x="274" y="322" class="t h" font-size="12.5">2. Test in town</text>
+  <text x="274" y="340" class="t muted tiny">Press each suspect in</text>
+  <text x="274" y="354" class="t muted tiny">the town between runs</text>
+  <text x="274" y="368" class="t muted tiny">to see which opens a menu</text>
+
+  <path d="M 462 345 L 482 345" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="484" y="302" width="200" height="86" rx="10" class="box"/>
+  <text x="496" y="322" class="t h" font-size="12.5">3. Rebind</text>
+  <text x="496" y="340" class="t muted tiny">Move the menu action to</text>
+  <text x="496" y="354" class="t muted tiny">a button you never press</text>
+  <text x="496" y="368" class="t muted tiny">while blocking</text>
+
+  <path d="M 684 345 L 704 345" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="706" y="302" width="190" height="86" rx="10" class="box"/>
+  <text x="718" y="322" class="t h" font-size="12.5">4. Check Steam Input</text>
+  <text x="718" y="340" class="t muted tiny">Look for a hidden bind</text>
+  <text x="718" y="354" class="t muted tiny">or chord crossing LB</text>
+  <text x="718" y="368" class="t muted tiny">and X</text>
+
+  <rect x="40" y="404" width="856" height="52" rx="10" class="box-ok"/>
+  <text x="54" y="426" class="t h" font-size="12.5">5. Restart the game and fight one enemy</text>
+  <text x="54" y="444" class="t muted tiny">If the message is gone, the bind was the cause. "Sephiria does not use Steam Input by default" (pinned Technical Support FAQ).</text>
+
+  <rect x="40" y="468" width="856" height="58" rx="10" class="box-warn"/>
+  <text x="54" y="490" class="t h" font-size="12.5">Patch record read for this page</text>
+  <text x="54" y="508" class="t muted tiny">1.0.26 (13 Aug 2026): fixed stick tilt being assignable as a control key. 1.1.4 (16 Nov 2026): controller vibration, boss HP bar overlap.</text>
+  <text x="54" y="522" class="t muted tiny">1.1.5 (4 Dec 2026): no controller lines. No note read mentions a "cannot open during combat" message or a stick-click menu bind.</text>
+
+  <text x="40" y="560" class="t muted tiny">Sources: Steam discussion 362141141430314991 (OP 25 Dec 2026, replies 26 Dec 2026); pinned Technical Support FAQ; Steam News API 1.0.26, 1.1.4, 1.1.5.</text>
+  <text x="40" y="578" class="t muted tiny">Community and official-note synthesis for sephiriawiki.vercel.app, checked 2 January 2027. Not an official TEAM HORAY diagram.</text>
+</svg>

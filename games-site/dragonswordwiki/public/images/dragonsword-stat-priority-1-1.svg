@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">DragonSword: Awakening stat priority after Update 1.1.0 — crit rework and Defense Ignore change</title>
+  <desc id="desc">Diagram of the stat changes in DragonSword: Awakening Update 1.1.0 (October 15, 2026) and what players stack afterwards. Before 1.1.0: monsters had critical resistance, so 100% Crit Rate did not mean every hit crit, and Defense Ignore was the top damage stat. After 1.1.0: the critical hit formula was reworked so critical hits occur exactly at your Critical Rate, monsters' critical resistance was removed, critical values on equipment, skills and sub-options were lowered, and the way Defense Ignore applies to damage changed while monster HP was reduced by up to 44% in proportion to their Defense. A new sub-option, Status Effect Additional Attack Power Increase, was added. Community-reported guidance after 1.1.0: ATK percent main stat on all gear, about 2 Crit Rate runes and 3 Crit DMG runes, Defense Ignore still valued as a food buff per one player, and the Training Ground added in 1.1.0 to measure DPS yourself. Numbers are player-reported and may vary. Original diagram, not affiliated with HOUND13.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 14.5px; fill: #94a3b8; }
+      .boxh { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 14px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+      .lbl { font-size: 13px; font-weight: 700; fill: #38bdf8; }
+      .lblOld { font-size: 13px; font-weight: 700; fill: #f59e0b; }
+      .lblNew { font-size: 13px; font-weight: 700; fill: #22c55e; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="820" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="818" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="42" text-anchor="middle" class="t h">DragonSword: Awakening — stat priority after Update 1.1.0</text>
+  <text x="600" y="68" text-anchor="middle" class="t sub">Oct 15, 2026 crit rework · Defense Ignore formula change · community-reported builds · original diagram</text>
+
+  <!-- BEFORE 1.1.0 column -->
+  <rect x="30" y="95" width="545" height="300" rx="12" fill="#1e1b12" stroke="#f59e0b" stroke-width="2"/>
+  <text x="52" y="128" class="t lblOld">BEFORE 1.1.0 (launch to Oct 14, 2026)</text>
+
+  <text x="52" y="160" class="t body">• Monsters had Critical Resistance, so a high</text>
+  <text x="52" y="182" class="t body">  Crit Rate was cut down on bosses.</text>
+  <text x="52" y="212" class="t body">• Players report ~120% Crit Rate was needed to</text>
+  <text x="52" y="234" class="t body">  land about 50% critical hits on the hardest boss.</text>
+  <text x="52" y="264" class="t body">• Crit Rate and Crit DMG values on gear, runes</text>
+  <text x="52" y="286" class="t body">  and skills were higher to compensate.</text>
+  <text x="52" y="316" class="t body">• Defense Ignore was treated as the top damage</text>
+  <text x="52" y="338" class="t body">  substat (old community stat guides rank it first).</text>
+  <text x="52" y="372" class="t small">Old YouTube builds show big Crit numbers and</text>
+  <text x="52" y="388" class="t small">Defense Ignore everywhere — they no longer match.</text>
+
+  <!-- AFTER 1.1.0 column -->
+  <rect x="625" y="95" width="545" height="300" rx="12" fill="#0f2a1c" stroke="#22c55e" stroke-width="2"/>
+  <text x="647" y="128" class="t lblNew">AFTER 1.1.0 (official patch notes)</text>
+
+  <text x="647" y="160" class="t body">• Critical hits now occur EXACTLY at your</text>
+  <text x="647" y="182" class="t body">  Critical Rate — 100% Crit Rate = every hit crits.</text>
+  <text x="647" y="212" class="t body">• Monsters' Critical Resistance was removed.</text>
+  <text x="647" y="242" class="t body">• Critical values on equipment, skills and other</text>
+  <text x="647" y="264" class="t body">  Sub-Options were lowered across the board.</text>
+  <text x="647" y="294" class="t body">• How Defense Ignore applies to damage changed;</text>
+  <text x="647" y="316" class="t body">  monster HP dropped in proportion (up to 44%).</text>
+  <text x="647" y="346" class="t body">• New Sub-Option: Status Effect Additional</text>
+  <text x="647" y="368" class="t body">  Attack Power Increase (Stun, Bleed, etc.).</text>
+
+  <!-- Arrow between columns -->
+  <line x1="580" y1="245" x2="620" y2="245" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <!-- What to stack now -->
+  <rect x="30" y="420" width="1140" height="250" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="52" y="452" class="t boxh">What players stack after 1.1.0 — community-reported, not official</text>
+
+  <rect x="52" y="470" width="262" height="180" rx="10" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="70" y="500" class="t lbl">1. Main stat</text>
+  <text x="70" y="526" class="t body">ATK% on all gear</text>
+  <text x="70" y="548" class="t body">(Attack Power Up %)</text>
+  <text x="70" y="578" class="t small">" Basically every single</text>
+  <text x="70" y="594" class="t small">  one so far is: %attack</text>
+  <text x="70" y="610" class="t small">  main stat on all gear"</text>
+  <text x="70" y="634" class="t small">— Steam thread, Oct 2026</text>
+
+  <rect x="330" y="470" width="262" height="180" rx="10" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="348" y="500" class="t lbl">2. Runes</text>
+  <text x="348" y="526" class="t body">2 Crit Rate runes</text>
+  <text x="348" y="548" class="t body">3 Crit DMG runes</text>
+  <text x="348" y="578" class="t small">Swap up to 1 for flat</text>
+  <text x="348" y="594" class="t small">attack — less than 1%</text>
+  <text x="348" y="610" class="t small">difference (player math)</text>
+  <text x="348" y="634" class="t small">— Steam thread, Oct 2026</text>
+
+  <rect x="608" y="470" width="262" height="180" rx="10" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="626" y="500" class="t lbl">3. Set bonuses</text>
+  <text x="626" y="526" class="t body">2-piece element set</text>
+  <text x="626" y="548" class="t body">+ 3-piece Earthshatterer</text>
+  <text x="626" y="578" class="t small">One player reports the old</text>
+  <text x="626" y="594" class="t small">"old meta" still clears</text>
+  <text x="626" y="610" class="t small">level 90 content.</text>
+  <text x="626" y="634" class="t small">— Steam thread, Oct 2026</text>
+
+  <rect x="886" y="470" width="262" height="180" rx="10" fill="#0f172a" stroke="#475569" stroke-width="1.5"/>
+  <text x="904" y="500" class="t lbl">4. Verify it yourself</text>
+  <text x="904" y="526" class="t body">Training Ground (1.1.0)</text>
+  <text x="904" y="548" class="t body">stationary Ogre dummy</text>
+  <text x="904" y="578" class="t small">Shows total damage</text>
+  <text x="904" y="594" class="t small">and DPS — test before</text>
+  <text x="904" y="610" class="t small">rerolling real gear.</text>
+  <text x="904" y="634" class="t small">— official patch notes</text>
+
+  <!-- Steps line -->
+  <line x1="314" y1="560" x2="328" y2="560" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <line x1="592" y1="560" x2="606" y2="560" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+  <line x1="870" y1="560" x2="884" y2="560" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+  <!-- footer -->
+  <rect x="30" y="690" width="1140" height="110" rx="10" fill="#111c30" stroke="#334155" stroke-width="1.5"/>
+  <text x="50" y="716" class="t small">Official basis: Update Notes 1.1.0 (Oct 15, 2026) — crit formula rework, Critical Resistance removed, Defense Ignore change, monster HP cut, new Sub-Option.</text>
+  <text x="50" y="736" class="t small">Community basis: Steam Community threads — stat values halved after 1.1.0 · Defense Ignore still best? · Nerfed Game · Rune nerf? (see guide sources).</text>
+  <text x="50" y="756" class="t small">Community builds are player reports and may be wrong for your roster. Unofficial fan diagram, not affiliated with HOUND13. Verified Jan 2, 2027.</text>
+  <text x="50" y="782" class="t small">Original diagram built from the sources on the guide page. No in-game screenshots are used.</text>
+</svg>

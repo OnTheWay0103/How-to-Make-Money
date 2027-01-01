@@ -461,3 +461,38 @@ curl -s https://stagetourwiki.vercel.app/{,guides/setlist-songs,faq,tier-list,..
 ## QA deep（全站脚本审计）
 - residue 130 站全干净；seo-check --all ERROR 3 全在存量 `gunfirerebornbuildswiki`（结构层，待人工决策）；ad-slots 128/130 通过，失败 2 = `abyssallapidarywiki` / `drunkengoddessrefluxwiki`（12-30 D+0 新站，人工填飞书台账广告位两列）；dashboard 注册正常。
 - 结论：本轮 0 🔴 新阻断。下次 QA deep 到期 2027-01-06。
+
+---
+
+# QA Report — 2027-01-02 04:00 轮（5 站各 1 篇扩充，quick）
+
+> 模式：**quick**（5 站各 1 篇，子 Agent 逐站执行 + 主 Agent 复核汇总）。QA deep 上次 2026-12-30（下次到期 2027-01-06，未逾期）。逐站详报见 `logs/qa-<site>-quick.md`。
+
+## EXPAND godzillameleewiki — godzilla-melee-grab-spam-escape-guide
+- 主题：grab spam 怎么应对（玩家报告的连按挣脱 grab hold + 躲避 + 12-21 在线投技改动）。
+- 规模：1,495 词 / title 50 / description 159 / H1 1 / SVG + 2 张数据表；11 源（3 官方 / 7 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint 0 ERROR；seo-check --live exit 0（0 ERROR / 9 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、2 广告容器。详报 `logs/expand-godzillameleewiki-2027-01-02.md`。
+
+## EXPAND shiftatmidnightwiki — post-story-mode-vs-relaxed-endless-guide
+- 主题：POST-STORY MODE vs RELAXED ENDLESS 是否同一回事 / 该留哪个存档（Update 1.2 拆分 + 12-28 讨论帖）。
+- 规模：1,477 词 / title 53 / description 159 / H1 1 / SVG + 3 张数据表；10 源（5 官方 / 4 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint 0 ERROR；seo-check --live exit 0（0 ERROR / 80 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、2 广告容器。主 Agent 复核：与 pulse-scanner 页意图不同，保留。详报 `logs/expand-shiftatmidnightwiki-2027-01-02.md`。
+
+## EXPAND sephiriawiki — controller-menu-opening-cannot-open-during-combat-guide
+- 主题：手柄 block+攻击时弹出 'Cannot open during combat'（左摇杆按下 L3 绑菜单键）。
+- 规模：1,339 词 / title 55 / description 144 / H1 1 / SVG + 4 行数据表；8 源（4 官方 / 3 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint 0 ERROR；seo-check --live exit 0（0 ERROR / 101 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、1 广告容器。详报 `logs/expand-sephiriawiki-2027-01-02.md`。
+
+## EXPAND cpm2wiki — cpm2-money-cars-disappeared-save-fix-guide
+- 主题：更新后钱重置成 25,000 / 车库的车没了 / 车牌消失 —— 存档丢了怎么办、怎么防。
+- 规模：1,352 词 / title 58 / description 154 / H1 1 / SVG + 6 行数据表；20 源（6 官方 / 13 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint 全部通过；seo-check --live exit 0（0 ERROR / 9 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、1 广告容器。详报 `logs/expand-cpm2wiki-2027-01-02.md`。
+
+## EXPAND dragonswordwiki — stat-priority-guide
+- 主题：1.1.0 之后该堆什么属性（crit 公式重做、Defense Ignore 改动、怪物 HP 下调）。
+- 规模：1,497 词 / title 59 / description 151 / H1 1 / SVG + 6 行数据表；15 源（5 官方 / 9 社区 / 1 编辑）。
+- QA quick：**PASS**（0 🔴）；residue exit 0；lint 0 ERROR；seo-check --live exit 0（0 ERROR / 64 既有 WARN）；ad-slots --live exit 0；线上 200、H1=1、1 广告容器。详报 `logs/expand-dragonswordwiki-2027-01-02.md`。
+
+## 本轮结论
+- 本轮 0 🔴 新阻断。5 站 5 篇全部 PASS。
+- 下次 QA deep 到期 2027-01-06。

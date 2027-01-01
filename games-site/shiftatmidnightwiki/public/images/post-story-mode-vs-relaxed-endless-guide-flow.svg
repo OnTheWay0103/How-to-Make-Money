@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Shift At Midnight: POST-STORY MODE vs Relaxed Endless — where each name comes from</title>
+  <desc id="desc">Original diagram for Shift At Midnight. A completed 13-night story save is labelled POST-STORY MODE; Update 1.2 (December 15, 2026) split Endless Mode into Relaxed Endless (customer patience disabled, quota disabled) and Hardcore Endless (customer patience enabled, death or missed quota loses all progress). The official changelogs never define POST-STORY MODE; the July 29, 2026 changelog pairs the names ENDLESS MODE and POST-STORY MODE in one line. Treat the difference as partly player-reported.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/>
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 16px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 13.5px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">Shift At Midnight: POST-STORY MODE vs Relaxed Endless</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">Two names, two origins · checked January 2, 2027 · original diagram, not game footage</text>
+
+  <!-- Left: story ending -> post-story -->
+  <rect x="30" y="98" width="270" height="168" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="128" class="t boxh">STORY MODE</text>
+  <text x="54" y="154" class="t body">13 nights, finish the ending</text>
+  <text x="54" y="175" class="t body">and the chase.</text>
+  <text x="54" y="200" class="t body">Official: "STORY MODE:</text>
+  <text x="54" y="221" class="t body">13 Nights."</text>
+  <text x="54" y="250" class="t small">Pre-launch post, Jul 21, 2026</text>
+
+  <line x1="302" y1="182" x2="340" y2="182" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="348" y="98" width="270" height="168" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="372" y="128" class="t boxh">POST-STORY MODE</text>
+  <text x="372" y="154" class="t body">The label on the save after</text>
+  <text x="372" y="175" class="t body">finishing the story.</text>
+  <text x="372" y="200" class="t body">"my save file became</text>
+  <text x="372" y="221" class="t body">POST-STORY MODE"</text>
+  <text x="372" y="250" class="t small">Player, Dec 28, 2026 thread</text>
+
+  <!-- Right: Update 1.2 split -->
+  <line x1="750" y1="182" x2="760" y2="182" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="770" y="98" width="400" height="168" rx="12" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <text x="794" y="128" class="t boxh">Endless Mode after Update 1.2 (Dec 15, 2026)</text>
+  <text x="794" y="158" class="t body">RELAXED ENDLESS: Customer patience disabled.</text>
+  <text x="794" y="179" class="t body">Quota disabled.</text>
+  <text x="794" y="204" class="t body">HARDCORE ENDLESS: Customer patience enabled.</text>
+  <text x="794" y="225" class="t body">Death / Failing to hit quota loses all progress.</text>
+  <text x="794" y="252" class="t small">Official 1.2 changelog, Bun Muen</text>
+
+  <!-- Comparison strip -->
+  <rect x="30" y="288" width="1140" height="140" rx="12" fill="#111a2e" stroke="#334155" stroke-width="1.5"/>
+  <text x="54" y="318" class="t boxh">What the official text does and does not say</text>
+  <text x="54" y="346" class="t body">Jul 21: "ENDLESS MODE (BETA): Infinite nights, only unlockable after completing story mode."</text>
+  <text x="54" y="368" class="t body">Jul 29: "In ENDLESS MODE / POST-STORY MODE, monsters called \"Rakes\"..." · "Removed patience in ENDLESS MODE / POST-STORY MODE"</text>
+  <text x="54" y="390" class="t body">Sep 1: "Re-enabled patience for ENDLESS MODE" (does not mention POST-STORY MODE)</text>
+  <text x="54" y="412" class="t" font-size="13.5" fill="#fca5a5">No official text defines POST-STORY MODE, its patience setting, or whether Relaxed Endless needs a fresh save.</text>
+
+  <!-- Player-reported strip -->
+  <rect x="30" y="446" width="550" height="172" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="476" class="t boxh">Player-reported differences</text>
+  <text x="54" y="504" class="t body">• Dec 28: fresh Relaxed Endless save came with a "heartbeat</text>
+  <text x="54" y="524" class="t body">  detector" that the POST-STORY MODE save did not.</text>
+  <text x="54" y="546" class="t body">• Dec 31 reply: "the main difference is Relaxed Endless drops</text>
+  <text x="54" y="566" class="t body">  the patience mechanic".</text>
+  <text x="54" y="588" class="t body">• Aug 2 (pre-1.2): post-story "already established ... very</text>
+  <text x="54" y="608" class="t small">  little difficulty at all" vs fresh Endless "chaos".</text>
+
+  <!-- Unconfirmed strip -->
+  <rect x="596" y="446" width="574" height="172" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="620" y="476" class="t boxh">Not stated anywhere official [Unconfirmed]</text>
+  <text x="620" y="504" class="t body">• Whether POST-STORY MODE is a separate mode or just a label</text>
+  <text x="620" y="524" class="t body">• Whether POST-STORY has customer patience after Sep 1</text>
+  <text x="620" y="546" class="t body">• Whether a POST-STORY save can pick Relaxed Endless</text>
+  <text x="620" y="568" class="t body">• Why a save may not switch to POST-STORY after Night 13</text>
+  <text x="620" y="594" class="t small">Nov 5, 2026 thread: "Endless mode is unlocked. The save still</text>
+  <text x="620" y="610" class="t small">isn't marked Post Story Mode."</text>
+
+  <!-- Claim warning -->
+  <rect x="30" y="638" width="1140" height="70" rx="12" fill="#3b1d1d" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="54" y="666" class="t" font-size="14" font-weight="700" fill="#fecaca">Reported by players, not confirmed: the post-story save differs from a fresh Relaxed Endless save.</text>
+  <text x="54" y="690" class="t small">One December 28, 2026 poster and one December 31 reply. The official changelogs never use both names in one sentence except Jul 29.</text>
+
+  <text x="600" y="722" text-anchor="middle" class="t small">Sources: Steam announcements "SHIFT AT MIDNIGHT TOMORROW" (Jul 21), "BALANCING, BUG FIXES AND A BITTA CONTENT" (Jul 29),</text>
+  <text x="600" y="738" text-anchor="middle" class="t small">"30 NEW CUSTOMERS + MORE" (Sep 1), "MAJOR UPDATE 1.2" (Dec 15); Steam threads Dec 28, Dec 31, Nov 5, Aug 2; Steam store page</text>
+</svg>

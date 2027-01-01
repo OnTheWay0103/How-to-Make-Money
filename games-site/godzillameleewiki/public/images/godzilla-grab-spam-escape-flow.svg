@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered: option order against grab spam (player-reported)</title>
+  <desc id="desc">Original diagram for Godzilla: Destroy All Monsters Melee Remastered. Question: what do you do when online players spam grabs? Option order from Steam player reports: button-mash out of the grab hold (reported, unreliable), stay out of grab range, strike the grab startup, block then counter-grab, and punish a whiffed grab. After December 21, 2026, online throws behave better and Orga grab frames were slightly reduced; no grab cooldown was added. These are player reports, not game documentation.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/>
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 16px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 13.5px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">Grab spam in Godzilla Melee Remastered: what players say to do</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">Option order from Steam threads, Oct 2026 – Jan 2027 · original diagram, not game footage</text>
+
+  <!-- Option 1 -->
+  <rect x="30" y="98" width="214" height="190" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="58" cy="128" r="17" fill="#f97316"/>
+  <text x="58" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">1</text>
+  <text x="84" y="134" class="t boxh">Mash out</text>
+  <text x="48" y="164" class="t body">Button-mash to break</text>
+  <text x="48" y="185" class="t body">the grab hold.</text>
+  <text x="48" y="206" class="t body">One reply: "just mashed</text>
+  <text x="48" y="227" class="t body">out of it". Another:</text>
+  <text x="48" y="248" class="t body">"never worked for me".</text>
+  <text x="48" y="272" class="t small">Player-reported, unreliable</text>
+
+  <line x1="246" y1="190" x2="284" y2="190" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Option 2 -->
+  <rect x="292" y="98" width="214" height="190" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="320" cy="128" r="17" fill="#f97316"/>
+  <text x="320" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">2</text>
+  <text x="346" y="134" class="t boxh">Stay out of range</text>
+  <text x="310" y="164" class="t body">Pick a faster monster.</text>
+  <text x="310" y="185" class="t body">Orga is "limited against</text>
+  <text x="310" y="206" class="t body">... too fast for grabs".</text>
+  <text x="310" y="227" class="t body">Do not stand in reach.</text>
+  <text x="310" y="248" class="t body">In matches, distance wins.</text>
+  <text x="310" y="272" class="t small">Official guide + players</text>
+
+  <line x1="508" y1="190" x2="546" y2="190" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Option 3 -->
+  <rect x="554" y="98" width="214" height="190" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="582" cy="128" r="17" fill="#f97316"/>
+  <text x="582" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">3</text>
+  <text x="608" y="134" class="t boxh">Strike startup</text>
+  <text x="572" y="164" class="t body">Hit the grab before</text>
+  <text x="572" y="185" class="t body">it starts. "grabs can</text>
+  <text x="572" y="206" class="t body">be interrupted by</text>
+  <text x="572" y="227" class="t body">... a specific frame</text>
+  <text x="572" y="248" class="t body">attack that comes out</text>
+  <text x="572" y="272" class="t small">quicker and connects"</text>
+
+  <line x1="770" y1="190" x2="808" y2="190" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Option 4 -->
+  <rect x="816" y="98" width="354" height="190" rx="12" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <circle cx="844" cy="128" r="17" fill="#22c55e"/>
+  <text x="844" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">4</text>
+  <text x="870" y="134" class="t boxh">Block, then counter-grab or punish</text>
+  <text x="834" y="164" class="t body">Block a few attacks, then counter-grab back.</text>
+  <text x="834" y="185" class="t body">If the grab whiffs, attack: Megalon is "always</text>
+  <text x="834" y="206" class="t body">winded if he misses a burrow grab".</text>
+  <text x="834" y="227" class="t body">Jump over Megalon when he burrows.</text>
+  <text x="834" y="248" class="t body">Sprint while he is torn up: he may miss.</text>
+  <text x="834" y="272" class="t small">Player: "It's very easy to grab punish" — block, then counter grab</text>
+
+  <!-- Loop note -->
+  <line x1="816" y1="288" x2="136" y2="288" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowDim)"/>
+  <text x="476" y="310" text-anchor="middle" class="t small">Grab escaped → reset spacing → back to option 1</text>
+
+  <!-- Official strip -->
+  <rect x="30" y="326" width="1140" height="126" rx="12" fill="#111a2e" stroke="#334155" stroke-width="1.5"/>
+  <text x="54" y="356" class="t boxh">What the December 21, 2026 patch notes say about grabs</text>
+  <text x="54" y="384" class="t body">"Online throws behave better. (This includes host-side warping, grabs during teleport/jump, and overall reliability)"</text>
+  <text x="54" y="406" class="t body">"Orga grab effective frames slightly reduced." · "Rage Attacks now unblockable."</text>
+  <text x="54" y="428" class="t" font-size="13.5" fill="#fca5a5">No grab cooldown was added. Notes: "NOT looking at character balance at this time."</text>
+  <text x="54" y="444" class="t small">The notes do not describe the grab-hold escape input or a grab-hold timer.</text>
+
+  <!-- What players say -->
+  <rect x="30" y="466" width="550" height="152" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="496" class="t boxh">What players complain about</text>
+  <text x="54" y="524" class="t body">• "people with hyper armor ... walking me down</text>
+  <text x="54" y="544" class="t body">  and grabbing me to death" (Nov 4)</text>
+  <text x="54" y="566" class="t body">• "nothing but Gigan and everyone just teleporting</text>
+  <text x="54" y="586" class="t body">  and grabbing over and over again" (Nov 3)</text>
+  <text x="54" y="608" class="t small">"all of em have grabs regardless, grabbing is a thing" (Nov 4)</text>
+
+  <!-- Official guide strip -->
+  <rect x="596" y="466" width="574" height="152" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="620" y="496" class="t boxh">Why grabs are central — official fighter guide</text>
+  <text x="620" y="524" class="t body">Orga: "Players wanting the best grappler in the game."</text>
+  <text x="620" y="546" class="t body">"limited against anyone resistant to blunt attacks,</text>
+  <text x="620" y="566" class="t body">or too fast for grabs."</text>
+  <text x="620" y="590" class="t body">Mechagodzilla: "its underwhelming grabs" once drained.</text>
+  <text x="620" y="610" class="t small">PlayStation Blog fighter guide, Nov 2, 2026</text>
+
+  <!-- Claim warning -->
+  <rect x="30" y="630" width="1140" height="70" rx="12" fill="#3b1d1d" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="54" y="658" class="t" font-size="14" font-weight="700" fill="#fecaca">Player-reported, not confirmed: you can button-mash out of a grab hold, and some say it fails online.</text>
+  <text x="54" y="682" class="t small">One reply also recalls a grab-hold timer in the original game. No official text describes either.</text>
+
+  <text x="600" y="722" text-anchor="middle" class="t small">Sources: Steam threads "Reduce Grab Spamming" (Oct 16), "Gigan grabs" (Nov 3), "The grab spam is crazy..." (Nov 4), "Stun locking in online pvp" (Nov 26),</text>
+  <text x="600" y="738" text-anchor="middle" class="t small">"SO MUCH BS" (Dec 7), "What do you guys think of the new balancing update?" (Dec 21); Steam Dec 21 patch notes; PlayStation Blog fighter guide</text>
+</svg>
