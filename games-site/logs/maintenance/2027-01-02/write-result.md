@@ -1,54 +1,51 @@
-# 旧站维护补页执行结果 2027-01-02（01:13 轮）
+# 旧站维护补页执行结果 2027-01-02（03:13 轮）
 
-队列：`logs/maintenance/2027-01-02/queue.json`（125 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-04 → 2026-12-31；generatedAt 2027-01-01T17:13:06Z）
+队列：`logs/maintenance/2027-01-02/queue.json`（280 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-04 → 2026-12-31；generatedAt 2027-01-01T19:13:02Z）
 
-**本轮结论：改 4 个页面的 title/description（rewrite-title），0 个补节、0 个新页。** 125 条全部有判定：4 处理 + 121 跳过（14 条 weak-page 沿用 12-29 已改写 + 107 条 add-section/new-page 沿用先前轮判定/本轮首次评估）。
+> 今日 01:13 轮（125 条 / 另 12 站：godzilla/fallentear/grainrot/expeditionssamurai 等）存档在 `round-0113/`；本文件是 **03:13 版 280 条的判定**（批站 = sephiria / queensdomain / monomoon / tearsofmetal / restory / laceysflashgames / mistfallhunter / bigwalk / stagetour / carnivalhunt / mystralia / lunarium）。
 
-## 已处理（4，均为 weak-page / rewrite-title）
+**本轮结论：改 1 个页面的 title/description（rewrite-title），0 个补节、0 个新页；279 条跳过。** 280 条全部有判定：1 处理 + 279 跳过（17 条 weak-page 沿用 12-28~12-30 已改 + 1 条 weak-page 缺节 + 228 条 add-section 已覆盖 + 33 条 new-page 无目标/噪声）。
 
-这 4 个页面的 `updated` 是 2026-08-31 / 2026-08-11 / 2026-11-27 / 2026-12-22 —— 本轮 GSC 窗口内从未被 12-29 轮改过 title，是本批里唯一「真待改」的 weak-page。其余 14 条 weak-page 已在 12-29 05:12 轮改过 title（`updated: 2026-12-29`），GSC 窗口只滚了 1 天（12-03→12-30 对比前日 12-04→12-31），CTR 仍是旧窗口数据，不重复改。
+## 已处理（1 条，weak-page / rewrite-title）
 
-| # | 站点 | 本轮 GSC query | 曝光 / 点击 / CTR / 排名 | 目标页 | 新 title（字符） | 线上 URL |
+| # | 站点 | GSC query | 曝光 / 点击 / CTR / 排名 | 目标页 | 新 title（字符） | 线上 URL |
 |---:|---|---|---|---|---|---|
-| 1 | godzillameleewiki | godzilla destroy all monsters melee remastered patch notes | 167 / 1 / 0.6% / 7.53 | `december-21-update-patch-notes` | Godzilla Melee Remastered Patch Notes — December 21 Update (58) | https://godzillameleewiki.vercel.app/guides/december-21-update-patch-notes |
-| 2 | fallentearwiki | fallen tear the ascension guide | 223 / 4 / 1.79% / 6.24 | `progression-ascension-guide` | Fallen Tear: The Ascension Guide — Progression & Ascension (58) | https://fallentearwiki.vercel.app/guides/progression-ascension-guide |
-| 3 | grainrotwiki | grain rot basement upgrade | 174 / 1 / 0.57% / 9.92 | `outpost-upgrade-guide` | Grain Rot Outpost Upgrade Guide: Rooms, Floors & Basement (57) | https://grainrotwiki.vercel.app/guides/outpost-upgrade-guide |
-| 4 | expeditionssamuraiwiki | how to expand samurai | 134 / 2 / 1.49% / 5.6 | `progression-skills-guide` | How to Expand Samurai — Expeditions: Samurai Progression (56) | https://expeditionssamuraiwiki.vercel.app/guides/progression-skills-guide |
+| 1 | sephiriawiki | sephiria demo vs full game | 601 / 2 / 0.33% / 8.48 | `faq-content` | Sephiria Demo vs Full Game: What You Get & Differences (54) | https://sephiriawiki.vercel.app/guides/faq-content |
 
 说明：
 
-- **godzillameleewiki `december-21-update-patch-notes`**（12-22 最后改）：原标题 56 字符 `Godzilla Melee Remastered December 21 Update Patch Notes` 不含 query 主词顺序（patch notes），新 title 以 `Patch Notes` 前置并保留 `December 21 Update`（58 字符）；description 150 字符未改、合规；正文 H2「What Is in the December 21 Update?」「Did the Update Fix Freeze Tanks and the Military?」「Are Rage Attacks Really Unblockable Now?」等 9 节已覆盖 patch notes + 1 张表 → 正文未改（4b）。`updated` → 2027-01-02。
-- **fallentearwiki `progression-ascension-guide`**（08-31 最后改）：原标题 67 字符（超 60）且 `Guide` 被破折号后置；新 title 以 `Fallen Tear: The Ascension` 开头并含 Guide / Progression / Ascension（58 字符）；description 172 → 153 字符（合规）；正文 9 个 H2 已覆盖 Ascensions / Hunter Skills / Mastery Skills / Tier I-IV。`updated` → 2027-01-02。
-- **grainrotwiki `outpost-upgrade-guide`**（08-11 最后改）：原标题 66 字符（超 60）且不含游戏名 Grain Rot 与 query 主词 basement；新 title 以 `Grain Rot Outpost Upgrade Guide` 前置并命中 basement（57 字符）；description 224 → 149 字符（合规）；正文 H2「What the Outpost Actually Is (Confirmed)」「The Confirmed Upgrade Categories」「Honest Upgrade Priorities」已覆盖 Outpost 升级，basement 房间由 outpost-decoration-stats-guide 覆盖（房间等级/装饰系统，link 已在页内）→ 正文未改。`updated` → 2027-01-02。
-- **expeditionssamuraiwiki `progression-skills-guide`**（11-27 最后改）：原标题 52 字符不含 query 主词 expand；新 title 以 `How to Expand Samurai` 开头并保留游戏名（56 字符）；description 142 → 148 字符（合规）并以 How to expand 起首；正文 8 个 H2（How Leveling Works / Skill Points: The Allocation Priorities / Weapon Skills: Mastery Through Use 等）已覆盖 progression 与技能扩展 → 正文未改。`updated` → 2027-01-02。
-- 四页均按 4b：只改 frontmatter 的 title / description / updated，**正文未改**；query 主词在正文已有 H2/段落（已先读正文确认）。rewrite-title 不要求新增非文字元素（2026-12-28~31 同口径，四页原本都有数据表/表格：godzilla 23 行、fallentear 6 行、expeditions 12 行；grainrot 该页原无表但 rewrite-title 不要求）。
-- 站内 title 重复检查：4 站全部 guide 无重复（godzilla 29 篇、fallentear 18、grainrot 38、expeditions 34）。
-- 四页 `updated` 均改为 2027-01-02。
+- **sephiriawiki `faq-content`**（`updated: 2026-08-21`，本批里唯一既没在 12-28~12-30 改过、也没缺节的 weak-page）：
+  - 原标题 63 字符（超 60 口径）且不含 query 主词 demo：`Frequently Asked Questions — 15 Common Questions About Sephiria`
+  - 新 title：`Sephiria Demo vs Full Game: What You Get & Differences`（54 字符，query 主词 demo / full game 前置）
+  - description 173 → 157 字符（合规），起首 `Sephiria demo vs full game:`，内容取自正文 H2「14. Is there a demo?」（免费 Steam demo = 首章 The Rooted Depths、进度不继承；完整版 6 章）
+  - keywords 补 `sephiria demo vs full game` / `sephiria demo` / `sephiria full game`
+  - 正文未改（4b 已核实：H2「14. Is there a demo?」+ 段落已覆盖 query）
+  - `updated` 2026-08-21 → 2027-01-02；站内 title 无重复（57 篇 guide 唯一标题）
 
-## 跳过（121 条）
+## 跳过（279 条）
 
 全部写入 `logs/maintenance/2027-01-02/skips.json`（每条带 type / coverage / action / reason / kind）。
 
-- **14 条 weak-page 沿用 12-29 已改**：`updated: 2026-12-29`，commit `f1b0aaab` 已改 title/description（godzilla stages-guide / faq-content / online-multiplayer-guide、tapestotape beginner-guide、boosterpackheroes how-to-get-all-relics / faq-guide、sailwind mods-coop-guide、psychosleuth platforms-and-release、fallentear game-length-guide、expeditions coop-multiplayer-guide / mistakes-to-avoid-guide / stealth-guide / tips-and-tricks、relicfirstguardian combat-guide）。GSC 窗口只滚 1 天，CTR 仍是旧窗口数据 → 不重复改。其中 godzilla `online-multiplayer-guide` 同时被 gsc-gap「is godzilla … cross platform」指向（已覆盖 add-section 行也写入 skips）。
-- **107 条 add-section / new-page 跳过**：
-  - 77 条沿用先前轮（12-08~12-29）判定：目标页已有 H2/段落（已覆盖）、撞名噪声、或不足 ≥2 独立来源 → 见 skips.json 逐条 reason；
-  - 30 条本轮首次评估：全部核过正文/来源后跳过 —— 覆盖类（tape poke check / how to score / tricks / what does size do、booster how many chapters / more relics / pyramid、godzilla adventure challenge / all characters / tier list / gallery coins / alien investigations / cross platform、ironnest recon flight、sailwind baghlah 等）或错配类（skillsandraidswiki 的 survival 类查询全是 Subnautica/FNV/BG3/Fallout 76/Rocket League/Medieval Dynasty/Palworld；grainrot 的 wood rotting / grain putting；relic 的 relic watch）。
-- **按 score 排序的「最多 5 条」名额**：本轮 rewrite-title 4 条（weak-page 不占 5 条上限）；add-section 无「真缺口 + ≥2 独立来源」新条目（最高分的 godzilla stages-guide tier list 已由 tier-list-guide 覆盖，tapetotape beginner-guide tips and tricks 已由该页 H2 覆盖），未凑数。
+- **17 条 weak-page 沿用 12-28~12-30 已改**（updated ≥ 2026-12-28，commit 571f3dd0 / f1b0aaab / a2cd3e7f）：queensdomain endings-and-achievements / key-items-and-lenses / siraatsu-castle-walkthrough、bigwalk multiplayer-coop-guide / beginner-guide / how-long-to-beat、monomoon faq、laceysflashgames faq、sephiria inscriptions-guide / game-length-guide、tearsofmetal boss-guide、mystralia echoes-of-mystralia-sequel-guide、lunarium beginner-guide / lune-guide、restory save-file-backup-guide / faq-content、stagetour multiplayer-crossplay。当前窗口 12-04→12-31 里改写后只有 1–3 天数据（≤11%），CTR 仍是旧标题数据 → 等下一窗口再判是否重改。
+- **1 条 weak-page 缺节（4b）**：`sephiriawiki / sephiria true damage` → `patch-1-0-31-build-changes-guide`。正文只在 Midday Whetstone 表格行（line 56）出现 `True Damage +1/1/2/2/2`，无 True Damage 的 H2/段落；专用讲解在 `stats-explained-guide`（H2「True Damage — flat damage that skips the armor check」）。改这页 title 会与正文不符 → 不改（2026-12-30 01:12 轮同因跳过）。
+- **213 + 15 = 228 条 add-section 已覆盖**：逐条比对目标页正文与 query 关键词 —— 213 条关键词全在正文；15 条只缺同义/拼写/品牌别名（如 masies→Maisie's、unoks→Unok's Remains、benches→bench、queens 品牌词）。最高分的几个（queens domain top of tower of knowledge 192、money farm 155、strange silver etched skull 147、sephiria planet build 83、big walk push to talk button 71 等）都已实测正文有对应 H2/段落。
+- **33 条 new-page 无目标/噪声**：队列 targetPage 为空（`big walk wikipedia` / `monomoon wikipedia` 名称词；`how long to beat days gone` / `how long is recovery from…` 等非本游戏通用词；`lacey chabert net worth` 人名；`fortnite concerts` / `hamilton stage show` 等撞名）→ 不建页。
+- **按 score 排序的「最多 5 条」名额**：本轮无「真缺口 + ≥2 独立来源」的 add-section / new-page 新条目，未凑数。
 
-## QA / 部署 / 线上验证
+## 工具
 
-- `node scripts/lint-guides.mjs <site>`：4 站 ERROR 0（godzilla 15 WARN、fallentear 0、grainrot 1 WARN、expeditions 8 WARN，均为既有口径项）；`--changed` 亦 0 ERROR。
-- `node scripts/seo-check.mjs --site <site> --live --report logs/seo-fix-<site>.md`：4 站 ERROR 0（godzilla WARN 9 / fallentear 74 / grainrot 106 / expeditions 97，均为既有 WARN）。
-- `node scripts/check-ad-slots.mjs <site> --live`：4 站通过。
-- `pnpm build`：4 站 exit 0；构建产物 4 个 slug 的 `<title>` / `<meta description>` 已核对为新值。
-- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh <site>`：4 站 exit 0（`vercel inspect` 3 次仍取不到生产别名，按脚本提示以线上内容为准）。
-- 线上验证（dig @1.1.1.1 + `curl --resolve`）：4 个 URL 全部 HTTP 200、H1=1、`<title>` 为新标题、sitemap 含新 slug。
-  - godzillameleewiki `/guides/december-21-update-patch-notes`：`Godzilla Melee Remastered Patch Notes — December 21 Update · Godzilla: Destroy All Monsters Melee Remastered Wiki`
-  - fallentearwiki `/guides/progression-ascension-guide`：`Fallen Tear: The Ascension Guide — Progression & Ascension · Fallen Tear: The Ascension Wiki`
-  - grainrotwiki `/guides/outpost-upgrade-guide`：`Grain Rot Outpost Upgrade Guide: Rooms, Floors & Basement · Grain Rot Wiki`
-  - expeditionssamuraiwiki `/guides/progression-skills-guide`：`How to Expand Samurai — Expeditions: Samurai Progression · Expeditions: Samurai Wiki`
+- 本轮新增 `skips.json` 生成方式：逐条读目标页正文做关键词覆盖核对（stopword 过滤后 miss 列表），miss 为品牌词/同义时归「已覆盖（同义）」；weak-page 读 frontmatter `updated` 判沿用；未识别的写「缺节」并给证据行号。
+
+## QA / 部署 / 线上验证（sephiriawiki）
+
+- `node scripts/lint-guides.mjs sephiriawiki`：0 ERROR / 14 WARN（均为既有口径项，非本轮引入）
+- `node scripts/seo-check.mjs --site sephiriawiki --live --report logs/seo-fix-sephiriawiki.md`：ERROR 0 / WARN 101（既有 WARN）
+- `node scripts/check-ad-slots.mjs sephiriawiki --live`：✅ 通过
+- `pnpm build`（sephiriawiki）：exit 0；构建产物 `.next/server/app/guides/faq-content.html` 的 `<title>` / `<meta description>` 已核对为新值、H1=1
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh sephiriawiki`：部署完成（`vercel inspect` 3 次取不到生产别名，按脚本提示以线上内容为准）；`logs/deploy-log.jsonl` 已写入
+- 线上验证（dig @1.1.1.1 + `curl --resolve`）：`/guides/faq-content` HTTP 200、H1=1、`<title>` = `Sephiria Demo vs Full Game: What You Get & Differences · Sephiria Wiki`、sitemap 含 `faq-content`
 
 ## 剩余队列
 
-125 条：4 处理 + 121 跳过（14 沿用 12-29 已改 + 107 沿用先前轮/本轮首次判定）；**0 条未判定**。
-下轮优先：等 GSC 窗口滚到 2026-12-31 之后（次日窗口），看 12-29 已改的 18 页与本轮 4 页 CTR 是否回升；all 14 条 weak-page 若仍判弱页，再考虑改 description 前 60 字或内链引导。
+280 条：1 处理 + 279 跳过；**0 条未判定**。
+下轮优先：等 GSC 窗口滚到 2027-01-01 之后，复核 12-28~12-30 改过的 17 页 CTR 是否回升；若仍判弱页，可考虑改 description 前 60 字或内链引导；`sephiria true damage` 若仍判弱页，可评估把 stats-explained-guide 加进 `related`（不改 patch 页标题）。

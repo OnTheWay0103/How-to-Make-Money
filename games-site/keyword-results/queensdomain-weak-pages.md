@@ -9,18 +9,28 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/tower-of-knowledge-walkthrough | 12169 | 75 | 0.62% | 7.7 | 0.45% | 1.36 | queens domain tower of knowledge | — |
-| /guides/all-bosses | 10277 | 51 | 0.50% | 7.7 | 0.45% | 1.09 | queens domain whale boss | — |
-| /guides/silver-skulls-and-mementos | 10037 | 84 | 0.84% | 7.5 | 0.45% | 1.85 | queens domain silver skulls | — |
-| /guides/endings-and-achievements | 9404 | 15 | 0.16% | 8.3 | 0.45% | 0.35 | queens domain endings | 改 title/description |
-| /guides/map-and-treasure-rooms | 6162 | 142 | 2.30% | 7.9 | 0.45% | 5.08 | queen's domain all chests | — |
-| /guides/shop-and-ancient-coins | 3906 | 16 | 0.41% | 7.2 | 0.45% | 0.90 | queens domain money farm | — |
-| /guides/deimpo-mausoleum-walkthrough | 3168 | 13 | 0.41% | 7.9 | 0.45% | 0.91 | queens domain mausoleum | — |
-| /guides/beginner-guide | 2752 | 21 | 0.76% | 8.2 | 0.45% | 1.68 | queens domain resting | — |
-| /guides/ancient-world-walkthrough | 2482 | 10 | 0.40% | 8.3 | 0.45% | 0.89 | queens domain ancient world | — |
-| /tier-list | 1545 | 26 | 1.68% | 8.1 | 0.45% | 3.71 | queens domain what to buy first | — |
-| /guides/key-items-and-lenses | 602 | 1 | 0.17% | 9.4 | 0.45% | 0.37 | queens domain shop key | 改 title/description |
-| /guides/siraatsu-castle-walkthrough | 479 | 0 | 0.00% | 7.6 | 0.45% | 0.00 | queen's domain castle | 改 title/description |
+| /guides/tower-of-knowledge-walkthrough | 11845 | 75 | 0.63% | 7.7 | 0.43% | 1.48 | queens domain tower of knowledge | — |
+| /guides/silver-skulls-and-mementos | 10742 | 91 | 0.85% | 7.6 | 0.43% | 1.98 | queens domain silver skulls | — |
+| /guides/all-bosses | 10586 | 49 | 0.46% | 7.7 | 0.43% | 1.08 | queens domain whale boss | — |
+| /guides/endings-and-achievements | 9313 | 14 | 0.15% | 8.4 | 0.43% | 0.35 | queens domain endings | 改 title/description |
+| /guides/map-and-treasure-rooms | 6498 | 139 | 2.14% | 7.9 | 0.43% | 4.99 | queen's domain all chests | — |
+| /guides/shop-and-ancient-coins | 4309 | 17 | 0.39% | 7.3 | 0.43% | 0.92 | queens domain money farm | — |
+| /guides/deimpo-mausoleum-walkthrough | 3481 | 13 | 0.37% | 8.0 | 0.43% | 0.87 | queens domain mausoleum | — |
+| /guides/beginner-guide | 2682 | 19 | 0.71% | 8.2 | 0.43% | 1.65 | queens domain resting | — |
+| /guides/ancient-world-walkthrough | 2568 | 10 | 0.39% | 8.3 | 0.43% | 0.91 | queens domain ancient world | — |
+| /tier-list | 1532 | 26 | 1.70% | 8.0 | 0.43% | 3.96 | queens domain what to buy first | — |
+| /guides/key-items-and-lenses | 617 | 1 | 0.16% | 9.4 | 0.43% | 0.38 | queens domain shop key | 改 title/description |
+| /guides/siraatsu-castle-walkthrough | 537 | 1 | 0.19% | 7.7 | 0.43% | 0.43 | queen's domain castle | 改 title/description |
+| / | 471 | 7 | 1.49% | 11.1 | — | — | queens domain wiki | 样本不足 |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -30,13 +40,14 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/tower-of-knowledge-walkthrough | 0.62% | 130 | 34.62% | 5.8pt | — |
-| /guides/all-bosses | 0.50% | 72 | 31.94% | 3.1pt | — |
-| /guides/silver-skulls-and-mementos | 0.84% | 126 | 23.02% | -5.8pt | — |
-| /guides/endings-and-achievements | 0.16% | 35 | 25.71% | -3.1pt | — |
-| /guides/map-and-treasure-rooms | 2.30% | 138 | 39.13% | 10.3pt | — |
-| /guides/shop-and-ancient-coins | 0.41% | 43 | 13.95% | -14.9pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/deimpo-mausoleum-walkthrough | 0.41% | 67 | 11.94% | -16.9pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/beginner-guide | 0.76% | 33 | 33.33% | 4.5pt | — |
-| /tier-list | 1.68% | 50 | 32.00% | 3.2pt | — |
+| /guides/tower-of-knowledge-walkthrough | 0.63% | 130 | 34.62% | 5.8pt | — |
+| /guides/silver-skulls-and-mementos | 0.85% | 126 | 23.02% | -5.8pt | — |
+| /guides/all-bosses | 0.46% | 72 | 31.94% | 3.1pt | — |
+| /guides/endings-and-achievements | 0.15% | 35 | 25.71% | -3.1pt | — |
+| /guides/map-and-treasure-rooms | 2.14% | 138 | 39.13% | 10.3pt | — |
+| /guides/shop-and-ancient-coins | 0.39% | 43 | 13.95% | -14.9pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/deimpo-mausoleum-walkthrough | 0.37% | 68 | 13.24% | -15.6pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 0.71% | 33 | 33.33% | 4.5pt | — |
+| /tier-list | 1.70% | 50 | 32.00% | 3.2pt | — |
+| / | 1.49% | 83 | 13.25% | -15.6pt | 词页不匹配：改首段直答 / 补内容 |
 

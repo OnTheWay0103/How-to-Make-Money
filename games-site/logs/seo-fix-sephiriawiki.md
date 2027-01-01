@@ -1,7 +1,7 @@
 # SEO 修复清单 — 2027-01-01
 
 站点：sephiriawiki　模式：本地 + 线上
-ERROR 0 / WARN 103
+ERROR 0 / WARN 101
 
 ## ERROR（必须修）
 
@@ -47,8 +47,6 @@ ERROR 0 / WARN 103
 | P-DESC-LEN | sephiriawiki/content/guides/dagger-build-guide.md | description 205 字符（口径 140–160） |
 | P-DESC-LEN | sephiriawiki/content/guides/endgame-guide.md | description 222 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/endgame-guide.md | 599 词，低于项目口径 1200 |
-| P-TITLE-LEN | sephiriawiki/content/guides/faq-content.md | title 63 字符（口径 40–60） |
-| P-DESC-LEN | sephiriawiki/content/guides/faq-content.md | description 173 字符（口径 140–160） |
 | P-WORDS | sephiriawiki/content/guides/faq-content.md | 581 词，低于项目口径 800 |
 | P-TITLE-LEN | sephiriawiki/content/guides/farming-guide.md | title 70 字符（口径 40–60） |
 | P-DESC-LEN | sephiriawiki/content/guides/farming-guide.md | description 190 字符（口径 140–160） |

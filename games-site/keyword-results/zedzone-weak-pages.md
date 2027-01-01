@@ -17,15 +17,15 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（29.8%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（29.4%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/zed-zone-base-building | 2.28% | 96 | 32.29% | 2.5pt | — |
-| /guides/zed-zone-best-build | 2.44% | 53 | 50.94% | 21.2pt | — |
-| /guides/zed-zone-beginner-guide | 1.26% | 22 | 27.27% | -2.5pt | — |
-| / | 2.46% | 49 | 20.41% | -9.4pt | — |
-| /guides/zed-zone-multiplayer | 1.39% | 16 | 43.75% | 14.0pt | 样本不足 |
+| /guides/zed-zone-base-building | 2.28% | 98 | 32.65% | 3.3pt | — |
+| /guides/zed-zone-best-build | 2.44% | 53 | 50.94% | 21.6pt | — |
+| /guides/zed-zone-beginner-guide | 1.26% | 23 | 26.09% | -3.3pt | — |
+| / | 2.46% | 49 | 20.41% | -9.0pt | — |
+| /guides/zed-zone-multiplayer | 1.39% | 16 | 43.75% | 14.4pt | 样本不足 |
 

@@ -9,17 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/character-unlock-guide | 1106 | 21 | 1.90% | 9.3 | 2.12% | 0.89 | tears of metal how to unlock characters | — |
-| /guides/best-builds | 1092 | 24 | 2.20% | 9.4 | 2.12% | 1.03 | tears of metal best build | — |
-| /guides/brienne-build-guide | 723 | 22 | 3.04% | 5.9 | 2.12% | 1.43 | tears of metal brienne build | — |
-| /guides/ruadh-build-guide | 456 | 16 | 3.51% | 6.7 | 2.12% | 1.65 | tears of metal ruadh build | — |
-| /guides/heroes-tier-list | 450 | 27 | 6.00% | 11.1 | 1.28% | 4.68 | tears of metal tier list | — |
-| /guides/boss-guide | 447 | 4 | 0.89% | 7.8 | 2.12% | 0.42 | tears of metal bosses | 改 title/description |
-| /guides/beginner-guide | 395 | 2 | 0.51% | 16.6 | 1.28% | 0.39 | tears of metal wiki | 改 title/description |
-| /tier-list | 312 | 4 | 1.28% | 13.6 | 1.28% | 1.00 | tears of metal wiki | — |
-| /guides/village-upgrade-guide | 248 | 4 | 1.61% | 8.6 | 2.12% | 0.76 | tears of metal wiki | — |
-| /guides/multiplayer-connection-fix-guide | 244 | 5 | 2.05% | 6.8 | 2.12% | 0.97 | tears of metal crossplay | — |
-| /guides/save-system-guide | 167 | 5 | 2.99% | 7.2 | 2.12% | 1.41 | how to save metal | — |
+| /guides/character-unlock-guide | 1065 | 21 | 1.97% | 9.3 | 2.56% | 0.77 | tears of metal how to unlock characters | — |
+| /guides/best-builds | 1060 | 23 | 2.17% | 9.1 | 2.56% | 0.85 | tears of metal best build | — |
+| /guides/brienne-build-guide | 736 | 23 | 3.13% | 5.6 | 2.56% | 1.22 | tears of metal brienne build | — |
+| /guides/ruadh-build-guide | 455 | 15 | 3.30% | 6.8 | 2.56% | 1.29 | tears of metal ruadh | — |
+| /guides/boss-guide | 424 | 3 | 0.71% | 8.1 | 2.56% | 0.28 | tears of metal bosses | 改 title/description |
+| /guides/beginner-guide | 361 | 2 | 0.55% | 16.7 | — | — | tears of metal wiki | 样本不足 |
+| /tier-list | 272 | 4 | 1.47% | 13.3 | — | — | tears of metal tier list | 样本不足 |
+| /guides/village-upgrade-guide | 242 | 4 | 1.65% | 8.6 | 2.56% | 0.64 | tears of metal wiki | — |
+| /guides/equipment-guide | 236 | 12 | 5.08% | 9.5 | 2.56% | 1.98 | tears of metal wiki | — |
+| /guides/multiplayer-connection-fix-guide | 234 | 6 | 2.56% | 7.0 | 2.56% | 1.00 | tears of metal crossplay | — |
+| /guides/save-system-guide | 150 | 4 | 2.67% | 7.0 | 2.56% | 1.04 | how to save metal | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -29,11 +29,11 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/character-unlock-guide | 1.90% | 28 | 39.29% | -7.5pt | — |
-| /guides/best-builds | 2.20% | 47 | 46.81% | 0.0pt | — |
-| /guides/brienne-build-guide | 3.04% | 46 | 30.43% | -16.4pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/ruadh-build-guide | 3.51% | 21 | 52.38% | 5.6pt | — |
-| /guides/heroes-tier-list | 6.00% | 38 | 63.16% | 16.3pt | — |
-| /guides/beginner-guide | 0.51% | 11 | 72.73% | 25.9pt | 样本不足 |
-| /guides/village-upgrade-guide | 1.61% | 23 | 17.39% | -29.4pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/character-unlock-guide | 1.97% | 28 | 39.29% | -7.5pt | — |
+| /guides/best-builds | 2.17% | 47 | 46.81% | 0.0pt | — |
+| /guides/brienne-build-guide | 3.13% | 46 | 30.43% | -16.4pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/ruadh-build-guide | 3.30% | 21 | 52.38% | 5.6pt | — |
+| /guides/beginner-guide | 0.55% | 11 | 72.73% | 25.9pt | 样本不足 |
+| /guides/village-upgrade-guide | 1.65% | 24 | 16.67% | -30.1pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/equipment-guide | 5.08% | 12 | 33.33% | -13.5pt | 样本不足 |
 

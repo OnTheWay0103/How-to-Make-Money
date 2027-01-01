@@ -10,7 +10,7 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| carnival hunt lore | 12 | 1 | 8.33% | 4.6 | 核心机制 | beginner-guide | 观察 |
+| carnival hunt lore | 13 | 1 | 7.69% | 4.8 | 核心机制 | beginner-guide | 观察 |
 
 共 1 条候选，其中「该写」0 条。
 
@@ -20,5 +20,5 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| carnival hunt characters | 14 | 1.7 | beginner-guide |
+| carnival hunt characters | 15 | 1.7 | beginner-guide |
 

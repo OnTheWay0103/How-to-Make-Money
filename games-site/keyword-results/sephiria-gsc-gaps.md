@@ -21,7 +21,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| sephira game | 19 | 8.6 | builds-guide |
-| sephiria max talent points | 12 | 24.9 | artifacts-guide |
+| sephira game | 17 | 8.5 | builds-guide |
+| sephiria max talent points | 11 | 26.3 | artifacts-guide |
 | sephiria blood donation event | 10 | 19.3 | costume-stats-and-character-unlocks-guide |
 

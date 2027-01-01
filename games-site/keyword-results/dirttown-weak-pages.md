@@ -23,20 +23,20 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（23.1%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（24.0%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 2.11% | 147 | 33.33% | 10.2pt | — |
-| /guides/multiplayer-guide | 0.54% | 58 | 12.07% | -11.1pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/money-guide | 0.99% | 32 | 21.88% | -1.3pt | — |
-| /guides/demo-walkthrough-guide | 1.50% | 41 | 24.39% | 1.3pt | — |
-| /guides/machines-guide | 2.08% | 58 | 29.31% | 6.2pt | — |
-| / | 2.20% | 63 | 19.05% | -4.1pt | — |
-| /guides/controls-guide | 1.06% | 29 | 31.03% | 7.9pt | — |
-| /guides/grade-sticks-guide | 0.92% | 51 | 15.69% | -7.4pt | — |
-| /about | 2.38% | 5 | 20.00% | -3.1pt | 样本不足 |
-| /guides/faq | 0.75% | 4 | 25.00% | 1.9pt | 样本不足 |
+| /guides/beginner-guide | 2.11% | 149 | 33.56% | 9.5pt | — |
+| /guides/multiplayer-guide | 0.54% | 59 | 13.56% | -10.5pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/money-guide | 0.99% | 32 | 21.88% | -2.2pt | — |
+| /guides/demo-walkthrough-guide | 1.50% | 42 | 26.19% | 2.2pt | — |
+| /guides/machines-guide | 2.08% | 58 | 29.31% | 5.3pt | — |
+| / | 2.20% | 63 | 19.05% | -5.0pt | — |
+| /guides/controls-guide | 1.06% | 29 | 31.03% | 7.0pt | — |
+| /guides/grade-sticks-guide | 0.92% | 51 | 15.69% | -8.3pt | — |
+| /about | 2.38% | 5 | 20.00% | -4.0pt | 样本不足 |
+| /guides/faq | 0.75% | 4 | 25.00% | 1.0pt | 样本不足 |
 

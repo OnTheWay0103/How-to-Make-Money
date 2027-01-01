@@ -35,6 +35,6 @@
 | /guides/classes-guide | 3.66% | 22 | 59.09% | 3.4pt | — |
 | / | 5.12% | 30 | 53.33% | -2.4pt | — |
 | /guides | 3.19% | 12 | 66.67% | 11.0pt | 样本不足 |
-| /guides/walkthrough-act-one | 4.84% | 13 | 30.77% | -24.9pt | 样本不足 |
+| /guides/walkthrough-act-one | 4.84% | 14 | 28.57% | -27.1pt | 样本不足 |
 | /guides/beginner-guide | 3.36% | 9 | 66.67% | 11.0pt | 样本不足 |
 

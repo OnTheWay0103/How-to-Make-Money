@@ -18,16 +18,16 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（10.2%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（10.0%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/warhammer-survivors-unlock-guide | 1.03% | 11 | 0.00% | -10.2pt | 样本不足 |
-| /guides/warhammer-survivors-beginner-guide | 1.88% | 19 | 21.05% | 10.8pt | 样本不足 |
-| /guides/warhammer-survivors-stages-guide | 1.10% | 13 | 46.15% | 35.9pt | 样本不足 |
-| /guides/warhammer-survivors-followers-squad | 2.12% | 8 | 12.50% | 2.3pt | 样本不足 |
-| / | 0.90% | 41 | 9.76% | -0.5pt | — |
-| /tier-list | 1.81% | 28 | 10.71% | 0.5pt | — |
+| /guides/warhammer-survivors-unlock-guide | 1.03% | 11 | 0.00% | -10.0pt | 样本不足 |
+| /guides/warhammer-survivors-beginner-guide | 1.88% | 19 | 21.05% | 11.0pt | 样本不足 |
+| /guides/warhammer-survivors-stages-guide | 1.10% | 13 | 46.15% | 36.1pt | 样本不足 |
+| /guides/warhammer-survivors-followers-squad | 2.12% | 8 | 12.50% | 2.5pt | 样本不足 |
+| / | 0.90% | 43 | 9.30% | -0.7pt | — |
+| /tier-list | 1.81% | 28 | 10.71% | 0.7pt | — |
 

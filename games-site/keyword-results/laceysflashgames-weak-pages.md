@@ -9,11 +9,20 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 6941 | 108 | 1.56% | 7.0 | 1.56% | 1.00 | maisies magic potions guide | — |
-| /guides/codes-and-arg-secrets | 1552 | 30 | 1.93% | 6.2 | 1.56% | 1.24 | lacey love meter codes | — |
-| / | 1306 | 23 | 1.76% | 7.5 | 1.56% | 1.13 | lacey games wiki | — |
-| /guides/faq | 779 | 0 | 0.00% | 7.6 | 1.56% | 0.00 | how long is laceys flash games | 改 title/description |
-| /about | 280 | 1 | 0.36% | 8.5 | 1.56% | 0.23 | lacey flash games wiki | 改 title/description |
+| /guides/beginner-guide | 7476 | 110 | 1.47% | 7.0 | 1.28% | 1.15 | maisies magic potions guide | — |
+| /guides/codes-and-arg-secrets | 1669 | 32 | 1.92% | 6.1 | 1.28% | 1.50 | lacey love meter codes | — |
+| / | 1252 | 16 | 1.28% | 7.6 | 1.28% | 1.00 | lacey games wiki | — |
+| /guides/faq | 787 | 1 | 0.13% | 7.7 | 1.28% | 0.10 | how long is laceys flash games | 改 title/description |
+| /about | 260 | 1 | 0.38% | 9.3 | 1.28% | 0.30 | lacey flash games wiki | 改 title/description |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -23,9 +32,9 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 1.56% | 126 | 42.06% | 4.4pt | — |
-| /guides/codes-and-arg-secrets | 1.93% | 35 | 42.86% | 5.2pt | — |
-| / | 1.76% | 41 | 31.71% | -6.0pt | — |
-| /guides/faq | 0.00% | 4 | 25.00% | -12.7pt | 样本不足 |
-| /about | 0.36% | 2 | 0.00% | -37.7pt | 样本不足 |
+| /guides/beginner-guide | 1.47% | 126 | 42.06% | 4.4pt | — |
+| /guides/codes-and-arg-secrets | 1.92% | 35 | 42.86% | 5.2pt | — |
+| / | 1.28% | 41 | 31.71% | -6.0pt | — |
+| /guides/faq | 0.13% | 4 | 25.00% | -12.7pt | 样本不足 |
+| /about | 0.38% | 2 | 0.00% | -37.7pt | 样本不足 |
 

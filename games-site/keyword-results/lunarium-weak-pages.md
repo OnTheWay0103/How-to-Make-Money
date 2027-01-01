@@ -9,14 +9,14 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 925 | 7 | 0.76% | 9.8 | 2.06% | 0.37 | lunarium | 改 title/description |
-| /guides/archipelago-walkthrough | 437 | 9 | 2.06% | 6.1 | 2.06% | 1.00 | lunarium walkthrough | — |
-| /guides/skill-tree-guide | 380 | 10 | 2.63% | 7.9 | 2.06% | 1.28 | lunar academy | — |
-| /guides/beginner-guide | 268 | 2 | 0.75% | 8.5 | 2.06% | 0.36 | lunarium | 改 title/description |
-| /guides/equipment-guide | 266 | 6 | 2.26% | 7.4 | 2.06% | 1.10 | any outfits | — |
-| /guides/faq | 232 | 0 | 0.00% | 12.7 | — | — | lunarium | 样本不足 |
-| /guides/tier-list | 200 | 5 | 2.50% | 8.4 | 2.06% | 1.21 | lunarium mods | — |
-| /guides/lune-guide | 123 | 0 | 0.00% | 7.8 | 2.06% | 0.00 | lunarium | 改 title/description |
+| / | 836 | 6 | 0.72% | 9.9 | 1.79% | 0.40 | lunarium | 改 title/description |
+| /guides/archipelago-walkthrough | 448 | 8 | 1.79% | 6.2 | 1.79% | 1.00 | lunarium walkthrough | — |
+| /guides/skill-tree-guide | 374 | 11 | 2.94% | 7.7 | 1.79% | 1.65 | スキル一覧 | — |
+| /guides/equipment-guide | 285 | 7 | 2.46% | 7.7 | 1.79% | 1.38 | как сделать костюм лунатика | — |
+| /guides/beginner-guide | 264 | 2 | 0.76% | 8.6 | 1.79% | 0.42 | lunarium | 改 title/description |
+| /guides/faq | 209 | 0 | 0.00% | 13.1 | — | — | lunarium | 样本不足 |
+| /guides/tier-list | 204 | 5 | 2.45% | 8.3 | 1.79% | 1.37 | lunarium mods | — |
+| /guides/lune-guide | 126 | 0 | 0.00% | 7.6 | 1.79% | 0.00 | lunarium | 改 title/description |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -26,9 +26,9 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| / | 0.76% | 13 | 53.85% | — | 样本不足 |
-| /guides/archipelago-walkthrough | 2.06% | 9 | 44.44% | — | 样本不足 |
-| /guides/skill-tree-guide | 2.63% | 19 | 57.89% | — | 样本不足 |
-| /guides/equipment-guide | 2.26% | 10 | 40.00% | — | 样本不足 |
-| /guides/tier-list | 2.50% | 6 | 83.33% | — | 样本不足 |
+| / | 0.72% | 14 | 57.14% | — | 样本不足 |
+| /guides/archipelago-walkthrough | 1.79% | 9 | 44.44% | — | 样本不足 |
+| /guides/skill-tree-guide | 2.94% | 19 | 57.89% | — | 样本不足 |
+| /guides/equipment-guide | 2.46% | 10 | 40.00% | — | 样本不足 |
+| /guides/tier-list | 2.45% | 6 | 83.33% | — | 样本不足 |
 

@@ -34,7 +34,7 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/staff-management-guide | 0.84% | 97 | 37.11% | 4.6pt | — |
+| /guides/staff-management-guide | 0.84% | 98 | 37.76% | 5.3pt | — |
 | /guides | 0.77% | 57 | 33.33% | 0.9pt | — |
 | /guides/park-design-layout-guide | 3.78% | 117 | 32.48% | 0.0pt | — |
 | /guides/repair-breakdown-golden-hammer-guide | 0.34% | 33 | 21.21% | -11.3pt | 词页不匹配：改首段直答 / 补内容 |

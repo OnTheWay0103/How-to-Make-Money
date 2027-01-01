@@ -41,14 +41,14 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（37.1%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.3%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides | 0.49% | 30 | 33.33% | -3.8pt | — |
-| /guides/weapons-guide | 1.15% | 35 | 45.71% | 8.6pt | — |
-| / | 0.75% | 175 | 15.43% | -21.7pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/beginner-guide | 2.80% | 20 | 50.00% | 12.9pt | — |
+| /guides | 0.49% | 30 | 33.33% | -2.9pt | — |
+| /guides/weapons-guide | 1.15% | 35 | 45.71% | 9.4pt | — |
+| / | 0.75% | 179 | 15.64% | -20.6pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 2.80% | 21 | 47.62% | 11.4pt | — |
 

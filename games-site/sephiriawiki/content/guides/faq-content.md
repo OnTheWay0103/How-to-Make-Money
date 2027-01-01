@@ -1,10 +1,10 @@
 ---
-title: "Frequently Asked Questions — 15 Common Questions About Sephiria"
-description: "15 essential FAQs about Sephiria covering gameplay mechanics, co-op, solo play, artifacts, inscriptions, launch details, and more. Quick answers for common player questions."
+title: "Sephiria Demo vs Full Game: What You Get & Differences"
+description: "Sephiria demo vs full game: the free Steam demo covers the first chapter (The Rooted Depths) and progress does not carry over. The full game adds 6 chapters."
 category: "FAQ"
 version: "1.0"
-updated: "2026-08-21"
-keywords: ["Sephiria FAQ", "frequently asked questions", "Sephiria help", "game questions", "common questions", "release date", "price"]
+updated: "2027-01-02"
+keywords: ["Sephiria FAQ", "frequently asked questions", "Sephiria help", "game questions", "common questions", "release date", "price", "sephiria demo vs full game", "sephiria demo", "sephiria full game"]
 related:
   - beginner-guide
   - weapons-guide

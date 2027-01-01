@@ -1,61 +1,61 @@
 # 旧站维护队列 2027-01-02
 
-- 本批站点：12 个（godzillameleewiki, boosterpackheroeswiki, tapetotapewiki, ironnestwiki, relicfirstguardianwiki, psychosleuthwiki, expeditionssamuraiwiki, fallentearwiki, vahrinscallwiki, sailwindwiki, grainrotwiki, skillsandraidswiki）
-- 任务总数：125
+- 本批站点：12 个（sephiriawiki, queensdomainwiki, monomoonwiki, tearsofmetalwiki, restorywiki, laceysflashgameswiki, mistfallhunterwiki, bigwalkwiki, stagetourwiki, carnivalhuntwiki, mystraliawiki, lunariumwiki）
+- 任务总数：280
 - GSC 窗口：2026-12-04 → 2026-12-31
-- 生成时间：2027-01-01T17:13:06.010Z
+- 生成时间：2027-01-01T19:13:02.158Z
 
 ## 优先任务 Top 30
 
 | # | 站点 | 类型 | 关键词 | 曝光 | 排名 | 覆盖 | 动作 | 目标页 | 分数 |
 |---|---|---|---|---:|---:|---|---|---|---:|
-| 1 | godzillameleewiki | weak-page | what are the two largest cities in godzilla destroy all monsters melee remastered | 12788 | 4.26 | meta | rewrite-title | stages-guide | 7722 |
-| 2 | tapetotapewiki | weak-page | tape to tape tips | 8437 | 6.48 | meta | rewrite-title | beginner-guide | 4621 |
-| 3 | boosterpackheroeswiki | weak-page | booster pack heroes how to get all relics | 1020 | 8.01 | meta | rewrite-title | how-to-get-all-relics | 718 |
-| 4 | godzillameleewiki | weak-page | godzilla destroy all monsters melee remastered tournament mode | 678 | 8.42 | meta | rewrite-title | faq-content | 575 |
-| 5 | boosterpackheroeswiki | weak-page | booster pack heroes ps5 | 570 | 5.73 | meta | rewrite-title | faq-guide | 476 |
-| 6 | godzillameleewiki | weak-page | is godzilla destroy all monsters melee remastered cross platform | 686 | 5.88 | meta | rewrite-title | online-multiplayer-guide | 428 |
-| 7 | sailwindwiki | weak-page | sailwind multiplayer | 695 | 7.11 | meta | rewrite-title | mods-coop-guide | 359 |
-| 8 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered tier list | 234 | 4.47 | body | add-section | stages-guide | 303 |
-| 9 | godzillameleewiki | gsc-gap | win melee matches in the two largest cities to investigate | 131 | 4.24 | body | add-section | stages-guide | 170 |
-| 10 | psychosleuthwiki | weak-page | psycho sleuth console | 185 | 6.36 | meta | rewrite-title | platforms-and-release | 170 |
-| 11 | tapetotapewiki | gsc-gap | tape to tape tips and tricks | 182 | 7.12 | heading | add-section | beginner-guide | 160 |
-| 12 | fallentearwiki | weak-page | fallen tear the ascension how long to beat | 150 | 6.59 | meta | rewrite-title | game-length-guide | 150 |
-| 13 | fallentearwiki | weak-page | fallen tear the ascension guide | 223 | 6.24 | meta | rewrite-title | progression-ascension-guide | 124 |
-| 14 | godzillameleewiki | weak-page | godzilla destroy all monsters melee remastered patch notes | 167 | 7.53 | meta | rewrite-title | december-21-update-patch-notes | 115 |
-| 15 | expeditionssamuraiwiki | weak-page | what is cooperative samurai | 143 | 9.42 | meta | rewrite-title | coop-multiplayer-guide | 112 |
-| 16 | relicfirstguardianwiki | weak-page | how to start relic guardian | 111 | 7.96 | meta | rewrite-title | combat-guide | 111 |
-| 17 | expeditionssamuraiwiki | weak-page | expeditions samurai classes | 138 | 6.77 | meta | rewrite-title | mistakes-to-avoid-guide | 107 |
-| 18 | expeditionssamuraiwiki | weak-page | how to sneak expedition | 163 | 5.4 | meta | rewrite-title | stealth-guide | 102 |
-| 19 | grainrotwiki | weak-page | grain rot basement upgrade | 174 | 9.92 | meta | rewrite-title | outpost-upgrade-guide | 97 |
-| 20 | expeditionssamuraiwiki | weak-page | how to expedite samurai | 120 | 8.58 | meta | rewrite-title | tips-and-tricks | 89 |
-| 21 | godzillameleewiki | gsc-gap | godzilla destroy all monsters tier list | 65 | 6.74 | body | add-section | stages-guide | 81 |
-| 22 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee tier list | 63 | 6.65 | body | add-section | stages-guide | 78 |
-| 23 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered sightings | 58 | 4.5 | body | add-section | sightings-guide | 75 |
-| 24 | expeditionssamuraiwiki | weak-page | how to expand samurai | 134 | 5.6 | meta | rewrite-title | progression-skills-guide | 73 |
-| 25 | godzillameleewiki | gsc-gap | what does rage do in godzilla destroy all monsters | 48 | 9.77 | body | add-section | beginner-guide | 56 |
-| 26 | godzillameleewiki | gsc-gap | godzilla destroy all monsters melee remastered characters | 45 | 10.73 | body | add-section | stages-guide | 52 |
-| 27 | godzillameleewiki | gsc-gap | godzilla destroy all monsters best character | 40 | 4.95 | body | add-section | stages-guide | 51 |
-| 28 | boosterpackheroeswiki | autocomplete | how to get more relics booster pack heroes | - | - | body | add-section | best-relic-builds | 50 |
-| 29 | ironnestwiki | gsc-gap | iron nest tutorial | 46 | 15.24 | body | add-section | beginner-guide | 48 |
-| 30 | godzillameleewiki | gsc-gap | best character in godzilla destroy all monsters | 36 | 4.89 | body | add-section | stages-guide | 46 |
+| 1 | queensdomainwiki | weak-page | queens domain endings | 9313 | 8.37 | meta | rewrite-title | endings-and-achievements | 6047 |
+| 2 | bigwalkwiki | weak-page | can you play big walk with 2 players | 6583 | 9.58 | meta | rewrite-title | multiplayer-coop-guide | 5786 |
+| 3 | monomoonwiki | weak-page | monomoon ps5 | 2332 | 7.13 | meta | rewrite-title | faq | 1837 |
+| 4 | laceysflashgameswiki | weak-page | how long is laceys flash games | 787 | 7.69 | meta | rewrite-title | faq | 709 |
+| 5 | sephiriawiki | weak-page | sephiria true damage | 721 | 19.5 | meta | rewrite-title | patch-1-0-31-build-changes-guide | 542 |
+| 6 | sephiriawiki | weak-page | sephiria demo vs full game | 601 | 8.48 | meta | rewrite-title | faq-content | 477 |
+| 7 | bigwalkwiki | weak-page | how to play big walk | 745 | 17.25 | meta | rewrite-title | beginner-guide | 449 |
+| 8 | queensdomainwiki | weak-page | queens domain shop key | 617 | 9.39 | meta | rewrite-title | key-items-and-lenses | 384 |
+| 9 | sephiriawiki | weak-page | inscription wiki | 457 | 9.63 | meta | rewrite-title | inscriptions-guide | 333 |
+| 10 | tearsofmetalwiki | weak-page | tears of metal bosses | 424 | 8.05 | meta | rewrite-title | boss-guide | 307 |
+| 11 | queensdomainwiki | weak-page | queen's domain castle | 537 | 7.69 | meta | rewrite-title | siraatsu-castle-walkthrough | 304 |
+| 12 | mystraliawiki | weak-page | mages of mystralia 2 | 419 | 7.24 | meta | rewrite-title | echoes-of-mystralia-sequel-guide | 290 |
+| 13 | bigwalkwiki | weak-page | how long is big walk | 282 | 7.95 | meta | rewrite-title | how-long-to-beat | 282 |
+| 14 | stagetourwiki | weak-page | stage tour max players | 286 | 9.65 | meta | rewrite-title | multiplayer-crossplay | 215 |
+| 15 | queensdomainwiki | gsc-gap | queens domain top of tower of knowledge | 223 | 8.42 | heading | add-section | tower-of-knowledge-walkthrough | 192 |
+| 16 | queensdomainwiki | gsc-gap | queens domain money farm | 180 | 8.23 | heading | add-section | shop-and-ancient-coins | 155 |
+| 17 | lunariumwiki | weak-page | lunarium | 264 | 8.6 | meta | rewrite-title | beginner-guide | 152 |
+| 18 | queensdomainwiki | gsc-gap | strange silver etched skull queens domain | 118 | 6.71 | body | add-section | silver-skulls-and-mementos | 147 |
+| 19 | sephiriawiki | weak-page |  | 135 | 7.96 | meta | rewrite-title | game-length-guide | 135 |
+| 20 | lunariumwiki | weak-page | lunarium | 126 | 7.63 | meta | rewrite-title | lune-guide | 126 |
+| 21 | restorywiki | weak-page |  | 119 | 7.82 | meta | rewrite-title | save-file-backup-guide | 119 |
+| 22 | restorywiki | weak-page |  | 111 | 15.68 | meta | rewrite-title | faq-content | 111 |
+| 23 | queensdomainwiki | gsc-gap | queens domain strange silver etched skull | 85 | 8.01 | body | add-section | silver-skulls-and-mementos | 103 |
+| 24 | queensdomainwiki | gsc-gap | queens domain stuck in tower of knowledge | 116 | 8.13 | heading | add-section | tower-of-knowledge-walkthrough | 100 |
+| 25 | queensdomainwiki | gsc-gap | queens domain ancient coin farm | 103 | 9.11 | heading | add-section | shop-and-ancient-coins | 87 |
+| 26 | sephiriawiki | gsc-gap | sephiria planet build | 96 | 8.34 | heading | add-section | combo-system-guide | 83 |
+| 27 | queensdomainwiki | gsc-gap | queens domain coin farm | 97 | 8.47 | heading | add-section | shop-and-ancient-coins | 83 |
+| 28 | queensdomainwiki | gsc-gap | queen's domain strange silver etched skull | 61 | 6.48 | body | add-section | silver-skulls-and-mementos | 76 |
+| 29 | queensdomainwiki | gsc-gap | queens domain first boss | 84 | 8.11 | heading | add-section | deimpo-mausoleum-walkthrough | 73 |
+| 30 | queensdomainwiki | gsc-gap | queens domain skeleton boss | 82 | 6.99 | heading | add-section | all-bosses | 72 |
 
 ## 分站摘要
 
 | 站点 | 游戏名 | PV(30d) | 状态 | GSC | 曝光 | 页面数 | 缺口 | 下拉数 | 任务数 | 下拉错误 |
 |---|---|---:|---|---|---:|---:|---:|---:|---:|---|
-| godzillameleewiki | Godzilla: Destroy All Monsters Melee Remastered | 1628 | 加码 | ok | 25632 | 30 | 25 | 33 | 33 | - |
-| boosterpackheroeswiki | Booster Pack Heroes | 587 | 维持 | ok | 4765 | 9 | 3 | 43 | 10 | - |
-| tapetotapewiki | Tape to Tape | 444 | 加码 | ok | 9612 | 8 | 14 | 54 | 21 | - |
-| ironnestwiki | IRON NEST: Heavy Turret Simulator | 425 | 加码 | ok | 14909 | 23 | 5 | 56 | 11 | - |
-| relicfirstguardianwiki | The Relic: First Guardian | 390 | 加码 | ok | 4540 | 33 | 0 | 43 | 5 | - |
-| psychosleuthwiki | Psycho-Sleuth | 350 | 维持 | ok | 3218 | 9 | 0 | 36 | 1 | - |
-| expeditionssamuraiwiki | Expeditions: Samurai | 337 | 加码 | ok | 2982 | 35 | 0 | 20 | 5 | - |
-| fallentearwiki | Fallen Tear: The Ascension | 326 | 加码 | ok | 1816 | 19 | 0 | 43 | 12 | - |
-| vahrinscallwiki | Vahrin | 273 | 维持 | ok | 2657 | 26 | 0 | 48 | 2 | - |
-| sailwindwiki | Sailwind | 240 | 维持 | ok | 9016 | 10 | 7 | 40 | 10 | - |
-| grainrotwiki | Grain Rot | 198 | 维持 | ok | 4403 | 39 | 0 | 35 | 3 | - |
-| skillsandraidswiki | Skills & Raids | 137 | 加码 | ok | 211 | 20 | 0 | 49 | 12 | - |
+| sephiriawiki | Sephiria | 1253 | 加码 | ok | 21613 | 58 | 10 | 53 | 23 | - |
+| queensdomainwiki | Queen | 955 | 加码 | ok | 55553 | 13 | 133 | 60 | 139 | - |
+| monomoonwiki | MONOMOON | 781 | 加码 | ok | 25556 | 8 | 19 | 47 | 22 | - |
+| tearsofmetalwiki | Tears of Metal | 430 | 加码 | ok | 5442 | 42 | 1 | 46 | 11 | - |
+| restorywiki | ReStory: Chill Electronics Repairs | 365 | 维持 | ok | 10841 | 19 | 1 | 47 | 15 | - |
+| laceysflashgameswiki | Lacey | 302 | 加码 | ok | 9470 | 7 | 3 | 37 | 9 | - |
+| mistfallhunterwiki | Mistfall Hunter | 263 | 加码 | ok | 1847 | 40 | 0 | 45 | 1 | - |
+| bigwalkwiki | Big Walk | 238 | 维持 | ok | 15967 | 18 | 26 | 56 | 39 | - |
+| stagetourwiki | STAGE TOUR | 192 | 维持 | ok | 4429 | 9 | 1 | 30 | 9 | - |
+| carnivalhuntwiki | Carnival Hunt | 176 | 维持 | ok | 1173 | 9 | 1 | 36 | 5 | - |
+| mystraliawiki | Echoes of Mystralia | 174 | 加码 | ok | 2477 | 31 | 0 | 37 | 2 | - |
+| lunariumwiki | Lunarium | 128 | 维持 | ok | 2653 | 21 | 0 | 25 | 5 | - |
 
 ## 规则
 

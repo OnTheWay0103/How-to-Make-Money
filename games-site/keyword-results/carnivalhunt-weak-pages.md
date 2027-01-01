@@ -9,9 +9,19 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/hunters-guide | 843 | 59 | 7.00% | 6.6 | — | — | carnival hunt killers | 样本不足 |
-| / | 225 | 14 | 6.22% | 8.3 | — | — | carnival hunt wiki | 样本不足 |
-| /guides/beginner-guide | 102 | 0 | 0.00% | 18.8 | — | — | carnival hunt killers wiki | 样本不足 |
+| /guides/hunters-guide | 970 | 65 | 6.70% | 5.8 | — | — | carnival hunt killers | 样本不足 |
+| / | 219 | 13 | 5.94% | 8.6 | — | — | carnival hunt wiki | 样本不足 |
+| /guides/beginner-guide | 103 | 0 | 0.00% | 18.0 | — | — | carnival hunt killers wiki | 样本不足 |
+| /guides | 102 | 0 | 0.00% | 11.8 | — | — | carnival hunt wiki | 样本不足 |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -21,7 +31,8 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/hunters-guide | 7.00% | 92 | 34.78% | 4.1pt | — |
-| / | 6.22% | 30 | 26.67% | -4.1pt | — |
+| /guides/hunters-guide | 6.70% | 92 | 34.78% | 4.1pt | — |
+| / | 5.94% | 30 | 26.67% | -4.1pt | — |
 | /guides/beginner-guide | 0.00% | 2 | 50.00% | 19.3pt | 样本不足 |
+| /guides | 0.00% | 3 | 33.33% | 2.6pt | 样本不足 |
 

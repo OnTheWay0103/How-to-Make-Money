@@ -27,7 +27,7 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/missions-guide | 0.49% | 14 | 28.57% | -2.0pt | 样本不足 |
+| /guides/missions-guide | 0.49% | 15 | 26.67% | -3.9pt | 样本不足 |
 | /guides/coop-guide | 0.96% | 16 | 62.50% | 31.9pt | 样本不足 |
 | /guides/builds-guide | 2.04% | 36 | 30.56% | 0.0pt | — |
 | /guides/progression-guide | 1.01% | 30 | 26.67% | -3.9pt | — |

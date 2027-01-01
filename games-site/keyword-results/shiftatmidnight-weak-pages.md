@@ -55,19 +55,19 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（33.1%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（33.0%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/story-walkthrough | 0.80% | 175 | 32.00% | -1.1pt | — |
-| /guides/enemy-bestiary | 1.14% | 112 | 41.07% | 8.0pt | — |
-| /guides/norbert-the-gnome-guide | 1.11% | 80 | 37.50% | 4.4pt | — |
-| /guides/endings-guide | 0.76% | 42 | 26.19% | -6.9pt | — |
-| /guides/dentist-guide | 0.76% | 34 | 14.71% | -18.4pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/beginner-guide | 0.78% | 44 | 25.00% | -8.1pt | — |
-| /guides/bug-fixes-stuck-items-softlocks | 1.49% | 38 | 34.21% | 1.1pt | — |
-| /guides/money-guide | 1.66% | 41 | 46.34% | 13.2pt | — |
-| /guides/driver-flamez-guide | 2.83% | 32 | 31.25% | -1.9pt | — |
+| /guides/story-walkthrough | 0.80% | 176 | 31.82% | -1.2pt | — |
+| /guides/enemy-bestiary | 1.14% | 113 | 40.71% | 7.7pt | — |
+| /guides/norbert-the-gnome-guide | 1.11% | 80 | 37.50% | 4.5pt | — |
+| /guides/endings-guide | 0.76% | 42 | 26.19% | -6.8pt | — |
+| /guides/dentist-guide | 0.76% | 34 | 14.71% | -18.3pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 0.78% | 44 | 25.00% | -8.0pt | — |
+| /guides/bug-fixes-stuck-items-softlocks | 1.49% | 38 | 34.21% | 1.2pt | — |
+| /guides/money-guide | 1.66% | 41 | 46.34% | 13.3pt | — |
+| /guides/driver-flamez-guide | 2.83% | 32 | 31.25% | -1.8pt | — |
 

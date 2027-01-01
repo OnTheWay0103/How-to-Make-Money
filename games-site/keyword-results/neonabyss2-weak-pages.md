@@ -15,13 +15,13 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（40.0%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（39.0%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/neon-abyss-2-wonder-room | 1.78% | 40 | 40.00% | 0.0pt | — |
-| /guides/neon-abyss-2-1-0-update | 0.37% | 3 | 33.33% | -6.7pt | 样本不足 |
-| / | 3.69% | 14 | 28.57% | -11.4pt | 样本不足 |
+| /guides/neon-abyss-2-wonder-room | 1.78% | 41 | 39.02% | 0.0pt | — |
+| /guides/neon-abyss-2-1-0-update | 0.37% | 3 | 33.33% | -5.7pt | 样本不足 |
+| / | 3.69% | 14 | 28.57% | -10.5pt | 样本不足 |
 

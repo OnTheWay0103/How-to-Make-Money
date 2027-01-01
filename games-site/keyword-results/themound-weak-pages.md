@@ -38,20 +38,20 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.8%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.5%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 0.24% | 22 | 45.45% | 8.7pt | — |
-| /guides/enemy-bestiary | 3.42% | 129 | 50.39% | 13.6pt | — |
-| /guides/coop-strategy-guide | 0.27% | 30 | 23.33% | -13.4pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/weapons-guide | 1.22% | 35 | 45.71% | 9.0pt | — |
-| /guides/maps-locations-guide | 2.23% | 49 | 40.82% | 4.1pt | — |
-| /guides/ending-guide | 0.77% | 21 | 38.10% | 1.3pt | — |
-| / | 1.57% | 175 | 24.57% | -12.2pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides | 1.06% | 30 | 33.33% | -3.4pt | — |
-| /guides/characters-classes | 2.71% | 48 | 35.42% | -1.3pt | — |
-| /guides/sanity-guide | 0.69% | 22 | 31.82% | -4.9pt | — |
+| /guides/beginner-guide | 0.24% | 22 | 45.45% | 8.9pt | — |
+| /guides/enemy-bestiary | 3.42% | 129 | 50.39% | 13.8pt | — |
+| /guides/coop-strategy-guide | 0.27% | 30 | 23.33% | -13.2pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/weapons-guide | 1.22% | 35 | 45.71% | 9.2pt | — |
+| /guides/maps-locations-guide | 2.23% | 50 | 40.00% | 3.5pt | — |
+| /guides/ending-guide | 0.77% | 22 | 36.36% | -0.2pt | — |
+| / | 1.57% | 180 | 25.00% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides | 1.06% | 30 | 33.33% | -3.2pt | — |
+| /guides/characters-classes | 2.71% | 49 | 36.73% | 0.2pt | — |
+| /guides/sanity-guide | 0.69% | 22 | 31.82% | -4.7pt | — |
 

@@ -9,11 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/spell-crafting-guide | 494 | 16 | 3.24% | 7.8 | 3.24% | 1.00 | echoes of mystralia spells | — |
-| /guides/echoes-of-mystralia-sequel-guide | 432 | 4 | 0.93% | 7.8 | 3.24% | 0.29 | mages of mystralia 2 | 改 title/description |
-| /guides/best-spell-builds | 323 | 15 | 4.64% | 6.9 | 3.24% | 1.43 | echoes of mystralia best spells | — |
-| /guides/beginner-guide | 306 | 3 | 0.98% | 12.6 | — | — | echoes of mystralia multiplayer | 样本不足 |
-| / | 202 | 2 | 0.99% | 17.7 | — | — | echoes of mystralia | 样本不足 |
+| /guides/spell-crafting-guide | 483 | 15 | 3.11% | 6.8 | 3.11% | 1.00 | echoes of mystralia spells | — |
+| /guides/echoes-of-mystralia-sequel-guide | 419 | 4 | 0.95% | 7.2 | 3.11% | 0.31 | mages of mystralia 2 | 改 title/description |
+| /guides/best-spell-builds | 304 | 15 | 4.93% | 6.6 | 3.11% | 1.59 | echoes of mystralia best spells | — |
+| /guides/beginner-guide | 279 | 4 | 1.43% | 12.2 | — | — | echoes of mystralia multiplayer | 样本不足 |
+| / | 183 | 2 | 1.09% | 16.4 | — | — | echoes of mystralia | 样本不足 |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -23,9 +23,9 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/spell-crafting-guide | 3.24% | 26 | 30.77% | -2.2pt | — |
-| /guides/echoes-of-mystralia-sequel-guide | 0.93% | 6 | 66.67% | 33.7pt | 样本不足 |
-| /guides/best-spell-builds | 4.64% | 37 | 35.14% | 2.2pt | — |
-| /guides/beginner-guide | 0.98% | 8 | 50.00% | 17.0pt | 样本不足 |
-| / | 0.99% | 8 | 37.50% | 4.5pt | 样本不足 |
+| /guides/spell-crafting-guide | 3.11% | 26 | 30.77% | -2.2pt | — |
+| /guides/echoes-of-mystralia-sequel-guide | 0.95% | 6 | 66.67% | 33.7pt | 样本不足 |
+| /guides/best-spell-builds | 4.93% | 37 | 35.14% | 2.2pt | — |
+| /guides/beginner-guide | 1.43% | 8 | 50.00% | 17.0pt | 样本不足 |
+| / | 1.09% | 8 | 37.50% | 4.5pt | 样本不足 |
 

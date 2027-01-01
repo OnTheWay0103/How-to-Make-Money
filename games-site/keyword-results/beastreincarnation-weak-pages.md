@@ -27,6 +27,5 @@
 | /guides/endgame-post-game-guide | 0.48% | 4 | 100.00% | 100.0pt | 样本不足 |
 | /guides/secrets-collectibles-guide | 3.36% | 14 | 35.71% | 35.7pt | 样本不足 |
 | /guides/bloom-arts-guide | 1.04% | 2 | 50.00% | 50.0pt | 样本不足 |
-| /guides/koo-rapport-guide | 0.00% | 1 | 100.00% | 100.0pt | 样本不足 |
 | / | 1.82% | 22 | 0.00% | 0.0pt | — |
 
