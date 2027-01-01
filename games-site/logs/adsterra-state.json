@@ -1318,5 +1318,15 @@
       "hash": "ff15cccffca7",
       "deployedAt": "2026-12-30T23:50:30.053Z"
     }
+  },
+  "meltdowncrewwiki": {
+    "global": {
+      "hash": "3cb7ee0f524e",
+      "deployedAt": "2027-01-01T02:52:02.983Z"
+    },
+    "guide": {
+      "hash": "f1e8228bc623",
+      "deployedAt": "2027-01-01T02:52:02.983Z"
+    }
   }
 }
