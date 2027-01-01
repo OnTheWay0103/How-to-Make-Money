@@ -1,10 +1,10 @@
 ---
-title: "The Mound Solo Guide — Playing Alone with One Unreliable Bot"
-description: "Honest solo guide for The Mound: Omen of Cthulhu. You get exactly one bot companion, you cannot turn it off, and it will not always revive you. What the developer confirms about single-player, what solo players report, and the fabricated companion commands, items and hallucination trick this page used to print."
+title: "The Mound Solo Guide: Playing Alone with One Unreliable Bot"
+description: "How The Mound: Omen of Cthulhu solo works: one bot companion you cannot turn off, slower solo progression, stealth-first survival tips and extraction rules."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
-keywords: ["themound solo", "themound solo guide", "themound play alone", "themound bot companion", "themound single player", "themound solo survival"]
+updated: "2027-01-02"
+keywords: ["the mound solo guide", "the mound solo tips", "themound solo", "themound solo guide", "themound play alone", "themound bot companion", "themound single player", "themound solo survival"]
 related:
   - beginner-guide
   - extraction-guide

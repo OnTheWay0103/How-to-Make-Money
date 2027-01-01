@@ -1,53 +1,51 @@
-# 旧站维护补页执行结果 2027-01-02（03:13 轮）
+# 旧站维护补页执行结果 2027-01-02（05:13 轮）
 
-队列：`logs/maintenance/2027-01-02/queue.json`（280 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-04 → 2026-12-31；generatedAt 2027-01-01T19:13:02Z）
+队列：`logs/maintenance/2027-01-02/queue.json`（173 条 / 12 站；PV(30d) > 100 且 生命周期状态 ∈ 加码/维持；GSC 窗口 2026-12-04 → 2026-12-31；generatedAt 2027-01-01T21:13:08Z）
 
-> 今日 01:13 轮（125 条 / 另 12 站：godzilla/fallentear/grainrot/expeditionssamurai 等）存档在 `round-0113/`；本文件是 **03:13 版 280 条的判定**（批站 = sephiria / queensdomain / monomoon / tearsofmetal / restory / laceysflashgames / mistfallhunter / bigwalk / stagetour / carnivalhunt / mystralia / lunarium）。
+> 更早两轮存档：01:13 轮 125 条 → `round-0113/`，03:13 轮 280 条 → `round-0313/`。本文件是 **05:13 版 173 条的判定**（批站 = cpm2 / spiritvale / themound / gotoown / gonefishing / moonlightpeaks / zedzone / groundbranch / bonehold / dinoblade / phantomtower / shiftatmidnight）。
 
-**本轮结论：改 1 个页面的 title/description（rewrite-title），0 个补节、0 个新页；279 条跳过。** 280 条全部有判定：1 处理 + 279 跳过（17 条 weak-page 沿用 12-28~12-30 已改 + 1 条 weak-page 缺节 + 226 条 add-section 已覆盖 + 1 条无来源 + 1 条撞名 + 33 条 new-page 无目标/噪声）。
+**本轮结论：改 3 个页面的 title/description（rewrite-title；其中 2 条 weak-page-device、1 条 weak-page），0 个补节、0 个新页；170 条跳过。** 173 条全部有判定：3 处理 + 170 跳过（118 条 add-section 已覆盖 + 1 条他页覆盖 + 1 条缺节 + 1 条作弊类 + 24 条 new-page 噪声/无目标 + 24 条 weak-page 沿用先前轮已改）。
 
-## 已处理（1 条，weak-page / rewrite-title）
+## 已处理（3 条，均为 rewrite-title：weak-page 1 条 + weak-page-device 2 条）
 
-| # | 站点 | GSC query | 曝光 / 点击 / CTR / 排名 | 目标页 | 新 title（字符） | 线上 URL |
+这 3 个页面的 `updated` 都是 2026-09-17（12-28~12-31 三轮维护轮都没改过），且正文 H2 已覆盖 query 主词，是本批里唯一「真待改」的 weak-page（1 条 weak-page + 2 条 weak-page-device）。其余 25 条 weak-page 中：24 条在 12-24~2027-01-01 已改过（GSC 窗口内改写后数据 ≤8 天，CTR 仍是旧标题数据）；1 条（spiritvale jitter → updates-patch-notes）缺节。
+
+| # | 站点 | 本轮 GSC query | 曝光 / 点击 / CTR / 排名 | 目标页 | 新 title（字符） | 线上 URL |
 |---:|---|---|---|---|---|---|
-| 1 | sephiriawiki | sephiria demo vs full game | 601 / 2 / 0.33% / 8.48 | `faq-content` | Sephiria Demo vs Full Game: What You Get & Differences (54) | https://sephiriawiki.vercel.app/guides/faq-content |
+| 1 | themoundwiki | what is sneaky mound | 762 / 3 / 0.39% / 6.64 | `stealth-guide` | What Is Sneaky Mound? Stealth & Noise Guide for The Mound (57) | https://themoundwiki.vercel.app/guides/stealth-guide |
+| 2 | themoundwiki | （device=mobile）solo-guide | mobile 318 / CTR 0.31% vs desktop 90 / 2.22% | `solo-guide` | The Mound Solo Guide: Playing Alone with One Unreliable Bot (59) | https://themoundwiki.vercel.app/guides/solo-guide |
+| 3 | themoundwiki | （device=mobile）maps-locations-guide | mobile 204 / CTR 0.49% vs desktop 81 / 4.94% | `maps-locations-guide` | The Mound Maps Guide: Locations & Navigation Explained (54) | https://themoundwiki.vercel.app/guides/maps-locations-guide |
 
 说明：
 
-- **sephiriawiki `faq-content`**（`updated: 2026-08-21`，本批里唯一既没在 12-28~12-30 改过、也没缺节的 weak-page）：
-  - 原标题 63 字符（超 60 口径）且不含 query 主词 demo：`Frequently Asked Questions — 15 Common Questions About Sephiria`
-  - 新 title：`Sephiria Demo vs Full Game: What You Get & Differences`（54 字符，query 主词 demo / full game 前置）
-  - description 173 → 157 字符（合规），起首 `Sephiria demo vs full game:`，内容取自正文 H2「14. Is there a demo?」（免费 Steam demo = 首章 The Rooted Depths、进度不继承；完整版 6 章）
-  - keywords 补 `sephiria demo vs full game` / `sephiria demo` / `sephiria full game`
-  - 正文未改（4b 已核实：H2「14. Is there a demo?」+ 段落已覆盖 query）
-  - `updated` 2026-08-21 → 2027-01-02；站内 title 无重复（57 篇 guide 唯一标题）
+- **themoundwiki `stealth-guide`**（weak-page）：原标题 79 字符（>60）且不含 query 词 sneaky；新 title 以 `What Is Sneaky Mound?` 前置（57 字符）；description 273 → 151 字符（合规）；正文 H2「How noise works」「Silent kills — what the backstab actually does」「The stealth route」已覆盖 stealth 内容（sneaky 仅出现在 query/title 层，正文用 stealth/sneak 表述）→ 正文未改；keywords 前置 `what is sneaky mound` / `sneaky mound`；`updated` 2026-09-17 → 2027-01-02。
+- **themoundwiki `solo-guide`**（weak-page-device，mobile CTR 0.31% vs desktop 2.22%，比值 0.14 < 0.6 且差 1.91pt）：原标题 62 字符、description 314 字符（远超 160）；新 title 59 字符（主词 solo 前置 + 游戏名）；description 314 → 156 字符；正文 H2「The bot companion — what is actually documented」「Solo is a different game」已覆盖 → 正文未改；keywords 前置 `the mound solo guide` / `the mound solo tips`；`updated` 2026-09-17 → 2027-01-02。
+- **themoundwiki `maps-locations-guide`**（weak-page-device，mobile CTR 0.49% vs desktop 4.94%，比值 0.10 < 0.6 且差 4.45pt）：原标题 59 字符但以 `The Mound Maps & Navigation` 开头、mobile 截断位置不含主词 maps；新 title 54 字符 `The Mound Maps Guide: Locations & Navigation Explained`；description 338 → 152 字符；正文 H2「What the game actually calls its places」「The navigation tools that are real」「Route planning rules that survive the rewrite」已覆盖 → 正文未改；`updated` 2026-09-17 → 2027-01-02。
+- 三页均按 4b：只改 frontmatter 的 title / description / updated（+ keywords 排序），**正文未改**；rewrite-title 不要求新增非文字元素（三页原本都有 ≥5 行数据表：stealth-guide 8 张、maps-locations-guide 5 张、solo-guide 6 张）。
+- 站内 title 重复检查：themoundwiki 45 篇 guide 无重复（grep 后无重复标题）。
 
-## 跳过（279 条）
+## 跳过（170 条）
 
 全部写入 `logs/maintenance/2027-01-02/skips.json`（每条带 type / coverage / action / reason / kind）。
 
-- **17 条 weak-page 沿用 12-28~12-30 已改**（updated ≥ 2026-12-28，commit 571f3dd0 / f1b0aaab / a2cd3e7f）：queensdomain endings-and-achievements / key-items-and-lenses / siraatsu-castle-walkthrough、bigwalk multiplayer-coop-guide / beginner-guide / how-long-to-beat、monomoon faq、laceysflashgames faq、sephiria inscriptions-guide / game-length-guide、tearsofmetal boss-guide、mystralia echoes-of-mystralia-sequel-guide、lunarium beginner-guide / lune-guide、restory save-file-backup-guide / faq-content、stagetour multiplayer-crossplay。当前窗口 12-04→12-31 里改写后只有 1–3 天数据（≤11%），CTR 仍是旧标题数据 → 等下一窗口再判是否重改。
-- **1 条 weak-page 缺节（4b）**：`sephiriawiki / sephiria true damage` → `patch-1-0-31-build-changes-guide`。正文只在 Midday Whetstone 表格行（line 56）出现 `True Damage +1/1/2/2/2`，无 True Damage 的 H2/段落；专用讲解在 `stats-explained-guide`（H2「True Damage — flat damage that skips the armor check」）。改这页 title 会与正文不符 → 不改（2026-12-30 01:12 轮同因跳过）。
-- **226 条 add-section 已覆盖**：逐条比对目标页正文与 query 关键词 —— 213 条关键词全在正文；11 条缺词为同义/拼写/词形/他页覆盖（masies→Maisie's、unoks→Unok's Remains、benches→bench、chests→chest、skeletons→skeleton boss、resting→beginner-guide Crystal Monuments 节等，逐条已核实）；2 条沿用 12-17 复核（sephiria planet build weapon / best weapon for planet build → combo-system-guide 的「Planet builds」H2）。最高分的几个（queens domain top of tower of knowledge 192、money farm 155、strange silver etched skull 147、sephiria planet build 83、big walk push to talk button 71 等）都已实测正文有对应 H2/段落。
-- **1 条无来源（autocomplete，无曝光）**：`tears of metal how to unlock arena` → healing-guide（队列分配）；站内没有 arena 解锁章节，全站 grep 无 unlock arena，无 ≥2 独立来源 → 不补节。
-- **1 条撞名噪声**：`how many hunt a killer games are there` → hunters-guide 指另一款游戏 Hunt A Killer；hunters-guide 已有本游戏「How Many Killers Are There in Carnival Hunt?」正确回答。
-- **33 条 new-page 无目标/噪声**：队列 targetPage 为空（`big walk wikipedia` / `monomoon wikipedia` 名称词；`how long to beat days gone` / `how long is recovery from…` 等非本游戏通用词；`lacey chabert net worth` 人名；`fortnite concerts` / `hamilton stage show` 等撞名）→ 不建页。
-- **按 score 排序的「最多 5 条」名额**：本轮无「真缺口 + ≥2 独立来源」的 add-section / new-page 新条目，未凑数。
+- **118 条 add-section 已覆盖**：逐条比对目标页正文与 query 关键词 —— 关键词全在正文；缺词为同义/词形/拼写（1000、parking、people、vale、gogo、method、norberts、glückspulver 等）已逐条核实。
+- **1 条已覆盖（他页）**：`how many people can play shift at midnight` → net-database-wrong-info-guide 讲 doppelganger 数据库错误、无对应，人数正解在 multiplayer-faq-guide（队列分配错页，未改该页）。
+- **1 条缺节（4b）**：`spiritvalewiki / spiritvale jitter` → `updates-patch-notes`：query 主词 jitter 只在该页 sources/known-issues 表格一行出现（「Server lag/jitter at peak hours」），无对应 H2/段落（正文主讲解在 connection-server-guide）→ 不改标题。
+- **1 条作弊类/无来源**：`cpm2wiki / cpm2 coin injection` → `new-page`：trainer / modded APK 偷币类无官方或可靠来源；mods 指南已明确「不助作弊」；队列报告标「观察」不「该写」→ 不建页。
+- **24 条 new-page 无目标/噪声**：队列 targetPage 为空（`cpm 20cv vs magnacut` / `cpm 20cv vs s35vn` 刀具型号；`how far is the mound from home plate` / `pitcher ... mound` 棒球；`gone fishing guide service richland chambers` / `texoma` 钓鱼地；`line tower wars best maze` / `naruto blazing phantom castle` 他游戏；`zone by zip code` / `z time zone map` 时间区；`ground branch vs operator vs ready or not` / `operators vs functions` / `operator vs operative`；`how to get lamborghini`、`how to make glitch car 2025`、`how to get 10000 coins`、`how to prevent fps drop` 等）→ 不建页。
+- **24 条沿用先前轮已改**：`updated` 在 2026-12-24 ~ 2027-01-01 之间（12-28~12-31 维护轮已改 title/description 并部署），当前 GSC 窗口 12-04→12-31 内改写后数据 ≤8 天、CTR 仍是旧标题数据 → 本轮不重复改。名单：themound beginner-guide / coop-strategy-guide / money-guide / nightmare-mode、gonefishing gone-fishing-beginner-guide、cpm2 cpm2-faq、moonlightpeakswiki potions-guide / advanced-guide / cooking-recipes-guide、shiftatmidnight faq-content / multiplayer-faq-guide / customer-stuck-duplicate-guide / outdoor-tasks-forest-guide、gotown faq-guide / treasure-hunting-guide、groundbranch groundbranch-release-faq、spiritvale combat-controls-guide / crafting-guide / dark-fortress-guide / connection-server-guide / dungeon-guide / party-exp-and-loot-sharing-guide、zedzone zed-zone-multiplayer（沿用 12-31 03:12 判定：dedicated server 无官方来源，正文只有 [Unconfirmed] 一句）等。
+- **按 score 排序的「最多 5 条」名额**：本轮 rewrite-title 3 条（weak-page 不占 5 条上限）；add-section 无「真缺口 + ≥2 独立来源」的新条目，未凑数。
 
-## 工具
+## QA / 部署 / 线上验证（themoundwiki）
 
-- 本轮新增 `skips.json` 生成方式：逐条读目标页正文做关键词覆盖核对（stopword 过滤后 miss 列表），miss 为品牌词/同义时归「已覆盖（同义）」；weak-page 读 frontmatter `updated` 判沿用；未识别的写「缺节」并给证据行号。
-
-## QA / 部署 / 线上验证（sephiriawiki）
-
-- `node scripts/lint-guides.mjs sephiriawiki`：0 ERROR / 14 WARN（均为既有口径项，非本轮引入）
-- `node scripts/seo-check.mjs --site sephiriawiki --live --report logs/seo-fix-sephiriawiki.md`：ERROR 0 / WARN 101（既有 WARN）
-- `node scripts/check-ad-slots.mjs sephiriawiki --live`：✅ 通过
-- `pnpm build`（sephiriawiki）：exit 0；构建产物 `.next/server/app/guides/faq-content.html` 的 `<title>` / `<meta description>` 已核对为新值、H1=1
-- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh sephiriawiki`：部署完成（`vercel inspect` 3 次取不到生产别名，按脚本提示以线上内容为准）；`logs/deploy-log.jsonl` 已写入
-- 线上验证（dig @1.1.1.1 + `curl --resolve`）：`/guides/faq-content` HTTP 200、H1=1、`<title>` = `Sephiria Demo vs Full Game: What You Get & Differences · Sephiria Wiki`、sitemap 含 `faq-content`
+- `node scripts/lint-guides.mjs themoundwiki`：0 ERROR / 8 WARN；`--changed`：0 ERROR / 6 WARN（均既有口径项：无 sources / length 超区间）
+- `node scripts/seo-check.mjs --site themoundwiki --live --report logs/seo-fix-themoundwiki.md`：ERROR 0 / WARN 87（既有 WARN）
+- `node scripts/check-ad-slots.mjs themoundwiki --live`：✅ 通过 1/1
+- `pnpm install && pnpm build`（themoundwiki）：exit 0；构建产物 `.next/server/app/guides/{stealth-guide,solo-guide,maps-locations-guide}.html` 的 `<title>` / `<meta description>` 已核对为新值、H1=1
+- 部署：`NODE_OPTIONS="--require /tmp/vercel-dns-patch.cjs" zsh ./deploy-wiki-site.sh themoundwiki`：exit 0（首次 Not authorized → whoami 刷新后重试成功；`vercel inspect` 取不到生产别名，以线上内容为准）；`logs/deploy-log.jsonl` 已写入
+- 线上验证（dig @1.1.1.1 + `curl --resolve`）：三个 URL HTTP 200、H1=1、`<title>` = 新值 + ` · The Mound Wiki`、description = 新值；sitemap.xml HTTP 200 且含三个 slug
 
 ## 剩余队列
 
-280 条：1 处理 + 279 跳过；**0 条未判定**。
-下轮优先：等 GSC 窗口滚到 2027-01-01 之后，复核 12-28~12-30 改过的 17 页 CTR 是否回升；若仍判弱页，可考虑改 description 前 60 字或内链引导；`sephiria true damage` 若仍判弱页，可评估把 stats-explained-guide 加进 `related`（不改 patch 页标题）。
+173 条：3 处理 + 170 跳过；**0 条未判定**。
+下轮优先：等 GSC 窗口滚到 12-30 之后，看这 3 页与 12-24~12-31 改过的 24 页 CTR 是否回升；`spiritvale jitter` → updates-patch-notes 仍缺节，可考虑把 stats 页内链加到 related。

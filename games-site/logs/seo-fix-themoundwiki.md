@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2027-01-01
 
 站点：themoundwiki　模式：本地 + 线上
-ERROR 0 / WARN 91
+ERROR 0 / WARN 87
 
 ## ERROR（必须修）
 
@@ -46,7 +46,6 @@ ERROR 0 / WARN 91
 | P-DESC-LEN | themoundwiki/content/guides/loadout-guide.md | description 243 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/lost-survivors-rescue-guide.md | title 79 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/lost-survivors-rescue-guide.md | description 263 字符（口径 140–160） |
-| P-DESC-LEN | themoundwiki/content/guides/maps-locations-guide.md | description 336 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/motion-sickness-camera-fix-guide.md | title 68 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/motion-sickness-camera-fix-guide.md | description 389 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/multiplayer-connection-fix-guide.md | title 106 字符（口径 40–60） |
@@ -68,9 +67,6 @@ ERROR 0 / WARN 91
 | P-TITLE-LEN | themoundwiki/content/guides/progression-system-guide.md | title 66 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/progression-system-guide.md | description 213 字符（口径 140–160） |
 | P-DESC-LEN | themoundwiki/content/guides/sanity-guide.md | description 224 字符（口径 140–160） |
-| P-DESC-LEN | themoundwiki/content/guides/solo-guide.md | description 312 字符（口径 140–160） |
-| P-TITLE-LEN | themoundwiki/content/guides/stealth-guide.md | title 77 字符（口径 40–60） |
-| P-DESC-LEN | themoundwiki/content/guides/stealth-guide.md | description 271 字符（口径 140–160） |
 | P-TITLE-LEN | themoundwiki/content/guides/temple-of-yig-dlc-guide.md | title 70 字符（口径 40–60） |
 | P-DESC-LEN | themoundwiki/content/guides/temple-of-yig-dlc-guide.md | description 245 字符（口径 140–160） |
 | P-INTERNAL | themoundwiki/content/guides/temple-of-yig-dlc-guide.md | 站内攻略链接 1 条（建议 ≥3） |

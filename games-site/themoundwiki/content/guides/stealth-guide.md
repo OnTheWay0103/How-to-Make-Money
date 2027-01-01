@@ -1,10 +1,10 @@
 ---
-title: "The Mound Stealth Guide — Noise Control, Silent Kills, and Avoiding Detection"
-description: "Evidence-based stealth guide for The Mound: Omen of Cthulhu. How noise really works, what the backstab actually does since patch 1.03, light discipline, the Mask of Nyarlathotep's documented cost, the shared arsenal, and the fabricated enemy tiers this page used to list."
+title: "What Is Sneaky Mound? Stealth & Noise Guide for The Mound"
+description: "What “sneaky” means in The Mound: Omen of Cthulhu. How noise draws the Y’m-bhi, how to sneak past patrols, what the backstab does, and the Mask’s cost."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
-keywords: ["The Mound stealth guide", "The Mound how to sneak", "The Mound noise mechanics", "The Mound silent kills", "The Mound backstab guide", "The Mound avoid detection", "The Mound Mask of Nyarlathotep"]
+updated: "2027-01-02"
+keywords: ["what is sneaky mound", "sneaky mound", "The Mound stealth guide", "The Mound how to sneak", "The Mound noise mechanics", "The Mound silent kills", "The Mound backstab guide", "The Mound avoid detection", "The Mound Mask of Nyarlathotep"]
 related:
   - enemy-bestiary
   - weapons-guide

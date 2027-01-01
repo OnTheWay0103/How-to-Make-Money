@@ -1,9 +1,9 @@
 ---
-title: "The Mound Maps & Navigation Guide — What's Actually There"
-description: "The eight island names and the Reputation unlock ladder this page used to carry were invented. What The Mound: Omen of Cthulhu actually calls its places, the third-party region names clearly labelled as third-party, and the navigation tools that are genuinely documented — the Ox Cart, the Medallion, fort logbooks and the forest timer."
+title: "The Mound Maps Guide: Locations & Navigation Explained"
+description: "The Mound: Omen of Cthulhu maps explained: what the game calls its places, plus the Ox Cart, Medallion, fort logbooks and forest timer navigation tools."
 category: "Guides"
 version: "1.0"
-updated: "2026-09-17"
+updated: "2027-01-02"
 keywords: ["themound maps", "themound locations", "themound map guide", "themound navigation", "themound ox cart map", "themound fort logbooks", "themound medallion", "themound mainland"]
 related:
   - ox-cart-guide
