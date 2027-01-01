@@ -1,4 +1,4 @@
-# SEO 修复清单 — 2026-12-31
+# SEO 修复清单 — 2027-01-01
 
 站点：dragonswordwiki　模式：本地 + 线上
 ERROR 0 / WARN 64

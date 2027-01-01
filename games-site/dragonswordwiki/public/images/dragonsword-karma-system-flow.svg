@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">DragonSword: Awakening Karma system — Basic and Exclusive Karma and how to get them</title>
+  <desc id="desc">Diagram of the DragonSword: Awakening Karma system as documented by community sources in December 2026. Karma are cards slotted on a hero's weapon: Basic Karma works for any hero of the matching element, Exclusive Karma is locked to one hero and adds a signature skill effect. Ascension uses duplicate copies of the same card and caps at Rank VI. Exclusive Karma comes from Hero Quests, the Exchange, or one Fragment of Afterimage made at the alchemist Shanoa from 1 Whirling Thought, 100 Fragments of Memory and 100,000 Gold. Whirling Thoughts come from Tower of Trials cumulative star rewards; Fragments of Memory come from chests, quests, first clears, Mercenary Corps ranks and the Tower. Community sources disagree on the exact duplicate count (5 vs 6). Original diagram, not affiliated with HOUND13.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f59e0b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 26px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 17px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 14px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+      .tag { font-size: 12.5px; font-weight: 700; }
+      .num { font-size: 14px; font-weight: 700; fill: #0f172a; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="820" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="818" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">DragonSword: Awakening — how Karma works</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">Weapon-slot cards · Basic vs Exclusive · Ascension caps at Rank VI · community-documented, Jan 2027 · original diagram</text>
+
+  <!-- Karma on a weapon -->
+  <rect x="30" y="100" width="300" height="170" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="50" y="132" class="t boxh">Karma = a card on the weapon</text>
+  <text x="50" y="160" class="t body">A weapon has a Karma slot.</text>
+  <text x="50" y="182" class="t body">The card carries base stats and</text>
+  <text x="50" y="204" class="t body">a special trait / passive effect.</text>
+  <text x="50" y="232" class="t small">Separate from gear and hero level.</text>
+  <text x="50" y="252" class="t small">One slot → one card per hero.</text>
+
+  <!-- Split into two types -->
+  <line x1="332" y1="160" x2="380" y2="118" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="332" y1="200" x2="380" y2="278" stroke="#38bdf8" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Basic Karma -->
+  <rect x="390" y="88" width="360" height="128" rx="12" fill="#1b3a2b" stroke="#22c55e" stroke-width="2"/>
+  <text x="410" y="118" class="t boxh">Basic Karma</text>
+  <text x="410" y="146" class="t body">Any hero of the matching element.</text>
+  <text x="410" y="168" class="t body">Trait effect only applies if the card's</text>
+  <text x="410" y="190" class="t body">element matches the hero's element.</text>
+  <text x="410" y="208" class="t small">Duplicates from World Bosses · chests · Tower</text>
+
+  <!-- Exclusive Karma -->
+  <rect x="390" y="228" width="360" height="128" rx="12" fill="#3b2a12" stroke="#f59e0b" stroke-width="2"/>
+  <text x="410" y="258" class="t boxh">Exclusive Karma</text>
+  <text x="410" y="286" class="t body">Locked to one specific hero.</text>
+  <text x="410" y="308" class="t body">Adds stats + a hero-specific passive</text>
+  <text x="410" y="330" class="t body">that modifies a signature skill.</text>
+  <text x="410" y="348" class="t small">Best-in-slot for your main heroes</text>
+
+  <!-- Ascension -->
+  <rect x="770" y="88" width="400" height="268" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="790" y="120" class="t boxh">Ascension (the real power spike)</text>
+
+  <text x="790" y="150" class="t body">1. Feed an EXACT duplicate of the same card</text>
+  <text x="790" y="172" class="t body">2. Each rank upgrades the card's trait</text>
+  <text x="790" y="194" class="t body">3. Cap = Rank VI</text>
+  <text x="790" y="218" class="t small">Duplicates are permanent — pick 1–2 heroes</text>
+  <text x="790" y="236" class="t small">Preview the next rank before committing.</text>
+
+  <!-- rank pips -->
+  <text x="790" y="270" class="t small">Ranks:</text>
+  <rect x="840" y="258" width="44" height="24" rx="6" fill="#22c55e"/>
+  <text x="862" y="275" text-anchor="middle" class="t num">I</text>
+  <rect x="890" y="258" width="44" height="24" rx="6" fill="#22c55e"/>
+  <text x="912" y="275" text-anchor="middle" class="t num">II</text>
+  <rect x="940" y="258" width="44" height="24" rx="6" fill="#22c55e"/>
+  <text x="962" y="275" text-anchor="middle" class="t num">III</text>
+  <rect x="990" y="258" width="44" height="24" rx="6" fill="#22c55e"/>
+  <text x="1012" y="275" text-anchor="middle" class="t num">IV</text>
+  <rect x="1040" y="258" width="44" height="24" rx="6" fill="#f59e0b"/>
+  <text x="1062" y="275" text-anchor="middle" class="t num">V</text>
+  <rect x="1090" y="258" width="54" height="24" rx="6" fill="#ef4444"/>
+  <text x="1117" y="275" text-anchor="middle" class="t num">VI</text>
+
+  <text x="790" y="318" class="t small">Full-Ascension copy count is disputed by fan guides:</text>
+  <text x="790" y="336" class="t small">5 duplicates (6 copies total) vs 6 duplicates (7 total).</text>
+
+  <!-- Exclusive Karma crafting flow -->
+  <text x="30" y="404" class="t boxh" fill="#f8fafc">How to get Exclusive Karma</text>
+
+  <rect x="30" y="424" width="300" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="50" y="454" class="t boxh">A. Hero Quests</text>
+  <text x="50" y="482" class="t body">Some heroes grant their</text>
+  <text x="50" y="504" class="t body">Exclusive Karma when you</text>
+  <text x="50" y="526" class="t body">finish their Hero Quest.</text>
+  <text x="50" y="552" class="t small">Fan guides name Cerese and Dana.</text>
+
+  <rect x="350" y="424" width="300" height="150" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="370" y="454" class="t boxh">B. Exchange</text>
+  <text x="370" y="482" class="t body">New heroes' Exclusive Karma</text>
+  <text x="370" y="504" class="t body">(Jerome, Veronica, Logan), Ryza's,</text>
+  <text x="370" y="526" class="t body">are "available at the Exchange".</text>
+  <text x="370" y="552" class="t small">Official 1.1.0 / 1.2.0 patch notes.</text>
+
+  <rect x="670" y="424" width="500" height="150" rx="12" fill="#3b2a12" stroke="#f59e0b" stroke-width="2"/>
+  <text x="690" y="454" class="t boxh">C. Craft one at the alchemist Shanoa</text>
+  <text x="690" y="482" class="t body">1 Whirling Thought + 100 Fragments of Memory</text>
+  <text x="690" y="504" class="t body">+ 100,000 Gold  →  1 Fragment of Afterimage</text>
+  <text x="690" y="526" class="t body">→ exchange the Fragment for 1 Exclusive Karma</text>
+  <text x="690" y="552" class="t small">Shanoa: near the cathedral, Orbis Royal Castle</text>
+
+  <!-- material sources -->
+  <line x1="450" y1="580" x2="450" y2="612" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrowGold)"/>
+  <line x1="900" y1="580" x2="900" y2="612" stroke="#f59e0b" stroke-width="3" marker-end="url(#arrowGold)"/>
+
+  <rect x="30" y="620" width="560" height="128" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="50" y="650" class="t boxh">Whirling Thoughts — Tower of Trials only</text>
+  <text x="50" y="676" class="t body">Three tower sections · 30 floors each · beat the time</text>
+  <text x="50" y="698" class="t body">objective for stars → cumulative star milestones pay out</text>
+  <text x="50" y="720" class="t body">Whirling Thoughts. Milestones are limited, not repeatable.</text>
+  <text x="50" y="740" class="t small">Community estimates: ~150+ Whirling Thoughts across all towers.</text>
+
+  <rect x="610" y="620" width="560" height="128" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="630" y="650" class="t boxh">Fragments of Memory — many sources</text>
+  <text x="630" y="676" class="t body">Treasure chests · quests · first-time Trial clears ·</text>
+  <text x="630" y="698" class="t body">Mercenary Corps rank-ups · Tower of Trials (late-game main)</text>
+  <text x="630" y="720" class="t body">Also used to upgrade Basic Karma — spend with care.</text>
+  <text x="630" y="740" class="t small">Higher-tier World Bosses reportedly drop 50 per kill after 1.0.4.</text>
+
+  <!-- footer -->
+  <rect x="30" y="758" width="1140" height="50" rx="10" fill="#111c30" stroke="#334155" stroke-width="1.5"/>
+  <text x="50" y="780" class="t small">Sources (checked Jan 1, 2027): HOUND13 AMA summary + Update Notes 1.1.0 / 1.2.0 · Steam Community threads on Karma ·</text>
+  <text x="50" y="800" class="t small">fan wikis (dragonswordawakening.wiki · ds-guides.wiki · dragonswordawakening.com). Unofficial fan diagram, not affiliated with HOUND13.</text>
+</svg>

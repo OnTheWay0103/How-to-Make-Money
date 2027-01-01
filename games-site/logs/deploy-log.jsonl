@@ -1356,3 +1356,5 @@
 {"ts":"2027-01-01T11:27:34+0800","site":"sephiriawiki","commit":"854e31be","status":"ok","url":"https://sephiriawiki.vercel.app"}
 {"ts":"2027-01-01T11:28:26+0800","site":"godzillameleewiki","commit":"854e31be","status":"ok","url":"https://godzillameleewiki.vercel.app"}
 {"ts":"2027-01-01T21:11:35+0800","site":"cpm2wiki","commit":"958ae9d9","status":"ok","url":"https://cpm2wiki.vercel.app"}
+{"ts":"2027-01-01T21:13:50+0800","site":"dragonswordwiki","commit":"ef34fc8b","status":"fail","url":"https://dragonswordwiki.vercel.app"}
+{"ts":"2027-01-01T21:15:11+0800","site":"dragonswordwiki","commit":"ef34fc8b","status":"ok","url":"https://dragonswordwiki.vercel.app"}
