@@ -41,13 +41,13 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/team-compositions | 3.23% | 364 | 42.03% | -0.1pt | — |
-| /guides/hero-builds-guide | 4.17% | 168 | 42.26% | 0.1pt | — |
+| /guides/team-compositions | 3.23% | 367 | 41.96% | -0.2pt | — |
+| /guides/hero-builds-guide | 4.17% | 168 | 42.26% | 0.2pt | — |
 | /guides/endgame-guide | 2.02% | 47 | 40.43% | -1.7pt | — |
 | /guides/leveling-guide | 2.06% | 46 | 36.96% | -5.2pt | — |
 | /guides/boss-guide | 1.71% | 27 | 48.15% | 6.0pt | — |
-| /guides/reina-guide | 3.52% | 29 | 41.38% | -0.8pt | — |
-| /guides/cerese-guide | 2.01% | 17 | 52.94% | 10.8pt | 样本不足 |
-| /guides/kalsion-guide | 3.73% | 22 | 59.09% | 16.9pt | — |
+| /guides/reina-guide | 3.52% | 29 | 41.38% | -0.7pt | — |
+| /guides/cerese-guide | 2.01% | 18 | 50.00% | 7.9pt | 样本不足 |
+| /guides/kalsion-guide | 3.73% | 22 | 59.09% | 17.0pt | — |
 | / | 1.99% | 24 | 62.50% | 20.4pt | — |
 

@@ -30,7 +30,7 @@
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
 | /guides/beginner-guide | 2.11% | 149 | 33.56% | 9.5pt | — |
-| /guides/multiplayer-guide | 0.54% | 59 | 13.56% | -10.5pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/multiplayer-guide | 0.54% | 60 | 13.33% | -10.7pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/money-guide | 0.99% | 32 | 21.88% | -2.2pt | — |
 | /guides/demo-walkthrough-guide | 1.50% | 42 | 26.19% | 2.2pt | — |
 | /guides/machines-guide | 2.08% | 58 | 29.31% | 5.3pt | — |

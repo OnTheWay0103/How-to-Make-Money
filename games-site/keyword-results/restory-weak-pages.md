@@ -42,7 +42,7 @@
 |---|---|---:|---:|---:|---|
 | /guides/walkthrough-guide | 3.20% | 124 | 42.74% | 0.0pt | — |
 | /guides/game-length-guide | 0.57% | 14 | 42.86% | 0.1pt | 样本不足 |
-| /guides/repair-process-guide | 2.11% | 49 | 24.49% | -18.3pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/repair-process-guide | 2.11% | 50 | 24.00% | -18.7pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/characters-guide | 3.70% | 37 | 51.35% | 8.6pt | — |
 | /guides/cleaning-guide | 0.68% | 14 | 14.29% | -28.5pt | 样本不足 |
 | / | 0.26% | 14 | 21.43% | -21.3pt | 样本不足 |

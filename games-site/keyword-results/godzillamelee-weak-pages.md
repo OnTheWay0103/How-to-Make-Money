@@ -41,7 +41,7 @@
 |---|---|---:|---:|---:|---|
 | /guides/controls-guide | 2.97% | 446 | 42.38% | 0.6pt | — |
 | /guides/stages-guide | 0.77% | 113 | 40.71% | -1.1pt | — |
-| /guides/tier-list-guide | 2.33% | 317 | 45.43% | 3.6pt | — |
+| /guides/tier-list-guide | 2.33% | 318 | 45.28% | 3.5pt | — |
 | /guides/adventure-challenge-guide | 5.31% | 62 | 51.61% | 9.8pt | — |
 | /guides/sightings-guide | 9.23% | 80 | 41.25% | -0.6pt | — |
 | / | 1.54% | 49 | 16.33% | -25.5pt | 词页不匹配：改首段直答 / 补内容 |

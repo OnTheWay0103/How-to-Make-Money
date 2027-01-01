@@ -41,11 +41,11 @@
 |---|---|---:|---:|---:|---|
 | /guides/multiplayer-coop-guide | 0.09% | 15 | 13.33% | -14.4pt | 样本不足 |
 | /guides/controls-guide | 0.90% | 59 | 23.73% | -4.0pt | — |
-| /guides/hidden-secrets-guide | 1.68% | 61 | 32.79% | 5.0pt | — |
+| /guides/hidden-secrets-guide | 1.68% | 62 | 32.26% | 4.5pt | — |
 | /guides/inventory-carrying-guide | 0.75% | 22 | 31.82% | 4.0pt | — |
 | /guides/puzzles-guide | 0.65% | 6 | 33.33% | 5.6pt | 样本不足 |
 | /guides/beginner-guide | 0.13% | 1 | 0.00% | -27.8pt | 样本不足 |
-| / | 0.28% | 39 | 2.56% | -25.2pt | 词页不匹配：改首段直答 / 补内容 |
+| / | 0.28% | 40 | 2.50% | -25.3pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/island-exploration-guide | 0.61% | 2 | 0.00% | -27.8pt | 样本不足 |
 | /guides/tools-guide | 0.39% | 2 | 50.00% | 22.2pt | 样本不足 |
 

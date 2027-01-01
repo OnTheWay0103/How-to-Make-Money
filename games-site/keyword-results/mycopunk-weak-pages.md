@@ -30,7 +30,7 @@
 | /guides/missions-guide | 0.49% | 15 | 26.67% | -3.9pt | 样本不足 |
 | /guides/coop-guide | 0.96% | 16 | 62.50% | 31.9pt | 样本不足 |
 | /guides/builds-guide | 2.04% | 36 | 30.56% | 0.0pt | — |
-| /guides/progression-guide | 1.01% | 30 | 26.67% | -3.9pt | — |
+| /guides/progression-guide | 1.01% | 31 | 25.81% | -4.7pt | — |
 | /guides/characters-guide | 2.17% | 26 | 46.15% | 15.6pt | — |
 | /guides | 0.79% | 2 | 50.00% | 19.4pt | 样本不足 |
 | /guides/mycopunk-computer-codes | 1.01% | 5 | 0.00% | -30.6pt | 样本不足 |

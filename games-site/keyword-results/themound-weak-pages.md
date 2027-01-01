@@ -9,32 +9,43 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/beginner-guide | 5878 | 14 | 0.24% | 6.3 | 0.90% | 0.26 | the mound tips and tricks | 改 title/description |
-| /guides/enemy-bestiary | 3477 | 119 | 3.42% | 5.4 | 0.90% | 3.80 | the mound creatures | — |
-| /guides/coop-strategy-guide | 2587 | 7 | 0.27% | 6.2 | 0.90% | 0.30 | the mound omen of cthulhu local co op | 改 title/description |
-| /guides/weapons-guide | 2212 | 27 | 1.22% | 5.7 | 0.90% | 1.35 | the mound omen of cthulhu weapons | — |
-| /guides/maps-locations-guide | 2200 | 49 | 2.23% | 6.9 | 0.90% | 2.47 | the mound omen of cthulhu map | — |
-| /guides/money-guide | 2135 | 6 | 0.28% | 6.3 | 0.90% | 0.31 | how to shop mound | 改 title/description |
-| /guides/ending-guide | 1954 | 15 | 0.77% | 4.7 | 0.90% | 0.85 | the mound ending | — |
-| /guides/solo-guide | 1546 | 9 | 0.58% | 5.4 | 0.90% | 0.65 | can you play the mound omen of cthulhu solo | — |
-| / | 1469 | 23 | 1.57% | 9.1 | 0.90% | 1.74 | the mound | — |
-| /guides | 1420 | 15 | 1.06% | 7.9 | 0.90% | 1.17 | the mound trophy guide | — |
-| /guides/characters-classes | 1367 | 37 | 2.71% | 5.2 | 0.90% | 3.00 | the mound characters | — |
-| /guides/progression-system-guide | 1311 | 16 | 1.22% | 5.4 | 0.90% | 1.35 | how to upgrade mound | — |
-| /guides/contracts-guide | 1242 | 15 | 1.21% | 6.2 | 0.90% | 1.34 | the mound portal mission | — |
-| /guides/combat-survival-guide | 1134 | 7 | 0.62% | 6.5 | 0.90% | 0.68 | how to punish mound | — |
-| /guides/controls-settings-guide | 800 | 7 | 0.88% | 5.1 | 0.90% | 0.97 | how to preset mound | — |
-| /guides/walkthrough-guide | 779 | 4 | 0.51% | 5.7 | 0.90% | 0.57 | how to beat mound | — |
-| /guides/stealth-guide | 762 | 5 | 0.66% | 6.5 | 0.90% | 0.73 | what is sneaky mound | — |
-| /guides/sanity-guide | 727 | 5 | 0.69% | 7.3 | 0.90% | 0.76 | how to dive sanity | — |
-| /guides/patron-saints-guide | 673 | 11 | 1.63% | 5.2 | 0.90% | 1.81 | the mound patron saint | — |
-| /guides/extraction-guide | 647 | 6 | 0.93% | 5.9 | 0.90% | 1.03 | how to fetch mound | — |
-| /faq | 507 | 0 | 0.00% | 9.3 | 0.90% | 0.00 | the mound | 改 title/description |
-| /guides/motion-sickness-camera-fix-guide | 501 | 4 | 0.80% | 6.1 | 0.90% | 0.89 | nauseating mound | — |
-| /guides/nightmare-mode | 457 | 0 | 0.00% | 7.0 | 0.90% | 0.00 | difficult mound | 改 title/description |
-| /guides/trophy-achievement-guide | 419 | 13 | 3.10% | 6.5 | 0.90% | 3.44 | the mound trophy guide | — |
-| /guides/boss-weakness-drops-chart | 332 | 4 | 1.20% | 8.4 | 0.90% | 1.34 | evil mound | — |
-| /tier-list | 294 | 3 | 1.02% | 7.0 | 0.90% | 1.13 | the mound wiki | — |
+| /guides/beginner-guide | 5668 | 14 | 0.25% | 6.3 | 1.00% | 0.25 | the mound tips and tricks | 改 title/description |
+| /guides/enemy-bestiary | 3567 | 118 | 3.31% | 5.4 | 1.00% | 3.32 | the mound creatures | — |
+| /guides/coop-strategy-guide | 2617 | 7 | 0.27% | 6.2 | 1.00% | 0.27 | the mound omen of cthulhu local co op | 改 title/description |
+| /guides/weapons-guide | 2299 | 30 | 1.30% | 5.4 | 1.00% | 1.31 | the mound omen of cthulhu weapons | — |
+| /guides/maps-locations-guide | 2158 | 48 | 2.22% | 6.9 | 1.00% | 2.24 | the mound maps | — |
+| /guides/money-guide | 2026 | 6 | 0.30% | 6.2 | 1.00% | 0.30 | how to shop mound | 改 title/description |
+| /guides/ending-guide | 1887 | 13 | 0.69% | 4.6 | 1.00% | 0.69 | the mound ending | — |
+| /guides/solo-guide | 1509 | 10 | 0.66% | 5.2 | 1.00% | 0.67 | the mound solo | — |
+| /guides | 1462 | 15 | 1.03% | 7.8 | 1.00% | 1.03 | the mound trophy guide | — |
+| / | 1433 | 28 | 1.95% | 9.1 | 1.00% | 1.96 | the mound | — |
+| /guides/characters-classes | 1396 | 38 | 2.72% | 5.4 | 1.00% | 2.74 | the mound characters | — |
+| /guides/progression-system-guide | 1316 | 15 | 1.14% | 5.3 | 1.00% | 1.15 | how to upgrade mound | — |
+| /guides/contracts-guide | 1246 | 16 | 1.28% | 6.3 | 1.00% | 1.29 | the mound portal mission | — |
+| /guides/combat-survival-guide | 1120 | 6 | 0.54% | 6.4 | 1.00% | 0.54 | how to punish mound | — |
+| /guides/walkthrough-guide | 926 | 5 | 0.54% | 5.7 | 1.00% | 0.54 | how to run mound | — |
+| /guides/controls-settings-guide | 819 | 8 | 0.98% | 4.9 | 1.00% | 0.98 | how to preset mound | — |
+| /guides/stealth-guide | 762 | 3 | 0.39% | 6.6 | 1.00% | 0.40 | what is sneaky mound | 改 title/description |
+| /guides/sanity-guide | 677 | 7 | 1.03% | 7.1 | 1.00% | 1.04 | how to dive sanity | — |
+| /guides/extraction-guide | 670 | 6 | 0.90% | 5.8 | 1.00% | 0.90 | how to extract mound | — |
+| /guides/patron-saints-guide | 658 | 12 | 1.82% | 5.2 | 1.00% | 1.83 | the mound patron saint | — |
+| /guides/motion-sickness-camera-fix-guide | 490 | 4 | 0.82% | 6.1 | 1.00% | 0.82 | what is nauseating mound | — |
+| /faq | 483 | 1 | 0.21% | 9.8 | 1.00% | 0.21 | the mound | 改 title/description |
+| /guides/nightmare-mode | 461 | 0 | 0.00% | 7.4 | 1.00% | 0.00 | what is difficult mound | 改 title/description |
+| /guides/trophy-achievement-guide | 401 | 13 | 3.24% | 6.5 | 1.00% | 3.26 | the mound trophy guide | — |
+| /guides/boss-weakness-drops-chart | 328 | 4 | 1.22% | 8.4 | 1.00% | 1.23 | what is rotten mound | — |
+| /tier-list | 296 | 3 | 1.01% | 6.8 | 1.00% | 1.02 | the mound wiki | — |
+| /about | 213 | 0 | 0.00% | 11.5 | — | — | mound | 样本不足 |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| /guides/solo-guide | 318 | 0.31% | 90 | 2.22% | 0.14 | mobile title 前置主词 / 缩短 title |
+| /guides/maps-locations-guide | 204 | 0.49% | 81 | 4.94% | 0.10 | mobile title 前置主词 / 缩短 title |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -44,14 +55,14 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 0.24% | 22 | 45.45% | 8.9pt | — |
-| /guides/enemy-bestiary | 3.42% | 129 | 50.39% | 13.8pt | — |
+| /guides/beginner-guide | 0.25% | 22 | 45.45% | 8.9pt | — |
+| /guides/enemy-bestiary | 3.31% | 129 | 50.39% | 13.8pt | — |
 | /guides/coop-strategy-guide | 0.27% | 30 | 23.33% | -13.2pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/weapons-guide | 1.22% | 35 | 45.71% | 9.2pt | — |
-| /guides/maps-locations-guide | 2.23% | 50 | 40.00% | 3.5pt | — |
-| /guides/ending-guide | 0.77% | 22 | 36.36% | -0.2pt | — |
-| / | 1.57% | 180 | 25.00% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides | 1.06% | 30 | 33.33% | -3.2pt | — |
-| /guides/characters-classes | 2.71% | 49 | 36.73% | 0.2pt | — |
-| /guides/sanity-guide | 0.69% | 22 | 31.82% | -4.7pt | — |
+| /guides/weapons-guide | 1.30% | 35 | 45.71% | 9.2pt | — |
+| /guides/maps-locations-guide | 2.22% | 50 | 40.00% | 3.5pt | — |
+| /guides/ending-guide | 0.69% | 22 | 36.36% | -0.2pt | — |
+| /guides | 1.03% | 30 | 33.33% | -3.2pt | — |
+| / | 1.95% | 180 | 25.00% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/characters-classes | 2.72% | 49 | 36.73% | 0.2pt | — |
+| /guides/sanity-guide | 1.03% | 22 | 31.82% | -4.7pt | — |
 

@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 29 条、已有专门小节 7 条、只在正文提过 18 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 5 条、已有独立页 29 条、已有专门小节 6 条、只在正文提过 17 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -26,9 +26,9 @@
 | car parking 2 coins | 25 | 6.3 | cpm2-beginner-guide |
 | cpm2 money method | 22 | 7.0 | cpm2-cars-buy-sell-guide |
 | how to make money in cpm 2 | 21 | 7.5 | cpm2-cars-buy-sell-guide |
-| how to get more coins in cpm2 | 20 | 7.0 | cpm2-beginner-guide |
 | how to earn coins in car parking multiplayer 2 | 18 | 6.3 | cpm2-beginner-guide |
-| how to make coins in cpm2 | 18 | 6.9 | cpm2-cars-buy-sell-guide |
+| how to get more coins in cpm2 | 18 | 7.3 | cpm2-beginner-guide |
+| how to make coins in cpm2 | 17 | 6.8 | cpm2-cars-buy-sell-guide |
 | cpm2 codes for money and cars | 16 | 9.4 | cpm2-beginner-guide |
 | how to make money on cpm2 | 16 | 8.3 | cpm2-cars-buy-sell-guide |
 | how to get gold coins in car parking multiplayer 2 | 15 | 6.0 | cpm2-beginner-guide |
@@ -36,6 +36,5 @@
 | car parking 2 coin | 12 | 13.0 | cpm2-beginner-guide |
 | car parking multiplayer 2 coins | 12 | 8.7 | cpm2-beginner-guide |
 | how to make coins in car parking multiplayer 2 | 12 | 6.3 | cpm2-cars-buy-sell-guide |
-| cpm 2 size | 10 | 9.0 | cpm2-beginner-guide |
 | cpm2 size | 10 | 9.0 | cpm2-beginner-guide |
 

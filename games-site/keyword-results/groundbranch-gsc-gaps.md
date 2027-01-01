@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 14 条、已有专门小节 1 条、只在正文提过 3 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 1 条、已有独立页 13 条、已有专门小节 1 条、只在正文提过 3 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -20,7 +20,7 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| ground branch ai teammates | 14 | 6.9 | groundbranch-beginner-guide |
-| does ground branch have ai teammates | 10 | 7.1 | groundbranch-beginner-guide |
-| ground branch loadout | 10 | 6.8 | ground-branch-vs-operator |
+| ground branch ai teammates | 20 | 7.2 | groundbranch-beginner-guide |
+| does ground branch have ai teammates | 16 | 7.1 | groundbranch-beginner-guide |
+| ground branch loadout | 14 | 6.5 | ground-branch-vs-operator |
 

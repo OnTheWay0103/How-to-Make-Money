@@ -46,7 +46,7 @@
 | /guides/endings-and-achievements | 0.15% | 35 | 25.71% | -3.1pt | — |
 | /guides/map-and-treasure-rooms | 2.14% | 138 | 39.13% | 10.3pt | — |
 | /guides/shop-and-ancient-coins | 0.39% | 43 | 13.95% | -14.9pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/deimpo-mausoleum-walkthrough | 0.37% | 68 | 13.24% | -15.6pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/deimpo-mausoleum-walkthrough | 0.37% | 69 | 14.49% | -14.3pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/beginner-guide | 0.71% | 33 | 33.33% | 4.5pt | — |
 | /tier-list | 1.70% | 50 | 32.00% | 3.2pt | — |
 | / | 1.49% | 83 | 13.25% | -15.6pt | 词页不匹配：改首段直答 / 补内容 |

@@ -17,15 +17,15 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（33.0%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（35.9%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/spell-crafting-guide | 3.11% | 26 | 30.77% | -2.2pt | — |
-| /guides/echoes-of-mystralia-sequel-guide | 0.95% | 6 | 66.67% | 33.7pt | 样本不足 |
-| /guides/best-spell-builds | 4.93% | 37 | 35.14% | 2.2pt | — |
-| /guides/beginner-guide | 1.43% | 8 | 50.00% | 17.0pt | 样本不足 |
-| / | 1.09% | 8 | 37.50% | 4.5pt | 样本不足 |
+| /guides/spell-crafting-guide | 3.11% | 27 | 33.33% | -2.6pt | — |
+| /guides/echoes-of-mystralia-sequel-guide | 0.95% | 6 | 66.67% | 30.8pt | 样本不足 |
+| /guides/best-spell-builds | 4.93% | 39 | 38.46% | 2.6pt | — |
+| /guides/beginner-guide | 1.43% | 9 | 55.56% | 19.7pt | 样本不足 |
+| / | 1.09% | 8 | 37.50% | 1.6pt | 样本不足 |
 

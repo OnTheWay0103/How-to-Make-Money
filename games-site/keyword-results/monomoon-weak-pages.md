@@ -42,7 +42,7 @@
 | /guides/map-coordinates-guide | 1.21% | 52 | 36.54% | -3.6pt | — |
 | /guides/beginner-guide | 1.60% | 70 | 42.86% | 2.7pt | — |
 | /guides/faq | 0.26% | 14 | 14.29% | -25.9pt | 样本不足 |
-| /guides/red-temple-puzzle-solutions | 0.87% | 55 | 45.45% | 5.3pt | — |
+| /guides/red-temple-puzzle-solutions | 0.87% | 56 | 44.64% | 4.5pt | — |
 | / | 2.65% | 68 | 26.47% | -13.7pt | 词页不匹配：改首段直答 / 补内容 |
 | /guides/runes-translation-guide | 0.73% | 13 | 46.15% | 6.0pt | 样本不足 |
 | /tier-list | 2.31% | 3 | 33.33% | -6.8pt | 样本不足 |

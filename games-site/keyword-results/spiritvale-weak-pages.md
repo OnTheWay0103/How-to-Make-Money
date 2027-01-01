@@ -9,46 +9,48 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/summoner-guide | 850 | 19 | 2.24% | 9.7 | 2.29% | 0.98 | spiritvale summoner build | — |
-| /guides/necromancer-build-guide | 761 | 12 | 1.58% | 6.6 | 2.29% | 0.69 | spiritvale necromancer build | — |
-| /guides/cards-guide | 582 | 6 | 1.03% | 18.8 | 1.36% | 0.76 | spiritvale cards | — |
-| /guides/gunslinger-guide | 491 | 6 | 1.22% | 8.6 | 2.29% | 0.53 | gunslinger guide | — |
-| /guides/classes-guide | 472 | 7 | 1.48% | 21.1 | 0.93% | 1.59 | spirit vale classes | — |
-| /guides/builds-guide | 428 | 4 | 0.93% | 28.0 | 0.93% | 1.00 | spiritvale builds | — |
-| /guides/knight-guide | 427 | 12 | 2.81% | 9.4 | 2.29% | 1.23 | spiritvale dragon knight build | — |
-| /guides/crafting-guide | 425 | 2 | 0.47% | 16.1 | 1.36% | 0.35 | spirit vale wiki | 改 title/description |
-| /guides | 408 | 2 | 0.49% | 33.0 | 0.93% | 0.52 | spirit valley guide | — |
-| /guides/class-tier-list | 381 | 10 | 2.62% | 7.1 | 2.29% | 1.15 | spirit wars tier list | — |
-| /guides/shinobi-guide | 366 | 9 | 2.46% | 8.6 | 2.29% | 1.07 | shinobi build | — |
-| /guides/combat-controls-guide | 349 | 2 | 0.57% | 9.3 | 2.29% | 0.25 | wie mache ich das ? | 改 title/description |
-| /guides/weapons-guide | 348 | 4 | 1.15% | 19.4 | 1.36% | 0.85 | spirit vale wiki | — |
-| /guides/class-leveling-guide | 325 | 9 | 2.77% | 13.4 | 1.36% | 2.04 | spirit vale leveling guide | — |
-| /guides/job-change-reset | 324 | 14 | 4.32% | 6.5 | 2.29% | 1.89 | spiritvale reset stats | — |
-| /guides/solo-guide | 320 | 5 | 1.56% | 15.0 | 1.36% | 1.15 | solo | — |
-| /guides/advanced-artifacts-grimoires-guide | 299 | 7 | 2.34% | 8.4 | 2.29% | 1.02 | beserker grimroires spiritvale | — |
-| / | 268 | 2 | 0.75% | 23.5 | 0.93% | 0.80 | spiritvale wiki | — |
-| /guides/pets-mounts-guide | 252 | 5 | 1.98% | 7.4 | 2.29% | 0.87 | vale mounts | — |
-| /guides/warrior-guide | 245 | 6 | 2.45% | 15.0 | 1.36% | 1.81 | beserler build spiritvale | — |
-| /guides/connection-server-guide | 244 | 1 | 0.41% | 5.8 | 2.29% | 0.18 | spiritvale jitter | 改 title/description |
-| /guides/priest-guide | 237 | 4 | 1.69% | 11.7 | 1.36% | 1.24 | skillful priest | — |
-| /guides/dark-fortress-guide | 232 | 0 | 0.00% | 18.9 | 1.36% | 0.00 | spiritvale bosses | 改 title/description |
-| /guides/dragon-knight-guide | 180 | 5 | 2.78% | 4.2 | 2.29% | 1.21 | spirit vale dragon knight | — |
-| /guides/endgame-guide | 174 | 2 | 1.15% | 23.6 | 0.93% | 1.23 | spiritvale guild charter | — |
-| /guides/beginner-guide | 143 | 4 | 2.80% | 12.9 | 1.36% | 2.06 | spiritvale guide | — |
-| /guides/dungeon-guide | 116 | 0 | 0.00% | 15.4 | 1.36% | 0.00 | spirit valley walkthrough | 改 title/description |
-| /guides/fishing-system | 112 | 14 | 12.50% | 5.0 | 2.29% | 5.46 | fisch | — |
-| /guides/party-exp-and-loot-sharing-guide | 111 | 1 | 0.90% | 7.3 | 2.29% | 0.39 | party exp | 改 title/description |
+| /guides/summoner-guide | 837 | 18 | 2.15% | 9.0 | 2.12% | 1.02 | spiritvale summoner build | — |
+| /guides/necromancer-build-guide | 767 | 15 | 1.96% | 6.3 | 2.12% | 0.92 | spiritvale necromancer build | — |
+| /guides/cards-guide | 563 | 7 | 1.24% | 17.2 | 1.24% | 1.00 | spiritvale cards | — |
+| /guides/leveling-guide | 528 | 11 | 2.08% | 9.5 | 2.12% | 0.98 | spirit vale leveling guide | — |
+| /guides/gunslinger-guide | 491 | 6 | 1.22% | 8.3 | 2.12% | 0.58 | gunslinger guide | — |
+| /guides/crafting-guide | 404 | 2 | 0.50% | 15.4 | 1.24% | 0.40 | spirit vale wiki | 改 title/description |
+| /guides/knight-guide | 398 | 9 | 2.26% | 8.9 | 2.12% | 1.07 | spiritvale dragon knight build | — |
+| /guides/builds-guide | 384 | 4 | 1.04% | 26.4 | 0.87% | 1.19 | spiritvale builds | — |
+| /guides/class-tier-list | 381 | 10 | 2.62% | 7.2 | 2.12% | 1.24 | spirit wars tier list | — |
+| /guides/weapons-guide | 353 | 4 | 1.13% | 19.2 | 1.24% | 0.91 | spirit vale wiki | — |
+| /guides/shinobi-guide | 352 | 8 | 2.27% | 8.5 | 2.12% | 1.07 | shinobi build | — |
+| /guides/combat-controls-guide | 346 | 2 | 0.58% | 7.8 | 2.12% | 0.27 | wie mache ich das ? | 改 title/description |
+| /guides | 338 | 1 | 0.30% | 33.1 | 0.87% | 0.34 | spiritvale classes | 改 title/description |
+| /guides/class-leveling-guide | 335 | 9 | 2.69% | 12.5 | 1.24% | 2.16 | spiritvale classes | — |
+| /guides/solo-guide | 321 | 5 | 1.56% | 14.2 | 1.24% | 1.25 | solo | — |
+| /guides/job-change-reset | 317 | 12 | 3.79% | 6.5 | 2.12% | 1.79 | spiritvale reset stats | — |
+| /guides/advanced-artifacts-grimoires-guide | 304 | 8 | 2.63% | 8.3 | 2.12% | 1.24 | beserker grimroires spiritvale | — |
+| / | 283 | 2 | 0.71% | 21.2 | 0.87% | 0.81 | spiritvale wiki | — |
+| /guides/warrior-guide | 254 | 6 | 2.36% | 14.9 | 1.24% | 1.90 | beserler build spiritvale | — |
+| /guides/pets-mounts-guide | 244 | 5 | 2.05% | 6.5 | 2.12% | 0.97 | vale mounts | — |
+| /guides/connection-server-guide | 243 | 1 | 0.41% | 5.3 | 2.12% | 0.19 | spiritvale jitter | 改 title/description |
+| /guides/priest-guide | 235 | 4 | 1.70% | 11.3 | 1.24% | 1.37 | skillful priest | — |
+| /guides/wizard-guide | 214 | 4 | 1.87% | 9.9 | 2.12% | 0.88 | spiritvale wizards always die | — |
+| /guides/dark-fortress-guide | 205 | 0 | 0.00% | 16.5 | 1.24% | 0.00 | spiritvale bosses | 改 title/description |
+| /guides/dragon-knight-guide | 204 | 9 | 4.41% | 4.5 | 2.12% | 2.08 | spirit vale dragon knight | — |
+| /guides/endgame-guide | 175 | 2 | 1.14% | 21.2 | 0.87% | 1.31 | spiritvale guild charter | — |
+| /guides/beginner-guide | 165 | 4 | 2.42% | 12.6 | 1.24% | 1.95 | how to reset stats spiritvale | — |
+| /guides/dungeon-guide | 120 | 0 | 0.00% | 14.9 | 1.24% | 0.00 | spirit valley walkthrough | 改 title/description |
+| /guides/fishing-system | 108 | 11 | 10.19% | 4.8 | 2.12% | 4.81 | fisch | — |
+| /guides/party-exp-and-loot-sharing-guide | 106 | 1 | 0.94% | 6.5 | 2.12% | 0.45 | party exp | 改 title/description |
+| /guides/updates-patch-notes | 100 | 0 | 0.00% | 13.5 | 1.24% | 0.00 | spiritvale jitter | 改 title/description |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.3%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（36.9%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides | 0.49% | 30 | 33.33% | -2.9pt | — |
-| /guides/weapons-guide | 1.15% | 35 | 45.71% | 9.4pt | — |
-| / | 0.75% | 179 | 15.64% | -20.6pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/beginner-guide | 2.80% | 21 | 47.62% | 11.4pt | — |
+| /guides/weapons-guide | 1.13% | 35 | 45.71% | 8.8pt | — |
+| /guides | 0.30% | 30 | 33.33% | -3.6pt | — |
+| / | 0.71% | 180 | 16.11% | -20.8pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 2.42% | 21 | 47.62% | 10.7pt | — |
 

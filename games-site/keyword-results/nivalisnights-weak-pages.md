@@ -40,7 +40,7 @@
 |---|---|---:|---:|---:|---|
 | /guides/beginner-guide | 0.25% | 27 | 29.63% | -9.9pt | — |
 | /guides | 0.47% | 19 | 47.37% | 7.8pt | 样本不足 |
-| /guides/photo-mode-snapshot-quest-guide | 0.93% | 22 | 22.73% | -16.8pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/photo-mode-snapshot-quest-guide | 0.93% | 23 | 26.09% | -13.5pt | 词页不匹配：改首段直答 / 补内容 |
 | / | 0.56% | 26 | 50.00% | 10.4pt | — |
 | /guides/day-night-cycle-guide | 0.63% | 14 | 35.71% | -3.9pt | 样本不足 |
 | /guides/best-business-guide | 0.96% | 20 | 40.00% | 0.4pt | — |

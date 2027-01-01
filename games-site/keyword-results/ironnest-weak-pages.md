@@ -31,7 +31,7 @@
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
 | /guides/beginner-guide | 0.37% | 21 | 19.05% | 1.0pt | — |
-| /guides/story-walkthrough-guide | 0.71% | 53 | 16.98% | -1.1pt | — |
+| /guides/story-walkthrough-guide | 0.71% | 54 | 16.67% | -1.4pt | — |
 | /guides/target-spotting-guide | 0.59% | 20 | 45.00% | 26.9pt | — |
 | /guides/controls-guide | 0.87% | 39 | 17.95% | -0.1pt | — |
 | /guides/map-measurements-guide | 1.04% | 33 | 18.18% | 0.1pt | — |

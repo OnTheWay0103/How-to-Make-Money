@@ -9,18 +9,27 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/money-guide | 8220 | 90 | 1.09% | 6.3 | 0.51% | 2.17 | moonlight peaks money making | — |
-| /guides/romance-guide | 7239 | 44 | 0.61% | 8.4 | 0.51% | 1.20 | can you date multiple people in moonlight peaks | — |
-| /guides/gift-guide | 6584 | 68 | 1.03% | 8.2 | 0.51% | 2.04 | ludo gifts moonlight peaks | — |
-| /guides/potions-guide | 3942 | 6 | 0.15% | 7.8 | 0.51% | 0.30 | moonlight peaks sunscreen | 改 title/description |
-| /guides/fishing-guide | 1992 | 7 | 0.35% | 8.4 | 0.51% | 0.70 | moonlight peaks fish | — |
-| /guides/beginner-guide | 1781 | 7 | 0.39% | 12.4 | 0.39% | 1.00 | moonlight peaks beginner tips | — |
-| /guides/advanced-guide | 888 | 2 | 0.23% | 14.4 | 0.39% | 0.57 | moonlight peaks wiki | — |
-| / | 780 | 5 | 0.64% | 12.6 | 0.39% | 1.63 | moonlight peaks wiki | — |
-| /guides | 514 | 7 | 1.36% | 17.8 | 0.39% | 3.46 | moonlight peaks guide | — |
-| /tier-list | 315 | 0 | 0.00% | 13.2 | 0.39% | 0.00 | moonfruit seeds moonlight peaks | 改 title/description |
-| /guides/mining-guide | 198 | 1 | 0.51% | 7.5 | 0.51% | 1.00 | how to mine moonlight | — |
-| /guides/cooking-recipes-guide | 180 | 0 | 0.00% | 6.4 | 0.51% | 0.00 | gazpacho moonlight peaks | 改 title/description |
+| /guides/money-guide | 8716 | 103 | 1.18% | 6.1 | 0.49% | 2.41 | moonlight peaks money making | — |
+| /guides/romance-guide | 6988 | 38 | 0.54% | 8.4 | 0.49% | 1.11 | can you date multiple people in moonlight peaks | — |
+| /guides/gift-guide | 6279 | 63 | 1.00% | 8.2 | 0.49% | 2.05 | pumpkin head moonlight peaks gifts | — |
+| /guides/potions-guide | 4213 | 6 | 0.14% | 7.7 | 0.49% | 0.29 | moonlight peaks sunscreen | 改 title/description |
+| /guides/fishing-guide | 2090 | 7 | 0.33% | 8.5 | 0.49% | 0.68 | moonlight peaks fish | — |
+| /guides/beginner-guide | 1862 | 9 | 0.48% | 11.5 | 0.48% | 1.00 | moonlight peaks beginner tips | — |
+| /guides/advanced-guide | 762 | 1 | 0.13% | 14.2 | 0.48% | 0.27 | moonlight peaks wiki | 改 title/description |
+| / | 715 | 5 | 0.70% | 12.7 | 0.48% | 1.45 | moonlight peaks wiki | — |
+| /guides | 506 | 4 | 0.79% | 18.4 | 0.48% | 1.64 | moonlight peaks guide | — |
+| /tier-list | 287 | 0 | 0.00% | 13.0 | 0.48% | 0.00 | moonfruit seeds moonlight peaks | 改 title/description |
+| /guides/mining-guide | 204 | 1 | 0.49% | 7.8 | 0.49% | 1.00 | how to mine moonlight | — |
+| /guides/cooking-recipes-guide | 172 | 0 | 0.00% | 6.7 | 0.49% | 0.00 | gazpacho moonlight peaks | 改 title/description |
+
+## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
+
+- 口径：mobile 曝光 ≥ 200 且 desktop 曝光 ≥ 50；mobile CTR < desktop CTR × 0.6 且差值 ≥ 1 个百分点 → 判 mobile-gap。
+- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。
+
+| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |
+|---|---:|---:|---:|---:|---:|---|
+| （无 mobile-gap 页） | — | — | — | — | — | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -30,13 +39,13 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/money-guide | 1.09% | 124 | 33.06% | 13.7pt | — |
-| /guides/romance-guide | 0.61% | 62 | 19.35% | 0.0pt | — |
-| /guides/gift-guide | 1.03% | 92 | 17.39% | -2.0pt | — |
-| /guides/potions-guide | 0.15% | 17 | 17.65% | -1.7pt | 样本不足 |
-| /guides/fishing-guide | 0.35% | 11 | 9.09% | -10.3pt | 样本不足 |
-| /guides/beginner-guide | 0.39% | 13 | 46.15% | 26.8pt | 样本不足 |
-| /guides/advanced-guide | 0.23% | 5 | 20.00% | 0.6pt | 样本不足 |
-| / | 0.64% | 19 | 31.58% | 12.2pt | 样本不足 |
-| /guides | 1.36% | 10 | 30.00% | 10.6pt | 样本不足 |
+| /guides/money-guide | 1.18% | 124 | 33.06% | 13.7pt | — |
+| /guides/romance-guide | 0.54% | 62 | 19.35% | 0.0pt | — |
+| /guides/gift-guide | 1.00% | 92 | 17.39% | -2.0pt | — |
+| /guides/potions-guide | 0.14% | 17 | 17.65% | -1.7pt | 样本不足 |
+| /guides/fishing-guide | 0.33% | 11 | 9.09% | -10.3pt | 样本不足 |
+| /guides/beginner-guide | 0.48% | 13 | 46.15% | 26.8pt | 样本不足 |
+| /guides/advanced-guide | 0.13% | 5 | 20.00% | 0.6pt | 样本不足 |
+| / | 0.70% | 19 | 31.58% | 12.2pt | 样本不足 |
+| /guides | 0.79% | 10 | 30.00% | 10.6pt | 样本不足 |
 

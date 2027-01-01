@@ -9,17 +9,17 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/groundbranch-weapons | 1332 | 21 | 1.58% | 6.7 | 1.17% | 1.35 | ground branch weapons | — |
-| /guides/groundbranch-multiplayer-coop | 1056 | 6 | 0.57% | 6.1 | 1.17% | 0.49 | ground branch multiplayer | 改 title/description |
-| /guides/groundbranch-maps | 956 | 43 | 4.50% | 4.5 | 1.17% | 3.85 | ground branch maps | — |
-| /guides/groundbranch-settings-controls | 873 | 16 | 1.83% | 6.2 | 1.17% | 1.57 | ground branch console commands | — |
-| /guides/groundbranch-beginner-guide | 649 | 4 | 0.62% | 7.5 | 1.17% | 0.53 | ground branch walkthrough | — |
-| /guides/groundbranch-mods | 557 | 8 | 1.44% | 7.1 | 1.17% | 1.23 | ground branch mods | — |
-| /guides/ground-branch-vs-operator | 443 | 4 | 0.90% | 5.3 | 1.17% | 0.77 | ground branch vs operator | — |
-| /guides/groundbranch-release-faq | 407 | 0 | 0.00% | 8.2 | 1.17% | 0.00 | is ground branch coming to console | 改 title/description |
-| / | 364 | 15 | 4.12% | 6.5 | 1.17% | 3.52 | ground branch wiki | — |
-| /guides/groundbranch-game-modes | 214 | 1 | 0.47% | 8.3 | 1.17% | 0.40 | — | 改 title/description |
-| /guides | 120 | 2 | 1.67% | 12.7 | — | — | ground branch wiki | 样本不足 |
+| /guides/groundbranch-weapons | 1390 | 20 | 1.44% | 6.6 | 1.23% | 1.17 | ground branch weapons | — |
+| /guides/groundbranch-multiplayer-coop | 1083 | 8 | 0.74% | 6.0 | 1.23% | 0.60 | ground branch ai teammates | — |
+| /guides/groundbranch-maps | 905 | 43 | 4.75% | 4.5 | 1.23% | 3.87 | ground branch maps | — |
+| /guides/groundbranch-settings-controls | 851 | 14 | 1.65% | 6.0 | 1.23% | 1.34 | ground branch console commands | — |
+| /guides/ground-branch-vs-operator | 589 | 6 | 1.02% | 5.4 | 1.23% | 0.83 | ground branch vs operator | — |
+| /guides/groundbranch-beginner-guide | 587 | 5 | 0.85% | 7.1 | 1.23% | 0.69 | ground branch walkthrough | — |
+| /guides/groundbranch-mods | 542 | 8 | 1.48% | 7.2 | 1.23% | 1.20 | ground branch modding | — |
+| /guides/groundbranch-release-faq | 358 | 0 | 0.00% | 7.8 | 1.23% | 0.00 | is ground branch coming to console | 改 title/description |
+| / | 341 | 16 | 4.69% | 6.7 | 1.23% | 3.82 | ground branch wiki | — |
+| /guides/groundbranch-game-modes | 198 | 2 | 1.01% | 8.3 | 1.23% | 0.82 | — | — |
+| /guides | 125 | 0 | 0.00% | 12.4 | — | — | ground branch wiki | 样本不足 |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -29,14 +29,14 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/groundbranch-weapons | 1.58% | 36 | 30.56% | 0.0pt | — |
-| /guides/groundbranch-multiplayer-coop | 0.57% | 9 | 55.56% | 25.0pt | 样本不足 |
-| /guides/groundbranch-maps | 4.50% | 44 | 47.73% | 17.2pt | — |
-| /guides/groundbranch-settings-controls | 1.83% | 25 | 24.00% | -6.6pt | — |
-| /guides/groundbranch-beginner-guide | 0.62% | 21 | 19.05% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/groundbranch-mods | 1.44% | 13 | 46.15% | 15.6pt | 样本不足 |
-| /guides/ground-branch-vs-operator | 0.90% | 9 | 44.44% | 13.9pt | 样本不足 |
-| / | 4.12% | 23 | 39.13% | 8.6pt | — |
-| /guides/groundbranch-game-modes | 0.47% | 6 | 50.00% | 19.4pt | 样本不足 |
-| /guides | 1.67% | 4 | 25.00% | -5.6pt | 样本不足 |
+| /guides/groundbranch-weapons | 1.44% | 36 | 30.56% | 0.0pt | — |
+| /guides/groundbranch-multiplayer-coop | 0.74% | 9 | 55.56% | 25.0pt | 样本不足 |
+| /guides/groundbranch-maps | 4.75% | 44 | 47.73% | 17.2pt | — |
+| /guides/groundbranch-settings-controls | 1.65% | 25 | 24.00% | -6.6pt | — |
+| /guides/ground-branch-vs-operator | 1.02% | 9 | 44.44% | 13.9pt | 样本不足 |
+| /guides/groundbranch-beginner-guide | 0.85% | 21 | 19.05% | -11.5pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/groundbranch-mods | 1.48% | 13 | 46.15% | 15.6pt | 样本不足 |
+| / | 4.69% | 23 | 39.13% | 8.6pt | — |
+| /guides/groundbranch-game-modes | 1.01% | 6 | 50.00% | 19.4pt | 样本不足 |
+| /guides | 0.00% | 4 | 25.00% | -5.6pt | 样本不足 |
 

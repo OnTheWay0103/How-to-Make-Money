@@ -30,7 +30,7 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/beginner-guide | 1.56% | 155 | 40.00% | 3.8pt | — |
+| /guides/beginner-guide | 1.56% | 157 | 39.49% | 3.2pt | — |
 | /guides/unlock-guide | 3.46% | 80 | 36.25% | 0.0pt | — |
 | /guides/talents-tier-list | 3.70% | 79 | 35.44% | -0.8pt | — |
 

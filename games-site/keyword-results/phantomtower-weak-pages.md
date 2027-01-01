@@ -9,10 +9,11 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| / | 248 | 10 | 4.03% | 7.3 | 5.57% | 0.72 | phantom tower | — |
-| /guides/advanced-strategies | 145 | 7 | 4.83% | 6.8 | 5.57% | 0.87 | phantom tower best class | — |
-| /tier-list | 111 | 7 | 6.31% | 8.7 | 5.57% | 1.13 | phantom tower best class | — |
-| /guides/beginner-guide | 105 | 8 | 7.62% | 6.0 | 5.57% | 1.37 | phantom guide | — |
+| / | 242 | 10 | 4.13% | 7.2 | 7.55% | 0.55 | phantom tower | — |
+| /guides/advanced-strategies | 144 | 7 | 4.86% | 6.3 | 7.55% | 0.64 | phantom tower best class | — |
+| /guides/beginner-guide | 106 | 8 | 7.55% | 5.9 | 7.55% | 1.00 | phantom guide | — |
+| /tier-list | 103 | 8 | 7.77% | 7.8 | 7.55% | 1.03 | phantom tower best class | — |
+| /guides/classes-guide | 101 | 9 | 8.91% | 4.5 | 7.55% | 1.18 | phantom tower best class | — |
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
@@ -22,8 +23,9 @@
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| / | 4.03% | 15 | 60.00% | — | 样本不足 |
-| /guides/advanced-strategies | 4.83% | 10 | 40.00% | — | 样本不足 |
-| /tier-list | 6.31% | 10 | 70.00% | — | 样本不足 |
-| /guides/beginner-guide | 7.62% | 7 | 85.71% | — | 样本不足 |
+| / | 4.13% | 15 | 60.00% | — | 样本不足 |
+| /guides/advanced-strategies | 4.86% | 10 | 40.00% | — | 样本不足 |
+| /guides/beginner-guide | 7.55% | 7 | 85.71% | — | 样本不足 |
+| /tier-list | 7.77% | 10 | 70.00% | — | 样本不足 |
+| /guides/classes-guide | 8.91% | 10 | 80.00% | — | 样本不足 |
 

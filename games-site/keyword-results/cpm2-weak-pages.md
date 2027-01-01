@@ -9,10 +9,10 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/cpm2-coins-money-guide | 17568 | 241 | 1.37% | 5.2 | 2.39% | 0.57 | how to get coins in car parking multiplayer 2 | — |
-| /guides/cpm2-faq | 3302 | 3 | 0.09% | 8.3 | 2.39% | 0.04 | is cpm2 on ps5 | 改 title/description |
-| / | 674 | 63 | 9.35% | 7.0 | 2.39% | 3.92 | cpm2 wiki | — |
-| /guides | 147 | 5 | 3.40% | 8.9 | 2.39% | 1.43 | cpm2 wiki | — |
+| /guides/cpm2-coins-money-guide | 17342 | 236 | 1.36% | 5.2 | 2.44% | 0.56 | how to get coins in car parking multiplayer 2 | — |
+| /guides/cpm2-faq | 3224 | 3 | 0.09% | 8.3 | 2.44% | 0.04 | is cpm2 on ps5 | 改 title/description |
+| / | 652 | 58 | 8.90% | 7.0 | 2.44% | 3.64 | cpm2 wiki | — |
+| /guides | 142 | 5 | 3.52% | 8.9 | 2.44% | 1.44 | cpm2 wiki | — |
 
 ## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
 
@@ -25,14 +25,14 @@
 
 ## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
 
-- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（34.2%）低 10 个百分点以上 → 判「词页不匹配」。
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（33.9%）低 10 个百分点以上 → 判「词页不匹配」。
 - 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
 - 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
 
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
-| /guides/cpm2-coins-money-guide | 1.37% | 389 | 34.19% | 0.0pt | — |
-| /guides/cpm2-faq | 0.09% | 36 | 22.22% | -12.0pt | 词页不匹配：改首段直答 / 补内容 |
-| / | 9.35% | 95 | 40.00% | 5.8pt | — |
-| /guides | 3.40% | 17 | 52.94% | 18.8pt | 样本不足 |
+| /guides/cpm2-coins-money-guide | 1.36% | 392 | 33.93% | 0.0pt | — |
+| /guides/cpm2-faq | 0.09% | 36 | 22.22% | -11.7pt | 词页不匹配：改首段直答 / 补内容 |
+| / | 8.90% | 95 | 40.00% | 6.1pt | — |
+| /guides | 3.52% | 17 | 52.94% | 19.0pt | 样本不足 |
 

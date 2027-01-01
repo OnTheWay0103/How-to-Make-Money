@@ -9,40 +9,40 @@
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
-| /guides/story-walkthrough | 19062 | 152 | 0.80% | 6.3 | 0.83% | 0.96 | shift at midnight clyde | — |
-| /guides/enemy-bestiary | 7919 | 90 | 1.14% | 6.1 | 0.83% | 1.37 | shift at midnight bear | — |
-| /guides/norbert-the-gnome-guide | 5600 | 62 | 1.11% | 4.8 | 0.83% | 1.34 | shift at midnight norbert | — |
-| /guides/endings-guide | 3426 | 26 | 0.76% | 6.3 | 0.83% | 0.92 | shift at midnight ending | — |
-| /guides/dentist-guide | 3018 | 23 | 0.76% | 5.4 | 0.83% | 0.92 | shift at midnight dentist | — |
-| /guides/beginner-guide | 2190 | 17 | 0.78% | 9.0 | 0.83% | 0.94 | how to play shift at midnight | — |
-| /guides/bug-fixes-stuck-items-softlocks | 2142 | 32 | 1.49% | 4.3 | 0.83% | 1.81 | shift at midnight stuck restocking | — |
-| /guides/doppelganger-guide | 2084 | 10 | 0.48% | 6.4 | 0.83% | 0.58 | shift at midnight doppelganger | — |
-| /guides/faq-content | 2065 | 4 | 0.19% | 8.2 | 0.83% | 0.23 | shift at midnight | 改 title/description |
-| /guides/money-guide | 1872 | 31 | 1.66% | 5.5 | 0.83% | 2.00 | money shift game | — |
-| /guides/pets-guide | 1693 | 14 | 0.83% | 5.7 | 0.83% | 1.00 | shift at midnight pet | — |
-| /guides/multiplayer-faq-guide | 1664 | 1 | 0.06% | 5.9 | 0.83% | 0.07 | is shift at midnight 4 players | 改 title/description |
-| /guides/new-customers-guide | 1582 | 11 | 0.70% | 7.0 | 0.83% | 0.84 | toby finch shift at midnight | — |
-| /guides/endings-explained-guide | 1379 | 10 | 0.73% | 7.3 | 0.83% | 0.88 | shift at midnight you owe us life | — |
-| / | 1130 | 12 | 1.06% | 11.9 | — | — | shift at midnight wiki | 样本不足 |
-| /guides/driver-flamez-guide | 918 | 26 | 2.83% | 4.1 | 0.83% | 3.42 | shift at midnight flamez car | — |
-| /guides/failed-to-load-il2cpp-launch-error-guide | 718 | 5 | 0.70% | 7.9 | 0.83% | 0.84 | failed to load il2cpp | — |
-| /guides/after-night-13-guide | 651 | 17 | 2.61% | 6.6 | 0.83% | 3.16 | shift at midnight night 13 | — |
-| /guides/speedrun-guide | 572 | 6 | 1.05% | 9.1 | 0.83% | 1.27 | shift at midnight speedrun | — |
-| /guides/controller-support-steam-deck-guide | 522 | 3 | 0.57% | 5.2 | 0.83% | 0.69 | shift at midnight controller support | — |
-| /guides/entity-survival-guide | 502 | 3 | 0.60% | 5.1 | 0.83% | 0.72 | shift at midnight entity | — |
-| /guides/disconnected-from-host-guide | 434 | 13 | 3.00% | 4.3 | 0.83% | 3.62 | shift at midnight disconnected from host | — |
-| /guides/customer-stuck-duplicate-guide | 420 | 0 | 0.00% | 4.6 | 0.83% | 0.00 | shift at midnight stuck stocking shelf | 改 title/description |
-| /tier-list | 409 | 15 | 3.67% | 5.5 | 0.83% | 4.44 | shift at midnight weapons | — |
-| /guides/forest-limbs-stuck-guide | 310 | 10 | 3.23% | 4.1 | 0.83% | 3.90 | shift at midnight limbs in forest | — |
-| /guides/night-wont-end-after-entity-guide | 227 | 5 | 2.20% | 4.6 | 0.83% | 2.66 | what happens if i die | — |
-| /guides/private-lobby-guide | 210 | 2 | 0.95% | 9.2 | 0.83% | 1.15 | shift at midnight join mid game | — |
-| /guides/coop-strategy-guide | 197 | 2 | 1.02% | 7.7 | 0.83% | 1.23 | does shift at midnight have proximity chat | — |
-| /guides/emotion-scanner-missing-guide | 189 | 1 | 0.53% | 5.4 | 0.83% | 0.64 | shift at midnight emotion detector | — |
-| /guides/final-chase-too-hard-guide | 160 | 3 | 1.88% | 5.0 | 0.83% | 2.27 | last shift at midnight | — |
-| /guides/outdoor-tasks-forest-guide | 158 | 0 | 0.00% | 4.4 | 0.83% | 0.00 | shift at midnight forest | 改 title/description |
-| /guides/spin-wheel-guide | 135 | 3 | 2.22% | 5.0 | 0.83% | 2.69 | shift at midnight heart of tokens | — |
-| /guides/save-not-syncing-steam-cloud-guide | 115 | 2 | 1.74% | 5.4 | 0.83% | 2.10 | shift at midnight save file | — |
-| /guides/traps-disappearing-guide | 107 | 0 | 0.00% | 5.8 | 0.83% | 0.00 | shift at midnight stuck stocking | 改 title/description |
+| /guides/story-walkthrough | 18594 | 148 | 0.80% | 6.3 | 0.79% | 1.01 | shift at midnight clyde | — |
+| /guides/enemy-bestiary | 7670 | 88 | 1.15% | 6.1 | 0.79% | 1.45 | shift at midnight bear | — |
+| /guides/norbert-the-gnome-guide | 5478 | 61 | 1.11% | 4.8 | 0.79% | 1.41 | shift at midnight norbert | — |
+| /guides/endings-guide | 3374 | 26 | 0.77% | 6.3 | 0.79% | 0.97 | shift at midnight ending | — |
+| /guides/dentist-guide | 2910 | 23 | 0.79% | 5.4 | 0.79% | 1.00 | shift at midnight dentist | — |
+| /guides/beginner-guide | 2115 | 16 | 0.76% | 9.0 | 0.79% | 0.96 | how to play shift at midnight | — |
+| /guides/bug-fixes-stuck-items-softlocks | 2098 | 32 | 1.53% | 4.3 | 0.79% | 1.93 | shift at midnight stuck restocking | — |
+| /guides/faq-content | 2051 | 3 | 0.15% | 8.2 | 0.79% | 0.19 | shift at midnight | 改 title/description |
+| /guides/doppelganger-guide | 2023 | 9 | 0.44% | 6.4 | 0.79% | 0.56 | shift at midnight doppelganger | — |
+| /guides/money-guide | 1830 | 29 | 1.58% | 5.5 | 0.79% | 2.00 | money shift game | — |
+| /guides/multiplayer-faq-guide | 1661 | 1 | 0.06% | 5.9 | 0.79% | 0.08 | is shift at midnight 4 players | 改 title/description |
+| /guides/pets-guide | 1656 | 13 | 0.79% | 5.6 | 0.79% | 0.99 | shift at midnight pet | — |
+| /guides/new-customers-guide | 1545 | 11 | 0.71% | 7.0 | 0.79% | 0.90 | toby finch shift at midnight | — |
+| /guides/endings-explained-guide | 1288 | 9 | 0.70% | 7.5 | 0.79% | 0.88 | shift at midnight you owe us life | — |
+| / | 1069 | 11 | 1.03% | 12.1 | — | — | shift at midnight wiki | 样本不足 |
+| /guides/driver-flamez-guide | 918 | 26 | 2.83% | 4.1 | 0.79% | 3.58 | shift at midnight flamez car | — |
+| /guides/failed-to-load-il2cpp-launch-error-guide | 718 | 5 | 0.70% | 7.9 | 0.79% | 0.88 | failed to load il2cpp | — |
+| /guides/after-night-13-guide | 637 | 17 | 2.67% | 6.6 | 0.79% | 3.38 | shift at midnight night 13 | — |
+| /guides/speedrun-guide | 540 | 4 | 0.74% | 9.2 | 0.79% | 0.94 | shift at midnight speedrun | — |
+| /guides/controller-support-steam-deck-guide | 504 | 3 | 0.60% | 5.2 | 0.79% | 0.75 | shift at midnight controller support | — |
+| /guides/entity-survival-guide | 491 | 3 | 0.61% | 5.1 | 0.79% | 0.77 | shift at midnight entity | — |
+| /guides/disconnected-from-host-guide | 434 | 13 | 3.00% | 4.3 | 0.79% | 3.79 | shift at midnight disconnected from host | — |
+| /guides/customer-stuck-duplicate-guide | 420 | 0 | 0.00% | 4.6 | 0.79% | 0.00 | shift at midnight stuck stocking shelf | 改 title/description |
+| /tier-list | 402 | 15 | 3.73% | 5.5 | 0.79% | 4.72 | shift at midnight weapons | — |
+| /guides/forest-limbs-stuck-guide | 286 | 8 | 2.80% | 4.1 | 0.79% | 3.54 | shift at midnight limbs in forest | — |
+| /guides/night-wont-end-after-entity-guide | 227 | 5 | 2.20% | 4.6 | 0.79% | 2.79 | what happens if i die | — |
+| /guides/coop-strategy-guide | 192 | 2 | 1.04% | 7.8 | 0.79% | 1.32 | does shift at midnight have proximity chat | — |
+| /guides/private-lobby-guide | 192 | 2 | 1.04% | 9.4 | 0.79% | 1.32 | shift at midnight join mid game | — |
+| /guides/emotion-scanner-missing-guide | 184 | 1 | 0.54% | 5.4 | 0.79% | 0.69 | shift at midnight emotion detector | — |
+| /guides/final-chase-too-hard-guide | 160 | 3 | 1.88% | 5.0 | 0.79% | 2.37 | last shift at midnight | — |
+| /guides/outdoor-tasks-forest-guide | 158 | 0 | 0.00% | 4.4 | 0.79% | 0.00 | shift at midnight forest | 改 title/description |
+| /guides/spin-wheel-guide | 135 | 3 | 2.22% | 5.0 | 0.79% | 2.81 | shift at midnight heart of tokens | — |
+| /guides/save-not-syncing-steam-cloud-guide | 115 | 2 | 1.74% | 5.4 | 0.79% | 2.20 | shift at midnight save file | — |
+| /guides/traps-disappearing-guide | 103 | 0 | 0.00% | 5.9 | 0.79% | 0.00 | shift at midnight stuck stocking | 改 title/description |
 
 ## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）
 
@@ -62,12 +62,12 @@
 | 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
 |---|---|---:|---:|---:|---|
 | /guides/story-walkthrough | 0.80% | 176 | 31.82% | -1.2pt | — |
-| /guides/enemy-bestiary | 1.14% | 113 | 40.71% | 7.7pt | — |
+| /guides/enemy-bestiary | 1.15% | 113 | 40.71% | 7.7pt | — |
 | /guides/norbert-the-gnome-guide | 1.11% | 80 | 37.50% | 4.5pt | — |
-| /guides/endings-guide | 0.76% | 42 | 26.19% | -6.8pt | — |
-| /guides/dentist-guide | 0.76% | 34 | 14.71% | -18.3pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/beginner-guide | 0.78% | 44 | 25.00% | -8.0pt | — |
-| /guides/bug-fixes-stuck-items-softlocks | 1.49% | 38 | 34.21% | 1.2pt | — |
-| /guides/money-guide | 1.66% | 41 | 46.34% | 13.3pt | — |
+| /guides/endings-guide | 0.77% | 42 | 26.19% | -6.8pt | — |
+| /guides/dentist-guide | 0.79% | 34 | 14.71% | -18.3pt | 词页不匹配：改首段直答 / 补内容 |
+| /guides/beginner-guide | 0.76% | 44 | 25.00% | -8.0pt | — |
+| /guides/bug-fixes-stuck-items-softlocks | 1.53% | 38 | 34.21% | 1.2pt | — |
+| /guides/money-guide | 1.58% | 41 | 46.34% | 13.3pt | — |
 | /guides/driver-flamez-guide | 2.83% | 32 | 31.25% | -1.8pt | — |
 

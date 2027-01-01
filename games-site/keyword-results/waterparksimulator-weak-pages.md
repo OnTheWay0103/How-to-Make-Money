@@ -38,7 +38,7 @@
 | /guides | 0.77% | 57 | 33.33% | 0.9pt | — |
 | /guides/park-design-layout-guide | 3.78% | 117 | 32.48% | 0.0pt | — |
 | /guides/repair-breakdown-golden-hammer-guide | 0.34% | 33 | 21.21% | -11.3pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/museum-questline-guide | 2.10% | 83 | 28.92% | -3.6pt | — |
+| /guides/museum-questline-guide | 2.10% | 84 | 28.57% | -3.9pt | — |
 | /guides/controls-guide | 0.44% | 19 | 47.37% | 14.9pt | 样本不足 |
 | /guides/beginner-guide | 0.53% | 23 | 30.43% | -2.0pt | — |
 | /guides/research-tree-guide | 1.50% | 26 | 30.77% | -1.7pt | — |

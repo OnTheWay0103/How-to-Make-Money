@@ -2,7 +2,7 @@
 
 - 数据窗口：2026-12-04 → 2026-12-31（GSC 延迟 2-3 天，截止日已回退 2 天）
 - 数据来自 GSC API，未估算；筛选条件：曝光 ≥ 10、平均排名 ≤ 50、已建页可覆盖的跳过。
-- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 93 条、已有专门小节 12 条、只在正文提过 8 条。
+- 品牌词按残余词规则排除（站名 + 游戏名里的词扣掉后为空即跳过）；本次跳过品牌/导航词 3 条、已有独立页 89 条、已有专门小节 10 条、只在正文提过 7 条。
 
 > GSC query 只证明有人这么搜，不证明游戏里有这个东西。写页前素材仍按双源规则走。
 
@@ -10,10 +10,10 @@
 
 | query | 曝光 | 点击 | CTR | 平均排名 | 建议页型 | 现有最接近的页 | 判定 |
 |---|---|---|---|---|---|---|---|
-| moonlight peaks glückspulver | 36 | 0 | 0.00% | 5.9 | 核心机制 | faq | 观察 |
+| moonlight peaks glückspulver | 39 | 0 | 0.00% | 6.2 | 核心机制 | faq | 观察 |
 | moonlight peaks geld verdienen | 12 | 0 | 0.00% | 14.3 | 核心机制 | advanced-guide | 观察 |
-| moonlight peaks glücksstaub | 12 | 0 | 0.00% | 7.5 | 核心机制 | faq | 观察 |
-| moonlight peaks hauptstory | 11 | 0 | 0.00% | 5.8 | 核心机制 | advanced-guide | 观察 |
+| moonlight peaks glücksstaub | 12 | 0 | 0.00% | 7.4 | 核心机制 | faq | 观察 |
+| moonlight peaks hauptstory | 12 | 0 | 0.00% | 6.2 | 核心机制 | advanced-guide | 观察 |
 
 共 4 条候选，其中「该写」0 条。
 
@@ -23,12 +23,11 @@
 
 | query | 曝光 | 平均排名 | 落点页 |
 |---|---|---|---|
-| moonlight peaks most profitable items | 19 | 4.7 | advanced-guide |
-| moonlight peaks vampire spouse | 15 | 5.1 | advanced-guide |
-| leftsee moonlight peaks | 13 | 13.8 | fishing-guide |
-| moonlight peaks romance options | 13 | 22.8 | advanced-guide |
+| moonlight peaks most profitable items | 22 | 4.0 | advanced-guide |
+| moonlight peaks vampire spouse | 16 | 5.5 | advanced-guide |
 | drikker moonlight peaks | 12 | 46.2 | advanced-guide |
-| moonlight peaks dracula crest | 12 | 9.2 | beginner-guide |
-| moonlight peaks samael gifts | 10 | 9.2 | advanced-guide |
+| leftsee moonlight peaks | 12 | 14.4 | fishing-guide |
+| moonlight peaks dracula crest | 11 | 9.3 | beginner-guide |
+| moonlight peaks love interests | 10 | 19.5 | beginner-guide |
 | violet moonlight peaks | 10 | 9.7 | advanced-guide |
 

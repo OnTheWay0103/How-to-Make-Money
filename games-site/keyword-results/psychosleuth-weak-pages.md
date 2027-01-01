@@ -33,5 +33,5 @@
 |---|---|---:|---:|---:|---|
 | /guides/endings-and-deaths | 5.10% | 119 | 55.46% | 0.0pt | — |
 | / | 8.07% | 101 | 34.65% | -20.8pt | 词页不匹配：改首段直答 / 补内容 |
-| /guides/cognitive-disorders-guide | 8.48% | 28 | 75.00% | 19.5pt | — |
+| /guides/cognitive-disorders-guide | 8.48% | 29 | 75.86% | 20.4pt | — |
 
