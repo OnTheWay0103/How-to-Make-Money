@@ -29,7 +29,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { coversTokens, gameNameOf, indexSitePages, siteNameOf, tokensOf } from './lib/site-pages.mjs';
 import { ledgerHostOfDir, resolveLedgerTable, lark, cellScalar } from './lib/month-ledger.mjs';
-import { weakPageTasks } from './lib/weak-pages.mjs';
+import { weakPageTasks, deviceGapTasks, DEVICE_GAP_ACTION } from './lib/weak-pages.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const RAW_FILE = path.join(REPO, 'logs', 'gsc-raw.json');
@@ -334,6 +334,36 @@ function analyzeSite(site, gsc, state) {
     });
   }
 
+  // 移动端 CTR 差距（2027-01-01 加，GSC device 维度；lib/weak-pages.mjs 同源）
+  // 手机 SERP 标题约 60 字符被截断 → mobile CTR 远低于 desktop；动作：主词前置 / 缩短 title。
+  // 与 weak-page 同一页时：若已派了 weak-page（整体 CTR 低），不再重复派 device 任务。
+  const weakTargets = new Set(tasks.filter((t) => t.type === 'weak-page').map((t) => t.targetPage));
+  for (const g of deviceGapTasks(gsc)) {
+    const m = String(g.page || '').match(/^\/guides\/([^/]+)$/);
+    if (!m) continue;
+    const slug = m[1];
+    if (!guideSlugs.has(slug)) continue;
+    if (weakTargets.has(slug)) continue; // 已在 weak-page 里（整体弱），不重复
+    tasks.push({
+      site,
+      host,
+      type: 'weak-page-device',
+      source: 'gsc',
+      device: 'mobile',
+      query: '',
+      impressions: g.mobileImpressions,
+      clicks: g.mobileClicks,
+      ctr: Number((g.mobileCtr * 100).toFixed(2)),
+      position: null,
+      coverage: 'meta',
+      action: 'rewrite-title',
+      targetPage: slug,
+      mobileCtr: Number((g.mobileCtr * 100).toFixed(2)),
+      desktopCtr: Number((g.desktopCtr * 100).toFixed(2)),
+      score: Math.round(Math.max(1, g.mobileImpressions) * Math.max(0.3, g.desktopCtr - g.mobileCtr)),
+    });
+  }
+
   // 谷歌下拉：游戏名 + 站内高曝光 query（最多 6 个种子）
   let autocompleteError = null;
   let suggestions = 0;
@@ -381,7 +411,7 @@ function analyzeSite(site, gsc, state) {
   // 比如 stages 页「two largest cities」既是漏点又是弱页，两个动作都要做）。
   const byQuery = new Map();
   for (const t of tasks) {
-    if (t.type === 'weak-page') { byQuery.set(`${t.site}||page||${t.targetPage}||${t.query.toLowerCase()}`, t); continue; }
+    if (t.type === 'weak-page' || t.type === 'weak-page-device') { byQuery.set(`${t.site}||${t.type}||page||${t.targetPage}||${t.query.toLowerCase()}`, t); continue; }
     const key = `${t.site}||${t.query.toLowerCase()}`;
     const prev = byQuery.get(key);
     if (!prev || t.score > prev.score) byQuery.set(key, t);
@@ -442,6 +472,7 @@ function renderReport(result) {
   lines.push('- `new-page`：站内没有这个话题，建新页。');
   lines.push('- `add-section`：已有页但缺这一节，在原页补 H2/H3，不要新开页。');
   lines.push('- `rewrite-title`（type=weak-page）：页面排得上但 CTR < 同排名桶中位数×0.5 → 改该页 frontmatter 的 title/description（≤60 / 140–160 字符），让标题命中 `query` 列的词；正文已有对应内容时不要改正文。');
+  lines.push('- `rewrite-title`（type=weak-page-device，device=mobile）：mobile CTR 明显低于 desktop（< ×0.6 且差 ≥1 个点）→ 手机 SERP 把 title 截断了；把主词前置 / 缩短 title（≤60），description 同步，正文不改。');
   lines.push('- GSC 曝光只证明有人搜，不证明游戏里有这个东西；写页前按双源规则核实。');
   lines.push('- 下拉词没有绝对搜索量，只作补充线索，优先级低于 GSC 缺口。');
   lines.push('');

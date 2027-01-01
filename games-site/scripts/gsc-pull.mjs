@@ -156,6 +156,8 @@ async function pullSite(dir) {
     queries: [],
     pages: [],
     pairs: [],
+    devices: [],
+    pageDevices: [],
   };
 
   try {
@@ -163,6 +165,8 @@ async function pullSite(dir) {
     const queryRows = await fetchDims(siteUrl, ['query'], startDate, endDate);
     const pageRows = await fetchDims(siteUrl, ['page'], startDate, endDate);
     const pairRows = await fetchDims(siteUrl, ['query', 'page'], startDate, endDate);
+    const deviceRows = await fetchDims(siteUrl, ['device'], startDate, endDate);
+    const pageDeviceRows = await fetchDims(siteUrl, ['page', 'device'], startDate, endDate);
     const prevRows = await fetchDims(siteUrl, ['date'], prevStart, prevEnd);
 
     const empty = !dateRows.length && !queryRows.length && !pageRows.length && !pairRows.length;
@@ -177,6 +181,12 @@ async function pullSite(dir) {
       pairs: pairRows.map((r) => ({
         query: r.keys?.[0] ?? '',
         page: r.keys?.[1] ?? '',
+        ...metricRow(r),
+      })),
+      devices: deviceRows.map((r) => ({ device: r.keys?.[0] ?? '', ...metricRow(r) })),
+      pageDevices: pageDeviceRows.map((r) => ({
+        page: r.keys?.[0] ?? '',
+        device: r.keys?.[1] ?? '',
         ...metricRow(r),
       })),
     };

@@ -5,7 +5,7 @@
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
 - GSC 的 page 维度会把 `#锚点` 拆成独立行，本报告已按「origin + 路径」合并后再算 CTR；曝光/点击为同页各锚点之和。
-- **批 1 只用 GSC 的 CTR 口径**：§4.2 里 GA4 sessions / 参与率的联合判定留到批 2，本报告没有做，也不假装做过。
+- **主判定表只用 GSC 的 CTR 口径**（批 1）；GA4 sessions / 参与率的联合判定见文末「GA4 落地页参与率」节（2027-01-01 起，批 2）——取不到 GA4 时不显示该节，MUST NOT 假装做过。
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
@@ -29,4 +29,23 @@
 | /guides/npc-relationships-guide | 372 | 7 | 1.88% | 11.4 | 0.56% | 3.35 | nivalis nights romance | — |
 | /guides/fill-venue-inventory-stuck-guide | 324 | 3 | 0.93% | 8.1 | 0.67% | 1.39 | nivalis nights fill venue inventory | — |
 | /guides/cyberpunk-cafe-restaurant-games | 289 | 3 | 1.04% | 6.2 | 0.67% | 1.56 | cyberpunk ramen shop game | — |
+
+## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
+
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（38.2%）低 10 个百分点以上 → 判「词页不匹配」。
+- 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
+- 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
+
+| 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
+|---|---|---:|---:|---:|---|
+| /guides/beginner-guide | 0.25% | 27 | 29.63% | -8.6pt | — |
+| /guides | 0.47% | 19 | 47.37% | 9.2pt | 样本不足 |
+| /guides/photo-mode-snapshot-quest-guide | 0.93% | 23 | 21.74% | -16.4pt | 词页不匹配：改首段直答 / 补内容 |
+| / | 0.56% | 26 | 50.00% | 11.8pt | — |
+| /guides/day-night-cycle-guide | 0.63% | 14 | 35.71% | -2.5pt | 样本不足 |
+| /guides/best-business-guide | 0.96% | 20 | 40.00% | 1.8pt | — |
+| /guides/no-customers-venue-empty-guide | 1.38% | 25 | 44.00% | 5.8pt | — |
+| /guides/hidden-locations-guide | 1.26% | 22 | 36.36% | -1.8pt | — |
+| /guides/thaddeus-retirement-quest-guide | 5.46% | 42 | 47.62% | 9.4pt | — |
+| /guides/fill-venue-inventory-stuck-guide | 0.93% | 24 | 4.17% | -34.0pt | 词页不匹配：改首段直答 / 补内容 |
 

@@ -144,3 +144,58 @@ export function weakPageRows(record) {
 export function weakPageTasks(record) {
   return weakPageRows(record).filter((r) => r.weak);
 }
+
+/* ─── 设备维度（2027-01-01 加，GSC device 维度） ─────────────────── */
+
+/**
+ * 移动端 CTR 明显低于桌面端的页 —— 典型的「标题在移动端被截断」信号。
+ *
+ * 为什么看设备：Google 的 title 在手机 SERP 上大约 60 字符就会被截断，
+ * 桌面端能显示 ~70+；一个页整体 CTR 正常、但手机端远低于桌面端，
+ * 通常说明 title 前半段没放对（放到后半段的词手机上被切掉了）。
+ *
+ * 口径（站内自参照，不引入外部基准）：
+ *   - 用 pageDevices（page + device 两维，锚点先合并回路径）；
+ *   - 要求 mobile impressions ≥ MIN_IMPRESSIONS 且 desktop impressions ≥ MIN_IMPRESSIONS*2（样本太小不判）；
+ *   - mobile CTR < desktop CTR × DEVICE_RATIO 且差值 ≥ 1 个百分点 → 判为 mobile-gap；
+ *   - 只看 /guides/ 页（改 title 的对象）。
+ */
+export const DEVICE_RATIO = 0.6;
+export const DEVICE_MIN_MOBILE = 200;
+export const DEVICE_MIN_DESKTOP = 50;
+export const DEVICE_GAP_ACTION = 'mobile title 前置主词 / 缩短 title';
+
+export function deviceGapRows(record) {
+  const rows = Array.isArray(record?.pageDevices) ? record.pageDevices : [];
+  if (!rows.length) return [];
+  const acc = new Map(); // pathname -> {mobile, desktop}
+  for (const r of rows) {
+    const dev = String(r.device || '').toUpperCase();
+    if (dev !== 'MOBILE' && dev !== 'DESKTOP') continue;
+    const key = pathOf(r.page);
+    const cur = acc.get(key) ?? { page: key, mobile: { clicks: 0, impressions: 0 }, desktop: { clicks: 0, impressions: 0 } };
+    const slot = dev === 'MOBILE' ? cur.mobile : cur.desktop;
+    slot.clicks += r.clicks ?? 0;
+    slot.impressions += r.impressions ?? 0;
+    acc.set(key, cur);
+  }
+  const out = [];
+  for (const c of acc.values()) {
+    if (!c.page.startsWith('/guides/')) continue;
+    const m = c.mobile, d = c.desktop;
+    if (m.impressions < DEVICE_MIN_MOBILE || d.impressions < DEVICE_MIN_DESKTOP) continue;
+    const mctr = m.clicks / m.impressions, dctr = d.clicks / d.impressions;
+    if (dctr <= 0) continue;
+    const ratio = mctr / dctr;
+    const diff = dctr - mctr;
+    const gap = ratio < DEVICE_RATIO && diff >= 0.01;
+    out.push({ page: c.page, mobileImpressions: m.impressions, mobileClicks: m.clicks, mobileCtr: mctr, desktopImpressions: d.impressions, desktopClicks: d.clicks, desktopCtr: dctr, ratio, weak: gap });
+  }
+  out.sort((a, b) => b.mobileImpressions - a.mobileImpressions);
+  return out;
+}
+
+/** 只留 mobile-gap 为 true 的行（维护队列用）。 */
+export function deviceGapTasks(record) {
+  return deviceGapRows(record).filter((r) => r.weak);
+}

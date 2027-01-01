@@ -5,7 +5,7 @@
 - 筛选：曝光 ≥ 100；按平均排名分桶（1-3 / 4-10 / 11-20 / 21-50）；桶内少于 3 页一律「样本不足」不判定。
 - 判定：页面 CTR < 同桶中位数 × 0.5 → 改标题；倍数 = 本页 CTR ÷ 同桶中位数。
 - GSC 的 page 维度会把 `#锚点` 拆成独立行，本报告已按「origin + 路径」合并后再算 CTR；曝光/点击为同页各锚点之和。
-- **批 1 只用 GSC 的 CTR 口径**：§4.2 里 GA4 sessions / 参与率的联合判定留到批 2，本报告没有做，也不假装做过。
+- **主判定表只用 GSC 的 CTR 口径**（批 1）；GA4 sessions / 参与率的联合判定见文末「GA4 落地页参与率」节（2027-01-01 起，批 2）——取不到 GA4 时不显示该节，MUST NOT 假装做过。
 
 | 落地页 | 曝光 | 点击 | CTR | 平均排名 | 同桶中位数 | 倍数 | 参考 query | 建议动作 |
 |---|---|---|---|---|---|---|---|---|
@@ -18,4 +18,22 @@
 | /guides/gone-fishing-sacrifice-quota | 345 | 8 | 2.32% | 4.0 | 2.20% | 1.05 | i want to know the exact number | — |
 | / | 268 | 5 | 1.87% | 9.8 | 2.20% | 0.85 | gone fishing wiki | — |
 | /tier-list | 268 | 2 | 0.75% | 6.4 | 2.20% | 0.34 | gone fishing totems | 改 title/description |
+
+## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）
+
+- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（50.4%）低 10 个百分点以上 → 判「词页不匹配」。
+- 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。
+- 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。
+
+| 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |
+|---|---|---:|---:|---:|---|
+| /guides/gone-fishing-beginner-guide | 0.70% | 44 | 45.45% | -5.0pt | — |
+| /guides/gone-fishing-legendary-fish | 1.60% | 37 | 56.76% | 6.3pt | — |
+| /guides/gone-fishing-enemies-guide | 2.20% | 46 | 60.87% | 10.4pt | — |
+| /guides/gone-fishing-lake-entity-boss | 6.94% | 122 | 47.54% | -2.9pt | — |
+| /guides/gone-fishing-best-perks | 4.70% | 48 | 41.67% | -8.8pt | — |
+| /guides | 3.16% | 30 | 53.33% | 2.9pt | — |
+| /guides/gone-fishing-sacrifice-quota | 2.32% | 14 | 57.14% | 6.7pt | 样本不足 |
+| / | 1.87% | 19 | 57.89% | 7.5pt | 样本不足 |
+| /tier-list | 0.75% | 5 | 60.00% | 9.6pt | 样本不足 |
 

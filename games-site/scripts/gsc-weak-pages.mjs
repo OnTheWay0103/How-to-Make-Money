@@ -23,6 +23,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { ledgerHostOfDir } from './lib/month-ledger.mjs';
 import { siteNameOf } from './lib/site-pages.mjs';
+import { fetchTraffic, gaIdByDir } from './lib/dashboard-traffic.mjs';
 import {
   BUCKETS,
   MIN_IMPRESSIONS,
@@ -30,6 +31,12 @@ import {
   WEAK_RATIO,
   aggregatePages,
   weakPageRows,
+  median,
+  deviceGapRows,
+  DEVICE_RATIO,
+  DEVICE_MIN_MOBILE,
+  DEVICE_MIN_DESKTOP,
+  DEVICE_GAP_ACTION,
 } from './lib/weak-pages.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
@@ -73,7 +80,7 @@ const pct = (v) => `${(v * 100).toFixed(2)}%`;
 
 /* ─── 报告 ──────────────────────────────────────────────────────── */
 
-function writeReport(dir, record, window) {
+function writeReport(dir, record, window, gaTopPages = null) {
   const host = ledgerHostOfDir(dir);
   const siteName = siteNameOf(path.join(REPO, dir)) || dir;
 
@@ -94,7 +101,7 @@ function writeReport(dir, record, window) {
     '- GSC 的 page 维度会把 `#锚点` 拆成独立行，本报告已按「origin + 路径」合并后再算 CTR；曝光/点击为同页各锚点之和。',
   );
   lines.push(
-    `- **批 1 只用 GSC 的 CTR 口径**：§4.2 里 GA4 sessions / 参与率的联合判定留到批 2，本报告没有做，也不假装做过。`,
+    `- **主判定表只用 GSC 的 CTR 口径**（批 1）；GA4 sessions / 参与率的联合判定见文末「GA4 落地页参与率」节（2027-01-01 起，批 2）——取不到 GA4 时不显示该节，MUST NOT 假装做过。`,
   );
   if (overflow) lines.push(`- 另有 ${overflow} 个页排名 > 50，不在任何桶内，未纳入判定。`);
   lines.push('');
@@ -113,10 +120,64 @@ function writeReport(dir, record, window) {
   }
   lines.push('');
 
+  // 设备维度（2027-01-01 加）：mobile CTR 明显低于 desktop → 手机 SERP 标题被截断的典型信号
+  const devRows = deviceGapRows(record);
+  const devGaps = devRows.filter((r) => r.weak);
+  if (devRows.length) {
+    lines.push('## 移动端 CTR 差距（mobile vs desktop，GSC device 维度）');
+    lines.push('');
+    lines.push(`- 口径：mobile 曝光 ≥ ${DEVICE_MIN_MOBILE} 且 desktop 曝光 ≥ ${DEVICE_MIN_DESKTOP}；mobile CTR < desktop CTR × ${DEVICE_RATIO} 且差值 ≥ 1 个百分点 → 判 mobile-gap。`);
+    lines.push(`- 含义：手机 SERP 标题约 60 字符就被截断 → 常见原因是 title 前半段没放主词；动作：把主词前置 / 缩短 title。`);
+    lines.push('');
+    lines.push('| 落地页 | mobile 曝光 | mobile CTR | desktop 曝光 | desktop CTR | mobile/desktop | 建议动作 |');
+    lines.push('|---|---:|---:|---:|---:|---:|---|');
+    if (!devGaps.length) {
+      lines.push('| （无 mobile-gap 页） | — | — | — | — | — | — |');
+    } else {
+      for (const r of devGaps) {
+        lines.push(`| ${cell(r.page)} | ${r.mobileImpressions} | ${pct(r.mobileCtr)} | ${r.desktopImpressions} | ${pct(r.desktopCtr)} | ${r.ratio.toFixed(2)} | ${DEVICE_GAP_ACTION} |`);
+      }
+    }
+    lines.push('');
+  }
+
+  // GA4 落地页参与率（2027-01-01 加，§4.2 批 2）：join 键 = 路径
+  // 判定：sessions ≥ 20 且 该页 engagementRate 比本站其他页中位数低 10 个百分点以上 → 词页不匹配
+  let gaGap = 0;
+  if (gaTopPages && gaTopPages.length) {
+    const withRate = gaTopPages.filter((p) => (p.sessions ?? 0) >= 20 && p.engagementRate != null);
+    const rates = withRate.map((p) => p.engagementRate);
+    const medRate = rates.length ? median(rates) : null;
+    const gaRows = [];
+    for (const r of rows) {
+      const hit = gaTopPages.find((p) => p.path === r.page || p.path === r.page + '/');
+      if (!hit) continue;
+      const sessions = hit.sessions ?? 0;
+      const rate = hit.engagementRate;
+      const mismatch = sessions >= 20 && rate != null && medRate != null && (medRate - rate) >= 0.10;
+      if (mismatch) gaGap++;
+      gaRows.push({ ...r, sessions, rate, mismatch });
+    }
+    if (gaRows.length) {
+      lines.push('## GA4 落地页参与率（§4.2 批 2：词页不匹配，2027-01-01 加）');
+      lines.push('');
+      lines.push(`- 口径：GSC 弱页行 join GA4 topPages（pagePath，近 30 天）；sessions ≥ 20 且 engagementRate 比本站参与率中位数（${medRate == null ? '—' : (medRate * 100).toFixed(1) + '%'}）低 10 个百分点以上 → 判「词页不匹配」。`);
+      lines.push('- 动作三选一：改首段直答 / 拆页（词跨两个意图）/ 补内容（词比页深）。sessions < 20 不服判定（样本不足）。');
+      lines.push('- 只 join 得到 GA4 topPages 里出现的页（每站 top 10 PV 页），不在 top 10 的弱页不显示。');
+      lines.push('');
+      lines.push('| 落地页 | GSC CTR | GA4 sessions | GA4 参与率 | 差值 vs 中位数 | 判定 |');
+      lines.push('|---|---|---:|---:|---:|---|');
+      for (const g of gaRows) {
+        lines.push(`| ${cell(g.page)} | ${pct(g.ctr)} | ${g.sessions} | ${g.rate == null ? '—' : pct(g.rate)} | ${medRate != null && g.rate != null ? ((g.rate - medRate) * 100).toFixed(1) + 'pt' : '—'} | ${g.sessions < 20 ? '样本不足' : g.mismatch ? '词页不匹配：改首段直答 / 补内容' : '—'} |`);
+      }
+      lines.push('');
+    }
+  }
+
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const out = path.join(OUT_DIR, `${slugOf(dir)}-weak-pages.md`);
   fs.writeFileSync(out, `${lines.join('\n')}\n`);
-  return { out, rows: rows.length, weak: rows.filter((r) => r.action === '改 title/description').length };
+  return { out, rows: rows.length, weak: rows.filter((r) => r.action === '改 title/description').length, mobileGap: devGaps.length, gaGap };
 }
 
 /* ─── main ──────────────────────────────────────────────────────── */
@@ -157,6 +218,22 @@ if (SITE_ARG) {
 
 console.log(`GSC 弱页：窗口 ${raw.window.start} → ${raw.window.end}\n`);
 
+// GA4 落地页参与率（via dashboard /api/traffic）——取不到就跳过这一节，MUST NOT 判死
+let traffic = null;
+try {
+  traffic = fetchTraffic();
+} catch (e) {
+  console.warn(`⚠️ GA4 traffic 不可判定，跳过参与率 join：${String(e.message || e).slice(0, 120)}`);
+}
+const gaByDir = new Map();
+if (traffic) {
+  const gaIds = gaIdByDir(REPO);
+  for (const [dir, gaId] of gaIds) {
+    const hit = traffic.sites.find((s) => s.site.gaId === gaId);
+    if (hit?.topPages?.length) gaByDir.set(dir, hit.topPages);
+  }
+}
+
 let written = 0;
 const skipped = [];
 for (const dir of dirs) {
@@ -170,9 +247,9 @@ for (const dir of dirs) {
     skipped.push(`${dir}（${record.status}）`);
     continue;
   }
-  const { out, rows, weak } = writeReport(dir, record, raw.window);
+  const { out, rows, weak, mobileGap, gaGap } = writeReport(dir, record, raw.window, gaByDir.get(dir) || null);
   written++;
-  console.log(`✓ ${path.relative(REPO, out)}  ${rows} 行（改标题 ${weak}）`);
+  console.log(`✓ ${path.relative(REPO, out)}  ${rows} 行（改标题 ${weak}${mobileGap ? `，mobile-gap ${mobileGap}` : ''}${gaGap ? `，GA4 词页不匹配 ${gaGap}` : ''}）`);
 }
 
 console.log(`\n完成：写 ${written} 份，跳过 ${skipped.length} 站`);

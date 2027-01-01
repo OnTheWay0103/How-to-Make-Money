@@ -327,6 +327,8 @@ Moonlight Peaks 是吸血鬼生活模拟，游戏里**没有赌场**（Nokturna 
 
 > **批 1 的 weak-pages 只用 GSC 的 CTR 口径**（自参照：同位置桶内中位数 × 0.5）。§4.2 里「GSC × GA4 参与率联合判定」需要 GA4 落地页维度，留到批 2，届时覆盖 `{slug}-weak-pages.md`。报告头 MUST 写明当前用的是哪套口径，MUST NOT 假装做了联合判定。
 >
+> **2027-01-01 补充**：① GSC `gsc-pull` 新增 `device`（`devices`）与 `page+device`（`pageDevices`）两维；`gsc-weak-pages` 报告加「移动端 CTR 差距」节（mobile 曝光 ≥200 且 desktop ≥50，mobile CTR < desktop×0.6 且差 ≥1 个点 → mobile-gap；维护队列出 `weak-page-device` / `rewrite-title` 任务）。② dashboard `/api/traffic` 的 `topPages` 增加 `engagementRate` / `avgSession` / `sessions`；`gsc-weak-pages` 报告加「GA4 落地页参与率」节 —— 对 GSC 弱页行 join GA4 topPages（pagePath），sessions ≥ 20 且参与率比本站中位数低 ≥10 个百分点 →「词页不匹配：改首段直答 / 补内容」；取不到 dashboard 时跳过该节。仍只覆盖 GA4 top 10 PV 页。
+>
 > **登录态与批 1 的关系**：`gsc-pull` 默认全量跑 56 站，其中无权限的站标 `forbidden` 后继续，MUST NOT 中断整批 —— 缺的站等补建属性后自然进来，不阻塞分析。
 
 #### 6.4 批 2（省人工 + 检查点，跑一周看批 1 的采纳率再决定）

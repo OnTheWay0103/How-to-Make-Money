@@ -2,25 +2,25 @@
 
 - 数据窗口：2026-12-03 → 2026-12-30（28 天）
 - 对照窗口：2026-11-05 → 2026-12-02（28 天）
-- 拉取时间：2026-12-31T21:11:02.977Z
+- 拉取时间：2027-01-01T03:01:48.645Z
 - 数据来自 GSC API，未估算；`—` = 该窗口没有数据或没有权限，不是 0。
 - 分批拉取时各站窗口可能不同；`logs/gsc-raw.json` 里每个站有自己的 `window` 字段。
 
 | 站点 | 状态 | 曝光 | 点击 | CTR | 平均排名 | 曝光环比 |
 |---|---|---|---|---|---|---|
 | queensdomainwiki.vercel.app | ok | 55,002 | 463 | 0.84% | 7.8 | +627.4% |
-| shiftatmidnightwiki.vercel.app | ok | 51,234 | 697 | 1.36% | 6.1 | +25.7% |
+| shiftatmidnightwiki.vercel.app | ok | 53,563 | 715 | 1.33% | 6.1 | +31.4% |
 | themoundwiki.vercel.app | ok | 30,303 | 421 | 1.39% | 6.1 | +53.6% |
 | waterparksimulatorwiki.vercel.app | ok | 26,417 | 386 | 1.46% | 6.8 | +37.1% |
+| godzillameleewiki.vercel.app | ok | 26,273 | 943 | 3.59% | 4.7 | +66.5% |
 | moonlightpeakswiki.vercel.app | ok | 25,790 | 251 | 0.97% | 8.9 | -30.9% |
 | aincradwiki.vercel.app | ok | 25,293 | 770 | 3.04% | 6.6 | +58.4% |
-| godzillameleewiki.vercel.app | ok | 23,610 | 847 | 3.59% | 4.8 | +56.0% |
 | monomoonwiki.vercel.app | ok | 23,022 | 453 | 1.97% | 7.6 | — |
-| sephiriawiki.vercel.app | ok | 21,575 | 386 | 1.79% | 14.3 | +52.0% |
+| sephiriawiki.vercel.app | ok | 22,267 | 414 | 1.86% | 12.4 | +45.9% |
 | nivalisnightswiki.vercel.app | ok | 19,333 | 194 | 1.00% | 10.4 | -13.7% |
 | dirttownwiki.vercel.app | ok | 18,880 | 276 | 1.46% | 7.3 | — |
-| dragonswordwiki.vercel.app | ok | 16,934 | 646 | 3.81% | 7.3 | +194.7% |
-| cpm2wiki.vercel.app | ok | 16,369 | 300 | 1.83% | 5.3 | +393.5% |
+| dragonswordwiki.vercel.app | ok | 17,809 | 674 | 3.78% | 7.2 | +209.9% |
+| cpm2wiki.vercel.app | ok | 17,386 | 318 | 1.83% | 5.3 | +377.9% |
 | bigwalkwiki.vercel.app | ok | 15,533 | 108 | 0.70% | 11.1 | +110.1% |
 | ironnestwiki.vercel.app | ok | 15,184 | 109 | 0.72% | 12.9 | +19.4% |
 | gotownwiki.vercel.app | ok | 12,950 | 301 | 2.32% | 6.1 | +3.1% |

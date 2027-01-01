@@ -18,7 +18,7 @@ export interface SiteData {
     avgEngagementChange: number;
   };
   dailyTrend: { date: string; pageViews: number; sessions: number }[];
-  topPages: { path: string; views: number; change: number }[];
+  topPages: { path: string; views: number; change: number; engagementRate?: number; avgSession?: number; sessions?: number }[];
 }
 
 export interface DashboardData {
@@ -158,7 +158,12 @@ async function fetchTopPages(
       property,
       dateRanges: [{ startDate: '30daysAgo', endDate: 'today' }],
       dimensions: [{ name: 'pagePath' }],
-      metrics: [{ name: 'screenPageViews' }],
+      metrics: [
+        { name: 'screenPageViews' },
+        { name: 'engagementRate' },
+        { name: 'averageSessionDuration' },
+        { name: 'sessions' },
+      ],
       orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
       limit: 10,
     }),
@@ -183,7 +188,10 @@ async function fetchTopPages(
     const views = parseInt(row.metricValues?.[0]?.value ?? '0', 10);
     const prev = prevMap.get(path) ?? 0;
     const change = prev > 0 ? Math.round(((views - prev) / prev) * 100) : 0;
-    return { path, views, change };
+    const engagementRate = parseFloat(row.metricValues?.[1]?.value ?? '0');
+    const avgSession = parseFloat(row.metricValues?.[2]?.value ?? '0');
+    const sessions = parseInt(row.metricValues?.[3]?.value ?? '0', 10);
+    return { path, views, change, engagementRate, avgSession, sessions };
   });
 }
 
