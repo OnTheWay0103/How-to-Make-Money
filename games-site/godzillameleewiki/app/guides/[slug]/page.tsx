@@ -9,6 +9,7 @@ import RelatedGuides from '@/components/RelatedGuides';
 import JsonLd from '@/components/JsonLd';
 import type { Metadata } from 'next';
 import ReactMarkdown from '@/components/ReactMarkdown';
+import KaijuPicker from '@/components/KaijuPicker';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -71,6 +72,7 @@ export default async function GuidePage({ params }: Props) {
       <div className="flex gap-8 max-w-6xl mx-auto">
         <GuideLayout frontmatter={guide.frontmatter}>
           <ReactMarkdown content={guide.content} />
+          {slug === 'tier-list-guide' && <KaijuPicker />}
           <RelatedGuides guides={relatedGuides} />
         </GuideLayout>
         <TableOfContents headings={headings} />
