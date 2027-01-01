@@ -1,6 +1,6 @@
 {
   "ttlDays": 30,
-  "updatedAt": "2026-12-31T20:31:15.583Z",
+  "updatedAt": "2027-01-01T13:02:42.573Z",
   "verdicts": {
     "tyr": {
       "name": "Tyr",
@@ -594,15 +594,15 @@
     },
     "orion": {
       "name": "ORION",
-      "note": "P_SERP=0：WebSearch 无专属 wiki；wikiwiki.jp/orione 是另一款同名生存游戏（bosses/coyotes），非 Low Orbit Games 4X。仅新闻站/数据站（GamingOnLinux/Gamemeca/SteamDB）",
-      "checkedAt": "2026-12-31T20:31:15.551Z",
+      "note": "WebSearch 'ORION Steam game wiki' 2027-01-01: no dedicated hub; only Steam/SteamDB/Digital Foundry trackers + unrelated Orions (381010/811190/Dino). P_serp=0, P_probe=0 -> P=0.",
+      "checkedAt": "2027-01-01T13:02:41.322Z",
       "p": 0
     },
     "meltdowncrew": {
       "name": "Meltdown Crew",
-      "note": "P_SERP=1.5：探测 meltdowncrew.wiki 厚站(10 guides, 39 URLs) + WebSearch 发现 meltdowncrew.rest 独立 wiki hub(/guides/) 再加 0.5 厚站；无 Fextralife/Game8/IGN/Fandom hub",
-      "checkedAt": "2026-12-31T20:31:15.583Z",
-      "p": 1.5
+      "note": "WebSearch 2027-01-01: TWO dedicated guide hubs — meltdowncrew.wiki (10+ guides: rod handling, reactor cooling, fuses, upgrades) + meltdowncrew.rest (hub, EN/ES/PT) — plus gamesror/gamesstarter guide pages. P_serp>=3 (2 thick hubs), P_probe=1 -> P=3.",
+      "checkedAt": "2027-01-01T13:02:42.573Z",
+      "p": 3
     }
   }
 }

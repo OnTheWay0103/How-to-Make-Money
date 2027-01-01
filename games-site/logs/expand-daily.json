@@ -8,34 +8,36 @@
       "site": "godzillameleewiki",
       "pv": 1596,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-31",
-      "lastProduced": "beam-clash-guide (1,388w)"
+      "lastExpanded": "2027-01-01",
+      "lastProduced": "orga-paralyzing-goo-stun-counter-guide (1,496w)"
     },
     {
       "site": "shiftatmidnightwiki",
       "pv": 1488,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-31",
-      "lastProduced": "thief-stuck-after-catching-guide (1,500w)"
+      "lastExpanded": "2027-01-01",
+      "lastProduced": "shift-at-midnight-use-ai-guide (1,479w)"
     },
     {
       "site": "sephiriawiki",
       "pv": 1264,
       "lifeStatus": "加码",
-      "lastExpanded": "2026-12-31",
-      "lastProduced": "anvil-weapon-upgrade-guide (1,540w)"
+      "lastExpanded": "2027-01-01",
+      "lastProduced": "artifact-drop-rates-wisdom-guide (1,597w)"
     },
     {
       "site": "cpm2wiki",
       "pv": 1012,
       "lifeStatus": "加码",
-      "lastExpanded": null
+      "lastExpanded": "2027-01-01",
+      "lastProduced": "cpm2-pink-lada-car-flag-guide (1,599w)"
     },
     {
       "site": "dragonswordwiki",
       "pv": 1009,
       "lifeStatus": "加码",
-      "lastExpanded": null
+      "lastExpanded": "2027-01-01",
+      "lastProduced": "karma-guide (1,477w)"
     }
   ],
   "skips": [
@@ -648,6 +650,20 @@
       "produced": 3,
       "skipped": 0,
       "note": "2026-12-31 04:00 轮：STEP -1 新站体检 5 站（最近 3 天）全部无缺口；GSC sitemap 检查 130 / 提交 0 / 已是最新 128 / 跳过 2（gunfirerebornbuildswiki / steclassbuildswiki 无 GSC 属性，待人工）/ 失败 0。STEP 0 工作区干净；pending-deploys 空（Vercel 已用 12/6000）。扩充 eligible 3（godzillameleewiki 1554 / shiftatmidnightwiki 1472 / sephiriawiki 1253，均加码）全部产出 1 篇并部署 + 线上 200 + seo-check --live 0 ERROR + ad-slots --live 0 + QA quick PASS：godzillameleewiki beam-clash-guide（1,388w）、shiftatmidnightwiki thief-stuck-after-catching-guide（1,500w）、sephiriawiki anvil-weapon-upgrade-guide（1,540w）。三池扫描：A 1731 / B 42 在营 EA / C 1073，类型闸 29（A1/B0/C28），采词 20 → 过闸1 4：Defilade（163/38）、Professor Layton and the New World of Steam（174/19）、TROLLHEIM: GNOMES（70/17）、Guild Adventures（33/16）。主 Agent WebSearch 复核：Defilade P_SERP 2.5（defilade.rest / defilade-rts.wiki / defiladegamewiki.best → P_eff 2.5<3 可建）、Professor Layton P_SERP 0（P_eff 0 可建）、TROLLHEIM P_SERP 3.5（4 个专属域名站 → P_eff 3.5≥3 跳今天）、Guild Adventures 闸门 3 撞名排除（词表几乎全是 Rooster's Guild Adventures Minecraft 整合包，非本游戏）；差一点 10 条无一「三闸已过」→ 不轮转。本轮建站 2：defiladewiki（8 篇 12,192w，GA4 G-5G5FJBF6NM）与 professorlaytonandthenewworldofsteamwiki（8 篇 11,247w，GA4 G-924DTQTXPG；LEVEL5 官方指引禁止攻略答案，谜题答案页不写），均部署 + seo-check --live 0 ERROR + QA quick PASS；广告位待人工（飞书台账人工表两列），看板已重部署上线。P0 缺广告位 2 站（defiladewiki / professorlaytonandthenewworldofsteamwiki）。"
+    },
+    {
+      "date": "2027-01-01",
+      "round": "21:00 CST（launchd com.games-site.auto-build-site）",
+      "produced": 5,
+      "skipped": 0,
+      "eligible": [
+        "godzillameleewiki",
+        "shiftatmidnightwiki",
+        "sephiriawiki",
+        "cpm2wiki",
+        "dragonswordwiki"
+      ],
+      "note": "2027-01-01 21:00 轮：STEP -1 新站体检 6 站（最近 3 天）全部无缺口；GSC sitemap 检查 133 / 提交 0 / 已是最新 131 / 跳过 2（gunfirerebornbuildswiki、steclassbuildswiki 无 GSC 属性，待人工）/ 失败 0。STEP 0 工作区干净；pending-deploys 空。扩充 eligible 5（godzillamelee 1629 / shiftatmidnight 1526 / sephiria 1255 / cpm2 1029 / dragonsword 1026，均加码，--verify 全 0）各产 1 篇并部署 + 线上 200 + seo-check --live 0 ERROR + ad-slots --live 0 + QA quick PASS：godzillamelee orga-paralyzing-goo-stun-counter-guide（1,496w）、shiftatmidnight shift-at-midnight-use-ai-guide（1,479w）、sephiria artifact-drop-rates-wisdom-guide（1,597w）、cpm2 cpm2-pink-lada-car-flag-guide（1,599w）、dragonsword karma-guide（1,477w）。三池扫描（04:30 产出重核）：A 1806 / B 41 在营 EA / C 1035，类型闸 30，采词 20 → 队列 2：ORION 与 Meltdown Crew。主 Agent SERP 复核：ORION P_SERP 0 但闸门 3 撞名不通过（426 词 0 条指向 appid 4914960，全被 Orion 睡眠系统/空调/赛车/影视/建筑公司等同名实体占满）→ --reject3 落盘；Meltdown Crew P_SERP 3（meltdowncrew.wiki 10+ 攻略 + meltdowncrew.rest 双专属 hub 厚站）→ 闸门 2 跳过。差一点 10 条无「三闸已过」→ 不轮转，本轮建站 0。"
     }
   ],
   "pvCheckedAt": "2026-12-31T20:52:17.659Z",
