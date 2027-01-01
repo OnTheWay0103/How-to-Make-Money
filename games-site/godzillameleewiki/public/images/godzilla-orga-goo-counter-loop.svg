@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Godzilla Melee Remastered: how to counter Orga's Paralyzing Goo — bait-and-punish loop</title>
+  <desc id="desc">Original diagram for Godzilla: Destroy All Monsters Melee Remastered. Question: how do you beat Orga's stun goo? Players say the Paralyzing Goo cannot be blocked and a grab combo follows. The counter loop: stay out of goo range and pelt from afar; watch for the goo windup and move sideways; when the goo misses, close in immediately because it costs almost Orga's full energy bar; keep moving with a fast monster; if the goo lands, DI the grab. The December 21, 2026 patch reduced the Goo's range, reaction level and stun duration and slightly reduced Orga's grab frames. Recommended picks: mechas and zoners, and Gigan. Reported by Steam players November 4 to 26, 2026. Original diagram, not game footage.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#f97316"/>
+    </marker>
+    <marker id="arrowDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .t { font-family: Arial, Helvetica, sans-serif; }
+      .h { font-size: 25px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 15px; fill: #94a3b8; }
+      .boxh { font-size: 16px; font-weight: 700; fill: #f8fafc; }
+      .body { font-size: 13.5px; fill: #cbd5e1; }
+      .small { font-size: 12.5px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="760" rx="18" fill="#0f172a"/>
+  <rect x="1" y="1" width="1198" height="758" rx="18" fill="none" stroke="#334155" stroke-width="2"/>
+
+  <text x="600" y="44" text-anchor="middle" class="t h">How to counter Orga's Paralyzing Goo in Godzilla Melee Remastered</text>
+  <text x="600" y="70" text-anchor="middle" class="t sub">The bait-and-punish loop Steam players describe · checked January 1, 2027 · original diagram</text>
+
+  <!-- Step 1 -->
+  <rect x="30" y="98" width="214" height="168" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="58" cy="128" r="17" fill="#f97316"/>
+  <text x="58" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">1</text>
+  <text x="84" y="134" class="t boxh">Stay out of range</text>
+  <text x="48" y="164" class="t body">Pelt Orga from afar.</text>
+  <text x="48" y="185" class="t body">He is "slow and</text>
+  <text x="48" y="206" class="t body">practically restricted</text>
+  <text x="48" y="227" class="t body">to melee".</text>
+  <text x="48" y="250" class="t small">Godzilla fireball pokes</text>
+
+  <line x1="246" y1="182" x2="284" y2="182" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="292" y="98" width="214" height="168" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="320" cy="128" r="17" fill="#f97316"/>
+  <text x="320" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">2</text>
+  <text x="346" y="134" class="t boxh">Bait the goo</text>
+  <text x="310" y="164" class="t body">Watch the windup and</text>
+  <text x="310" y="185" class="t body">move sideways. The</text>
+  <text x="310" y="206" class="t body">shot is telegraphed.</text>
+  <text x="310" y="227" class="t body">It cannot be blocked,</text>
+  <text x="310" y="248" class="t small">so do not stand in it</text>
+
+  <line x1="508" y1="182" x2="546" y2="182" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="554" y="98" width="214" height="168" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <circle cx="582" cy="128" r="17" fill="#f97316"/>
+  <text x="582" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">3</text>
+  <text x="608" y="134" class="t boxh">Punish the miss</text>
+  <text x="572" y="164" class="t body">Close in immediately.</text>
+  <text x="572" y="185" class="t body">The goo costs almost</text>
+  <text x="572" y="206" class="t body">his full energy bar,</text>
+  <text x="572" y="227" class="t body">so it cannot return</text>
+  <text x="572" y="248" class="t small">for a while</text>
+
+  <line x1="770" y1="182" x2="808" y2="182" stroke="#f97316" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="816" y="98" width="354" height="168" rx="12" fill="#14532d" stroke="#22c55e" stroke-width="2"/>
+  <circle cx="844" cy="128" r="17" fill="#22c55e"/>
+  <text x="844" y="134" text-anchor="middle" class="t" font-size="17" font-weight="700" fill="#0f172a">4</text>
+  <text x="870" y="134" class="t boxh">Keep moving; escape the grab</text>
+  <text x="834" y="164" class="t body">Pick a fast monster so you stay out of</text>
+  <text x="834" y="185" class="t body">reach of his grabs and stun goo shot.</text>
+  <text x="834" y="206" class="t body">If the goo lands, DI his grab.</text>
+  <text x="834" y="227" class="t body">Mechas, zoners and Gigan are named.</text>
+  <text x="834" y="250" class="t small">Players: "make sure to DI his grabs"</text>
+
+  <!-- Back-edge note -->
+  <line x1="816" y1="266" x2="136" y2="266" stroke="#64748b" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowDim)"/>
+  <text x="476" y="288" text-anchor="middle" class="t small">Goo spent, Orga recovering → back to step 1</text>
+
+  <!-- Official strip -->
+  <rect x="30" y="304" width="1140" height="126" rx="12" fill="#111a2e" stroke="#334155" stroke-width="1.5"/>
+  <text x="54" y="334" class="t boxh">What the December 21, 2026 patch changed for Orga</text>
+  <text x="54" y="362" class="t body">"Paralyzing Goo range, reaction level, and stun duration reduced." — "matches the "mash-out" time from the original game."</text>
+  <text x="54" y="384" class="t body">"Orga grab effective frames slightly reduced." · "Fixed bug in Fierce throw damage. (Was much too high!)"</text>
+  <text x="54" y="406" class="t" font-size="13.5" fill="#fca5a5">Nothing in the notes says the Goo became blockable.</text>
+  <text x="54" y="422" class="t small">The same notes also made "Character Rage Attacks are now unblockable."</text>
+
+  <!-- Counter picks -->
+  <rect x="30" y="444" width="550" height="146" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+  <text x="54" y="474" class="t boxh">Who players say beats Orga</text>
+  <text x="54" y="502" class="t body">• Mechas and other zoners — "he's best countered by</text>
+  <text x="54" y="522" class="t body">  all of the mechas and other zoners"</text>
+  <text x="54" y="544" class="t body">• Gigan — edged attacks and teleport punish the goo</text>
+  <text x="54" y="564" class="t body">• Fast monsters — evade the blast and he panics</text>
+  <text x="54" y="582" class="t small">PlayStation Blog: Orga is the "best grappler in the game"</text>
+
+  <!-- Official guide strip -->
+  <rect x="596" y="444" width="574" height="146" rx="12" fill="#172554" stroke="#38bdf8" stroke-width="2"/>
+  <text x="620" y="474" class="t boxh">Why the goo hits so hard — official guide</text>
+  <text x="620" y="502" class="t body">"as useful as its paralysing goo is, the high energy</text>
+  <text x="620" y="522" class="t body">cost can leave Orga exposed if it misses."</text>
+  <text x="620" y="546" class="t body">"it's still relatively sluggish, and limited against</text>
+  <text x="620" y="566" class="t body">anyone resistant to blunt attacks, or too fast for grabs."</text>
+  <text x="620" y="584" class="t small">PlayStation Blog fighter guide, Nov 2, 2026</text>
+
+  <!-- Claim warning -->
+  <rect x="30" y="602" width="1140" height="70" rx="12" fill="#3b1d1d" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="54" y="630" class="t" font-size="14" font-weight="700" fill="#fecaca">Reported by players, not confirmed by the game: the Goo cannot be blocked, and a block can still leave you stunned.</text>
+  <text x="54" y="654" class="t small">Consistent across four Steam threads (Nov 4 – Nov 26, 2026). No official text describes a block rule for the Goo.</text>
+
+  <text x="600" y="704" text-anchor="middle" class="t small">Sources: Steam threads "Orga feels kinda overpowered" (Nov 4), "Orga downsides" (Nov 5), "How likely will they balance the characters?" (Nov 5),</text>
+  <text x="600" y="720" text-anchor="middle" class="t small">"orga bums" (Nov 19), "Stun locking in online pvp" (Nov 26), "What do you guys think of the new balancing update?" (Dec 21); Steam Dec 21 patch notes; PlayStation Blog fighter guide</text>
+  <text x="600" y="740" text-anchor="middle" class="t small">Diagram by Godzilla Melee Wiki · not game footage</text>
+</svg>
