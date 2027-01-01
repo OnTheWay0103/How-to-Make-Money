@@ -590,8 +590,8 @@
    "target": "artifact-drop-rates-wisdom-guide",
    "type": "autocomplete",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：artifact-drop-rates-wisdom-guide 正文已有对应内容（缺词：weapon 为同义写法/品牌别名，已核实）。",
-   "kind": "已覆盖（同义）"
+   "reason": "已覆盖（沿用 2026-12-17 复核）：sephiria planet build 系列词由 combo-system-guide 的 H2「Planet builds: the #Planet combo and the planet damage layer」覆盖（12-16 补节，12-17 轮复核已覆盖）；队列本轮把 weapon 词分配到 artifact-drop-rates-wisdom-guide 是分配差异（该页讲掉率不管理论搭配），实际承接页是 combo-system-guide。autocomplete 词无曝光，不重复补节。",
+   "kind": "已覆盖（沿用 12-17 复核）"
   },
   {
    "site": "sephiriawiki",
@@ -614,8 +614,8 @@
    "target": "artifact-drop-rates-wisdom-guide",
    "type": "autocomplete",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：artifact-drop-rates-wisdom-guide 正文已有对应内容（缺词：best, weapon 为同义写法/品牌别名，已核实）。",
-   "kind": "已覆盖（同义）"
+   "reason": "已覆盖（沿用 2026-12-17 复核）：sephiria planet build 系列词由 combo-system-guide 的 H2「Planet builds: the #Planet combo and the planet damage layer」覆盖（12-16 补节，12-17 轮复核已覆盖）；队列本轮把 weapon 词分配到 artifact-drop-rates-wisdom-guide 是分配差异（该页讲掉率不管理论搭配），实际承接页是 combo-system-guide。autocomplete 词无曝光，不重复补节。",
+   "kind": "已覆盖（沿用 12-17 复核）"
   },
   {
    "site": "sephiriawiki",
@@ -758,8 +758,8 @@
    "target": "healing-guide",
    "type": "autocomplete",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：healing-guide 正文已有对应内容（缺词：unlock 为同义写法/品牌别名，已核实）。",
-   "kind": "已覆盖（同义）"
+   "reason": "无来源（autocomplete，无曝光）：tears of metal 站内没有 arena 解锁相关章节——healing-guide 只有「Boss Arenas Have No Healing」（讲 Boss 场地回血规则，不是解锁）；全站 grep 无 unlock arena。GSC 仅「tears of metal arena」39 曝光落首页/FAQ（另一话题）。没有 ≥2 独立来源 → 不补节。",
+   "kind": "无来源（autocomplete，无曝光）"
   },
   {
    "site": "tearsofmetalwiki",
@@ -782,7 +782,7 @@
    "target": "heroes-tier-list",
    "type": "autocomplete",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：heroes-tier-list 正文已有对应内容（缺词：characters 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：heroes-tier-list 是英雄（character）分级表（title「Tears of Metal Heroes Tier List — Wallace, Brienne & Ruadh Stonecrusher Ranked」，description 有 hero tier list）；query 的 characters 即 hero。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -1118,7 +1118,7 @@
    "target": "walkthrough-guide",
    "type": "autocomplete",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：walkthrough-guide 正文已有对应内容（缺词：players 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：walkthrough-guide 正文已有 co-op/cooperative 说明（line 30 cooperative adventure、line 69 co-op ending）；「2 players」的多人问答由 multiplayer-coop-guide 覆盖（Big Walk Multiplayer: Can You Play With 2 Players?）。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -1250,8 +1250,8 @@
    "target": "hunters-guide",
    "type": "autocomplete",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：hunters-guide 正文已有对应内容（缺词：games 为同义写法/品牌别名，已核实）。",
-   "kind": "已覆盖（同义）"
+   "reason": "撞名噪声：query 指另一款游戏「Hunt A Killer」（推理盒装游戏），不是 Carnival Hunt；hunters-guide 已有「How Many Killers Are There in Carnival Hunt?」正确回答本游戏（3 个 killer）。不补节。",
+   "kind": "撞名噪声"
   },
   {
    "site": "mystraliawiki",
@@ -1394,7 +1394,7 @@
    "target": "all-minigames-list",
    "type": "autocomplete",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：all-minigames-list 正文已有对应内容（缺词：maisies 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖（拼写）：masies/maisies 均指 Maisie's Magic Potions；all-minigames-list 已有该小游戏条目（含 Sheep → Ruler → Person → Saturn → Rain Cloud 序列与 heart necklace 跨游戏步骤）。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -1670,7 +1670,7 @@
    "target": "all-bosses",
    "type": "gsc-gap",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：all-bosses 正文已有对应内容（缺词：resting 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖（他页）：resting 的内容由 beginner-guide H2「Saving: Crystal Monuments and why death hurts」（line 93：resting 恢复 LP、清状态、重生敌人）与 H2「Six mistakes that cost the most time」（line 181）覆盖；all-bosses 也有 Dagoom rest 说明。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -1958,7 +1958,7 @@
    "target": "deimpo-mausoleum-walkthrough",
    "type": "gsc-gap",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：deimpo-mausoleum-walkthrough 正文已有对应内容（缺词：unoks 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖（拼写）：unoks = Unok's Remains，页面 H2「Unok's Remains: What It Is and What It Unlocks」（line 143）。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -2210,7 +2210,7 @@
    "target": "beginner-guide",
    "type": "gsc-gap",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：beginner-guide 正文已有对应内容（缺词：benches 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖（词形）：beginner-guide 正文有 bench（line 21/28/48「wake at the bench」「leave the bench」）；benches 是词形变化。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -2234,7 +2234,7 @@
    "target": "all-minigames-list",
    "type": "gsc-gap",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：all-minigames-list 正文已有对应内容（缺词：masies 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖（拼写）：Masie's Magic Potions 在 all-minigames-list 有完整条目（序列 + heart necklace 跨游戏步骤）。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -2294,7 +2294,7 @@
    "target": "all-bosses",
    "type": "gsc-gap",
    "coverage": "body",
-   "reason": "已覆盖（同义/拼写）：all-bosses 正文已有对应内容（缺词：chests 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：all-bosses 已有 chest 说明（line 180/220 Rusted Longhammer chest、line 72 两张 chest 行）；query 的 black chests 是泛称，无独立内容。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -2762,7 +2762,7 @@
    "target": "all-bosses",
    "type": "gsc-gap",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：all-bosses 正文已有对应内容（缺词：skeletons 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：all-bosses 已有「Skeleton boss (underground) → Black Skeletal Butcher」与 Shrine Guardian「heavily armored skeleton」（line 135/201/211）。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -3146,7 +3146,7 @@
    "target": "endings-and-achievements",
    "type": "gsc-gap",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：endings-and-achievements 正文已有对应内容（缺词：explained 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：endings-and-achievements 有 H2「Ending 4: Eat, the secret ending」（line 196）与「Quick answers: ending 2, 3 and 4」解释。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
@@ -3170,7 +3170,7 @@
    "target": "shop-and-ancient-coins",
    "type": "gsc-gap",
    "coverage": "heading",
-   "reason": "已覆盖（同义/拼写）：shop-and-ancient-coins 正文已有对应内容（缺词：treasures 为同义写法/品牌别名，已核实）。",
+   "reason": "已覆盖：shop-and-ancient-coins 有 H2「Is it safe to sell Treasure?」（line 135）+ description 明确「if selling Treasure is safe」。不重复补节。",
    "kind": "已覆盖（同义）"
   },
   {
