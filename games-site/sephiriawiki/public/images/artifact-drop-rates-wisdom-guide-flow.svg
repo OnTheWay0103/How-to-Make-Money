@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" role="img" aria-labelledby="title desc">
+  <title id="title">Sephiria artifact drop-rate levers</title>
+  <desc id="desc">A flow chart showing the five mechanics that change which artifacts Sephiria offers: the always-on adaptive drop rate, the Fruit Skewer set before the run, Luck for rarity chance, the Bond Artifact combo condition, and the Wisdom 10 duplicate merge.</desc>
+  <rect width="920" height="640" fill="#141821"/>
+  <text x="460" y="38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#f4f1ea">Sephiria Artifact Drops: Five Levers</text>
+  <text x="460" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#b8bfcc">What changes which artifacts the game offers you (official and community sources)</text>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7f8aa3"/>
+    </marker>
+  </defs>
+
+  <!-- Box 1: Adaptive -->
+  <rect x="40" y="90" width="250" height="118" rx="10" fill="#1d2433" stroke="#5b8def" stroke-width="2"/>
+  <text x="60" y="120" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9fc0ff">1. Adaptive drop rate (always on)</text>
+  <text x="60" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Items tied to combos you hold</text>
+  <text x="60" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">appear more often.</text>
+  <text x="60" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9aa3b5">Official: 0.7.23 and 0.7.24 notes</text>
+
+  <!-- Box 2: Fruit Skewer -->
+  <rect x="335" y="90" width="250" height="118" rx="10" fill="#1d2433" stroke="#e3a64a" stroke-width="2"/>
+  <text x="355" y="120" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffd08a">2. Fruit Skewer (set before run)</text>
+  <text x="355" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">6 slots. Regular fruit +50%,</text>
+  <text x="355" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">frozen fruit -50%, carrot 25%.</text>
+  <text x="355" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9aa3b5">Official: 0.10.6 and 0.10.8 notes</text>
+
+  <!-- Box 3: Luck -->
+  <rect x="630" y="90" width="250" height="118" rx="10" fill="#1d2433" stroke="#5dbb8a" stroke-width="2"/>
+  <text x="650" y="120" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#9ae0b8">3. Luck (rarity chance)</text>
+  <text x="650" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Bonus chance for rare and above</text>
+  <text x="650" y="166" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">items; value shown in the UI.</text>
+  <text x="650" y="192" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9aa3b5">Official: 0.5.3 notes</text>
+
+  <!-- connectors row1 -->
+  <line x1="290" y1="149" x2="333" y2="149" stroke="#7f8aa3" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="585" y1="149" x2="628" y2="149" stroke="#7f8aa3" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Box 4: Bond Artifacts -->
+  <rect x="140" y="270" width="290" height="130" rx="10" fill="#1d2433" stroke="#b77be0" stroke-width="2"/>
+  <text x="160" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#d7b2f5">4. Bond Artifacts (combo condition)</text>
+  <text x="160" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Connects two combos. Since 0.10.10</text>
+  <text x="160" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">one active side can be enough.</text>
+  <text x="160" y="366" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Gets adaptive rate by default (doubles with carrot).</text>
+  <text x="160" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9aa3b5">Official: 0.10.6, 0.10.8, 0.10.10</text>
+
+  <!-- Box 5: Wisdom 10 -->
+  <rect x="490" y="270" width="290" height="130" rx="10" fill="#1d2433" stroke="#e06c6c" stroke-width="2"/>
+  <text x="510" y="300" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f5a3a3">5. Wisdom 10 (duplicate merge)</text>
+  <text x="510" y="326" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Duplicate artifacts combine</text>
+  <text x="510" y="346" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">and gain a level.</text>
+  <text x="510" y="366" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">Without it, the same item twice stays twice.</text>
+  <text x="510" y="390" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#9aa3b5">Community: Steam thread, Aug 2026</text>
+
+  <!-- connectors row2 -->
+  <line x1="460" y1="208" x2="400" y2="268" stroke="#7f8aa3" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="560" y1="208" x2="600" y2="268" stroke="#7f8aa3" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Bottom band -->
+  <rect x="40" y="440" width="840" height="150" rx="10" fill="#1b202c" stroke="#3a4358" stroke-width="1.5"/>
+  <text x="62" y="470" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#f4f1ea">If offers keep repeating, in order:</text>
+  <text x="62" y="500" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">1. Read your last offers: the adaptive system feeds combos you already hold.</text>
+  <text x="62" y="522" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">2. Set the skewer before the run: regular fruit on the combo you want, frozen on the rest.</text>
+  <text x="62" y="544" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">3. Keep one or both tags of the Bond Artifact alive if you want it to drop.</text>
+  <text x="62" y="566" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#dfe4ee">4. Spend 10 Wisdom so duplicates become levels; use the Mystic Pot on junk.</text>
+
+  <text x="40" y="618" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#8b94a7">Sources: TEAM HORAY Steam announcements 0.1.26 to 1.1.5 (app 2436940) and Steam Community discussions. No in-game screenshots.</text>
+</svg>
