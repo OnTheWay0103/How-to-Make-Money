@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-28
+# SEO 修复清单 — 2027-01-01
 
 站点：fallentearwiki　模式：本地 + 线上
-ERROR 0 / WARN 76
+ERROR 0 / WARN 74
 
 ## ERROR（必须修）
 
@@ -56,8 +56,6 @@ ERROR 0 / WARN 76
 | P-INTERNAL | fallentearwiki/content/guides/map-regions-guide.md | 站内攻略链接 1 条（建议 ≥3） |
 | P-WORDS | fallentearwiki/content/guides/price-platforms.md | 686 词，低于项目口径 1200 |
 | P-INTERNAL | fallentearwiki/content/guides/price-platforms.md | 站内攻略链接 0 条（建议 ≥3） |
-| P-TITLE-LEN | fallentearwiki/content/guides/progression-ascension-guide.md | title 67 字符（口径 40–60） |
-| P-DESC-LEN | fallentearwiki/content/guides/progression-ascension-guide.md | description 172 字符（口径 140–160） |
 | P-WORDS | fallentearwiki/content/guides/progression-ascension-guide.md | 856 词，低于项目口径 1200 |
 | P-TITLE-LEN | fallentearwiki/content/guides/resources-economy-guide.md | title 77 字符（口径 40–60） |
 | P-DESC-LEN | fallentearwiki/content/guides/resources-economy-guide.md | description 172 字符（口径 140–160） |

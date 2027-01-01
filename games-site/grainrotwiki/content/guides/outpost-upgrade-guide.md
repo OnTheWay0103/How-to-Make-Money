@@ -1,9 +1,9 @@
 ---
-title: 'Outpost Guide — Base Building, Progression & What to Upgrade First'
-description: 'Grain Rot Outpost progression explained honestly: what base building actually means in Grain Rot, the confirmed hub systems — constructs, stat upgrades, rescued survivors, upgradeable rooms — and sensible upgrade priorities.'
+title: 'Grain Rot Outpost Upgrade Guide: Rooms, Floors & Basement'
+description: 'Grain Rot Outpost upgrade guide: what base building and Outpost upgrades really are — constructs, stat upgrades, rooms, floors and basement upgrades.'
 category: 'Building'
 version: '1.0'
-updated: '2026-08-11'
+updated: '2027-01-02'
 keywords: ['grain rot outpost', 'grain rot base building', 'grain rot upgrades', 'grain rot progression', 'grain rot outpost guide', 'grain rot building', 'grain rot outpost upgrades', 'grain rot base guide']
 related:
   - crafting-resources-guide

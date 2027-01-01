@@ -1,9 +1,9 @@
 ---
-title: "Expeditions: Samurai Progression — Leveling & Skills"
-description: "How progression works in Expeditions: Samurai: leveling, the shared perk pool, class resources, attributes, weapon skills and where to invest."
+title: "How to Expand Samurai — Expeditions: Samurai Progression"
+description: "How to expand in Expeditions: Samurai — leveling, the shared perk pool, class resources, attributes, weapon skills and where to invest skill points."
 category: "Builds"
 version: "1.1"
-updated: "2026-11-27"
+updated: "2027-01-02"
 keywords: ["expeditions samurai progression", "expeditions samurai leveling", "expeditions samurai skill points", "expeditions samurai skill tree", "expeditions samurai weapon skills", "expeditions samurai respec", "expeditions samurai how to level up"]
 related:
   - best-builds-guide

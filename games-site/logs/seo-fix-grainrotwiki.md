@@ -1,7 +1,7 @@
-# SEO 修复清单 — 2026-12-16
+# SEO 修复清单 — 2027-01-01
 
 站点：grainrotwiki　模式：本地 + 线上
-ERROR 0 / WARN 108
+ERROR 0 / WARN 106
 
 ## ERROR（必须修）
 
@@ -62,8 +62,6 @@ ERROR 0 / WARN 108
 | P-DESC-LEN | grainrotwiki/content/guides/multiplayer-matchmaking-guide.md | description 245 字符（口径 140–160） |
 | P-TITLE-LEN | grainrotwiki/content/guides/outpost-decoration-stats-guide.md | title 86 字符（口径 40–60） |
 | P-DESC-LEN | grainrotwiki/content/guides/outpost-decoration-stats-guide.md | description 252 字符（口径 140–160） |
-| P-TITLE-LEN | grainrotwiki/content/guides/outpost-upgrade-guide.md | title 66 字符（口径 40–60） |
-| P-DESC-LEN | grainrotwiki/content/guides/outpost-upgrade-guide.md | description 224 字符（口径 140–160） |
 | P-WORDS | grainrotwiki/content/guides/outpost-upgrade-guide.md | 1096 词，低于项目口径 1200 |
 | P-LEAD-LEN | grainrotwiki/content/guides/outpost-upgrade-guide.md | 首段 97 词（口径 40–60） |
 | P-TITLE-LEN | grainrotwiki/content/guides/patch-notes-guide.md | title 70 字符（口径 40–60） |

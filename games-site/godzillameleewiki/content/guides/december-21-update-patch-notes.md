@@ -1,9 +1,9 @@
 ---
-title: "Godzilla Melee Remastered December 21 Update Patch Notes"
+title: "Godzilla Melee Remastered Patch Notes — December 21 Update"
 description: "Godzilla Melee Remastered December 21 update patch notes: freeze tank changes, unblockable Rage, MKG shield, PC key rebinding and every character fix."
 category: "Guides"
 version: "1.0"
-updated: "2026-12-22"
+updated: "2027-01-02"
 date: "2026-12-22"
 keywords:
   - "godzilla destroy all monsters melee remastered update"

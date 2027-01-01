@@ -1,9 +1,9 @@
 ---
-title: "Fallen Tear Progression & Ascension Guide — Skill Trees, Tiers I-IV"
-description: "How progression works in Fallen Tear: The Ascension — Ascensions, Hunter Skills, Mastery Skills, Elemental Imbuements, and the Tier I-IV structure from Early Access to 1.0."
+title: "Fallen Tear: The Ascension Guide — Progression & Ascension"
+description: "Fallen Tear: The Ascension guide to progression — Ascensions, Hunter Skills, Mastery Skills, Elemental Imbuements and the Tier I-IV skill-tree structure."
 category: "Progression"
 version: "1.0"
-updated: "2026-08-31"
+updated: "2027-01-02"
 keywords:
   - fallen tear progression
   - fallen tear ascension
